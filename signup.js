@@ -171,7 +171,8 @@
   var names = {
     taranaki: 'Taranaki Funding',
     whanganui: 'Whanganui Funding',
-    manawatu: 'Manawatū Funding'
+    manawatu: 'Manawatū Funding',
+    horowhenua: 'Horowhenua Funding'
   };
   var label = names[region];
   if (!label) return;
@@ -203,7 +204,7 @@
   var section = document.getElementById('taste');
   if (!section) return;
   var region = section.getAttribute('data-region');
-  if (!region || !/^(taranaki|whanganui|manawatu)$/.test(region)) return;
+  if (!region || !/^(taranaki|whanganui|manawatu|horowhenua)$/.test(region)) return;
   var list = document.getElementById('taste-list');
   if (!list) return;
 
