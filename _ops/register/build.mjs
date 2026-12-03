@@ -3,6 +3,12 @@
 //   node _ops/register/build.mjs                 check + build for today's NZ date
 //   node _ops/register/build.mjs --date 2026-12-07   build as if it were that day (the send day)
 //   node _ops/register/build.mjs --check         check only, write nothing
+//   node _ops/register/build.mjs --publish       also write <region>/sample.html and data/taste-<region>.json
+//                                                for every live region whose issue is "register" in _ops/regions.json.
+//                                                Each is dated its next send day. Only verified funds checked in the
+//                                                last 7 days go in, so a published issue has nothing left for an editor to fix.
+//        --only kapiti,otago                     publish just these regions
+//        --tip venues | --tip 3                  pick the tip (default: rotates by week)
 //
 // Output goes to _ops/register/_build/ (not in git):
 //   coverage.md              one line per edition: how many funds, how many dated, ready or not
@@ -21,16 +27,23 @@ const here = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const checkOnly = args.includes('--check');
 const dateArg = args.includes('--date') ? args[args.indexOf('--date') + 1] : null;
-const today = dateArg || new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
-if (!/^\d{4}-\d{2}-\d{2}$/.test(today)) throw new Error('Bad --date, use YYYY-MM-DD');
+const baseDate = dateArg || new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
+if (!/^\d{4}-\d{2}-\d{2}$/.test(baseDate)) throw new Error('Bad --date, use YYYY-MM-DD');
+// "today" is the day an issue is written for. A published issue is written for its next send day.
+let today = baseDate;
+const publish = args.includes('--publish');
+const only = args.includes('--only') ? args[args.indexOf('--only') + 1].split(',') : null;
+const tipArg = args.includes('--tip') ? args[args.indexOf('--tip') + 1] : null;
 
 const readJson = (file) => JSON.parse(readFileSync(join(here, file), 'utf8').replace(/^﻿/, ''));
 const districtsFile = readJson('districts.json');
 const editions = districtsFile.editions;
 const knownDistricts = new Set(Object.values(editions).flatMap((e) => e.districts));
 const venueFile = readJson('gaming-societies-by-district.json');
+const pages = readJson('../regions.json').regions;
+const tips = readJson('tips.json').tips;
 
-const SKIP = new Set(['districts.json', 'gaming-societies-by-district.json']);
+const SKIP = new Set(['districts.json', 'gaming-societies-by-district.json', 'tips.json']);
 const TYPES = new Set(['gaming-trust', 'council', 'community-trust', 'government', 'energy-trust', 'sports-trust', 'foundation', 'other']);
 const KINDS = new Set(['fixed-dates', 'monthly', 'open-all-year', 'closed', 'unknown']);
 const CONF = new Set(['verified', 'partly', 'unverified']);
@@ -143,7 +156,16 @@ const listWords = (items) => items.length < 2 ? items.join('') : items.slice(0, 
 const title = (rec) => {
   const funder = rec.funder.replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+(Limited|Ltd|Incorporated|Inc)\.?$/, '');
   if (rec.type === 'gaming-trust') return funder;
-  return rec.fund.toLowerCase().includes(funder.toLowerCase().split(' ')[0]) ? rec.fund : `${funder}: ${rec.fund}`;
+  // The fund's own name is enough when it already says whose it is. A common first word ("Community ...") does not count.
+  const first = funder.toLowerCase().split(' ')[0];
+  const common = new Set(['community', 'the', 'new', 'sport', 'creative', 'regional', 'district', 'city', 'trust', 'te', 'ngā']);
+  const says = common.has(first) ? rec.fund.toLowerCase().includes(funder.toLowerCase()) : rec.fund.toLowerCase().includes(first);
+  return says ? rec.fund : `${funder}: ${rec.fund}`;
+};
+// The same sentence can sit in two fields of a record. Say it once.
+const sayOnce = (text) => {
+  const said = new Set();
+  return text.split(/(?<=[.!?])\s+/).filter((s) => { const key = s.toLowerCase(); if (said.has(key)) return false; said.add(key); return true; }).join(' ');
 };
 const link = (rec) => rec.source_url || rec.apply_url;
 
@@ -163,9 +185,23 @@ const SOON_DAYS = 56;
 const STALE_DAYS = 7; // a fund not re-read in the last week is held back until it is
 const coverage = [];
 const outputs = [];
+const published = [];
+const notPublished = [];
+const nextSendDay = (dayName) => {
+  const want = FULLWD.indexOf(dayName);
+  for (let i = 0; i < 7; i++) {
+    const iso = new Date(toMs(baseDate) + i * DAY).toISOString().slice(0, 10);
+    if (new Date(iso + 'T00:00:00Z').getUTCDay() === want) return iso;
+  }
+  return baseDate;
+};
+for (const tip of tips) if (/[–—]/.test(tip)) problems.push({ level: 'error', file: 'tips.json', id: '(tip)', msg: 'Has an en or em dash: ' + tip.slice(0, 60) });
 
 for (const [slug, edition] of Object.entries(editions)) {
   const districts = edition.districts;
+  const page = pages[slug] || {};
+  const publishThis = publish && page.live && page.issue === 'register' && (!only || only.includes(slug));
+  today = publishThis ? nextSendDay(edition.day) : baseDate;
   const mine = records.filter((r) => Array.isArray(r.areas) && r.areas.some((a) => a === 'NZ' || districts.includes(a)));
   const usable = mine.filter((r) => r.confidence !== 'unverified' && r.schedule && KINDS.has(r.schedule.kind));
   const thisWeek = [], soon = [], later = [], open = [], left = [];
@@ -173,7 +209,8 @@ for (const [slug, edition] of Object.entries(editions)) {
   for (const rec of usable) {
     const dates = (rec.schedule.next_closes || []).filter((c) => c && isDate(c.date || '') && c.date >= today).sort((a, b) => a.date.localeCompare(b.date));
     const next = dates[0];
-    const age = isDate(rec.checked_on || '') ? -daysFromToday(rec.checked_on) : 999;
+    // How long since the funder's page was last read, counted from the real day, not the issue's date.
+    const age = isDate(rec.checked_on || '') ? Math.round((toMs(baseDate) - toMs(rec.checked_on)) / DAY) : 999;
     const item = { rec, next, after: dates[1], venues: venuesFor(rec, districts), age, hold: age > STALE_DAYS || Boolean(rec.dispute) };
     if (next && daysFromToday(next.date) <= 6) thisWeek.push(item);
     else if (next && daysFromToday(next.date) <= SOON_DAYS) soon.push(item);
@@ -212,7 +249,7 @@ for (const [slug, edition] of Object.entries(editions)) {
     const dateHtml = showDate && next ? ` <span class="d">Closes ${esc(daysFromToday(next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(next))}</span>` : '';
     const warn = (text) => ` <span style="background:#ffe08a">[EDITOR: ${text}]</span>`;
     const flag = (rec.dispute ? warn('in dispute, leave out until settled') : '') + (item.age > STALE_DAYS ? warn(`last checked ${rec.checked_on}, re-read the funder page before sending`) : '') + (rec.confidence === 'partly' ? warn('only partly verified, check before sending') : '');
-    return `<div class="g"><b>${esc(title(rec))}</b>${dateHtml}${flag}<p>${esc(bits.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim())} <a href="${esc(link(rec))}">Details</a></p></div>`;
+    return `<div class="g"><b>${esc(title(rec))}</b>${dateHtml}${flag}<p>${esc(sayOnce(bits.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim()))} <a href="${esc(link(rec))}">Details</a></p></div>`;
   };
   const oneLine = (item) => `<div class="g"><p>${esc(title(item.rec))} closes ${esc(daysFromToday(item.next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(item.next))}. <a href="${esc(link(item.rec))}">Details</a></p></div>`;
   const section = (heading, body) => body.length ? `<div class="s"><h2>${heading}</h2>\n${body.join('\n')}\n</div>\n` : '';
@@ -232,7 +269,7 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
 </div></body></html>
 `;
 
-  const taste = [...thisWeek, ...soon, ...later].filter((i) => daysFromToday(i.next.date) >= 1 && i.rec.confidence === 'verified' && !i.hold).slice(0, 3)
+  const taste = [...thisWeek, ...soon, ...later].filter((i) => daysFromToday(i.next.date) >= 1 && i.rec.confidence === 'verified' && !i.hold && String(link(i.rec) || '').startsWith('https://')).slice(0, 3)
     .map((i) => ({ title: title(i.rec), closes: shortDate(i.next.date), url: link(i.rec), closes_iso: i.next.date }));
 
   const fbItems = [...thisWeek, ...soon].filter((i) => i.rec.confidence === 'verified' && !i.hold).slice(0, 5);
@@ -241,7 +278,7 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
     '',
     ...fbItems.map((i) => `${title(i.rec)}: closes ${daysFromToday(i.next.date) === 0 ? 'today, ' : ''}${closeLine(i.next)}`),
     '',
-    edition.wave === 0
+    page.live
       ? `The full list goes out free every ${day}: https://nzgrants.org/${slug}/`
       : `[EDITOR: this region is not live yet. Add the sign-up link once its page exists.]`,
     'Always check the funder\'s own page before you apply.',
@@ -249,7 +286,52 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
   ].join('\n') : '';
 
   outputs.push({ slug, html, taste, facebook });
+
+  // ----- published issue: the public sample page, which is also the email -----
+  if (publishThis) {
+    // A fund goes in only when it is verified, freshly checked, and its link is a secure (https) one that will work from an inbox.
+    const good = (i) => !i.hold && i.rec.confidence === 'verified' && String(link(i.rec) || '').startsWith('https://');
+    const closing = [...thisWeek, ...soon].filter(good);
+    const openLocal = open.filter((i) => good(i) && reach(i) < 2);
+    const openNational = open.filter((i) => good(i) && reach(i) === 2);
+    const coming = later.filter(good).slice(0, 12);
+    const firstSentence = (s) => { const t = String(s || '').trim(); const m = t.match(/^.*?[.!?](?=\s|$)/); return sentence(m ? m[0] : t); };
+    const compact = (item) => `<div class="g"><p><b>${esc(title(item.rec))}.</b> ${esc(firstSentence(item.rec.who_can_apply))} <a href="${esc(link(item.rec))}">Details</a></p></div>`;
+    // The tip. Tip 0 is made from the venue list; the rest come from tips.json and rotate by week.
+    const trusts = usable.filter((r) => r.type === 'gaming-trust').map((r) => ({ name: title(r), venues: venuesFor(r, districts).reduce((n, v) => n + v.venues, 0) })).filter((t) => t.venues > 0).sort((a, b) => b.venues - a.venues || a.name.localeCompare(b.name));
+    const venueTip = trusts.length < 2 ? '' : `Gaming trusts mostly fund groups near their own venues. ${trusts.length <= 6
+      ? `For ${edition.name} groups that means ${listWords(trusts.map((t) => t.name))}, which all have venues here, so check those first.`
+      : `For ${edition.name} groups, the trusts with the most venues here are ${listWords(trusts.slice(0, 6).map((t) => t.name))}, so check those first.`} Keep your latest financial statements, bank account proof and quotes ready in one folder too.`;
+    const week = Math.floor(toMs(today) / (7 * DAY));
+    let tipIndex = tipArg === 'venues' ? 0 : tipArg != null ? Number(tipArg) : week % (tips.length + 1);
+    if (!Number.isInteger(tipIndex) || tipIndex < 0 || tipIndex > tips.length) throw new Error('Bad --tip');
+    const tip = tipIndex === 0 ? (venueTip || tips[week % tips.length]) : tips[tipIndex - 1];
+    const brand = `${edition.name} Funding`;
+    const pageUrl = `https://nzgrants.org/${slug}/`;
+    const issue = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>${esc(brand)}</title>
+<style>body{margin:0;background:#eef2f0;font-family:Arial,Helvetica,sans-serif;color:#222}
+.w{max-width:600px;margin:0 auto;background:#fff}.h{background:#1f5f4a;color:#fff;padding:22px 24px}.h h1{margin:0;font-size:24px}.h p{margin:6px 0 0;font-size:14px;opacity:.9}
+.s{padding:18px 24px;border-bottom:1px solid #e3e3e3}h2{font-size:18px;margin:0 0 10px;color:#1f5f4a}
+.g{margin:0 0 14px}.g b{font-size:15px}.g .d{color:#b23a1d;font-weight:bold;font-size:14px}.g p{margin:3px 0;font-size:14px;line-height:1.4;overflow-wrap:anywhere}a{color:#1f5f4a}
+.sp{background:#fff7d6;border-bottom:1px solid #e3d38b;padding:12px 16px;text-align:center;font-size:15px;line-height:1.45}.sp a{font-weight:bold}.cta{padding:20px 24px;text-align:center;border-bottom:1px solid #e3e3e3}.cta a{display:inline-block;padding:14px 22px;background:#b34a17;color:#fff;border-radius:6px;font-weight:bold;font-size:17px;text-decoration:none}a:focus-visible{outline:3px solid #10382b;outline-offset:2px}.tip{background:#eaf5ef;padding:12px;border-radius:6px;font-size:14px;line-height:1.45}
+.f{padding:18px 24px;font-size:12px;color:#666;line-height:1.5}</style></head><body><div class="w">
+<!--sample-only--><div class="sp"><b>This is a sample of the weekly email.</b> Some dates in it may have passed. <a href="./">Get this week's list free</a></div><!--/sample-only-->
+<div class="h"><h1>${esc(brand)}</h1><p>${esc(longDate(today))} &middot; Free weekly email for ${esc(edition.name)} clubs, schools, marae and community groups<br>${esc(page.covers)}</p></div>
+<div class="s"><p style="margin:0;font-size:15px;line-height:1.5">Kia ora! Here are the funding rounds closing soon and open now for ${esc(edition.name)} groups. Each entry links to the funder, so you can check the details and apply.</p></div>
+${section('Closing soon', closing.map((i) => entry(i, true)))}${section('Open now', openLocal.map((i) => entry(i, false)))}${section('Open all year, anywhere in New Zealand', openNational.map(compact))}${section('Coming up', coming.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">${esc(tip)}</div></div>
+<div class="s" style="text-align:center;font-size:15px"><b>Know a club treasurer or secretary?</b> Forward this to them, or share the signup link: <a href="${pageUrl}">${pageUrl}</a></div>
+<!--sample-only--><div class="cta"><a href="./">Sign up for the free ${edition.day} email</a></div><!--/sample-only-->
+<div class="f"><p><b>Please check with the funder.</b> Dates and criteria can change without notice. Always confirm on the funder's own website before you apply. This email is a free guide only and isn't linked to any funder.</p>
+<p>You're getting this because you signed up for ${esc(brand)} at <a href="${pageUrl}">${pageUrl}</a>.<br>Sent by ${esc(brand)} &middot; <a href="mailto:nzfundinglist@gmail.com">nzfundinglist@gmail.com</a><br>This is a public sample. To stop receiving emails, <a data-unsubscribe-request href="mailto:nzfundinglist@gmail.com?subject=UNSUBSCRIBE&amp;body=${esc(encodeURIComponent(`Please unsubscribe this email address from ${brand}.`))}">email an unsubscribe request</a> from your subscribed address, or reply UNSUBSCRIBE to a newsletter. Requests are handled by us. Your email address is stored with our email provider, Brevo, only to send this newsletter.</p></div>
+</div></body></html>
+`;
+    const count = closing.length + openLocal.length + openNational.length + coming.length;
+    const goodTaste = taste.length > 0;
+    if (count < 8 || !closing.length || !goodTaste || /\[EDITOR|[–—]/.test(issue)) notPublished.push(`${slug}: ${count} funds, ${closing.length} closing soon, ${taste.length} taste cards`);
+    else published.push({ slug, issue, taste, date: today, count, closing: closing.length });
+  }
 }
+today = baseDate;
 
 // ---------- report ----------
 const errors = problems.filter((p) => p.level === 'error');
@@ -280,6 +362,24 @@ if (!checkOnly) {
     ...problems.map((p) => `- ${p.level.toUpperCase()} ${p.file} ${p.id}: ${p.msg}`), '',
   ].join('\n'));
   console.log(`\nDrafts written to ${out}`);
+}
+if (publish) {
+  if (checkOnly) throw new Error('--publish and --check cannot go together');
+  const site = join(here, '..', '..');
+  if (errors.length) console.log('\nNothing published: the register has errors.');
+  else {
+    for (const p of published) {
+      mkdirSync(join(site, p.slug), { recursive: true });
+      writeFileSync(join(site, p.slug, 'sample.html'), p.issue);
+      writeFileSync(join(site, 'data', `taste-${p.slug}.json`), JSON.stringify(p.taste, null, 2) + '\n');
+    }
+    console.log(`\nPublished ${published.length} sample issues: ` + published.map((p) => `${p.slug} (${p.date}, ${p.count} funds)`).join(', '));
+  }
+  if (notPublished.length) {
+    console.log('\nNOT published, too thin to send as they are:');
+    for (const line of notPublished) console.log('  ' + line);
+    process.exitCode = 1;
+  }
 }
 if (errors.length) {
   console.log('\nFirst errors:');

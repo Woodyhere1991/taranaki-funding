@@ -1,26 +1,337 @@
 {
-  "note": "Page facts for each region. Name, send day and districts are in register/districts.json. A region is made with: node _ops/make-region.mjs <slug>. formAction is that region's own Brevo form address and must never be shared between regions.",
+  "note": "Page facts for each region. Name, send day and districts are in register/districts.json. Pages are made with: node _ops/make-region.mjs --all. A region signs people up in one of two ways: formAction (its own Brevo form address, never shared between regions) or brevo (its own Brevo list and confirmation template, used by the sign-up helper in _ops/signup-worker). near is the short list of neighbours shown under the form. issue \"register\" means the weekly sample email is built from the register by: node _ops/register/build.mjs --publish.",
+  "homeOrder": {
+    "north": [
+      "northland",
+      "auckland",
+      "waikato",
+      "bay-of-plenty",
+      "gisborne",
+      "taupo",
+      "hawkes-bay",
+      "taranaki",
+      "whanganui",
+      "rangitikei-ruapehu",
+      "manawatu",
+      "tararua",
+      "horowhenua",
+      "kapiti",
+      "wairarapa",
+      "wellington"
+    ],
+    "south": [
+      "nelson-tasman",
+      "marlborough",
+      "west-coast",
+      "canterbury",
+      "south-canterbury",
+      "otago",
+      "southland"
+    ]
+  },
   "regions": {
     "taranaki": {
       "live": true,
       "covers": "Covers New Plymouth, Stratford and South Taranaki.",
       "leadFunder": "Toi Foundation",
-      "formAction": "https://37afba3a.sibforms.com/serve/MUIFALwI_pPdn1WddEG3NJnWKRweuoFw8CKyEJa_nLUt8NEmSdcH5R1fzK9FbFDb0qs4ZirYqyLpXsdO6Z_XHaae0s2Kej_NtYx_C9m8QuANPvJXYi21KFXmNF0QQzKkw8wxSu52H1N3KQZwb2BdyAkd-HsPmiFD39Ukz73qNnd3bwWa-Ak0uxqBWkVzznsRq-YESeHldSFiFf1lZQ=="
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFALwI_pPdn1WddEG3NJnWKRweuoFw8CKyEJa_nLUt8NEmSdcH5R1fzK9FbFDb0qs4ZirYqyLpXsdO6Z_XHaae0s2Kej_NtYx_C9m8QuANPvJXYi21KFXmNF0QQzKkw8wxSu52H1N3KQZwb2BdyAkd-HsPmiFD39Ukz73qNnd3bwWa-Ak0uxqBWkVzznsRq-YESeHldSFiFf1lZQ==",
+      "near": [
+        "whanganui",
+        "manawatu",
+        "horowhenua"
+      ]
     },
     "whanganui": {
       "live": true,
       "covers": "Covers the Whanganui District.",
-      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAFKdkDxG_tApCsWRIx7QDihZPGE8TvXFzP7hDhgB_2dLO9g-pZ-MDbR0-eiNiAt_CCf1XoyhbDA-RGmSYz765YBP8tk98v6Kcg7CMoBK5ojnnxJw0sIklb1lVX7xc3ntR4cYVdskJU0XK2zv6f1wxekVHHINiumK47zvwhv_OcklrQ8tjPNwSbT82lHGlgvXf9eHtpPB9JQCLQ=="
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAFKdkDxG_tApCsWRIx7QDihZPGE8TvXFzP7hDhgB_2dLO9g-pZ-MDbR0-eiNiAt_CCf1XoyhbDA-RGmSYz765YBP8tk98v6Kcg7CMoBK5ojnnxJw0sIklb1lVX7xc3ntR4cYVdskJU0XK2zv6f1wxekVHHINiumK47zvwhv_OcklrQ8tjPNwSbT82lHGlgvXf9eHtpPB9JQCLQ==",
+      "near": [
+        "taranaki",
+        "manawatu",
+        "horowhenua",
+        "rangitikei-ruapehu"
+      ]
     },
     "manawatu": {
       "live": true,
       "covers": "Covers Palmerston North City and the Manawatū District.",
-      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAJozxVKVN8pA7Z7nv5KaCGUrGYLYnguFPYaW7QUdHIxwKZhPws_QY4bBsUKJJ2DuDniTYAJwij61xO7Z4XrmsZO424zd6TuWrnniiIXJcd-aUW-gHQKksJDVMmRs6hKlbmWRC8IASAr9L_ksvt8bFt2kWF2k5uUcQXINkLkDITHASmIbNV8RVc5QHotXxdOs6Mhk6zel3voalQ=="
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAJozxVKVN8pA7Z7nv5KaCGUrGYLYnguFPYaW7QUdHIxwKZhPws_QY4bBsUKJJ2DuDniTYAJwij61xO7Z4XrmsZO424zd6TuWrnniiIXJcd-aUW-gHQKksJDVMmRs6hKlbmWRC8IASAr9L_ksvt8bFt2kWF2k5uUcQXINkLkDITHASmIbNV8RVc5QHotXxdOs6Mhk6zel3voalQ==",
+      "near": [
+        "whanganui",
+        "horowhenua",
+        "tararua",
+        "rangitikei-ruapehu"
+      ]
     },
     "horowhenua": {
       "live": true,
       "covers": "Covers the whole Horowhenua District: Levin, Foxton, Foxton Beach, Shannon, Tokomaru, Waitārere Beach, Ōhau, Manakau and the smaller settlements.",
-      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAJGUuBeCPPRC2jFibZCfEb0AIAgFfYETxWkIgZFsqpEAilnNme5keiu8gyde4s4X9z8G1_RP7F2icEnVs4YREHuiGdWC2GYBGy9chQZtp6rgRy4C2dn06tWtjMoY6e7Ux_l4LE_19zzCbJcjQvV9MHA1MMX3MpPkL0LrUmBouICtjT22k0TQJQ6hWIV3P82ZiGwYEKts2f16aQ=="
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAJGUuBeCPPRC2jFibZCfEb0AIAgFfYETxWkIgZFsqpEAilnNme5keiu8gyde4s4X9z8G1_RP7F2icEnVs4YREHuiGdWC2GYBGy9chQZtp6rgRy4C2dn06tWtjMoY6e7Ux_l4LE_19zzCbJcjQvV9MHA1MMX3MpPkL0LrUmBouICtjT22k0TQJQ6hWIV3P82ZiGwYEKts2f16aQ==",
+      "near": [
+        "manawatu",
+        "kapiti",
+        "whanganui",
+        "taranaki"
+      ]
+    },
+    "rangitikei-ruapehu": {
+      "live": true,
+      "covers": "Covers the Rangitīkei and Ruapehu districts: Marton, Bulls, Taihape, Ohakune, Raetihi, Taumarunui and the smaller settlements.",
+      "issue": "register",
+      "near": [
+        "whanganui",
+        "manawatu",
+        "taupo",
+        "taranaki"
+      ],
+      "brevo": {
+        "listId": 10,
+        "templateId": 43
+      }
+    },
+    "tararua": {
+      "live": true,
+      "covers": "Covers the Tararua District: Dannevirke, Woodville, Pahiatua, Eketāhuna and the smaller settlements.",
+      "issue": "register",
+      "near": [
+        "manawatu",
+        "wairarapa",
+        "hawkes-bay"
+      ],
+      "brevo": {
+        "listId": 11,
+        "templateId": 44
+      }
+    },
+    "kapiti": {
+      "live": true,
+      "covers": "Covers the Kāpiti Coast District: Paekākāriki, Raumati, Paraparaumu, Waikanae, Ōtaki and the smaller settlements.",
+      "issue": "register",
+      "near": [
+        "horowhenua",
+        "wellington",
+        "wairarapa"
+      ],
+      "brevo": {
+        "listId": 12,
+        "templateId": 45
+      }
+    },
+    "wellington": {
+      "live": true,
+      "covers": "Covers Wellington City, Porirua, Lower Hutt and Upper Hutt.",
+      "issue": "register",
+      "near": [
+        "kapiti",
+        "wairarapa"
+      ],
+      "brevo": {
+        "listId": 13,
+        "templateId": 46
+      }
+    },
+    "wairarapa": {
+      "live": true,
+      "covers": "Covers the Masterton, Carterton and South Wairarapa districts.",
+      "issue": "register",
+      "near": [
+        "wellington",
+        "tararua",
+        "kapiti"
+      ],
+      "brevo": {
+        "listId": 14,
+        "templateId": 47
+      }
+    },
+    "hawkes-bay": {
+      "live": true,
+      "covers": "Covers Napier, Hastings, Central Hawke's Bay and Wairoa.",
+      "issue": "register",
+      "near": [
+        "gisborne",
+        "tararua",
+        "taupo"
+      ],
+      "brevo": {
+        "listId": 15,
+        "templateId": 48
+      }
+    },
+    "gisborne": {
+      "live": true,
+      "covers": "Covers the Gisborne District (Tairāwhiti).",
+      "issue": "register",
+      "near": [
+        "hawkes-bay",
+        "bay-of-plenty"
+      ],
+      "brevo": {
+        "listId": 16,
+        "templateId": 49
+      }
+    },
+    "waikato": {
+      "live": true,
+      "covers": "Covers Hamilton and the Waikato, Waipā, Matamata-Piako, Hauraki, Thames-Coromandel, Ōtorohanga, Waitomo and South Waikato districts.",
+      "issue": "register",
+      "near": [
+        "auckland",
+        "bay-of-plenty",
+        "taupo",
+        "taranaki"
+      ],
+      "brevo": {
+        "listId": 17,
+        "templateId": 50
+      }
+    },
+    "taupo": {
+      "live": true,
+      "covers": "Covers the Taupō District: Taupō, Tūrangi, Mangakino and the smaller settlements.",
+      "issue": "register",
+      "near": [
+        "waikato",
+        "bay-of-plenty",
+        "hawkes-bay",
+        "rangitikei-ruapehu"
+      ],
+      "brevo": {
+        "listId": 18,
+        "templateId": 51
+      }
+    },
+    "bay-of-plenty": {
+      "live": true,
+      "covers": "Covers Tauranga, Western Bay of Plenty, Rotorua, Whakatāne, Kawerau and Ōpōtiki.",
+      "issue": "register",
+      "near": [
+        "waikato",
+        "taupo",
+        "gisborne"
+      ],
+      "brevo": {
+        "listId": 19,
+        "templateId": 52
+      }
+    },
+    "northland": {
+      "live": true,
+      "covers": "Covers the Far North, Whangārei and Kaipara districts.",
+      "issue": "register",
+      "near": [
+        "auckland"
+      ],
+      "brevo": {
+        "listId": 20,
+        "templateId": 53
+      }
+    },
+    "auckland": {
+      "live": true,
+      "covers": "Covers the whole Auckland Council area, including Waiheke and Aotea Great Barrier.",
+      "issue": "register",
+      "near": [
+        "northland",
+        "waikato"
+      ],
+      "brevo": {
+        "listId": 21,
+        "templateId": 54
+      }
+    },
+    "nelson-tasman": {
+      "live": true,
+      "covers": "Covers Nelson City and the Tasman District.",
+      "issue": "register",
+      "near": [
+        "marlborough",
+        "west-coast"
+      ],
+      "brevo": {
+        "listId": 22,
+        "templateId": 55
+      }
+    },
+    "marlborough": {
+      "live": true,
+      "covers": "Covers the Marlborough District: Blenheim, Picton, Renwick, Havelock and the smaller settlements.",
+      "issue": "register",
+      "near": [
+        "nelson-tasman",
+        "canterbury"
+      ],
+      "brevo": {
+        "listId": 23,
+        "templateId": 56
+      }
+    },
+    "west-coast": {
+      "live": true,
+      "covers": "Covers the Buller, Grey and Westland districts.",
+      "issue": "register",
+      "near": [
+        "nelson-tasman",
+        "canterbury",
+        "otago"
+      ],
+      "brevo": {
+        "listId": 24,
+        "templateId": 57
+      }
+    },
+    "canterbury": {
+      "live": true,
+      "covers": "Covers Christchurch, Selwyn, Waimakariri, Hurunui, Kaikōura, Ashburton and the Chatham Islands.",
+      "issue": "register",
+      "near": [
+        "south-canterbury",
+        "marlborough",
+        "west-coast"
+      ],
+      "brevo": {
+        "listId": 25,
+        "templateId": 58
+      }
+    },
+    "south-canterbury": {
+      "live": true,
+      "covers": "Covers the Timaru, Mackenzie, Waimate and Waitaki districts.",
+      "issue": "register",
+      "near": [
+        "canterbury",
+        "otago"
+      ],
+      "brevo": {
+        "listId": 26,
+        "templateId": 59
+      }
+    },
+    "otago": {
+      "live": true,
+      "covers": "Covers Dunedin, Clutha, Central Otago and Queenstown-Lakes.",
+      "issue": "register",
+      "near": [
+        "southland",
+        "south-canterbury",
+        "west-coast"
+      ],
+      "brevo": {
+        "listId": 27,
+        "templateId": 60
+      }
+    },
+    "southland": {
+      "live": true,
+      "covers": "Covers Invercargill, the Southland District and Gore.",
+      "issue": "register",
+      "near": [
+        "otago"
+      ],
+      "brevo": {
+        "listId": 28,
+        "templateId": 61
+      }
     }
   }
 }

@@ -18,9 +18,10 @@
     "apply_url": "https://ccc.smartygrants.com.au/",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/scfund",
     "source_quote": "The Strengthening Communities Fund closed on Friday 29 May 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Exact 2027 opening and closing dates not yet published. Covers operating and project costs for the year 1 September to 31 August. No multi-year funding in the 2026/27 round. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Exact 2027 opening and closing dates not yet published. Covers operating and project costs for the year 1 September to 31 August. No multi-year funding in the 2026/27 round. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-discretionary-response-fund-citywide",
@@ -41,9 +42,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Citywide applications are open from mid-August until 30 June each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fund closes early if the year's money is used up. Funding period is 12 months from the grant approval letter. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Fund closes early if the year's money is used up. Funding period is 12 months from the grant approval letter. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-banks-peninsula-board-discretionary-response-fund",
@@ -64,9 +66,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Applications to local Community Board Discretionary Response Funds are open from 1 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-coastal-burwood-linwood-board-discretionary-response-fund",
@@ -87,9 +90,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Applications to local Community Board Discretionary Response Funds are open from 1 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-fendalton-waimairi-harewood-board-discretionary-response-fund",
@@ -110,9 +114,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Applications to local Community Board Discretionary Response Funds are open from 1 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-halswell-hornby-riccarton-board-discretionary-response-fund",
@@ -133,9 +138,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Applications to local Community Board Discretionary Response Funds are open from 1 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-papanui-innes-central-board-discretionary-response-fund",
@@ -156,9 +162,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Applications to local Community Board Discretionary Response Funds are open from 1 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-spreydon-cashmere-heathcote-board-discretionary-response-fund",
@@ -179,9 +186,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/discretionary-response-fund",
     "source_quote": "Applications to local Community Board Discretionary Response Funds are open from 1 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz."
+    "notes": "Decided at community board meetings, so allow time for the next meeting. The page does not state how much each board has left. Questions: communitygrants@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-koru-fund",
@@ -202,9 +210,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/community-board-small-funds",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/community-board-small-funds",
     "source_quote": "Apply for a grant of up to $500",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The page gives no round dates and the funding index page says to check with your community board, so confirm the fund still has money before applying. Contact: Coastal-Burwood-Linwood@ccc.govt.nz."
+    "notes": "The page gives no round dates and the funding index page says to check with your community board, so confirm the fund still has money before applying. Contact: Coastal-Burwood-Linwood@ccc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-off-the-ground-fund",
@@ -225,9 +234,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/community-board-small-funds",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/community-board-small-funds",
     "source_quote": "Apply for a grant of up to $400 and bring your community together.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The page gives no round dates and the funding index page says to check with your community board, so confirm the fund is open before applying."
+    "notes": "The page gives no round dates and the funding index page says to check with your community board, so confirm the fund is open before applying.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-creative-communities-scheme",
@@ -254,9 +264,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/creative-communities-scheme",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding",
     "source_quote": "Open from 11 January 2027 to 12 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Dates are from the Council's community funding index page; the scheme's own page does not repeat them. Closing time not stated. Questions: creativecommunities@ccc.govt.nz."
+    "notes": "Dates are from the Council's community funding index page; the scheme's own page does not repeat them. Closing time not stated. Questions: creativecommunities@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-sustainability-fund",
@@ -283,9 +294,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/sustainability-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/sustainability-fund",
     "source_quote": "Opens 11 January 2027 Closes 12 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Funds expected to be allocated end of May 2027. Closing time not stated. One application per project each Council financial year."
+    "notes": "Funds expected to be allocated end of May 2027. Closing time not stated. One application per project each Council financial year.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-christchurch-biodiversity-fund",
@@ -312,9 +324,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/christchurch-biodiversity-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/christchurch-biodiversity-fund",
     "source_quote": "opens on Monday 25 January 2027 and closes at midday on Friday 19 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Weekdays checked and correct. Decisions early May 2027, payment June 2027. Pre-application advice: Biodiversityfund@ccc.govt.nz."
+    "notes": "Weekdays checked and correct. Decisions early May 2027, payment June 2027. Pre-application advice: Biodiversityfund@ccc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-community-waterways-partnership-fund",
@@ -335,9 +348,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/waterways-partnership-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/waterways-partnership-fund",
     "source_quote": "The Community Waterways Partnership Fund closed midday on 18 September 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Next round dates not published. One application per organisation each Council financial year."
+    "notes": "Next round dates not published. One application per organisation each Council financial year.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-environmental-partnerships-fund",
@@ -358,9 +372,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/environmental-partnerships-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/environmental-partnerships-fund",
     "source_quote": "The Environmental Partnerships Fund closed on 31 July 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Next round dates not published (the 2026 round opened in July)."
+    "notes": "Next round dates not published (the 2026 round opened in July).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-events-and-festivals-sponsorship-fund",
@@ -381,9 +396,10 @@
     "apply_url": "https://ccc.govt.nz/news-and-events/events/running-an-event/event-funding/events-and-festivals-funding",
     "source_url": "https://ccc.govt.nz/news-and-events/events/running-an-event/event-funding/events-and-festivals-funding",
     "source_quote": "Applications for this fund have now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The round for events 1 July 2026 to 30 June 2027 has closed. Next opening date not published. Multi-year funding possible for events funded before. Questions: eventsfunding@ccc.govt.nz."
+    "notes": "The round for events 1 July 2026 to 30 June 2027 has closed. Next opening date not published. Multi-year funding possible for events funded before. Questions: eventsfunding@ccc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-events-seeding-fund",
@@ -404,9 +420,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/events-seeding-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/events-seeding-fund",
     "source_quote": "Applications can be received at any time throughout the year until the fund is exhausted",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The fund's own page says applications are taken any time, but the Council funding index page lists it as Closed. Check with eventsfunding@ccc.govt.nz before applying."
+    "notes": "The fund's own page says applications are taken any time, but the Council funding index page lists it as Closed. Check with eventsfunding@ccc.govt.nz before applying.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-place-partnership-fund",
@@ -427,9 +444,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/place-partnership-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/place-partnership-fund",
     "source_quote": "Further funding rounds are held monthly from August to May.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The day each monthly round closes is not stated. Talk to a funding advisor first: PlaceFund@ccc.govt.nz."
+    "notes": "The day each monthly round closes is not stated. Talk to a funding advisor first: PlaceFund@ccc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "ccc-small-sports-events-fund",
@@ -450,9 +468,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/small-sports-events-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/small-sports-events-fund",
     "source_quote": "The Small Sports Events Fund closed on Sunday 31 May 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Weekday checked and correct. Exact 2027 dates not published. Questions: eventsfunding@ccc.govt.nz."
+    "notes": "Weekday checked and correct. Exact 2027 dates not published. Questions: eventsfunding@ccc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-youth-climate-action-fund",
@@ -473,9 +492,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/youth-climate-action-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/youth-climate-action-fund",
     "source_quote": "Applications to the Youth Climate Action Fund closed on 2 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "No date for a future round is published."
+    "notes": "No date for a future round is published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ccc-canterbury-waste-minimisation-grant",
@@ -504,9 +524,10 @@
     "apply_url": "https://ccc.smartygrants.com.au/WasteMinimisationGrant26-27",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/waste-minimisation-in-canterbury-grant",
     "source_quote": "Applications open on 1 May 2026 and close on 31 May 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The Council funding index table still shows this grant as Open, but the grant page shows the 2026 round dates (past). 2027 dates not published. Applications and questions: cwjc@ccc.govt.nz."
+    "notes": "The Council funding index table still shows this grant as Open, but the grant page shows the 2026 round dates (past). 2027 dates not published. Applications and questions: cwjc@ccc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-community-fund",
@@ -548,9 +569,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-community-fund/community-fund-application-form",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-community-fund",
     "source_quote": "The Community Fund has four funding rounds each year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Page says submit before the closing date; late applications roll to the next round. 31 January 2027 and 31 October 2027 are Sundays and 31 July 2027 is a Saturday (the page gives no weekdays). Decisions within two months. Amounts are in the Community Fund Funding Schedule (not read). Questions: funding@selwyn.govt.nz."
+    "notes": "Page says submit before the closing date; late applications roll to the next round. 31 January 2027 and 31 October 2027 are Sundays and 31 July 2027 is a Saturday (the page gives no weekdays). Decisions within two months. Amounts are in the Community Fund Funding Schedule (not read). Questions: funding@selwyn.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-creative-communities-scheme",
@@ -587,9 +609,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/creative-communities-scheme/creative-communities-scheme-application-form",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/creative-communities-scheme",
     "source_quote": "The Creative Communities Scheme Fund has three funding rounds each year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decisions within two months of each closing date. Project must be completed within 12 months."
+    "notes": "Decisions within two months of each closing date. Project must be completed within 12 months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-ellesmere-reserve-fund",
@@ -610,9 +633,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/ellesmere-reserves",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/ellesmere-reserves",
     "source_quote": "The fund will open for applications in early 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Check the page for 2027 dates. Questions: funding@selwyn.govt.nz."
+    "notes": "Check the page for 2027 dates. Questions: funding@selwyn.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-event-waste-minimisation-fund",
@@ -633,9 +657,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/event-waste-minimisation-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/event-waste-minimisation-fund",
     "source_quote": "Funding is allocated on a fiscal year basis (1 July to 30 June).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Paid after the event once reports and dockets are in. Bin ambassadors required. Applications: solid.waste@selwyn.govt.nz."
+    "notes": "Paid after the event once reports and dockets are in. Bin ambassadors required. Applications: solid.waste@selwyn.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "selwyn-heritage-protection-fund",
@@ -656,9 +681,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-heritage-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-heritage-fund",
     "source_quote": "The Heritage Protection Fund is now closed for 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published."
+    "notes": "2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-rural-travel-fund",
@@ -690,9 +716,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/sport-nz-rural-travel-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/sport-nz-rural-travel-fund",
     "source_quote": "Wednesday 3 February 2027 (for the summer sports season that is concluding)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Weekdays checked and correct (both Wednesdays). Receipts not needed. Questions: funding@selwyn.govt.nz."
+    "notes": "Weekdays checked and correct (both Wednesdays). Receipts not needed. Questions: funding@selwyn.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-natural-environment-fund",
@@ -724,9 +751,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-natural-environment-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-natural-environment-fund",
     "source_quote": "Fund Closing Dates Friday 19 March 2027 Friday 24 September 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Weekdays checked and correct. Multi-year funding possible. Questions: biodiversity@selwyn.govt.nz."
+    "notes": "Weekdays checked and correct. Multi-year funding possible. Questions: biodiversity@selwyn.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-predator-free-2050-fund",
@@ -753,9 +781,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/predator-free-2050-fund/predator-free-2050-fund-application-form",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/predator-free-2050-fund",
     "source_quote": "Fund Closing Date 2027 Friday 28 May",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Weekday checked and correct. Covers traps, bait, trap box materials, trapping events and project wages."
+    "notes": "Weekday checked and correct. Covers traps, bait, trap box materials, trapping events and project wages.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-youth-project-fund",
@@ -776,9 +805,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/youth-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/youth-fund",
     "source_quote": "Funding decisions are made as applications come in, until the total budget for the year is used.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Start by contacting the Selwyn Youth Council: youth.council@selwyn.govt.nz."
+    "notes": "Start by contacting the Selwyn Youth Council: youth.council@selwyn.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "selwyn-residents-group-grant",
@@ -799,9 +829,10 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-residents-group-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/selwyn-residents-group-fund",
     "source_quote": "The fund is now closed for 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published."
+    "notes": "2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-kaiapoi-tuahiwi-board-discretionary-grant",
@@ -822,9 +853,10 @@
     "apply_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_quote": "Applications need to be received at least three weeks before the Board's meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page."
+    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-rangiora-ashley-board-discretionary-grant",
@@ -845,9 +877,10 @@
     "apply_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_quote": "Applications need to be received at least three weeks before the Board's meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page."
+    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-woodend-sefton-board-discretionary-grant",
@@ -868,9 +901,10 @@
     "apply_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_quote": "Applications need to be received at least three weeks before the Board's meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page."
+    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-oxford-ohoka-board-discretionary-grant",
@@ -891,9 +925,10 @@
     "apply_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/board-grants-and-funding",
     "source_quote": "Applications need to be received at least three weeks before the Board's meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page."
+    "notes": "Late applications wait for the following meeting, which can be months away. Meeting dates are on the council meetings page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-creative-communities-scheme",
@@ -943,9 +978,10 @@
     "apply_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/biodiversity-contestable-fund",
     "source_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/biodiversity-contestable-fund",
     "source_quote": "Applications are open from 1 February to 15 March 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published; the council says rounds are advertised. Paid on completion."
+    "notes": "2027 dates not published; the council says rounds are advertised. Paid on completion.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-biodiversity-fund-community-organisations",
@@ -966,9 +1002,10 @@
     "apply_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/biodiversity-contestable-fund",
     "source_url": "https://www.waimakariri.govt.nz/council/funding-and-grants/biodiversity-contestable-fund",
     "source_quote": "Applications open from 1 February to 15 March 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published. Signed original application form required."
+    "notes": "2027 dates not published. Signed original application form required.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "waimakariri-event-fund",
@@ -1005,9 +1042,10 @@
     "apply_url": "https://www.enterprisenorthcanterbury.co.nz/eventfunding/waimakariri-event-fund/",
     "source_url": "https://www.enterprisenorthcanterbury.co.nz/eventfunding/waimakariri-event-fund/",
     "source_quote": "Applications submitted outside of these dates will not be accepted.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Dates come from the annual pattern on the page, not a 2027-specific notice. Administered by Visit Waimakariri: events@visitwaimakariri.co.nz."
+    "notes": "Dates come from the annual pattern on the page, not a 2027-specific notice. Administered by Visit Waimakariri: events@visitwaimakariri.co.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hurunui-creative-communities-scheme",
@@ -1028,9 +1066,10 @@
     "apply_url": "https://hurunui.govt.nz/community/awards-and-funding/creative-communities-new-zealand-grants-scheme",
     "source_url": "https://hurunui.govt.nz/community/awards-and-funding/creative-communities-new-zealand-grants-scheme",
     "source_quote": "Applications have closed for 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The page contradicts itself: it says applications have closed for 2026 but also that the next round will open 27 July 2026 (already past). No 2027 date given."
+    "notes": "The page contradicts itself: it says applications have closed for 2026 but also that the next round will open 27 July 2026 (already past). No 2027 date given.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hurunui-reserves-contestable-fund",
@@ -1051,9 +1090,10 @@
     "apply_url": "https://hurunui.govt.nz/community/awards-and-funding/hrcf",
     "source_url": "https://hurunui.govt.nz/community/awards-and-funding/hrcf",
     "source_quote": "allocated annually to each of the wards/communities within the district",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Funded from the Hanmer Springs Thermal Pools surplus. No dates on the page; contact your ward or community committee governance advisor through the council."
+    "notes": "Funded from the Hanmer Springs Thermal Pools surplus. No dates on the page; contact your ward or community committee governance advisor through the council.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "hurunui-heritage-fund",
@@ -1074,9 +1114,10 @@
     "apply_url": "https://hurunui.govt.nz/community/awards-and-funding/hurunui-heritage-fund",
     "source_url": "https://hurunui.govt.nz/community/awards-and-funding/hurunui-heritage-fund",
     "source_quote": "Applications for the 2026 funding round have now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published."
+    "notes": "2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hurunui-mainpower-natural-environment-fund",
@@ -1097,9 +1138,10 @@
     "apply_url": "https://hurunui.govt.nz/community/awards-and-funding/mainpower-hurunui-natural-environment-fund",
     "source_url": "https://hurunui.govt.nz/community/awards-and-funding/mainpower-hurunui-natural-environment-fund",
     "source_quote": "Applications to the 2026 funding round have now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published."
+    "notes": "2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hurunui-rural-travel-fund",
@@ -1120,9 +1162,10 @@
     "apply_url": "https://hurunui.govt.nz/community/awards-and-funding/sport-nz-rural-travel-fund",
     "source_url": "https://hurunui.govt.nz/community/awards-and-funding/sport-nz-rural-travel-fund",
     "source_quote": "opened on Monday 16 March 2026 and will close on Monday 13 April 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Weekdays checked and correct. 2027 dates not published. The page says ages 5 to 19."
+    "notes": "Weekdays checked and correct. 2027 dates not published. The page says ages 5 to 19.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kaikoura-annual-discretionary-fund",
@@ -1143,9 +1186,10 @@
     "apply_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/council-annual-discretionary-fund",
     "source_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/council-annual-discretionary-fund",
     "source_quote": "Current Status - CLOSED",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "2027 dates not published. Applicant must contribute toward the cost. Payments after 1 July."
+    "notes": "2027 dates not published. Applicant must contribute toward the cost. Payments after 1 July.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kaikoura-creative-communities-scheme",
@@ -1177,9 +1221,10 @@
     "apply_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/creative-communities-scheme-fund",
     "source_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/creative-communities-scheme-fund",
     "source_quote": "Round 3: 22 January 2027 Round 4: 9 April 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Closing time not stated."
+    "notes": "Closing time not stated.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kaikoura-community-initiatives-fund",
@@ -1206,9 +1251,10 @@
     "apply_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/kaikoura-community-initiatives-fund",
     "source_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/kaikoura-community-initiatives-fund",
     "source_quote": "Round 2 - 26 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Closing time not stated. Applicants must show evidence of local need."
+    "notes": "Closing time not stated. Applicants must show evidence of local need.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kaikoura-george-low-trust-fund",
@@ -1235,9 +1281,10 @@
     "apply_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/george-low-trust-fund",
     "source_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/george-low-trust-fund",
     "source_quote": "Closing date for 2026 - 2027 funding round is: 25 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Equipment only."
+    "notes": "Equipment only.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kaikoura-rural-travel-fund",
@@ -1264,9 +1311,10 @@
     "apply_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/sport-new-zealand-rural-travel-fund",
     "source_url": "https://kaikoura.govt.nz/community/community-grants/apply-for-a-grant/sport-new-zealand-rural-travel-fund",
     "source_quote": "Closing date for 2026 - 2027: 25 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Committee meets about two weeks after closing."
+    "notes": "Committee meets about two weeks after closing.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-community-event-grant",
@@ -1287,9 +1335,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/community-event-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-community-project-grant",
@@ -1310,9 +1359,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/community-project-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-community-agency-grant",
@@ -1333,9 +1383,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/community-agency-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-school-holiday-programme-grant",
@@ -1356,9 +1407,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/school-holiday-programme-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-community-library-grant",
@@ -1379,9 +1431,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/community-library-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-trail-maintenance-fund",
@@ -1402,9 +1455,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/trail-maintenance-fund",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-heritage-grant",
@@ -1425,9 +1479,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/heritage-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-community-infrastructure-grant",
@@ -1448,9 +1503,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/community-infrastructure",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-biodiversity-grant",
@@ -1471,9 +1527,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/biodiversity-grant",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "We accept applications for Community Grants over the month of February",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz."
+    "notes": "The council grants page says Community Grants are taken 'over the month of February' but then says the 2026 round opened Sunday 1 March and closed 5pm Tuesday 31 March (weekdays correct for 2026). 2027 dates not published. A second round opens in August if money is left. Max 50% of project cost. Questions: grants@adc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-creative-communities-scheme",
@@ -1494,9 +1551,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/creative-communities-scheme",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "Creative Communities also has a second application round in August.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Listed as closed. Exact 2027 dates not published. Decisions usually 6 to 8 weeks after closing."
+    "notes": "Listed as closed. Exact 2027 dates not published. Decisions usually 6 to 8 weeks after closing.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-rural-travel-fund",
@@ -1517,9 +1575,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/closed-fundings/sport-new-zealand-rural-travel-fund",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding",
     "source_quote": "You can apply for funding from both funds in March each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Listed as closed. Exact 2027 dates not published."
+    "notes": "Listed as closed. Exact 2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-methven-community-board-discretionary-fund",
@@ -1551,9 +1610,10 @@
     "apply_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/open-now/methven-community-board-discretionary-fund",
     "source_url": "https://www.ashburtondc.govt.nz/community-facilities/grants-and-funding/grants/open-now/methven-community-board-discretionary-fund",
     "source_quote": "Round 3: Applications received 19 October to 31 January 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Listed as open now. 31 January 2027 and 2 May 2027 are both Sundays (the page gives no weekdays)."
+    "notes": "Listed as open now. 31 January 2027 and 2 May 2027 are both Sundays (the page gives no weekdays).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ashburton-advance-ashburton-community-foundation",
@@ -1580,9 +1640,10 @@
     "apply_url": "https://www.advanceashburton.org.nz/community-grant-application-form.html",
     "source_url": "https://www.advanceashburton.org.nz/community-grants-applications.html",
     "source_quote": "Grants round closing 1 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Late applications go to the next round. Grants depend on money in donor funds matching your purpose (health, arts, heritage, youth, environment, older people and more). The foundation is also the local Tindall Foundation manager; that is covered under the Tindall record in the national file."
+    "notes": "Late applications go to the next round. Grants depend on money in donor funds matching your purpose (health, arts, heritage, youth, environment, older people and more). The foundation is also the local Tindall Foundation manager; that is covered under the Tindall record in the national file.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "chathams-creative-communities-scheme",
@@ -1603,9 +1664,10 @@
     "apply_url": "https://www.cic.govt.nz/services/community-and-culture/heartlands",
     "source_url": "https://www.cic.govt.nz/services/community-and-culture/heartlands",
     "source_quote": "Creative Community applications",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The council's Heartlands service centre handles Creative Communities applications. No round dates or amounts are published online; contact the Heartlands office (03 305 0033)."
+    "notes": "The council's Heartlands service centre handles Creative Communities applications. No round dates or amounts are published online; contact the Heartlands office (03 305 0033).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "mainpower-community-fund",
@@ -1628,9 +1690,10 @@
     "apply_url": "https://www.mainpower.co.nz/community/community-funding/",
     "source_url": "https://www.mainpower.co.nz/community/community-funding/",
     "source_quote": "There are two funding rounds every year, closing in October and March.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Currently closed; the last round closed 31 October 2026. Exact 2027 dates not published. Causes or events must happen within seven months of the fund closing. Separate from the MainPower New Energy Fund (national file)."
+    "notes": "Currently closed; the last round closed 31 October 2026. Exact 2027 dates not published. Causes or events must happen within seven months of the fund closing. Separate from the MainPower New Energy Fund (national file).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ecan-waitaha-action-to-impact-fund",
@@ -1660,9 +1723,10 @@
     "apply_url": "https://www.ecan.govt.nz/get-involved/community-funding/waitaha-action-to-impact-fund",
     "source_url": "https://www.ecan.govt.nz/get-involved/community-funding",
     "source_quote": "Applications for the 2026-27 funding round closed on 12 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "All three ECan contestable funds share one annual round. The 2026-27 round ran 1 September to 11.59pm 12 October 2026; decisions December 2026. Next round dates not published. Questions: communitygrants@ecan.govt.nz. Source quote: the page uses an en dash in 2026-27, swapped for a hyphen."
+    "notes": "All three ECan contestable funds share one annual round. The 2026-27 round ran 1 September to 11.59pm 12 October 2026; decisions December 2026. Next round dates not published. Questions: communitygrants@ecan.govt.nz. Source quote: the page uses an en dash in 2026-27, swapped for a hyphen.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ecan-christchurch-banks-peninsula-biodiversity-fund",
@@ -1683,9 +1747,10 @@
     "apply_url": "https://www.ecan.govt.nz/get-involved/community-funding/christchurch-and-banks-peninsula-biodiversity-fund",
     "source_url": "https://www.ecan.govt.nz/get-involved/community-funding",
     "source_quote": "Applications for the 2026-27 funding round closed on 12 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "All three ECan contestable funds share one annual round. The 2026-27 round ran 1 September to 11.59pm 12 October 2026; decisions December 2026. Next round dates not published. Questions: communitygrants@ecan.govt.nz. Source quote: the page uses an en dash in 2026-27, swapped for a hyphen."
+    "notes": "All three ECan contestable funds share one annual round. The 2026-27 round ran 1 September to 11.59pm 12 October 2026; decisions December 2026. Next round dates not published. Questions: communitygrants@ecan.govt.nz. Source quote: the page uses an en dash in 2026-27, swapped for a hyphen.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ecan-cwms-action-plan-fund",
@@ -1715,9 +1780,10 @@
     "apply_url": "https://www.ecan.govt.nz/get-involved/community-funding/cwms-action-plan-fund",
     "source_url": "https://www.ecan.govt.nz/get-involved/community-funding",
     "source_quote": "Applications for the 2026-27 funding round closed on 12 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "All three ECan contestable funds share one annual round. The 2026-27 round ran 1 September to 11.59pm 12 October 2026; decisions December 2026. Next round dates not published. Questions: communitygrants@ecan.govt.nz. Source quote: the page uses an en dash in 2026-27, swapped for a hyphen."
+    "notes": "All three ECan contestable funds share one annual round. The 2026-27 round ran 1 September to 11.59pm 12 October 2026; decisions December 2026. Next round dates not published. Questions: communitygrants@ecan.govt.nz. Source quote: the page uses an en dash in 2026-27, swapped for a hyphen.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "ecan-community-event-assistance",
@@ -1747,8 +1813,9 @@
     "apply_url": "https://www.ecan.govt.nz/get-involved/community-funding/community-event-assistance",
     "source_url": "https://www.ecan.govt.nz/get-involved/community-funding/community-event-assistance",
     "source_quote": "we require a minimum of 6 weeks’ notice to consider your request.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Submitting the form does not guarantee support."
+    "notes": "Submitting the form does not guarantee support.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   }
 ]

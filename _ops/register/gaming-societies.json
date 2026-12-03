@@ -1,1443 +1,1475 @@
 [
- {
-  "id": "nzct-grants",
-  "dia_name": "New Zealand Community Trust",
-  "funder": "New Zealand Community Trust (NZCT)",
-  "fund": "NZCT community grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Buller District",
-   "Central Otago District",
-   "Christchurch City",
-   "Dunedin City",
-   "Gisborne District",
-   "Hastings District",
-   "Kawerau District",
-   "Kāpiti Coast District",
-   "Lower Hutt City",
-   "Manawatū District",
-   "New Plymouth District",
-   "Palmerston North City",
-   "Porirua City",
-   "Rangitīkei District",
-   "Rotorua Lakes District",
-   "Ruapehu District",
-   "Selwyn District",
-   "South Taranaki District",
-   "Stratford District",
-   "Tasman District",
-   "Taupō District",
-   "Tauranga City",
-   "Thames-Coromandel District",
-   "Timaru District",
-   "Upper Hutt City",
-   "Waitaki District",
-   "Wellington City",
-   "Western Bay of Plenty District",
-   "Whanganui District"
-  ],
-  "area_note": "NZCT generally gives money back to the area where it was raised, plus some regional and national groups. If there are no NZCT pokie venues in your area, an application is unlikely to succeed.",
-  "who_can_apply": "Incorporated not-for-profit groups with their own NZBN (incorporated societies, charitable trusts, some not-for-profit companies), preferably running for at least one full financial year. Schools can get some grants (for example safety or sports equipment). No grants to individuals or closed groups.",
-  "amounts": null,
-  "schedule": {
-   "kind": "open-all-year",
-   "pattern": "No closing dates. Applications are considered all year. Apply at least 10 weeks before you need the money.",
-   "next_closes": []
+  {
+    "id": "nzct-grants",
+    "dia_name": "New Zealand Community Trust",
+    "funder": "New Zealand Community Trust (NZCT)",
+    "fund": "NZCT community grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Buller District",
+      "Central Otago District",
+      "Christchurch City",
+      "Dunedin City",
+      "Gisborne District",
+      "Hastings District",
+      "Kawerau District",
+      "Kāpiti Coast District",
+      "Lower Hutt City",
+      "Manawatū District",
+      "New Plymouth District",
+      "Palmerston North City",
+      "Porirua City",
+      "Rangitīkei District",
+      "Rotorua Lakes District",
+      "Ruapehu District",
+      "Selwyn District",
+      "South Taranaki District",
+      "Stratford District",
+      "Tasman District",
+      "Taupō District",
+      "Tauranga City",
+      "Thames-Coromandel District",
+      "Timaru District",
+      "Upper Hutt City",
+      "Waitaki District",
+      "Wellington City",
+      "Western Bay of Plenty District",
+      "Whanganui District"
+    ],
+    "area_note": "NZCT generally gives money back to the area where it was raised, plus some regional and national groups. If there are no NZCT pokie venues in your area, an application is unlikely to succeed.",
+    "who_can_apply": "Incorporated not-for-profit groups with their own NZBN (incorporated societies, charitable trusts, some not-for-profit companies), preferably running for at least one full financial year. Schools can get some grants (for example safety or sports equipment). No grants to individuals or closed groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No closing dates. Applications are considered all year. Apply at least 10 weeks before you need the money.",
+      "next_closes": []
+    },
+    "apply_url": "https://nzct.fluxx.io/",
+    "source_url": "https://www.nzct.org.nz/faqs",
+    "source_quote": "There are no deadlines, but you should submit your application",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Decision generally in four to nine weeks; apply at least 10 weeks before you need the money.",
+    "funds_policy": "Generally distributes funds back into the area where they were raised, and also funds some regional and national organisations.",
+    "notes": "Apply online through the Fluxx grants portal. The grants page says a decision usually takes four to nine weeks; the FAQ says apply at least 10 weeks ahead, and no money can be spent before approval. Applications go to a regional advisory committee, then a Net Proceeds Committee. Grants line 0800 446 928.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://nzct.fluxx.io/",
-  "source_url": "https://www.nzct.org.nz/faqs",
-  "source_quote": "There are no deadlines, but you should submit your application",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Decision generally in four to nine weeks; apply at least 10 weeks before you need the money.",
-  "funds_policy": "Generally distributes funds back into the area where they were raised, and also funds some regional and national organisations.",
-  "notes": "Apply online through the Fluxx grants portal. The grants page says a decision usually takes four to nine weeks; the FAQ says apply at least 10 weeks ahead, and no money can be spent before approval. Applications go to a regional advisory committee, then a Net Proceeds Committee. Grants line 0800 446 928."
- },
- {
-  "id": "lion-foundation-grants",
-  "dia_name": "The Lion Foundation 2008",
-  "funder": "The Lion Foundation",
-  "fund": "Lion Foundation community grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Ashburton District",
-   "Auckland",
-   "Buller District",
-   "Carterton District",
-   "Central Otago District",
-   "Christchurch City",
-   "Dunedin City",
-   "Far North District",
-   "Gisborne District",
-   "Grey District",
-   "Hamilton City",
-   "Hastings District",
-   "Hauraki District",
-   "Hurunui District",
-   "Invercargill City",
-   "Kāpiti Coast District",
-   "Lower Hutt City",
-   "Marlborough District",
-   "Matamata-Piako District",
-   "Napier City",
-   "Nelson City",
-   "New Plymouth District",
-   "Palmerston North City",
-   "Queenstown-Lakes District",
-   "Selwyn District",
-   "Tararua District",
-   "Tasman District",
-   "Taupō District",
-   "Tauranga City",
-   "Thames-Coromandel District",
-   "Upper Hutt City",
-   "Waikato District",
-   "Waimakariri District",
-   "Waimate District",
-   "Waitaki District",
-   "Wellington City",
-   "Western Bay of Plenty District",
-   "Westland District",
-   "Whakatāne District",
-   "Whanganui District",
-   "Ōpōtiki District"
-  ],
-  "area_note": "Generally only funds areas where it has a venue, and as a rule groups should be within about 5 km of one of its venues (with some discretion, for example for rural groups).",
-  "who_can_apply": "Incorporated not-for-profit groups that are wholly income tax exempt and have been incorporated for at least one full financial year. Schools can apply. Individuals cannot.",
-  "amounts": null,
-  "schedule": {
-   "kind": "open-all-year",
-   "pattern": "No closing dates. Applications are taken all year; the committee meets monthly except January. Allow at least 8 to 10 weeks.",
-   "next_closes": []
+  {
+    "id": "lion-foundation-grants",
+    "dia_name": "The Lion Foundation 2008",
+    "funder": "The Lion Foundation",
+    "fund": "Lion Foundation community grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Ashburton District",
+      "Auckland",
+      "Buller District",
+      "Carterton District",
+      "Central Otago District",
+      "Christchurch City",
+      "Dunedin City",
+      "Far North District",
+      "Gisborne District",
+      "Grey District",
+      "Hamilton City",
+      "Hastings District",
+      "Hauraki District",
+      "Hurunui District",
+      "Invercargill City",
+      "Kāpiti Coast District",
+      "Lower Hutt City",
+      "Marlborough District",
+      "Matamata-Piako District",
+      "Napier City",
+      "Nelson City",
+      "New Plymouth District",
+      "Palmerston North City",
+      "Queenstown-Lakes District",
+      "Selwyn District",
+      "Tararua District",
+      "Tasman District",
+      "Taupō District",
+      "Tauranga City",
+      "Thames-Coromandel District",
+      "Upper Hutt City",
+      "Waikato District",
+      "Waimakariri District",
+      "Waimate District",
+      "Waitaki District",
+      "Wellington City",
+      "Western Bay of Plenty District",
+      "Westland District",
+      "Whakatāne District",
+      "Whanganui District",
+      "Ōpōtiki District"
+    ],
+    "area_note": "Generally only funds areas where it has a venue, and as a rule groups should be within about 5 km of one of its venues (with some discretion, for example for rural groups).",
+    "who_can_apply": "Incorporated not-for-profit groups that are wholly income tax exempt and have been incorporated for at least one full financial year. Schools can apply. Individuals cannot.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No closing dates. Applications are taken all year; the committee meets monthly except January. Allow at least 8 to 10 weeks.",
+      "next_closes": []
+    },
+    "apply_url": "https://lionfoundation.grants.comssystems.cloud/",
+    "source_url": "https://lionfoundation.nz/step-1-before-you-apply/",
+    "source_quote": "TLF receives and processes applications all year round. There are no close off dates.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Allow at least 8 to 10 weeks for a decision; payment usually within 7 days of approval.",
+    "funds_policy": "Aims to return about 90% of the money raised by local venues to that local community; about 10% goes to national organisations.",
+    "notes": "Apply online through the COMS grants portal (no paper applications). Only one successful grant per 12 months, counted from the date of the last approval. The Net Proceeds Committee meets monthly, except January. Freephone 0800 802 908. The website now lives at lionfoundation.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://lionfoundation.grants.comssystems.cloud/",
-  "source_url": "https://lionfoundation.nz/step-1-before-you-apply/",
-  "source_quote": "TLF receives and processes applications all year round. There are no close off dates.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Allow at least 8 to 10 weeks for a decision; payment usually within 7 days of approval.",
-  "funds_policy": "Aims to return about 90% of the money raised by local venues to that local community; about 10% goes to national organisations.",
-  "notes": "Apply online through the COMS grants portal (no paper applications). Only one successful grant per 12 months, counted from the date of the last approval. The Net Proceeds Committee meets monthly, except January. Freephone 0800 802 908. The website now lives at lionfoundation.nz."
- },
- {
-  "id": "pub-charity-grants",
-  "dia_name": "Pub Charity Limited",
-  "funder": "Pub Charity Limited",
-  "fund": "Pub Charity community grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Ashburton District",
-   "Auckland",
-   "Central Otago District",
-   "Christchurch City",
-   "Clutha District",
-   "Dunedin City",
-   "Far North District",
-   "Grey District",
-   "Hastings District",
-   "Kāpiti Coast District",
-   "Lower Hutt City",
-   "Manawatū District",
-   "Marlborough District",
-   "Napier City",
-   "Nelson City",
-   "New Plymouth District",
-   "Palmerston North City",
-   "Rangitīkei District",
-   "Rotorua Lakes District",
-   "Ruapehu District",
-   "Selwyn District",
-   "South Taranaki District",
-   "South Waikato District",
-   "South Wairarapa District",
-   "Southland District",
-   "Stratford District",
-   "Tararua District",
-   "Tasman District",
-   "Taupō District",
-   "Tauranga City",
-   "Thames-Coromandel District",
-   "Timaru District",
-   "Upper Hutt City",
-   "Waikato District",
-   "Waipā District",
-   "Waitaki District",
-   "Wellington City",
-   "Westland District",
-   "Whakatāne District",
-   "Whanganui District",
-   "Whangārei District",
-   "Ōtorohanga District"
-  ],
-  "area_note": "Returns money to the community where it was raised, as close as possible to its venues. Check there is a Pub Charity hotel or tavern in your area first. Some money goes to national organisations.",
-  "who_can_apply": "Not-for-profit community organisations for an authorised purpose. No grants to individuals.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Monthly cut-off at 5pm on published dates. No funding round in December 2026.",
-   "next_closes": [
-    {
-     "date": "2027-01-05",
-     "time": "5pm",
-     "label": null
+  {
+    "id": "pub-charity-grants",
+    "dia_name": "Pub Charity Limited",
+    "funder": "Pub Charity Limited",
+    "fund": "Pub Charity community grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Ashburton District",
+      "Auckland",
+      "Central Otago District",
+      "Christchurch City",
+      "Clutha District",
+      "Dunedin City",
+      "Far North District",
+      "Grey District",
+      "Hastings District",
+      "Kāpiti Coast District",
+      "Lower Hutt City",
+      "Manawatū District",
+      "Marlborough District",
+      "Napier City",
+      "Nelson City",
+      "New Plymouth District",
+      "Palmerston North City",
+      "Rangitīkei District",
+      "Rotorua Lakes District",
+      "Ruapehu District",
+      "Selwyn District",
+      "South Taranaki District",
+      "South Waikato District",
+      "South Wairarapa District",
+      "Southland District",
+      "Stratford District",
+      "Tararua District",
+      "Tasman District",
+      "Taupō District",
+      "Tauranga City",
+      "Thames-Coromandel District",
+      "Timaru District",
+      "Upper Hutt City",
+      "Waikato District",
+      "Waipā District",
+      "Waitaki District",
+      "Wellington City",
+      "Westland District",
+      "Whakatāne District",
+      "Whanganui District",
+      "Whangārei District",
+      "Ōtorohanga District"
+    ],
+    "area_note": "Returns money to the community where it was raised, as close as possible to its venues. Check there is a Pub Charity hotel or tavern in your area first. Some money goes to national organisations.",
+    "who_can_apply": "Not-for-profit community organisations for an authorised purpose. No grants to individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Monthly cut-off at 5pm on published dates. No funding round in December 2026.",
+      "next_closes": [
+        {
+          "date": "2027-01-05",
+          "time": "5pm",
+          "label": null
+        },
+        {
+          "date": "2027-02-02",
+          "time": "5pm",
+          "label": null
+        },
+        {
+          "date": "2027-03-01",
+          "time": "5pm",
+          "label": null
+        },
+        {
+          "date": "2027-04-05",
+          "time": "5pm",
+          "label": null
+        },
+        {
+          "date": "2027-05-03",
+          "time": "5pm",
+          "label": null
+        },
+        {
+          "date": "2027-06-08",
+          "time": "5pm",
+          "label": null
+        }
+      ]
     },
-    {
-     "date": "2027-02-02",
-     "time": "5pm",
-     "label": null
-    },
-    {
-     "date": "2027-03-01",
-     "time": "5pm",
-     "label": null
-    },
-    {
-     "date": "2027-04-05",
-     "time": "5pm",
-     "label": null
-    },
-    {
-     "date": "2027-05-03",
-     "time": "5pm",
-     "label": null
-    },
-    {
-     "date": "2027-06-08",
-     "time": "5pm",
-     "label": null
-    }
-   ]
+    "apply_url": "https://pubcharity.grants.comssystems.cloud/login",
+    "source_url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
+    "source_quote": "Cut-off dates: No funding round in December 2026 5th January 2027 2nd February 2027",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "The committee meets in the second half of each month (not December); expect to hear by the first week of the following month.",
+    "funds_policy": "Policy is to return grant money to the community where it was raised, as close to the venues as possible; a share goes to national organisations.",
+    "notes": "Apply online (no paper applications). Late or incomplete applications roll to the next month; held at most one month, then declined. After a successful grant, wait at least 3 months before reapplying. The deadlines page also lists later 2027 cut-offs: 5 July, 2 August, 6 September, 4 October, 1 November.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://pubcharity.grants.comssystems.cloud/login",
-  "source_url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
-  "source_quote": "Cut-off dates: No funding round in December 2026 5th January 2027 2nd February 2027",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "The committee meets in the second half of each month (not December); expect to hear by the first week of the following month.",
-  "funds_policy": "Policy is to return grant money to the community where it was raised, as close to the venues as possible; a share goes to national organisations.",
-  "notes": "Apply online (no paper applications). Late or incomplete applications roll to the next month; held at most one month, then declined. After a successful grant, wait at least 3 months before reapplying. The deadlines page also lists later 2027 cut-offs: 5 July, 2 August, 6 September, 4 October, 1 November."
- },
- {
-  "id": "grassroots-trust-grants",
-  "dia_name": "Grassroots Trust Limited",
-  "funder": "Grassroots Trust Limited",
-  "fund": "Grassroots Trust community grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Christchurch City",
-   "Dunedin City",
-   "Far North District",
-   "Hamilton City",
-   "Hauraki District",
-   "Kaipara District",
-   "Marlborough District",
-   "Matamata-Piako District",
-   "Napier City",
-   "Queenstown-Lakes District",
-   "Rotorua Lakes District",
-   "Selwyn District",
-   "Taupō District",
-   "Tauranga City",
-   "Thames-Coromandel District",
-   "Waikato District",
-   "Waipā District",
-   "Waitomo District",
-   "Western Bay of Plenty District",
-   "Whakatāne District",
-   "Whangārei District"
-  ],
-  "area_note": "Funds are generally given back to the area where they were raised, usually by council district (by ward in Auckland), though the committee can move money between areas or to national projects.",
-  "who_can_apply": "Registered charities, not-for-profit groups, schools, and groups affiliated to a regional or national body. Does not fund start-up organisations.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Monthly closing dates before each Net Proceeds Committee meeting. Late applications roll to the next month.",
-   "next_closes": [
-    {
-     "date": "2026-12-31",
-     "time": null,
-     "label": "for January 2027 meeting (date to be confirmed)"
+  {
+    "id": "grassroots-trust-grants",
+    "dia_name": "Grassroots Trust Limited",
+    "funder": "Grassroots Trust Limited",
+    "fund": "Grassroots Trust community grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Christchurch City",
+      "Dunedin City",
+      "Far North District",
+      "Hamilton City",
+      "Hauraki District",
+      "Kaipara District",
+      "Marlborough District",
+      "Matamata-Piako District",
+      "Napier City",
+      "Queenstown-Lakes District",
+      "Rotorua Lakes District",
+      "Selwyn District",
+      "Taupō District",
+      "Tauranga City",
+      "Thames-Coromandel District",
+      "Waikato District",
+      "Waipā District",
+      "Waitomo District",
+      "Western Bay of Plenty District",
+      "Whakatāne District",
+      "Whangārei District"
+    ],
+    "area_note": "Funds are generally given back to the area where they were raised, usually by council district (by ward in Auckland), though the committee can move money between areas or to national projects.",
+    "who_can_apply": "Registered charities, not-for-profit groups, schools, and groups affiliated to a regional or national body. Does not fund start-up organisations.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Monthly closing dates before each Net Proceeds Committee meeting. Late applications roll to the next month.",
+      "next_closes": [
+        {
+          "date": "2026-12-31",
+          "time": null,
+          "label": "for January 2027 meeting (date to be confirmed)"
+        },
+        {
+          "date": "2027-01-31",
+          "time": null,
+          "label": "for February 2027 meeting (date to be confirmed)"
+        }
+      ]
     },
-    {
-     "date": "2027-01-31",
-     "time": null,
-     "label": "for February 2027 meeting (date to be confirmed)"
-    }
-   ]
+    "apply_url": "https://grassrootstrust.grants.comssystems.cloud/login",
+    "source_url": "https://www.grassrootstrust.co.nz/apply-for-a-grant/",
+    "source_quote": "January 2027 To Be Confirmed 31 December 2026",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Submit at least two months before the money is needed; outcome letters within one week of the meeting.",
+    "funds_policy": "Generally distributed back to the area where the money was raised (council district, or ward in Auckland), with discretion to move funds or support national projects.",
+    "notes": "Apply online through the COMS portal. The page warns closing and meeting dates can change without notice; only January and February 2027 closings are published so far. Applications started but not submitted within 20 days are archived. The time of day for closing is not stated. Separate from Grassroots Trust Central Limited, which has its own dates.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://grassrootstrust.grants.comssystems.cloud/login",
-  "source_url": "https://www.grassrootstrust.co.nz/apply-for-a-grant/",
-  "source_quote": "January 2027 To Be Confirmed 31 December 2026",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Submit at least two months before the money is needed; outcome letters within one week of the meeting.",
-  "funds_policy": "Generally distributed back to the area where the money was raised (council district, or ward in Auckland), with discretion to move funds or support national projects.",
-  "notes": "Apply online through the COMS portal. The page warns closing and meeting dates can change without notice; only January and February 2027 closings are published so far. Applications started but not submitted within 20 days are archived. The time of day for closing is not stated. Separate from Grassroots Trust Central Limited, which has its own dates."
- },
- {
-  "id": "grassroots-trust-central-grants",
-  "dia_name": "Grassroots Trust Central Limited",
-  "funder": "Grassroots Trust Central Limited",
-  "fund": "Grassroots Trust Central community grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Central Hawke's Bay District",
-   "Gisborne District",
-   "Napier City",
-   "New Plymouth District",
-   "Palmerston North City",
-   "Tararua District",
-   "Taupō District",
-   "Wellington City",
-   "Whanganui District"
-  ],
-  "area_note": "Funds are generally given back to the area where they were raised, usually by council district, though the directors can move money between areas or to national projects.",
-  "who_can_apply": "Registered charities, not-for-profit groups, schools, and groups affiliated to a regional or national body. Does not fund start-up organisations.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Monthly closing dates, 11:59pm, before each Board meeting.",
-   "next_closes": [
-    {
-     "date": "2026-12-31",
-     "time": "11:59pm",
-     "label": "for 29 January 2027 meeting"
+  {
+    "id": "grassroots-trust-central-grants",
+    "dia_name": "Grassroots Trust Central Limited",
+    "funder": "Grassroots Trust Central Limited",
+    "fund": "Grassroots Trust Central community grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Central Hawke's Bay District",
+      "Gisborne District",
+      "Napier City",
+      "New Plymouth District",
+      "Palmerston North City",
+      "Tararua District",
+      "Taupō District",
+      "Wellington City",
+      "Whanganui District"
+    ],
+    "area_note": "Funds are generally given back to the area where they were raised, usually by council district, though the directors can move money between areas or to national projects.",
+    "who_can_apply": "Registered charities, not-for-profit groups, schools, and groups affiliated to a regional or national body. Does not fund start-up organisations.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Monthly closing dates, 11:59pm, before each Board meeting.",
+      "next_closes": [
+        {
+          "date": "2026-12-31",
+          "time": "11:59pm",
+          "label": "for 29 January 2027 meeting"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "11:59pm",
+          "label": "for 26 February 2027 meeting"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "11:59pm",
+          "label": "for 22 March 2027 meeting"
+        },
+        {
+          "date": "2027-03-31",
+          "time": "11:59pm",
+          "label": "for 30 April 2027 meeting"
+        },
+        {
+          "date": "2027-04-30",
+          "time": "11:59pm",
+          "label": "for 28 May 2027 meeting"
+        },
+        {
+          "date": "2027-05-31",
+          "time": "11:59pm",
+          "label": "for 29 June 2027 meeting"
+        },
+        {
+          "date": "2027-06-30",
+          "time": "11:59pm",
+          "label": "for 26 July 2027 meeting"
+        }
+      ]
     },
-    {
-     "date": "2027-01-31",
-     "time": "11:59pm",
-     "label": "for 26 February 2027 meeting"
-    },
-    {
-     "date": "2027-02-28",
-     "time": "11:59pm",
-     "label": "for 22 March 2027 meeting"
-    },
-    {
-     "date": "2027-03-31",
-     "time": "11:59pm",
-     "label": "for 30 April 2027 meeting"
-    },
-    {
-     "date": "2027-04-30",
-     "time": "11:59pm",
-     "label": "for 28 May 2027 meeting"
-    },
-    {
-     "date": "2027-05-31",
-     "time": "11:59pm",
-     "label": "for 29 June 2027 meeting"
-    },
-    {
-     "date": "2027-06-30",
-     "time": "11:59pm",
-     "label": "for 26 July 2027 meeting"
-    }
-   ]
+    "apply_url": "https://grassrootstrustcentral.grants.comssystems.cloud/login",
+    "source_url": "https://www.grassrootstrustcentral.co.nz/apply-for-a-grant/",
+    "source_quote": "Completed grant applications must be submitted online by 11:59pm on the below application closing dates.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Submit at least two months before the money is needed; outcome letters within one week of the meeting.",
+    "funds_policy": "Generally distributed back to the area where the money was raised (council district), with discretion to move funds or support national projects.",
+    "notes": "Apply online through the COMS portal. The page warns dates can change without notice. Later 2027 closings are also published (31 July, 31 August, 30 September, 31 October, 26 November). Separate from Grassroots Trust Limited.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://grassrootstrustcentral.grants.comssystems.cloud/login",
-  "source_url": "https://www.grassrootstrustcentral.co.nz/apply-for-a-grant/",
-  "source_quote": "Completed grant applications must be submitted online by 11:59pm on the below application closing dates.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Submit at least two months before the money is needed; outcome letters within one week of the meeting.",
-  "funds_policy": "Generally distributed back to the area where the money was raised (council district), with discretion to move funds or support national projects.",
-  "notes": "Apply online through the COMS portal. The page warns dates can change without notice. Later 2027 closings are also published (31 July, 31 August, 30 September, 31 October, 26 November). Separate from Grassroots Trust Limited."
- },
- {
-  "id": "four-winds-foundation-grants",
-  "dia_name": "Four Winds Foundation Limited",
-  "funder": "Four Winds Foundation",
-  "fund": "Four Winds Foundation community grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Christchurch City",
-   "Hamilton City",
-   "Kawerau District",
-   "Lower Hutt City",
-   "Napier City",
-   "New Plymouth District",
-   "Rotorua Lakes District",
-   "Tauranga City",
-   "Wellington City",
-   "Whangārei District"
-  ],
-  "area_note": "Only funds areas where it has venues, unless you are a national organisation. Check its venue list each time as venues change.",
-  "who_can_apply": "Non-profit incorporated societies or other legal entities, running for at least 12 months; registered charities preferred. Items funded must not go to individuals.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Closes on the 25th of each month, for the committee meeting at the end of the following month.",
-   "next_closes": []
+  {
+    "id": "four-winds-foundation-grants",
+    "dia_name": "Four Winds Foundation Limited",
+    "funder": "Four Winds Foundation",
+    "fund": "Four Winds Foundation community grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Christchurch City",
+      "Hamilton City",
+      "Kawerau District",
+      "Lower Hutt City",
+      "Napier City",
+      "New Plymouth District",
+      "Rotorua Lakes District",
+      "Tauranga City",
+      "Wellington City",
+      "Whangārei District"
+    ],
+    "area_note": "Only funds areas where it has venues, unless you are a national organisation. Check its venue list each time as venues change.",
+    "who_can_apply": "Non-profit incorporated societies or other legal entities, running for at least 12 months; registered charities preferred. Items funded must not go to individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Closes on the 25th of each month, for the committee meeting at the end of the following month.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.fourwindsfoundation.co.nz/grants/apply-here/",
+    "source_url": "https://www.fourwindsfoundation.co.nz/grants/who-can-apply/",
+    "source_quote": "Applications close on the 25th of each month for consideration at our next Committee Meeting.",
+    "checked_on": "2026-12-04",
+    "confidence": "partly",
+    "turnaround": "Applications in by the 25th go to the meeting at the end of the next month; successful grants are funded from the start of the month after that.",
+    "funds_policy": "Prefers to distribute funds in and around the areas where its venues are; national organisations can also apply.",
+    "notes": "Marked partly because the official site contradicts itself: the Who Can Apply page and most of the Apply Here page say the 25th of each month, but the Apply Here page also says applications close on the last working day of the month. The 25th looks current but confirm before publishing a date. No specific dated closings with years are listed, so none are given here. Limits: 4 applications per financial year (from 1 April) and 1 per month.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://www.fourwindsfoundation.co.nz/grants/apply-here/",
-  "source_url": "https://www.fourwindsfoundation.co.nz/grants/who-can-apply/",
-  "source_quote": "Applications close on the 25th of each month for consideration at our next Committee Meeting.",
-  "checked_on": "2026-12-03",
-  "confidence": "partly",
-  "turnaround": "Applications in by the 25th go to the meeting at the end of the next month; successful grants are funded from the start of the month after that.",
-  "funds_policy": "Prefers to distribute funds in and around the areas where its venues are; national organisations can also apply.",
-  "notes": "Marked partly because the official site contradicts itself: the Who Can Apply page and most of the Apply Here page say the 25th of each month, but the Apply Here page also says applications close on the last working day of the month. The 25th looks current but confirm before publishing a date. No specific dated closings with years are listed, so none are given here. Limits: 4 applications per financial year (from 1 April) and 1 per month."
- },
- {
-  "id": "aotearoa-gaming-trust-grants",
-  "dia_name": "Aotearoa Gaming Trust",
-  "funder": "Aotearoa Gaming Trust (AGT)",
-  "fund": "AGT community funding",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Central Otago District",
-   "Christchurch City",
-   "Dunedin City",
-   "Hauraki District",
-   "Horowhenua District",
-   "Invercargill City",
-   "Kaikōura District",
-   "Mackenzie District",
-   "Matamata-Piako District",
-   "New Plymouth District",
-   "Porirua City",
-   "Queenstown-Lakes District",
-   "Rotorua Lakes District",
-   "Southland District",
-   "Thames-Coromandel District",
-   "Timaru District",
-   "Upper Hutt City",
-   "Waikato District",
-   "Waimakariri District",
-   "Wellington City",
-   "Whakatāne District",
-   "Ōpōtiki District"
-  ],
-  "area_note": "Funds across the country in areas where it has venues. About 95% of money raised at a local venue goes back to that area.",
-  "who_can_apply": "Not-for-profit organisations, including incorporated societies, not-for-profit schools and educational bodies, and churches. Small unincorporated groups running for 12 months may contact it to discuss. No grants to individuals; no core curriculum costs for schools.",
-  "amounts": null,
-  "schedule": {
-   "kind": "open-all-year",
-   "pattern": "Always open. Most applications processed within 20 working days; grants of $30,000 or more go to the next monthly Board meeting.",
-   "next_closes": []
+  {
+    "id": "aotearoa-gaming-trust-grants",
+    "dia_name": "Aotearoa Gaming Trust",
+    "funder": "Aotearoa Gaming Trust (AGT)",
+    "fund": "AGT community funding",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Central Otago District",
+      "Christchurch City",
+      "Dunedin City",
+      "Hauraki District",
+      "Horowhenua District",
+      "Invercargill City",
+      "Kaikōura District",
+      "Mackenzie District",
+      "Matamata-Piako District",
+      "New Plymouth District",
+      "Porirua City",
+      "Queenstown-Lakes District",
+      "Rotorua Lakes District",
+      "Southland District",
+      "Thames-Coromandel District",
+      "Timaru District",
+      "Upper Hutt City",
+      "Waikato District",
+      "Waimakariri District",
+      "Wellington City",
+      "Whakatāne District",
+      "Ōpōtiki District"
+    ],
+    "area_note": "Funds across the country in areas where it has venues. About 95% of money raised at a local venue goes back to that area.",
+    "who_can_apply": "Not-for-profit organisations, including incorporated societies, not-for-profit schools and educational bodies, and churches. Small unincorporated groups running for 12 months may contact it to discuss. No grants to individuals; no core curriculum costs for schools.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Always open. Most applications processed within 20 working days; grants of $30,000 or more go to the next monthly Board meeting.",
+      "next_closes": []
+    },
+    "apply_url": "https://agt.grants.comssystems.cloud/login",
+    "source_url": "https://www.agt.nz/funding/applying-for-funding",
+    "source_quote": "We are always open for applications that benefit the community.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Most applications processed within 20 working days; requests of $30,000 or more wait for the next monthly Board meeting.",
+    "funds_policy": "About 95% of funds raised at a local venue are returned to that area; about 5% supports national organisations.",
+    "notes": "Apply only through the online funding system; new groups must first create an account. No maximum grant is stated. Will not fund projects where the people benefiting are outside its funding areas. Freephone 0800 424 274.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://agt.grants.comssystems.cloud/login",
-  "source_url": "https://www.agt.nz/funding/applying-for-funding",
-  "source_quote": "We are always open for applications that benefit the community.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Most applications processed within 20 working days; requests of $30,000 or more wait for the next monthly Board meeting.",
-  "funds_policy": "About 95% of funds raised at a local venue are returned to that area; about 5% supports national organisations.",
-  "notes": "Apply only through the online funding system; new groups must first create an account. No maximum grant is stated. Will not fund projects where the people benefiting are outside its funding areas. Freephone 0800 424 274."
- },
- {
-  "id": "tab-nz-bobby-foundation-sports-grants",
-  "dia_name": "TAB New Zealand",
-  "funder": "TAB New Zealand (trading as the Bobby Foundation)",
-  "fund": "Bobby Foundation amateur sports grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Christchurch City",
-   "Dunedin City",
-   "Gisborne District",
-   "Hamilton City",
-   "Hastings District",
-   "Invercargill City",
-   "Lower Hutt City",
-   "Napier City",
-   "New Plymouth District",
-   "Palmerston North City",
-   "Porirua City",
-   "Rotorua Lakes District",
-   "Taupō District",
-   "Tauranga City",
-   "Upper Hutt City",
-   "Waipā District",
-   "Wellington City",
-   "Whanganui District"
-  ],
-  "area_note": "The official pages do not state a local area rule. Most of its pokie money goes to racing; up to 20% a year goes to amateur sport.",
-  "who_can_apply": "Amateur sports clubs and regional or national amateur sports bodies that are a registered charity, incorporated society or other legal entity, usually affiliated to a regional or national body. Sport only, for amateur participants. Racing applications must come through a racing code or Racing New Zealand.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Five rounds a year; applications must be received by the final received date before each Net Proceeds Committee meeting.",
-   "next_closes": [
-    {
-     "date": "2027-01-15",
-     "time": null,
-     "label": "for 23 February 2027 meeting"
+  {
+    "id": "tab-nz-bobby-foundation-sports-grants",
+    "dia_name": "TAB New Zealand",
+    "funder": "TAB New Zealand (trading as the Bobby Foundation)",
+    "fund": "Bobby Foundation amateur sports grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Christchurch City",
+      "Dunedin City",
+      "Gisborne District",
+      "Hamilton City",
+      "Hastings District",
+      "Invercargill City",
+      "Lower Hutt City",
+      "Napier City",
+      "New Plymouth District",
+      "Palmerston North City",
+      "Porirua City",
+      "Rotorua Lakes District",
+      "Taupō District",
+      "Tauranga City",
+      "Upper Hutt City",
+      "Waipā District",
+      "Wellington City",
+      "Whanganui District"
+    ],
+    "area_note": "The official pages do not state a local area rule. Most of its pokie money goes to racing; up to 20% a year goes to amateur sport.",
+    "who_can_apply": "Amateur sports clubs and regional or national amateur sports bodies that are a registered charity, incorporated society or other legal entity, usually affiliated to a regional or national body. Sport only, for amateur participants. Racing applications must come through a racing code or Racing New Zealand.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Five rounds a year; applications must be received by the final received date before each Net Proceeds Committee meeting.",
+      "next_closes": [
+        {
+          "date": "2027-01-15",
+          "time": null,
+          "label": "for 23 February 2027 meeting"
+        },
+        {
+          "date": "2027-03-19",
+          "time": null,
+          "label": "for 27 April 2027 meeting"
+        },
+        {
+          "date": "2027-05-28",
+          "time": null,
+          "label": "for 9 July 2027 meeting"
+        }
+      ]
     },
-    {
-     "date": "2027-03-19",
-     "time": null,
-     "label": "for 27 April 2027 meeting"
-    },
-    {
-     "date": "2027-05-28",
-     "time": null,
-     "label": "for 9 July 2027 meeting"
-    }
-   ]
+    "apply_url": "https://bobby.grants.comssystems.cloud/login",
+    "source_url": "https://www.bobby.org.nz/funding-hub",
+    "source_quote": "23 February 2027 (Final received date: 15 January 2027)",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": null,
+    "funds_policy": "Mainly supports the racing industry; distributes up to 20% of its pokie proceeds each year to amateur sport. No local area rule stated.",
+    "notes": "TAB NZ runs its grants as the Bobby Foundation (bobby.org.nz, linked from tabnz.org/grants). Sports grants only: priority for uniforms, equipment, playing surfaces, ground hire and domestic tournament travel. Later 2027 closings also published: 13 August and 22 October. Incorporated societies must show their new re-registration certificate.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://bobby.grants.comssystems.cloud/login",
-  "source_url": "https://www.bobby.org.nz/funding-hub",
-  "source_quote": "23 February 2027 (Final received date: 15 January 2027)",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": null,
-  "funds_policy": "Mainly supports the racing industry; distributes up to 20% of its pokie proceeds each year to amateur sport. No local area rule stated.",
-  "notes": "TAB NZ runs its grants as the Bobby Foundation (bobby.org.nz, linked from tabnz.org/grants). Sports grants only: priority for uniforms, equipment, playing surfaces, ground hire and domestic tournament travel. Later 2027 closings also published: 13 August and 22 October. Incorporated societies must show their new re-registration certificate."
- },
- {
-  "id": "one-foundation",
-  "dia_name": "One Foundation Limited",
-  "funder": "One Foundation",
-  "fund": "One Foundation grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Hauraki District",
-   "Horowhenua District",
-   "Kāpiti Coast District",
-   "Lower Hutt City",
-   "Rotorua Lakes District",
-   "South Waikato District",
-   "Stratford District",
-   "Tauranga City",
-   "Wellington City"
-  ],
-  "area_note": "FAQ says community-based eligible organisations anywhere are welcome to apply, but how much is available depends on gaming income raised in the applicant's area.",
-  "who_can_apply": "Registered charities, incorporated societies, groups affiliated to a local, regional or national body, organisations on a national register, educational institutions and marae. Must register on its online grants portal. No professional players or individual teams within a club.",
-  "amounts": "No set limit; depends on funds raised in the applicant's area.",
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Closes on the 15th of each month (Friday before if the 15th is a weekend), 5pm. Homepage table of 2026/2027 dates says applications must be complete and submitted 1 week before the closing date. Usually no meeting in July.",
-   "next_closes": [
-    {
-     "date": "2027-01-15",
-     "time": "5pm",
-     "label": "for funds needed March 2027, meeting by 16 Feb 2027"
+  {
+    "id": "one-foundation",
+    "dia_name": "One Foundation Limited",
+    "funder": "One Foundation",
+    "fund": "One Foundation grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Hauraki District",
+      "Horowhenua District",
+      "Kāpiti Coast District",
+      "Lower Hutt City",
+      "Rotorua Lakes District",
+      "South Waikato District",
+      "Stratford District",
+      "Tauranga City",
+      "Wellington City"
+    ],
+    "area_note": "FAQ says community-based eligible organisations anywhere are welcome to apply, but how much is available depends on gaming income raised in the applicant's area.",
+    "who_can_apply": "Registered charities, incorporated societies, groups affiliated to a local, regional or national body, organisations on a national register, educational institutions and marae. Must register on its online grants portal. No professional players or individual teams within a club.",
+    "amounts": "No set limit; depends on funds raised in the applicant's area.",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Closes on the 15th of each month (Friday before if the 15th is a weekend), 5pm. Homepage table of 2026/2027 dates says applications must be complete and submitted 1 week before the closing date. Usually no meeting in July.",
+      "next_closes": [
+        {
+          "date": "2027-01-15",
+          "time": "5pm",
+          "label": "for funds needed March 2027, meeting by 16 Feb 2027"
+        },
+        {
+          "date": "2027-02-15",
+          "time": "5pm",
+          "label": "for funds needed April 2027, meeting by 16 Mar 2027"
+        },
+        {
+          "date": "2027-03-15",
+          "time": "5pm",
+          "label": "for funds needed May 2027, meeting by 20 Apr 2027"
+        },
+        {
+          "date": "2027-04-15",
+          "time": "5pm",
+          "label": "for funds needed June 2027, meeting by 18 May 2027"
+        },
+        {
+          "date": "2027-05-15",
+          "time": "5pm",
+          "label": "for funds needed July and August 2027, meeting by 22 Jun 2027; page date is a Saturday"
+        }
+      ]
     },
-    {
-     "date": "2027-02-15",
-     "time": "5pm",
-     "label": "for funds needed April 2027, meeting by 16 Mar 2027"
-    },
-    {
-     "date": "2027-03-15",
-     "time": "5pm",
-     "label": "for funds needed May 2027, meeting by 20 Apr 2027"
-    },
-    {
-     "date": "2027-04-15",
-     "time": "5pm",
-     "label": "for funds needed June 2027, meeting by 18 May 2027"
-    },
-    {
-     "date": "2027-05-15",
-     "time": "5pm",
-     "label": "for funds needed July and August 2027, meeting by 22 Jun 2027; page date is a Saturday"
-    }
-   ]
+    "apply_url": "https://www.grantportal.onefoundation.nz/",
+    "source_url": "https://onefoundation.nz/",
+    "source_quote": "March 2027 15/01/2027 16/02/2027",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Outcome by the end of the month after the cut-off (FAQ); apply at least eight weeks before funds are needed. No meeting in July.",
+    "funds_policy": "Applications from anywhere are accepted, but funding available depends on gaming machine income generated in the applicant's area.",
+    "notes": "Dates read from the 2026/2027 meetings table on the homepage. The next listed closing date after 15 Nov 2026 is 15 Jan 2027 (no January meeting). Homepage also shows an old banner 'Cut-Off date for our April Meeting is 15 March 2020', ignore it. 15 May 2027 is a Saturday; the guidelines say weekend cut-offs move to the Friday before, so confirm nearer the time. Time 5pm is from the FAQ. Formerly First Sovereign Trust, based in Rotorua. Quote is the table row: funds needed, closing date, meeting date. Effective deadline is 1 week before each closing date per the homepage note.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://www.grantportal.onefoundation.nz/",
-  "source_url": "https://onefoundation.nz/",
-  "source_quote": "March 2027 15/01/2027 16/02/2027",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Outcome by the end of the month after the cut-off (FAQ); apply at least eight weeks before funds are needed. No meeting in July.",
-  "funds_policy": "Applications from anywhere are accepted, but funding available depends on gaming machine income generated in the applicant's area.",
-  "notes": "Dates read from the 2026/2027 meetings table on the homepage. The next listed closing date after 15 Nov 2026 is 15 Jan 2027 (no January meeting). Homepage also shows an old banner 'Cut-Off date for our April Meeting is 15 March 2020', ignore it. 15 May 2027 is a Saturday; the guidelines say weekend cut-offs move to the Friday before, so confirm nearer the time. Time 5pm is from the FAQ. Formerly First Sovereign Trust, based in Rotorua. Quote is the table row: funds needed, closing date, meeting date. Effective deadline is 1 week before each closing date per the homepage note."
- },
- {
-  "id": "pelorus-trust",
-  "dia_name": "Pelorus Trust",
-  "funder": "Pelorus Trust",
-  "fund": "Pelorus Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Buller District",
-   "Christchurch City",
-   "Horowhenua District",
-   "Kāpiti Coast District",
-   "Lower Hutt City",
-   "Marlborough District",
-   "New Plymouth District",
-   "Porirua City",
-   "South Taranaki District",
-   "Wellington City"
-  ],
-  "area_note": "Grants go to groups in the general area where the money was raised; groups in areas with no Pelorus venue are unlikely to be funded.",
-  "who_can_apply": "Mainly amateur sport (its main purpose), plus charitable and community groups (health, welfare, arts, culture, kapa haka, rescue services) and schools for equipment or services. Does not fund salaries or advertising. Race stakes applications suspended since 2009.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "About twice a month; applications online by midnight on the closing date.",
-   "next_closes": [
-    {
-     "date": "2026-12-04",
-     "time": "midnight",
-     "label": null
+  {
+    "id": "pelorus-trust",
+    "dia_name": "Pelorus Trust",
+    "funder": "Pelorus Trust",
+    "fund": "Pelorus Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Buller District",
+      "Christchurch City",
+      "Horowhenua District",
+      "Kāpiti Coast District",
+      "Lower Hutt City",
+      "Marlborough District",
+      "New Plymouth District",
+      "Porirua City",
+      "South Taranaki District",
+      "Wellington City"
+    ],
+    "area_note": "Grants go to groups in the general area where the money was raised; groups in areas with no Pelorus venue are unlikely to be funded.",
+    "who_can_apply": "Mainly amateur sport (its main purpose), plus charitable and community groups (health, welfare, arts, culture, kapa haka, rescue services) and schools for equipment or services. Does not fund salaries or advertising. Race stakes applications suspended since 2009.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "About twice a month; applications online by midnight on the closing date.",
+      "next_closes": [
+        {
+          "date": "2026-12-04",
+          "time": "midnight",
+          "label": null
+        },
+        {
+          "date": "2027-01-07",
+          "time": "midnight",
+          "label": null
+        },
+        {
+          "date": "2027-01-29",
+          "time": "midnight",
+          "label": null
+        },
+        {
+          "date": "2027-02-12",
+          "time": "midnight",
+          "label": null
+        },
+        {
+          "date": "2027-02-26",
+          "time": "midnight",
+          "label": null
+        },
+        {
+          "date": "2027-03-12",
+          "time": "midnight",
+          "label": null
+        }
+      ]
     },
-    {
-     "date": "2027-01-07",
-     "time": "midnight",
-     "label": null
-    },
-    {
-     "date": "2027-01-29",
-     "time": "midnight",
-     "label": null
-    },
-    {
-     "date": "2027-02-12",
-     "time": "midnight",
-     "label": null
-    },
-    {
-     "date": "2027-02-26",
-     "time": "midnight",
-     "label": null
-    },
-    {
-     "date": "2027-03-12",
-     "time": "midnight",
-     "label": null
-    }
-   ]
+    "apply_url": "https://pelorus.grants.comssystems.cloud/login",
+    "source_url": "https://www.pelorustrust.net.nz/process-for-funding/application-process",
+    "source_quote": "Our next closing date is Friday 4 December 2026 at midnight",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Grant meetings are normally held within 15 working days after the closing date. Applications accepted only up to three months before the event.",
+    "funds_policy": "Grants made to recipients located in the general geographic area from which the funds were raised.",
+    "notes": "Closing dates list (all weekdays match the page): Fri 4 Dec 2026, Thu 7 Jan, Fri 29 Jan, Fri 12 Feb, Fri 26 Feb, Fri 12 Mar 2027. Strict closing date policy; late or incomplete applications roll to the next meeting. Quotes must be dated within three months. Website is pelorustrust.net.nz (the .org.nz address did not load).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://pelorus.grants.comssystems.cloud/login",
-  "source_url": "https://www.pelorustrust.net.nz/process-for-funding/application-process",
-  "source_quote": "Our next closing date is Friday 4 December 2026 at midnight",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Grant meetings are normally held within 15 working days after the closing date. Applications accepted only up to three months before the event.",
-  "funds_policy": "Grants made to recipients located in the general geographic area from which the funds were raised.",
-  "notes": "Closing dates list (all weekdays match the page): Fri 4 Dec 2026, Thu 7 Jan, Fri 29 Jan, Fri 12 Feb, Fri 26 Feb, Fri 12 Mar 2027. Strict closing date policy; late or incomplete applications roll to the next meeting. Quotes must be dated within three months. Website is pelorustrust.net.nz (the .org.nz address did not load)."
- },
- {
-  "id": "mainland-foundation",
-  "dia_name": "Mainland Foundation Limited",
-  "funder": "Mainland Foundation",
-  "fund": "Mainland Foundation grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Christchurch City",
-   "Hurunui District",
-   "Nelson City",
-   "Palmerston North City",
-   "Selwyn District",
-   "Whanganui District"
-  ],
-  "area_note": "Prefers to put funding back into the communities where it was raised, so check its venue list.",
-  "who_can_apply": "Non-profit bodies only: sports clubs and amateur sports organisations, cultural and community groups, charities, welfare agencies, educational organisations, societies and trusts. No individuals unless through an affiliated incorporated body; no professional sport, social clubs or international travel.",
-  "amounts": "Has funded $200 to $100,000; average grant around $2,000. Often part funds.",
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Committee meets 22 times a year; applications must be submitted 30 days before the meeting, by 4pm on the closing date (FAQ).",
-   "next_closes": [
-    {
-     "date": "2026-12-06",
-     "time": "4pm",
-     "label": "for meeting Wed 6 Jan 2027; cut-off is a Sunday"
+  {
+    "id": "mainland-foundation",
+    "dia_name": "Mainland Foundation Limited",
+    "funder": "Mainland Foundation",
+    "fund": "Mainland Foundation grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Christchurch City",
+      "Hurunui District",
+      "Nelson City",
+      "Palmerston North City",
+      "Selwyn District",
+      "Whanganui District"
+    ],
+    "area_note": "Prefers to put funding back into the communities where it was raised, so check its venue list.",
+    "who_can_apply": "Non-profit bodies only: sports clubs and amateur sports organisations, cultural and community groups, charities, welfare agencies, educational organisations, societies and trusts. No individuals unless through an affiliated incorporated body; no professional sport, social clubs or international travel.",
+    "amounts": "Has funded $200 to $100,000; average grant around $2,000. Often part funds.",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Committee meets 22 times a year; applications must be submitted 30 days before the meeting, by 4pm on the closing date (FAQ).",
+      "next_closes": [
+        {
+          "date": "2026-12-06",
+          "time": "4pm",
+          "label": "for meeting Wed 6 Jan 2027; cut-off is a Sunday"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "4pm",
+          "label": "for meeting Wed 20 Jan 2027; cut-off is a Sunday"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "4pm",
+          "label": "for meeting Wed 3 Feb 2027; cut-off is a Sunday"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "4pm",
+          "label": "for meeting Wed 17 Feb 2027; cut-off is a Sunday"
+        }
+      ]
     },
-    {
-     "date": "2026-12-20",
-     "time": "4pm",
-     "label": "for meeting Wed 20 Jan 2027; cut-off is a Sunday"
-    },
-    {
-     "date": "2027-01-03",
-     "time": "4pm",
-     "label": "for meeting Wed 3 Feb 2027; cut-off is a Sunday"
-    },
-    {
-     "date": "2027-01-17",
-     "time": "4pm",
-     "label": "for meeting Wed 17 Feb 2027; cut-off is a Sunday"
-    }
-   ]
+    "apply_url": "https://mainland.grants.comssystems.cloud",
+    "source_url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/",
+    "source_quote": "Wednesday 06 January 2027 Cut-off date: 06 December 2026",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Outcome by email within 10 working days of the meeting. Apply at least six weeks before an event; no earlier than three months before.",
+    "funds_policy": "Net Proceeds Committee prefers to put funding back in the communities where it was generated.",
+    "notes": "Cut-off dates are as printed on the deadlines page and all fall on Sundays; the 4pm time comes from the FAQ. Quotes must be under 1 month old. Generally up to 4 applications per 12 months. Accountability report due within 3 months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://mainland.grants.comssystems.cloud",
-  "source_url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/",
-  "source_quote": "Wednesday 06 January 2027 Cut-off date: 06 December 2026",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Outcome by email within 10 working days of the meeting. Apply at least six weeks before an event; no earlier than three months before.",
-  "funds_policy": "Net Proceeds Committee prefers to put funding back in the communities where it was generated.",
-  "notes": "Cut-off dates are as printed on the deadlines page and all fall on Sundays; the 4pm time comes from the FAQ. Quotes must be under 1 month old. Generally up to 4 applications per 12 months. Accountability report due within 3 months."
- },
- {
-  "id": "trillian-trust",
-  "dia_name": "Trillian Trust Limited",
-  "funder": "Trillian Trust",
-  "fund": "Trillian Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Carterton District",
-   "Far North District",
-   "Hamilton City",
-   "Manawatū District",
-   "Thames-Coromandel District"
-  ],
-  "area_note": "Tries to return as much as possible to the area where funds were raised, but also funds national organisations.",
-  "who_can_apply": "Organisations with current not-for-profit status or affiliation to a registered regional or national body. Schools need a letter from the principal. Focus on youth-based community groups and rescue services. No social groups.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Closes at midnight on the 10th of every month; outcomes released on the last business day of the month.",
-   "next_closes": [
-    {
-     "date": "2026-12-10",
-     "time": "midnight",
-     "label": "Round 70, outcomes 31 Dec 2026"
-    }
-   ]
-  },
-  "apply_url": "https://trillian.grants.comssystems.cloud/login",
-  "source_url": "https://www.trillian.co.nz/",
-  "source_quote": "Round 70 of funding closes at midnight on 10th of December 2026",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Apply at least 6 to 8 weeks before funds are needed; event applications cannot go in the same month's round as the event. Outcomes on the last business day of the month.",
-  "funds_policy": "Endeavours to return as much as possible into the area where funds were raised; also funds national organisations.",
-  "notes": "Only the 10 Dec 2026 date is printed; later rounds follow the 10th-of-month pattern. Grant queries go to grants@trillian.co.nz (published on the site). Website trillian.co.nz (trilliantrust.org.nz did not load)."
- },
- {
-  "id": "kiwi-gaming-foundation",
-  "dia_name": "Kiwi Gaming Foundation",
-  "funder": "Kiwi Gaming Foundation",
-  "fund": "Kiwi Gaming Foundation grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Christchurch City",
-   "Gisborne District",
-   "Hurunui District",
-   "Lower Hutt City",
-   "Napier City",
-   "Waimakariri District",
-   "Waitaki District",
-   "Wellington City"
-  ],
-  "area_note": "Prioritises groups based in the same area as its gaming venues. Homepage welcomes applications from Canterbury, Lower Hutt, Gisborne and Auckland.",
-  "who_can_apply": "Community organisations for amateur sport, education, arts and culture and other community work. Low priority for salaries and for applications prepared by professional fundraisers; no purely social activities.",
-  "amounts": null,
-  "schedule": {
-   "kind": "open-all-year",
-   "pattern": "No closing dates published; applications on its own form (by post or email) are considered at meetings held fortnightly.",
-   "next_closes": []
-  },
-  "apply_url": "https://www.kiwigaming.org.nz/grant-form.html",
-  "source_url": "https://www.kiwigaming.org.nz/",
-  "source_quote": "Kiwi Gaming Foundation meets fortnightly to review applications.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": null,
-  "funds_policy": "Prioritises local grants to organisations in the same area as its venues.",
-  "notes": "Formerly Christchurch Earthquake Recovery Trust (CERT). Paper form downloaded from the site, posted to PO Box 21-165, Christchurch Central 8013, or emailed. Policy advises not applying for items needed within six to eight weeks (retrospective rule). Homepage also mentions New Plymouth in its focus areas, which is not in the DIA venue list used here. Accountability documents due within six months unless agreed otherwise."
- },
- {
-  "id": "dragon-community-trust",
-  "dia_name": "Dragon Community Trust Limited",
-  "funder": "Dragon Community Trust",
-  "fund": "Dragon Community Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland"
-  ],
-  "area_note": "Priority for applications supporting the local Asian community, especially young and elderly members.",
-  "who_can_apply": "Clubs or non-profit bodies that are incorporated societies and/or registered charities. Individuals cannot apply.",
-  "amounts": "Any amount up to the quotes supplied.",
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Cut-off is generally the 10th of each month; considered in the last week of the month, subject to change.",
-   "next_closes": []
-  },
-  "apply_url": "https://dragon.grants.comssystems.cloud/",
-  "source_url": "https://dragon.org.nz/grants/",
-  "source_quote": "The cut-off date for applications is generally the 10th day of each month",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Committee normally meets in the last week of the month; applicants told by email.",
-  "funds_policy": null,
-  "notes": "Online applications only. No specific dates published, and the cut-off is described as 'generally' the 10th, so treat it as approximate. Funds must be spent and accounted for within three months."
- },
- {
-  "id": "milestone-foundation",
-  "dia_name": "Milestone Foundation Limited",
-  "funder": "Milestone Foundation",
-  "fund": "Milestone Foundation grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Far North District",
-   "Waipā District"
-  ],
-  "area_note": null,
-  "who_can_apply": "Charitable organisations. Priority to education, health and matters that promote and support Asian cultures (all Asian cultures, not only Chinese). Applications and quotes must be in English.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Cut-off is the 10th of each month; considered on the third Thursday of the following month.",
-   "next_closes": []
-  },
-  "apply_url": "https://milestone.grants.comssystems.cloud/login",
-  "source_url": "http://www.milestonefoundation.co.nz/grants-policy.html",
-  "source_quote": "The cut-off date for applications is the 10th day of each month.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Decided on the third Thursday of the month after the cut-off; approved applicants emailed 1 to 2 business days after. Apply at least two months before funds are needed.",
-  "funds_policy": null,
-  "notes": "Online applications only since 1 Aug 2022. No specific dates published. Salary requests are low priority. Receipts due within three months. No stated policy on returning funds to venue areas."
- },
- {
-  "id": "akarana-community-trust",
-  "dia_name": "The Akarana Community Trust Limited",
-  "funder": "Akarana Community Trust",
-  "fund": "Akarana Community Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Hauraki District",
-   "Matamata-Piako District",
-   "New Plymouth District",
-   "Whangārei District"
-  ],
-  "area_note": "Prioritises groups based in the same areas as its gaming venues.",
-  "who_can_apply": "Wide range of non-profit organisations; major supporter of amateur sport, also community, cultural and religious causes. No personal or commercial gain or professional sport.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Applications should be received by the 15th of each month. Next committee meeting shown on the site is 22 December 2026.",
-   "next_closes": []
-  },
-  "apply_url": "https://www.akaranacommunitytrust.co.nz/grant-application-n/",
-  "source_url": "https://www.akaranacommunitytrust.co.nz/grant-application-n/",
-  "source_quote": "Grant applications should be received by the 15th of each month.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Decisions usually monthly; applicants emailed shortly after the meeting. Avoid items needed within six to eight weeks (retrospective rule).",
-  "funds_policy": "Prioritises local grants to organisations in the same areas as its venues.",
-  "notes": "Paper form (PDF) to be signed, then emailed to info@akaranacommunitytrust.co.nz or posted to PO Box 76008, Manukau, Auckland 2241. Site uses an updated grant form. Pages disagree on meeting timing (last week of the month vs second or third week). Accountability documents due within six months."
- },
- {
-  "id": "bluesky-community-trust",
-  "dia_name": "Bluesky Community Trust Limited",
-  "funder": "BlueSky Community Trust",
-  "fund": "BlueSky Community Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Rotorua Lakes District",
-   "South Waikato District",
-   "Southland District",
-   "Tauranga City",
-   "Waikato District",
-   "Whakatāne District"
-  ],
-  "area_note": "Funds come from gaming machines at its venues. The website does not state a policy on returning money to venue areas.",
-  "who_can_apply": "Clubs or non-profit bodies that are an incorporated society and/or registered charity. Individuals cannot apply (an organisation can apply for an individual if there is wider community benefit).",
-  "amounts": "Any amount up to the maximum of the quotes supplied; no maximum stated.",
-  "schedule": {
-   "kind": "open-all-year",
-   "pattern": "Apply any time online; the Board meets monthly to consider applications. No cut-off date is published.",
-   "next_closes": []
-  },
-  "apply_url": "https://bluesky.grants.comssystems.cloud/login",
-  "source_url": "https://bluesky.org.nz/grants/faqs/",
-  "source_quote": "Applications can be made at any time but will only be considered at meetings",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Board meets monthly; applicants told within 5 days after the meeting; approved grants paid within 5 days.",
-  "funds_policy": null,
-  "notes": "Online applications only (no paper since July 2022). Funds must be spent and accounted for within 3 months. Authorised purpose also includes race meetings, but general community grants are open. Meeting dates are not published."
- },
- {
-  "id": "rano-community-trust",
-  "dia_name": "Rano Community Trust Limited",
-  "funder": "Rano Community Trust",
-  "fund": "Rano Community Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Hamilton City",
-   "Tauranga City",
-   "Upper Hutt City",
-   "Whangārei District"
-  ],
-  "area_note": "The website does not state a policy on where money goes.",
-  "who_can_apply": "Non-profit groups for charitable or non-commercial community purposes. Priority to amateur sport, religion, education and groups supporting community education and cohesion. Schools can be supported.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Cut-off is the 10th day of each month; the Board normally meets in the last week of the month (subject to change).",
-   "next_closes": []
-  },
-  "apply_url": "https://rano.grants.comssystems.cloud/login",
-  "source_url": "https://rano.org.nz/grants/apply/",
-  "source_quote": "The cut-off date for applications is the 10th day of each month.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Considered at the Board meeting in the last week of the month the application is in by the 10th.",
-  "funds_policy": null,
-  "notes": "Online only; email and posted applications are not accepted. Funds must be spent and accounted for within 3 months. Exact dates are not listed, only the 10th-of-month pattern."
- },
- {
-  "id": "youthtown-trust",
-  "dia_name": "Youthtown Incorporated",
-  "funder": "Youthtown Trust (Youthtown Incorporated)",
-  "fund": "Youthtown Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Ashburton District",
-   "Auckland",
-   "Christchurch City",
-   "Grey District",
-   "Hastings District",
-   "Napier City",
-   "Porirua City",
-   "South Waikato District",
-   "Taupō District",
-   "Tauranga City",
-   "Waimakariri District",
-   "Waitaki District",
-   "Whanganui District"
-  ],
-  "area_note": "Returns funds to the communities where they were generated; regional and community groups must be in areas with Youthtown venues.",
-  "who_can_apply": "Incorporated not-for-profit and charitable groups in venue areas, and affiliated amateur sports groups. National bodies only if regional benefit is shown. Youth benefit favoured. No horse racing, professional or social sport. Wages are low priority.",
-  "amounts": "Grants over $50,000 go to the Board; no maximum stated.",
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Applications made during a month go to the following month's Grants Meeting; no meeting in January.",
-   "next_closes": [
-    {
-     "date": "2027-01-31",
-     "time": null,
-     "label": "meeting 23 Feb 2027"
+  {
+    "id": "trillian-trust",
+    "dia_name": "Trillian Trust Limited",
+    "funder": "Trillian Trust",
+    "fund": "Trillian Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Carterton District",
+      "Far North District",
+      "Hamilton City",
+      "Manawatū District",
+      "Thames-Coromandel District"
+    ],
+    "area_note": "Tries to return as much as possible to the area where funds were raised, but also funds national organisations.",
+    "who_can_apply": "Organisations with current not-for-profit status or affiliation to a registered regional or national body. Schools need a letter from the principal. Focus on youth-based community groups and rescue services. No social groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Closes at midnight on the 10th of every month; outcomes released on the last business day of the month.",
+      "next_closes": [
+        {
+          "date": "2026-12-10",
+          "time": "midnight",
+          "label": "Round 70, outcomes 31 Dec 2026"
+        }
+      ]
     },
-    {
-     "date": "2027-02-28",
-     "time": null,
-     "label": "meeting 23 Mar 2027"
-    },
-    {
-     "date": "2027-03-31",
-     "time": null,
-     "label": "meeting 20 Apr 2027"
-    },
-    {
-     "date": "2027-04-30",
-     "time": null,
-     "label": "meeting 25 May 2027"
-    },
-    {
-     "date": "2027-05-31",
-     "time": null,
-     "label": "meeting 22 Jun 2027"
-    },
-    {
-     "date": "2027-06-30",
-     "time": null,
-     "label": "meeting 20 Jul 2027"
-    }
-   ]
+    "apply_url": "https://trillian.grants.comssystems.cloud/login",
+    "source_url": "https://www.trillian.co.nz/",
+    "source_quote": "Round 70 of funding closes at midnight on 10th of December 2026",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Apply at least 6 to 8 weeks before funds are needed; event applications cannot go in the same month's round as the event. Outcomes on the last business day of the month.",
+    "funds_policy": "Endeavours to return as much as possible into the area where funds were raised; also funds national organisations.",
+    "notes": "Only the 10 Dec 2026 date is printed; later rounds follow the 10th-of-month pattern. Grant queries go to grants@trillian.co.nz (published on the site). Website trillian.co.nz (trilliantrust.org.nz did not load).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://youthtown.grants.comssystems.cloud/login",
-  "source_url": "https://youthtowntrust.org.nz/webpages/grant-meeting-dates/",
-  "source_quote": "Applications submitted online between the first and the last day of the month",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Results emailed within seven working days after the Grants Meeting; approved grants paid 7 to 10 days after the meeting.",
-  "funds_policy": "Our policy is to return funds into the communities where those funds have been generated.",
-  "notes": "Dates read from the official 2026/2027 table. The page lists no closing date between 30 Nov 2026 and 31 Jan 2027. Costs must fall after the meeting date. Usually one successful grant per organisation per year. No multi-year grants."
- },
- {
-  "id": "the-trusts-community-foundation",
-  "dia_name": "The Trusts Community Foundation Limited",
-  "funder": "The Trusts Community Foundation (TTCF)",
-  "fund": "TTCF monthly funding rounds",
-  "type": "gaming-trust",
-  "areas": [
-   "Ashburton District",
-   "Auckland",
-   "Buller District",
-   "Clutha District",
-   "Gore District",
-   "Hurunui District",
-   "Invercargill City",
-   "Southland District",
-   "Upper Hutt City",
-   "Waikato District",
-   "Wellington City"
-  ],
-  "area_note": "Groups should be in a region where TTCF has venues; it says it is unlikely to support applications from areas without its venues.",
-  "who_can_apply": "Incorporated societies, charitable trusts, affiliated sports groups, schools and other non-profits. Usually one approved application per organisation per financial year.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Monthly rounds generally close on the 1st of each month, midnight; no committee meeting in January.",
-   "next_closes": [
-    {
-     "date": "2027-01-01",
-     "time": "midnight",
-     "label": "January 2027 round"
+  {
+    "id": "kiwi-gaming-foundation",
+    "dia_name": "Kiwi Gaming Foundation",
+    "funder": "Kiwi Gaming Foundation",
+    "fund": "Kiwi Gaming Foundation grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Christchurch City",
+      "Gisborne District",
+      "Hurunui District",
+      "Lower Hutt City",
+      "Napier City",
+      "Waimakariri District",
+      "Waitaki District",
+      "Wellington City"
+    ],
+    "area_note": "Prioritises groups based in the same area as its gaming venues. Homepage welcomes applications from Canterbury, Lower Hutt, Gisborne and Auckland.",
+    "who_can_apply": "Community organisations for amateur sport, education, arts and culture and other community work. Low priority for salaries and for applications prepared by professional fundraisers; no purely social activities.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No closing dates published; applications on its own form (by post or email) are considered at meetings held fortnightly.",
+      "next_closes": []
     },
-    {
-     "date": "2027-02-01",
-     "time": "midnight",
-     "label": "February 2027 round"
-    },
-    {
-     "date": "2027-03-01",
-     "time": "midnight",
-     "label": "March 2027 round"
-    },
-    {
-     "date": "2027-04-01",
-     "time": "midnight",
-     "label": "April 2027 round"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "midnight",
-     "label": "May 2027 round"
-    },
-    {
-     "date": "2027-06-01",
-     "time": "midnight",
-     "label": "June 2027 round"
-    }
-   ]
+    "apply_url": "https://www.kiwigaming.org.nz/grant-form.html",
+    "source_url": "https://www.kiwigaming.org.nz/",
+    "source_quote": "Kiwi Gaming Foundation meets fortnightly to review applications.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": null,
+    "funds_policy": "Prioritises local grants to organisations in the same area as its venues.",
+    "notes": "Formerly Christchurch Earthquake Recovery Trust (CERT). Paper form downloaded from the site, posted to PO Box 21-165, Christchurch Central 8013, or emailed. Policy advises not applying for items needed within six to eight weeks (retrospective rule). Homepage also mentions New Plymouth in its focus areas, which is not in the DIA venue list used here. Accountability documents due within six months unless agreed otherwise.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://ttcfltd.org.nz/how-to-apply/application-form/",
-  "source_url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
-  "source_quote": "As a general rule monthly funding rounds close on the 1st of each month",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Apply at least 6 weeks before the event or purchase. Committee meets about a month after closing; notification and payment about 9 days after that (e.g. January 2027 round: meeting 2 Feb, notice 10 Feb).",
-  "funds_policy": "Supports groups in regions where it has venues.",
-  "notes": "Dates read from the official 2026 and 2027 funding rounds table, which says dates are subject to change. Signed consent and declaration is emailed to the published grants@ttcfltd.org.nz address. Closing dates strictly enforced."
- },
- {
-  "id": "first-light-community-foundation",
-  "dia_name": "First Light Community Foundation Limited",
-  "funder": "First Light Community Foundation",
-  "fund": "First Light grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Hastings District",
-   "Taupō District",
-   "Wairoa District"
-  ],
-  "area_note": "Gives priority to applications that benefit people and groups in the areas where the funds are raised.",
-  "who_can_apply": "Charitable organisations and bona fide amateur sports groups. No retrospective grants.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Cut-off is 5pm on the last day of each month, for the following month's directors meeting.",
-   "next_closes": []
-  },
-  "apply_url": "https://firstlight.grants.comssystems.cloud/login",
-  "source_url": "https://www.firstlightfoundation.co.nz/grants-faq.html",
-  "source_quote": "is 5.00pm on the last day of each month",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Directors meet monthly (the site says on or about the 20th in one place and the 25th in another); decisions emailed within 1 to 2 working days. Apply at least one month, ideally three months, before the event.",
-  "funds_policy": "Priority to the areas where the funds are raised.",
-  "notes": "Online applications. Expenditure must be accounted for within three months. Exact dates are not listed, only the last-day-of-month pattern."
- },
- {
-  "id": "air-rescue-services",
-  "dia_name": "Air Rescue Services Limited",
-  "funder": "Air Rescue and Community Services (Air Rescue Services Ltd)",
-  "fund": "Air Rescue and Community Services grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland",
-   "Christchurch City",
-   "Horowhenua District",
-   "Hurunui District",
-   "Lower Hutt City",
-   "Marlborough District",
-   "Nelson City",
-   "New Plymouth District",
-   "Palmerston North City",
-   "Porirua City",
-   "Rotorua Lakes District",
-   "Selwyn District",
-   "Wellington City",
-   "Westland District"
-  ],
-  "area_note": "Net proceeds go back as grants to groups in the Canterbury, West Coast, Marlborough, Wellington, Manawatū-Whanganui and Auckland regions where it has venues. Main priority is the Canterbury West Coast rescue helicopter service.",
-  "who_can_apply": "Bona fide charitable, educational, sport, cultural and community organisations in the local community. No professional sportspeople.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Applications close on the 1st of each month; Grants Committee meets towards the end of the month; no meeting in January.",
-   "next_closes": []
-  },
-  "apply_url": "https://airrescue.grants.comssystems.cloud/",
-  "source_url": "https://www.airrescueservices.co.nz/grants/",
-  "source_quote": "Applications close on the 1st of each month (see meeting schedule)",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Apply at least 8 weeks before spending. Decisions emailed within 5 working days of the meeting.",
-  "funds_policy": "Returned as grants to groups in its venue regions; first priority is rescue helicopter services.",
-  "notes": "Meeting schedule page lists meetings only to Thursday 17 December 2026 and says no meeting in January 2027; closing dates are not listed as dates, only the 1st-of-month rule. Online only."
- },
- {
-  "id": "constellation-communities-trust",
-  "dia_name": "Constellation Communities Trust Limited",
-  "funder": "Constellation Communities Trust",
-  "fund": "Constellation Communities Trust grants",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland"
-  ],
-  "area_note": "North Shore, Auckland focus. Priority to AUT Millennium and North Sport Academy, and to amateur sport in the region where it has venues.",
-  "who_can_apply": "Non-profit bodies, for specific future purposes (no retrospective grants).",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Directors meet on the 3rd Wednesday of each month; applications must arrive at least 5 days before the meeting.",
-   "next_closes": []
-  },
-  "apply_url": "https://www.constellationtrust.org.nz/grant-form",
-  "source_url": "https://www.constellationtrust.org.nz/grants",
-  "source_quote": "The Trust Directors meet on the 3rd Wednesday of each month to consider Grant Applications.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Considered at that month's meeting if received 5 days before; decision time after the meeting not stated.",
-  "funds_policy": "Priority to its own linked sports bodies and amateur sport in its venue region.",
-  "notes": "Site has a bot check that blocks plain downloads; pages were read with a web reader tool. Meeting dates are not listed, only the 3rd Wednesday pattern."
- },
- {
-  "id": "north-and-south-trust",
-  "dia_name": "The North and South Trust Limited",
-  "funder": "The North and South Trust (NSTL)",
-  "fund": "NSTL funding rounds",
-  "type": "gaming-trust",
-  "areas": [
-   "Auckland"
-  ],
-  "area_note": "Raises funds at venues in Auckland and Rodney. Strong focus on Auckland amateur rugby, plus other amateur sport and community purposes.",
-  "who_can_apply": "Non-profit bodies; amateur sports playing in recognised leagues or competitions; charitable, educational and cultural groups.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Rounds close on the 6th of the month; Board meets in the fourth week; no meeting in January.",
-   "next_closes": [
-    {
-     "date": "2026-12-06",
-     "time": null,
-     "label": "Jan to Mar 2027 round, meeting 16 Dec 2026"
+  {
+    "id": "dragon-community-trust",
+    "dia_name": "Dragon Community Trust Limited",
+    "funder": "Dragon Community Trust",
+    "fund": "Dragon Community Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland"
+    ],
+    "area_note": "Priority for applications supporting the local Asian community, especially young and elderly members.",
+    "who_can_apply": "Clubs or non-profit bodies that are incorporated societies and/or registered charities. Individuals cannot apply.",
+    "amounts": "Any amount up to the quotes supplied.",
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Cut-off is generally the 10th of each month; considered in the last week of the month, subject to change.",
+      "next_closes": []
     },
-    {
-     "date": "2027-02-06",
-     "time": null,
-     "label": "Mar to May 2027 round, meeting 17 Feb 2027"
-    },
-    {
-     "date": "2027-03-06",
-     "time": null,
-     "label": "Apr to Jun 2027 round, meeting 24 Mar 2027"
-    },
-    {
-     "date": "2027-04-06",
-     "time": null,
-     "label": "May to Jul 2027 round, meeting 21 Apr 2027"
-    },
-    {
-     "date": "2027-05-06",
-     "time": null,
-     "label": "Jun to Aug 2027 round, meeting 19 May 2027"
-    },
-    {
-     "date": "2027-06-06",
-     "time": null,
-     "label": "Jul to Sep 2027 round, meeting 23 Jun 2027"
-    }
-   ]
+    "apply_url": "https://dragon.grants.comssystems.cloud/",
+    "source_url": "https://dragon.org.nz/grants/",
+    "source_quote": "The cut-off date for applications is generally the 10th day of each month",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Committee normally meets in the last week of the month; applicants told by email.",
+    "funds_policy": null,
+    "notes": "Online applications only. No specific dates published, and the cut-off is described as 'generally' the 10th, so treat it as approximate. Funds must be spent and accounted for within three months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://northsouthtrust.grants.comssystems.cloud/",
-  "source_url": "https://www.nstl.co.nz/funding-rounds/",
-  "source_quote": "6 December 2026 16 December 2026 ACTIVE -now accepting applications",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Board meets in the fourth week of each month; decision notice time not stated. Round names suggest the spending period two to four months after closing.",
-  "funds_policy": null,
-  "notes": "Dates read from the official funding rounds table (meeting dates subject to change). Only the round closing 6 Dec 2026 is open now; later rounds show CLOSED until they open. 6 Dec 2026 is a Sunday."
- },
- {
-  "id": "trust-house-foundation",
-  "funder": "Trust House Foundation",
-  "fund": "Trust House Foundation grants",
-  "type": "gaming-trust",
-  "dia_name": "Trust House Foundation",
-  "areas": [
-   "Hastings District",
-   "Masterton District",
-   "South Wairarapa District",
-   "Tararua District",
-   "Upper Hutt City"
-  ],
-  "area_note": "The funded event or initiative must benefit Wairarapa, Flaxmere, Pahiatua or Rimutaka. Local groups only.",
-  "who_can_apply": "Local not-for-profit organisations such as incorporated societies and registered charities, and local branches of national not-for-profits. Individuals not mentioned as eligible.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Set application due dates, about four or five rounds a year; results announced about three to four weeks after each due date.",
-   "next_closes": [
-    {
-     "date": "2027-02-22",
-     "time": null,
-     "label": "announced 17 March 2027"
+  {
+    "id": "milestone-foundation",
+    "dia_name": "Milestone Foundation Limited",
+    "funder": "Milestone Foundation",
+    "fund": "Milestone Foundation grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Far North District",
+      "Waipā District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Charitable organisations. Priority to education, health and matters that promote and support Asian cultures (all Asian cultures, not only Chinese). Applications and quotes must be in English.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Cut-off is the 10th of each month; considered on the third Thursday of the following month.",
+      "next_closes": []
     },
-    {
-     "date": "2027-05-31",
-     "time": null,
-     "label": "announced 23 June 2027"
-    }
-   ]
+    "apply_url": "https://milestone.grants.comssystems.cloud/login",
+    "source_url": "http://www.milestonefoundation.co.nz/grants-policy.html",
+    "source_quote": "The cut-off date for applications is the 10th day of each month.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Decided on the third Thursday of the month after the cut-off; approved applicants emailed 1 to 2 business days after. Apply at least two months before funds are needed.",
+    "funds_policy": null,
+    "notes": "Online applications only since 1 Aug 2022. No specific dates published. Salary requests are low priority. Receipts due within three months. No stated policy on returning funds to venue areas.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://trusthouse.fluxx.io/",
-  "source_url": "https://trusthouse.org.nz/",
-  "source_quote": "2027 Application Due Date 22 February (announded 17 March) 31 May (announced 23 June)",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "About three to four weeks from due date to announcement (per the published dates).",
-  "funds_policy": "Funds must go to events or initiatives that enhance its communities: Wairarapa, Flaxmere, Pahiatua or Rimutaka.",
-  "notes": "Apply online through the Fluxx portal. Later 2027 due dates also published: 9 August (announced 1 September), 4 October (announced 27 October), 22 November (announced 15 December). The last 2026 round closed 19 October. Times not stated. Grants criteria PDF on the site lists what is not funded. Generic contact grants@trusthouse.org.nz."
- },
- {
-  "id": "ilt-foundation",
-  "funder": "ILT Foundation",
-  "fund": "ILT Foundation grants",
-  "type": "gaming-trust",
-  "dia_name": "ILT Foundation",
-  "areas": [
-   "Invercargill City"
-  ],
-  "area_note": "Grants must benefit the Invercargill district (boundary map on its website).",
-  "who_can_apply": "Not-for-profit organisations operating for community benefit within its boundary. Sport grants to amateur groups only. No retrospective costs, multi-year grants, catering or bar costs.",
-  "amounts": null,
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "Always open; completed applications must be in by the close-off date for each board meeting, about four weeks before the meeting.",
-   "next_closes": [
-    {
-     "date": "2027-01-13",
-     "time": null,
-     "label": "for 11 February 2027 meeting"
+  {
+    "id": "akarana-community-trust",
+    "dia_name": "The Akarana Community Trust Limited",
+    "funder": "Akarana Community Trust",
+    "fund": "Akarana Community Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Hauraki District",
+      "Matamata-Piako District",
+      "New Plymouth District",
+      "Whangārei District"
+    ],
+    "area_note": "Prioritises groups based in the same areas as its gaming venues.",
+    "who_can_apply": "Wide range of non-profit organisations; major supporter of amateur sport, also community, cultural and religious causes. No personal or commercial gain or professional sport.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Applications should be received by the 15th of each month. Next committee meeting shown on the site is 22 December 2026.",
+      "next_closes": []
     },
-    {
-     "date": "2027-02-19",
-     "time": null,
-     "label": "for 24 March 2027 meeting"
+    "apply_url": "https://www.akaranacommunitytrust.co.nz/grant-application-n/",
+    "source_url": "https://www.akaranacommunitytrust.co.nz/grant-application-n/",
+    "source_quote": "Grant applications should be received by the 15th of each month.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Decisions usually monthly; applicants emailed shortly after the meeting. Avoid items needed within six to eight weeks (retrospective rule).",
+    "funds_policy": "Prioritises local grants to organisations in the same areas as its venues.",
+    "notes": "Paper form (PDF) to be signed, then emailed to info@akaranacommunitytrust.co.nz or posted to PO Box 76008, Manukau, Auckland 2241. Site uses an updated grant form. Pages disagree on meeting timing (last week of the month vs second or third week). Accountability documents due within six months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "bluesky-community-trust",
+    "dia_name": "Bluesky Community Trust Limited",
+    "funder": "BlueSky Community Trust",
+    "fund": "BlueSky Community Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Rotorua Lakes District",
+      "South Waikato District",
+      "Southland District",
+      "Tauranga City",
+      "Waikato District",
+      "Whakatāne District"
+    ],
+    "area_note": "Funds come from gaming machines at its venues. The website does not state a policy on returning money to venue areas.",
+    "who_can_apply": "Clubs or non-profit bodies that are an incorporated society and/or registered charity. Individuals cannot apply (an organisation can apply for an individual if there is wider community benefit).",
+    "amounts": "Any amount up to the maximum of the quotes supplied; no maximum stated.",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply any time online; the Board meets monthly to consider applications. No cut-off date is published.",
+      "next_closes": []
     },
-    {
-     "date": "2027-03-26",
-     "time": null,
-     "label": "for 29 April 2027 meeting"
+    "apply_url": "https://bluesky.grants.comssystems.cloud/login",
+    "source_url": "https://bluesky.org.nz/grants/faqs/",
+    "source_quote": "Applications can be made at any time but will only be considered at meetings",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Board meets monthly; applicants told within 5 days after the meeting; approved grants paid within 5 days.",
+    "funds_policy": null,
+    "notes": "Online applications only (no paper since July 2022). Funds must be spent and accounted for within 3 months. Authorised purpose also includes race meetings, but general community grants are open. Meeting dates are not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "rano-community-trust",
+    "dia_name": "Rano Community Trust Limited",
+    "funder": "Rano Community Trust",
+    "fund": "Rano Community Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Hamilton City",
+      "Tauranga City",
+      "Upper Hutt City",
+      "Whangārei District"
+    ],
+    "area_note": "The website does not state a policy on where money goes.",
+    "who_can_apply": "Non-profit groups for charitable or non-commercial community purposes. Priority to amateur sport, religion, education and groups supporting community education and cohesion. Schools can be supported.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Cut-off is the 10th day of each month; the Board normally meets in the last week of the month (subject to change).",
+      "next_closes": []
     },
-    {
-     "date": "2027-04-23",
-     "time": null,
-     "label": "for 27 May 2027 meeting"
+    "apply_url": "https://rano.grants.comssystems.cloud/login",
+    "source_url": "https://rano.org.nz/grants/apply/",
+    "source_quote": "The cut-off date for applications is the 10th day of each month.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Considered at the Board meeting in the last week of the month the application is in by the 10th.",
+    "funds_policy": null,
+    "notes": "Online only; email and posted applications are not accepted. Funds must be spent and accounted for within 3 months. Exact dates are not listed, only the 10th-of-month pattern.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "youthtown-trust",
+    "dia_name": "Youthtown Incorporated",
+    "funder": "Youthtown Trust (Youthtown Incorporated)",
+    "fund": "Youthtown Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Ashburton District",
+      "Auckland",
+      "Christchurch City",
+      "Grey District",
+      "Hastings District",
+      "Napier City",
+      "Porirua City",
+      "South Waikato District",
+      "Taupō District",
+      "Tauranga City",
+      "Waimakariri District",
+      "Waitaki District",
+      "Whanganui District"
+    ],
+    "area_note": "Returns funds to the communities where they were generated; regional and community groups must be in areas with Youthtown venues.",
+    "who_can_apply": "Incorporated not-for-profit and charitable groups in venue areas, and affiliated amateur sports groups. National bodies only if regional benefit is shown. Youth benefit favoured. No horse racing, professional or social sport. Wages are low priority.",
+    "amounts": "Grants over $50,000 go to the Board; no maximum stated.",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Applications made during a month go to the following month's Grants Meeting; no meeting in January.",
+      "next_closes": [
+        {
+          "date": "2027-01-31",
+          "time": null,
+          "label": "meeting 23 Feb 2027"
+        },
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "meeting 23 Mar 2027"
+        },
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": "meeting 20 Apr 2027"
+        },
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "meeting 25 May 2027"
+        },
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": "meeting 22 Jun 2027"
+        },
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "meeting 20 Jul 2027"
+        }
+      ]
     },
-    {
-     "date": "2027-05-21",
-     "time": null,
-     "label": "for 24 June 2027 meeting"
+    "apply_url": "https://youthtown.grants.comssystems.cloud/login",
+    "source_url": "https://youthtowntrust.org.nz/webpages/grant-meeting-dates/",
+    "source_quote": "Applications submitted online between the first and the last day of the month",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Results emailed within seven working days after the Grants Meeting; approved grants paid 7 to 10 days after the meeting.",
+    "funds_policy": "Our policy is to return funds into the communities where those funds have been generated.",
+    "notes": "Dates read from the official 2026/2027 table. The page lists no closing date between 30 Nov 2026 and 31 Jan 2027. Costs must fall after the meeting date. Usually one successful grant per organisation per year. No multi-year grants.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "the-trusts-community-foundation",
+    "dia_name": "The Trusts Community Foundation Limited",
+    "funder": "The Trusts Community Foundation (TTCF)",
+    "fund": "TTCF monthly funding rounds",
+    "type": "gaming-trust",
+    "areas": [
+      "Ashburton District",
+      "Auckland",
+      "Buller District",
+      "Clutha District",
+      "Gore District",
+      "Hurunui District",
+      "Invercargill City",
+      "Southland District",
+      "Upper Hutt City",
+      "Waikato District",
+      "Wellington City"
+    ],
+    "area_note": "Groups should be in a region where TTCF has venues; it says it is unlikely to support applications from areas without its venues.",
+    "who_can_apply": "Incorporated societies, charitable trusts, affiliated sports groups, schools and other non-profits. Usually one approved application per organisation per financial year.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Monthly rounds generally close on the 1st of each month, midnight; no committee meeting in January.",
+      "next_closes": [
+        {
+          "date": "2027-01-01",
+          "time": "midnight",
+          "label": "January 2027 round"
+        },
+        {
+          "date": "2027-02-01",
+          "time": "midnight",
+          "label": "February 2027 round"
+        },
+        {
+          "date": "2027-03-01",
+          "time": "midnight",
+          "label": "March 2027 round"
+        },
+        {
+          "date": "2027-04-01",
+          "time": "midnight",
+          "label": "April 2027 round"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "midnight",
+          "label": "May 2027 round"
+        },
+        {
+          "date": "2027-06-01",
+          "time": "midnight",
+          "label": "June 2027 round"
+        }
+      ]
     },
-    {
-     "date": "2027-06-25",
-     "time": null,
-     "label": "for 29 July 2027 meeting"
-    }
-   ]
+    "apply_url": "https://ttcfltd.org.nz/how-to-apply/application-form/",
+    "source_url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
+    "source_quote": "As a general rule monthly funding rounds close on the 1st of each month",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Apply at least 6 weeks before the event or purchase. Committee meets about a month after closing; notification and payment about 9 days after that (e.g. January 2027 round: meeting 2 Feb, notice 10 Feb).",
+    "funds_policy": "Supports groups in regions where it has venues.",
+    "notes": "Dates read from the official 2026 and 2027 funding rounds table, which says dates are subject to change. Signed consent and declaration is emailed to the published grants@ttcfltd.org.nz address. Closing dates strictly enforced.",
+    "checked_how": "second read by Gemini of the official page text"
   },
-  "apply_url": "https://iltfoundation.grants.comssystems.cloud/login",
-  "source_url": "https://www.iltfoundation.org.nz/funding/",
-  "source_quote": "Please take note of close off dates for completed applications",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Decided at the board meeting about four to five weeks after the close-off date.",
-  "funds_policy": "Funds are generated and returned locally; grants must benefit the Invercargill district.",
-  "notes": "Dates listed in a table on the funding page through November 2027 (close 19 November 2027 for 16 December 2027 meeting). The 20 November 2026 close for the 17 December 2026 meeting has passed. Unfinished portal applications expire after 30 days. Sport facility projects over $50,000 may need the Active Southland Spaces and Places pathway. Generic contact info@iltfoundation.org.nz."
- },
- {
-  "id": "redwood-trust",
-  "funder": "Redwood Trust",
-  "fund": "Redwood Trust grants",
-  "type": "gaming-trust",
-  "dia_name": "Redwood Trust Incorporated",
-  "areas": [
-   "Marlborough District"
-  ],
-  "area_note": "Marlborough District only.",
-  "who_can_apply": "Groups for charitable, cultural, educational, recreational, sporting and youth activities in Marlborough. Eligibility of individuals or schools not stated on the pages read.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Applications close on the 15th of each month; trustees meet monthly.",
-   "next_closes": []
+  {
+    "id": "first-light-community-foundation",
+    "dia_name": "First Light Community Foundation Limited",
+    "funder": "First Light Community Foundation",
+    "fund": "First Light grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Hastings District",
+      "Taupō District",
+      "Wairoa District"
+    ],
+    "area_note": "Gives priority to applications that benefit people and groups in the areas where the funds are raised.",
+    "who_can_apply": "Charitable organisations and bona fide amateur sports groups. No retrospective grants.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Cut-off is 5pm on the last day of each month, for the following month's directors meeting.",
+      "next_closes": []
+    },
+    "apply_url": "https://firstlight.grants.comssystems.cloud/login",
+    "source_url": "https://www.firstlightfoundation.co.nz/grants-faq.html",
+    "source_quote": "is 5.00pm on the last day of each month",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Directors meet monthly (the site says on or about the 20th in one place and the 25th in another); decisions emailed within 1 to 2 working days. Apply at least one month, ideally three months, before the event.",
+    "funds_policy": "Priority to the areas where the funds are raised.",
+    "notes": "Online applications. Expenditure must be accounted for within three months. Exact dates are not listed, only the last-day-of-month pattern.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://www.redwoodtrust.org.nz/grant-application-forms",
-  "source_url": "https://www.redwoodtrust.org.nz/",
-  "source_quote": "Grant Applications close on the 15th of each month.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": null,
-  "funds_policy": "100% of net proceeds from its Marlborough venues are distributed locally in Marlborough.",
-  "notes": "Paper application form: download from the website, collect from the Redwood Tavern gaming room in Blenheim, or write to PO Box 349, Blenheim. Site is a JavaScript app, so the text was read from the site's own script bundle; exact sub-page holding the sentence could not be confirmed, so the home page is given. Turnaround not stated beyond monthly trustee meetings."
- },
- {
-  "id": "oxford-sports-trust",
-  "funder": "Oxford Sports Trust",
-  "fund": "Oxford Sports Trust grants",
-  "type": "gaming-trust",
-  "dia_name": "Oxford Sports Trust Inc",
-  "areas": [
-   "Auckland",
-   "Far North District",
-   "Kaipara District",
-   "Whangārei District"
-  ],
-  "area_note": "Grants are targeted to the community where the funds were raised (venues in Kaikohe, Kerikeri, Whangārei, Wellsford and Dargaville).",
-  "who_can_apply": "Formally established amateur sports teams and clubs, recognised charitable purposes, and promotion of race meetings. No professional players or teams.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Close off date is the 5th of each month; trust meets towards the end of each month.",
-   "next_closes": []
+  {
+    "id": "air-rescue-services",
+    "dia_name": "Air Rescue Services Limited",
+    "funder": "Air Rescue and Community Services (Air Rescue Services Ltd)",
+    "fund": "Air Rescue and Community Services grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland",
+      "Christchurch City",
+      "Horowhenua District",
+      "Hurunui District",
+      "Lower Hutt City",
+      "Marlborough District",
+      "Nelson City",
+      "New Plymouth District",
+      "Palmerston North City",
+      "Porirua City",
+      "Rotorua Lakes District",
+      "Selwyn District",
+      "Wellington City",
+      "Westland District"
+    ],
+    "area_note": "Net proceeds go back as grants to groups in the Canterbury, West Coast, Marlborough, Wellington, Manawatū-Whanganui and Auckland regions where it has venues. Main priority is the Canterbury West Coast rescue helicopter service.",
+    "who_can_apply": "Bona fide charitable, educational, sport, cultural and community organisations in the local community. No professional sportspeople.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Applications close on the 1st of each month; Grants Committee meets towards the end of the month; no meeting in January.",
+      "next_closes": []
+    },
+    "apply_url": "https://airrescue.grants.comssystems.cloud/",
+    "source_url": "https://www.airrescueservices.co.nz/grants/",
+    "source_quote": "Applications close on the 1st of each month (see meeting schedule)",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Apply at least 8 weeks before spending. Decisions emailed within 5 working days of the meeting.",
+    "funds_policy": "Returned as grants to groups in its venue regions; first priority is rescue helicopter services.",
+    "notes": "Meeting schedule page lists meetings only to Thursday 17 December 2026 and says no meeting in January 2027; closing dates are not listed as dates, only the 1st-of-month rule. Online only.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://oxford.grants.comssystems.cloud",
-  "source_url": "http://www.oxfordsportstrust.org.nz/grants.htm",
-  "source_quote": "Close off date is the 5th of each month.",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Considered at the meeting towards the end of the same month; successful applicants paid at the end of the month.",
-  "funds_policy": "Distribution is targeted to the community from which the funds were raised.",
-  "notes": "Online applications only. Next trust meeting shown as 18 December 2026. Event funding is only considered if the event is in the month after the meeting. Site also lists racing (including stakes) as an authorised purpose. Some old lockdown text sits in hidden page code; ignored."
- },
- {
-  "id": "trust-aoraki",
-  "funder": "Trust Aoraki",
-  "fund": "Trust Aoraki grants",
-  "type": "gaming-trust",
-  "dia_name": "Trust Aoraki Limited",
-  "areas": [
-   "Mackenzie District",
-   "Timaru District",
-   "Waitaki District"
-  ],
-  "area_note": "Funds go back to the communities where raised: Timaru, Temuka, Kurow, Twizel, Ōmarama and Fairlie.",
-  "who_can_apply": "Non-profit bodies: charitable trusts operating over a year, sports clubs and associations, incorporated community groups, schools, kindergartens and play centres. Not businesses or individuals.",
-  "amounts": "No fixed dollar limit.",
-  "schedule": {
-   "kind": "fixed-dates",
-   "pattern": "About six rounds a year, closing on a Friday at 5pm; board meets about 10 to 17 days later.",
-   "next_closes": []
+  {
+    "id": "constellation-communities-trust",
+    "dia_name": "Constellation Communities Trust Limited",
+    "funder": "Constellation Communities Trust",
+    "fund": "Constellation Communities Trust grants",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland"
+    ],
+    "area_note": "North Shore, Auckland focus. Priority to AUT Millennium and North Sport Academy, and to amateur sport in the region where it has venues.",
+    "who_can_apply": "Non-profit bodies, for specific future purposes (no retrospective grants).",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Directors meet on the 3rd Wednesday of each month; applications must arrive at least 5 days before the meeting.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.constellationtrust.org.nz/grant-form",
+    "source_url": "https://www.constellationtrust.org.nz/grants",
+    "source_quote": "The Trust Directors meet on the 3rd Wednesday of each month to consider Grant Applications.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Considered at that month's meeting if received 5 days before; decision time after the meeting not stated.",
+    "funds_policy": "Priority to its own linked sports bodies and amateur sport in its venue region.",
+    "notes": "Site has a bot check that blocks plain downloads; pages were read with a web reader tool. Meeting dates are not listed, only the 3rd Wednesday pattern.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://trustaoraki.grants.comssystems.cloud/",
-  "source_url": "https://trustaoraki.co.nz/funding-schedule/",
-  "source_quote": "Round Six 2026 Applications close on Friday 27th November 2026",
-  "checked_on": "2026-12-03",
-  "confidence": "partly",
-  "turnaround": "Outcome within about 7 days of each board meeting; payment within a week of approval.",
-  "funds_policy": "100% of available funds are returned to the community where they were generated. Split about 70% sport, 30% community.",
-  "notes": "The funding schedule only lists 2026 rounds, all now closed (last closed 27 November 2026). 2027 dates not yet published as at 3 December 2026; recheck. Applications received less than four weeks before an event are less likely to succeed."
- },
- {
-  "id": "we-care-community-trust",
-  "funder": "We Care Community Trust",
-  "fund": "We Care Community Trust grants",
-  "type": "gaming-trust",
-  "dia_name": "We Care Community Trust Limited",
-  "areas": [
-   "Auckland",
-   "Central Hawke's Bay District",
-   "Palmerston North City",
-   "Rotorua Lakes District",
-   "South Taranaki District",
-   "South Waikato District",
-   "Tauranga City",
-   "Thames-Coromandel District",
-   "Western Bay of Plenty District"
-  ],
-  "area_note": "Grants are for purposes that benefit the towns where its gaming venues operate.",
-  "who_can_apply": "Non-profit bodies only. Priority to amateur sport, youth, elderly, public health and non-profit cultural and arts festivals.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Applications close the 10th of every month; decisions on the last Sunday of each month.",
-   "next_closes": []
+  {
+    "id": "north-and-south-trust",
+    "dia_name": "The North and South Trust Limited",
+    "funder": "The North and South Trust (NSTL)",
+    "fund": "NSTL funding rounds",
+    "type": "gaming-trust",
+    "areas": [
+      "Auckland"
+    ],
+    "area_note": "Raises funds at venues in Auckland and Rodney. Strong focus on Auckland amateur rugby, plus other amateur sport and community purposes.",
+    "who_can_apply": "Non-profit bodies; amateur sports playing in recognised leagues or competitions; charitable, educational and cultural groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Rounds close on the 6th of the month; Board meets in the fourth week; no meeting in January.",
+      "next_closes": [
+        {
+          "date": "2026-12-06",
+          "time": null,
+          "label": "Jan to Mar 2027 round, meeting 16 Dec 2026"
+        },
+        {
+          "date": "2027-02-06",
+          "time": null,
+          "label": "Mar to May 2027 round, meeting 17 Feb 2027"
+        },
+        {
+          "date": "2027-03-06",
+          "time": null,
+          "label": "Apr to Jun 2027 round, meeting 24 Mar 2027"
+        },
+        {
+          "date": "2027-04-06",
+          "time": null,
+          "label": "May to Jul 2027 round, meeting 21 Apr 2027"
+        },
+        {
+          "date": "2027-05-06",
+          "time": null,
+          "label": "Jun to Aug 2027 round, meeting 19 May 2027"
+        },
+        {
+          "date": "2027-06-06",
+          "time": null,
+          "label": "Jul to Sep 2027 round, meeting 23 Jun 2027"
+        }
+      ]
+    },
+    "apply_url": "https://northsouthtrust.grants.comssystems.cloud/",
+    "source_url": "https://www.nstl.co.nz/funding-rounds/",
+    "source_quote": "6 December 2026 16 December 2026 ACTIVE -now accepting applications",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Board meets in the fourth week of each month; decision notice time not stated. Round names suggest the spending period two to four months after closing.",
+    "funds_policy": null,
+    "notes": "Dates read from the official funding rounds table (meeting dates subject to change). Only the round closing 6 Dec 2026 is open now; later rounds show CLOSED until they open. 6 Dec 2026 is a Sunday.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://wcct.grants.comssystems.cloud/login",
-  "source_url": "https://wecare.org.nz/apply.html",
-  "source_quote": "Applications close on the 10th of each month with decisions made on the last Sunday",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Decided on the last Sunday of the month the application closes; outcome letter follows.",
-  "funds_policy": "100% of net proceeds returned to community groups in the towns where its venues operate.",
-  "notes": "Online applications only, paper no longer accepted. A resolution on letterhead is required. Grant audit documents due within 3 months. Generic contact grants@wecare.org.nz."
- },
- {
-  "id": "manukau-counties-community-facilities-trust",
-  "funder": "Manukau Counties Community Facilities Charitable Trust",
-  "fund": "MCCFCT grants",
-  "type": "gaming-trust",
-  "dia_name": "Manukau Counties Community Facilities Charitable Trust",
-  "areas": [
-   "Auckland"
-  ],
-  "area_note": "Greater Auckland, in particular Counties Manukau, and north Waikato (Tuakau area). Bruce Pulman Park in Papakura is the main focus.",
-  "who_can_apply": "Non-profit bodies and individual athletes affiliated to a recognised sporting body. Top priority is Bruce Pulman Park Trust and Tuakau charitable sporting and cultural groups.",
-  "amounts": null,
-  "schedule": {
-   "kind": "unknown",
-   "pattern": null,
-   "next_closes": []
+  {
+    "id": "trust-house-foundation",
+    "funder": "Trust House Foundation",
+    "fund": "Trust House Foundation grants",
+    "type": "gaming-trust",
+    "dia_name": "Trust House Foundation",
+    "areas": [
+      "Hastings District",
+      "Masterton District",
+      "South Wairarapa District",
+      "Tararua District",
+      "Upper Hutt City"
+    ],
+    "area_note": "The funded event or initiative must benefit Wairarapa, Flaxmere, Pahiatua or Rimutaka. Local groups only.",
+    "who_can_apply": "Local not-for-profit organisations such as incorporated societies and registered charities, and local branches of national not-for-profits. Individuals not mentioned as eligible.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Set application due dates, about four or five rounds a year; results announced about three to four weeks after each due date.",
+      "next_closes": [
+        {
+          "date": "2027-02-22",
+          "time": null,
+          "label": "announced 17 March 2027"
+        },
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": "announced 23 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://trusthouse.fluxx.io/",
+    "source_url": "https://trusthouse.org.nz/",
+    "source_quote": "2027 Application Due Date 22 February (announded 17 March) 31 May (announced 23 June)",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "About three to four weeks from due date to announcement (per the published dates).",
+    "funds_policy": "Funds must go to events or initiatives that enhance its communities: Wairarapa, Flaxmere, Pahiatua or Rimutaka.",
+    "notes": "Apply online through the Fluxx portal. Later 2027 due dates also published: 9 August (announced 1 September), 4 October (announced 27 October), 22 November (announced 15 December). The last 2026 round closed 19 October. Times not stated. Grants criteria PDF on the site lists what is not funded. Generic contact grants@trusthouse.org.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://www.maxserv.co.nz/mccfct",
-  "source_url": "https://www.maxserv.co.nz/mccfct",
-  "source_quote": null,
-  "checked_on": "2026-12-03",
-  "confidence": "partly",
-  "turnaround": null,
-  "funds_policy": "Mainly for Bruce Pulman Park and its users; amateur sport in greater Auckland and north Waikato.",
-  "notes": "Paper form only, mailed to PO Box 340, Drury 2247. No closing dates or meeting dates published on its page, policy PDF (Nov 2025) or form. Outcomes notified in writing after the board meeting. Most money is likely to go to its priority recipients, so a poor fit for most groups."
- },
- {
-  "id": "new-horizon-community-trust",
-  "funder": "New Horizon Community Trust",
-  "fund": "New Horizon grants",
-  "type": "gaming-trust",
-  "dia_name": "New Horizon Community Trust Limited",
-  "areas": [
-   "Auckland"
-  ],
-  "area_note": "Says it supports the local community; no specific area rule stated on the pages read.",
-  "who_can_apply": "Groups for amateur sport (focus on minority sports), youth, elderly, public health, cultural and arts festivals, environment, Te Tiriti, Rainbow and immigrant support. Page mentions groups and individuals.",
-  "amounts": null,
-  "schedule": {
-   "kind": "monthly",
-   "pattern": "Applications should be received by the 15th of each month; generally considered in the last week of the month.",
-   "next_closes": []
+  {
+    "id": "ilt-foundation",
+    "funder": "ILT Foundation",
+    "fund": "ILT Foundation grants",
+    "type": "gaming-trust",
+    "dia_name": "ILT Foundation",
+    "areas": [
+      "Invercargill City"
+    ],
+    "area_note": "Grants must benefit the Invercargill district (boundary map on its website).",
+    "who_can_apply": "Not-for-profit organisations operating for community benefit within its boundary. Sport grants to amateur groups only. No retrospective costs, multi-year grants, catering or bar costs.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Always open; completed applications must be in by the close-off date for each board meeting, about four weeks before the meeting.",
+      "next_closes": [
+        {
+          "date": "2027-01-13",
+          "time": null,
+          "label": "for 11 February 2027 meeting"
+        },
+        {
+          "date": "2027-02-19",
+          "time": null,
+          "label": "for 24 March 2027 meeting"
+        },
+        {
+          "date": "2027-03-26",
+          "time": null,
+          "label": "for 29 April 2027 meeting"
+        },
+        {
+          "date": "2027-04-23",
+          "time": null,
+          "label": "for 27 May 2027 meeting"
+        },
+        {
+          "date": "2027-05-21",
+          "time": null,
+          "label": "for 24 June 2027 meeting"
+        },
+        {
+          "date": "2027-06-25",
+          "time": null,
+          "label": "for 29 July 2027 meeting"
+        }
+      ]
+    },
+    "apply_url": "https://iltfoundation.grants.comssystems.cloud/login",
+    "source_url": "https://www.iltfoundation.org.nz/funding/",
+    "source_quote": "Please take note of close off dates for completed applications",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Decided at the board meeting about four to five weeks after the close-off date.",
+    "funds_policy": "Funds are generated and returned locally; grants must benefit the Invercargill district.",
+    "notes": "Dates listed in a table on the funding page through November 2027 (close 19 November 2027 for 16 December 2027 meeting). The 20 November 2026 close for the 17 December 2026 meeting has passed. Unfinished portal applications expire after 30 days. Sport facility projects over $50,000 may need the Active Southland Spaces and Places pathway. Generic contact info@iltfoundation.org.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
-  "apply_url": "https://www.newhorizoncommunitytrust.co.nz/grant-application/",
-  "source_url": "https://www.newhorizoncommunitytrust.co.nz/grant-application/",
-  "source_quote": "Grant applications should be received by the 15 th of each month",
-  "checked_on": "2026-12-03",
-  "confidence": "verified",
-  "turnaround": "Usually decided monthly; applicants told by email shortly after the committee meeting.",
-  "funds_policy": null,
-  "notes": "Download the form and send by email (info@nhct.co.nz, a generic address published on the page) or post. Based in Manukau. Not listed on the DIA society websites page; site found by name. Accountability due within six months."
- }
+  {
+    "id": "redwood-trust",
+    "funder": "Redwood Trust",
+    "fund": "Redwood Trust grants",
+    "type": "gaming-trust",
+    "dia_name": "Redwood Trust Incorporated",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": "Marlborough District only.",
+    "who_can_apply": "Groups for charitable, cultural, educational, recreational, sporting and youth activities in Marlborough. Eligibility of individuals or schools not stated on the pages read.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Applications close on the 15th of each month; trustees meet monthly.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.redwoodtrust.org.nz/grant-application-forms",
+    "source_url": "https://www.redwoodtrust.org.nz/",
+    "source_quote": "Grant Applications close on the 15th of each month.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": null,
+    "funds_policy": "100% of net proceeds from its Marlborough venues are distributed locally in Marlborough.",
+    "notes": "Paper application form: download from the website, collect from the Redwood Tavern gaming room in Blenheim, or write to PO Box 349, Blenheim. Site is a JavaScript app, so the text was read from the site's own script bundle; exact sub-page holding the sentence could not be confirmed, so the home page is given. Turnaround not stated beyond monthly trustee meetings.",
+    "checked_how": "second read by Gemini of the official page text"
+  },
+  {
+    "id": "oxford-sports-trust",
+    "funder": "Oxford Sports Trust",
+    "fund": "Oxford Sports Trust grants",
+    "type": "gaming-trust",
+    "dia_name": "Oxford Sports Trust Inc",
+    "areas": [
+      "Auckland",
+      "Far North District",
+      "Kaipara District",
+      "Whangārei District"
+    ],
+    "area_note": "Grants are targeted to the community where the funds were raised (venues in Kaikohe, Kerikeri, Whangārei, Wellsford and Dargaville).",
+    "who_can_apply": "Formally established amateur sports teams and clubs, recognised charitable purposes, and promotion of race meetings. No professional players or teams.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Close off date is the 5th of each month; trust meets towards the end of each month.",
+      "next_closes": []
+    },
+    "apply_url": "https://oxford.grants.comssystems.cloud",
+    "source_url": "http://www.oxfordsportstrust.org.nz/grants.htm",
+    "source_quote": "Close off date is the 5th of each month.",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Considered at the meeting towards the end of the same month; successful applicants paid at the end of the month.",
+    "funds_policy": "Distribution is targeted to the community from which the funds were raised.",
+    "notes": "Online applications only. Next trust meeting shown as 18 December 2026. Event funding is only considered if the event is in the month after the meeting. Site also lists racing (including stakes) as an authorised purpose. Some old lockdown text sits in hidden page code; ignored.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "trust-aoraki",
+    "funder": "Trust Aoraki",
+    "fund": "Trust Aoraki grants",
+    "type": "gaming-trust",
+    "dia_name": "Trust Aoraki Limited",
+    "areas": [
+      "Mackenzie District",
+      "Timaru District",
+      "Waitaki District"
+    ],
+    "area_note": "Funds go back to the communities where raised: Timaru, Temuka, Kurow, Twizel, Ōmarama and Fairlie.",
+    "who_can_apply": "Non-profit bodies: charitable trusts operating over a year, sports clubs and associations, incorporated community groups, schools, kindergartens and play centres. Not businesses or individuals.",
+    "amounts": "No fixed dollar limit.",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "About six rounds a year, closing on a Friday at 5pm; board meets about 10 to 17 days later.",
+      "next_closes": []
+    },
+    "apply_url": "https://trustaoraki.grants.comssystems.cloud/",
+    "source_url": "https://trustaoraki.co.nz/funding-schedule/",
+    "source_quote": "Round Six 2026 Applications close on Friday 27th November 2026",
+    "checked_on": "2026-12-04",
+    "confidence": "partly",
+    "turnaround": "Outcome within about 7 days of each board meeting; payment within a week of approval.",
+    "funds_policy": "100% of available funds are returned to the community where they were generated. Split about 70% sport, 30% community.",
+    "notes": "The funding schedule only lists 2026 rounds, all now closed (last closed 27 November 2026). 2027 dates not yet published as at 3 December 2026; recheck. Applications received less than four weeks before an event are less likely to succeed.",
+    "checked_how": "second read by Gemini of the official page text"
+  },
+  {
+    "id": "we-care-community-trust",
+    "funder": "We Care Community Trust",
+    "fund": "We Care Community Trust grants",
+    "type": "gaming-trust",
+    "dia_name": "We Care Community Trust Limited",
+    "areas": [
+      "Auckland",
+      "Central Hawke's Bay District",
+      "Palmerston North City",
+      "Rotorua Lakes District",
+      "South Taranaki District",
+      "South Waikato District",
+      "Tauranga City",
+      "Thames-Coromandel District",
+      "Western Bay of Plenty District"
+    ],
+    "area_note": "Grants are for purposes that benefit the towns where its gaming venues operate.",
+    "who_can_apply": "Non-profit bodies only. Priority to amateur sport, youth, elderly, public health and non-profit cultural and arts festivals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Applications close the 10th of every month; decisions on the last Sunday of each month.",
+      "next_closes": []
+    },
+    "apply_url": "https://wcct.grants.comssystems.cloud/login",
+    "source_url": "https://wecare.org.nz/apply.html",
+    "source_quote": "Applications close on the 10th of each month with decisions made on the last Sunday",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Decided on the last Sunday of the month the application closes; outcome letter follows.",
+    "funds_policy": "100% of net proceeds returned to community groups in the towns where its venues operate.",
+    "notes": "Online applications only, paper no longer accepted. A resolution on letterhead is required. Grant audit documents due within 3 months. Generic contact grants@wecare.org.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "manukau-counties-community-facilities-trust",
+    "funder": "Manukau Counties Community Facilities Charitable Trust",
+    "fund": "MCCFCT grants",
+    "type": "gaming-trust",
+    "dia_name": "Manukau Counties Community Facilities Charitable Trust",
+    "areas": [
+      "Auckland"
+    ],
+    "area_note": "Greater Auckland, in particular Counties Manukau, and north Waikato (Tuakau area). Bruce Pulman Park in Papakura is the main focus.",
+    "who_can_apply": "Non-profit bodies and individual athletes affiliated to a recognised sporting body. Top priority is Bruce Pulman Park Trust and Tuakau charitable sporting and cultural groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.maxserv.co.nz/mccfct",
+    "source_url": "https://www.maxserv.co.nz/mccfct",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "turnaround": null,
+    "funds_policy": "Mainly for Bruce Pulman Park and its users; amateur sport in greater Auckland and north Waikato.",
+    "notes": "Paper form only, mailed to PO Box 340, Drury 2247. No closing dates or meeting dates published on its page, policy PDF (Nov 2025) or form. Outcomes notified in writing after the board meeting. Most money is likely to go to its priority recipients, so a poor fit for most groups.",
+    "dispute": "Second read on 2026-12-04 disagrees: Register says unknown with no pattern, but page states trustees generally meet monthly (minimum quarterly) for applications."
+  },
+  {
+    "id": "new-horizon-community-trust",
+    "funder": "New Horizon Community Trust",
+    "fund": "New Horizon grants",
+    "type": "gaming-trust",
+    "dia_name": "New Horizon Community Trust Limited",
+    "areas": [
+      "Auckland"
+    ],
+    "area_note": "Says it supports the local community; no specific area rule stated on the pages read.",
+    "who_can_apply": "Groups for amateur sport (focus on minority sports), youth, elderly, public health, cultural and arts festivals, environment, Te Tiriti, Rainbow and immigrant support. Page mentions groups and individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Applications should be received by the 15th of each month; generally considered in the last week of the month.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.newhorizoncommunitytrust.co.nz/grant-application/",
+    "source_url": "https://www.newhorizoncommunitytrust.co.nz/grant-application/",
+    "source_quote": "Grant applications should be received by the 15 th of each month",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "turnaround": "Usually decided monthly; applicants told by email shortly after the committee meeting.",
+    "funds_policy": null,
+    "notes": "Download the form and send by email (info@nhct.co.nz, a generic address published on the page) or post. Based in Manukau. Not listed on the DIA society websites page; site found by name. Accountability due within six months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
+  }
 ]

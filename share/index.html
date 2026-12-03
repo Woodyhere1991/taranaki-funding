@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <title>Share a free weekly funding deadline email</title>
 <meta property="og:title" content="Share a free weekly funding deadline email">
-<meta property="og:description" content="Free weekly email listing grant deadlines for clubs, schools, marae and community groups in Taranaki, Whanganui, Manawatū and Horowhenua.">
+<meta property="og:description" content="Free weekly email listing grant deadlines for clubs, schools, marae and community groups, with an edition for every region of New Zealand.">
 <meta property="og:url" content="https://nzgrants.org/share/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://nzgrants.org/og.png">
@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Share a free weekly funding deadline email">
-<meta name="twitter:description" content="Free weekly email listing grant deadlines for clubs, schools, marae and community groups in Taranaki, Whanganui, Manawatū and Horowhenua.">
+<meta name="twitter:description" content="Free weekly email listing grant deadlines for clubs, schools, marae and community groups, with an edition for every region of New Zealand.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#222;background:#f4f7f5}
@@ -57,28 +57,123 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #1038
 </main>
 <script>
 (function () {
-  var regions = {
-    taranaki: {
-      brand: "Taranaki Funding",
-      name: "Taranaki",
-      url: "https://nzgrants.org/taranaki/"
+  var regions = /*regions:start (made by _ops/make-region.mjs)*/{
+    "taranaki": {
+      "brand": "Taranaki Funding",
+      "name": "Taranaki",
+      "url": "https://nzgrants.org/taranaki/"
     },
-    whanganui: {
-      brand: "Whanganui Funding",
-      name: "Whanganui",
-      url: "https://nzgrants.org/whanganui/"
+    "whanganui": {
+      "brand": "Whanganui Funding",
+      "name": "Whanganui",
+      "url": "https://nzgrants.org/whanganui/"
     },
-    manawatu: {
-      brand: "Manawatū Funding",
-      name: "Manawatū",
-      url: "https://nzgrants.org/manawatu/"
+    "manawatu": {
+      "brand": "Manawatū Funding",
+      "name": "Manawatū",
+      "url": "https://nzgrants.org/manawatu/"
     },
-    horowhenua: {
-      brand: "Horowhenua Funding",
-      name: "Horowhenua",
-      url: "https://nzgrants.org/horowhenua/"
+    "horowhenua": {
+      "brand": "Horowhenua Funding",
+      "name": "Horowhenua",
+      "url": "https://nzgrants.org/horowhenua/"
+    },
+    "rangitikei-ruapehu": {
+      "brand": "Rangitīkei and Ruapehu Funding",
+      "name": "Rangitīkei and Ruapehu",
+      "url": "https://nzgrants.org/rangitikei-ruapehu/"
+    },
+    "tararua": {
+      "brand": "Tararua Funding",
+      "name": "Tararua",
+      "url": "https://nzgrants.org/tararua/"
+    },
+    "kapiti": {
+      "brand": "Kāpiti Funding",
+      "name": "Kāpiti",
+      "url": "https://nzgrants.org/kapiti/"
+    },
+    "wellington": {
+      "brand": "Wellington and Hutt Valley Funding",
+      "name": "Wellington and Hutt Valley",
+      "url": "https://nzgrants.org/wellington/"
+    },
+    "wairarapa": {
+      "brand": "Wairarapa Funding",
+      "name": "Wairarapa",
+      "url": "https://nzgrants.org/wairarapa/"
+    },
+    "hawkes-bay": {
+      "brand": "Hawke's Bay Funding",
+      "name": "Hawke's Bay",
+      "url": "https://nzgrants.org/hawkes-bay/"
+    },
+    "gisborne": {
+      "brand": "Tairāwhiti Gisborne Funding",
+      "name": "Tairāwhiti Gisborne",
+      "url": "https://nzgrants.org/gisborne/"
+    },
+    "waikato": {
+      "brand": "Waikato Funding",
+      "name": "Waikato",
+      "url": "https://nzgrants.org/waikato/"
+    },
+    "taupo": {
+      "brand": "Taupō Funding",
+      "name": "Taupō",
+      "url": "https://nzgrants.org/taupo/"
+    },
+    "bay-of-plenty": {
+      "brand": "Bay of Plenty Funding",
+      "name": "Bay of Plenty",
+      "url": "https://nzgrants.org/bay-of-plenty/"
+    },
+    "northland": {
+      "brand": "Northland Funding",
+      "name": "Northland",
+      "url": "https://nzgrants.org/northland/"
+    },
+    "auckland": {
+      "brand": "Auckland Funding",
+      "name": "Auckland",
+      "url": "https://nzgrants.org/auckland/"
+    },
+    "nelson-tasman": {
+      "brand": "Nelson Tasman Funding",
+      "name": "Nelson Tasman",
+      "url": "https://nzgrants.org/nelson-tasman/"
+    },
+    "marlborough": {
+      "brand": "Marlborough Funding",
+      "name": "Marlborough",
+      "url": "https://nzgrants.org/marlborough/"
+    },
+    "west-coast": {
+      "brand": "West Coast Funding",
+      "name": "West Coast",
+      "url": "https://nzgrants.org/west-coast/"
+    },
+    "canterbury": {
+      "brand": "Canterbury Funding",
+      "name": "Canterbury",
+      "url": "https://nzgrants.org/canterbury/"
+    },
+    "south-canterbury": {
+      "brand": "South Canterbury and Waitaki Funding",
+      "name": "South Canterbury and Waitaki",
+      "url": "https://nzgrants.org/south-canterbury/"
+    },
+    "otago": {
+      "brand": "Otago Funding",
+      "name": "Otago",
+      "url": "https://nzgrants.org/otago/"
+    },
+    "southland": {
+      "brand": "Southland Funding",
+      "name": "Southland",
+      "url": "https://nzgrants.org/southland/"
     }
-  };
+  }/*regions:end*/;
 
   var param = new URLSearchParams(window.location.search).get("r");
   var key = (param || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");

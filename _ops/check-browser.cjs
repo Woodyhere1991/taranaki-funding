@@ -32,7 +32,20 @@ const root = path.resolve(__dirname, '..');
   const base = `http://127.0.0.1:${server.address().port}`;
   let browser;
   let checks = 0;
-  const regions = ['taranaki', 'whanganui', 'manawatu', 'horowhenua'];
+  // Every live region, straight from the files the pages are made from.
+  const readJson = (file) => JSON.parse(require('node:fs').readFileSync(path.join(root, file), 'utf8').replace(/^\uFEFF/, ''));
+  const editions = readJson('_ops/register/districts.json').editions;
+  const regionPages = readJson('_ops/regions.json').regions;
+  const regions = Object.keys(editions).filter(slug => regionPages[slug] && regionPages[slug].live);
+  const regionLabels = Object.fromEntries(regions.map(slug => [slug, editions[slug].name + ' Funding']));
+  const sendDay = Object.fromEntries(regions.map(slug => [slug, editions[slug].day]));
+  const usesHelper = slug => !regionPages[slug].formAction;
+  const SIBFORMS = /^https:\/\/37afba3a\.sibforms\.com\/serve\//;
+  const HELPER = 'https://nzgrants-signup.nakiwreckremoval.workers.dev/';
+  const isSignupPost = (url, region) => usesHelper(region) ? url.split('?')[0] === HELPER + region : SIBFORMS.test(url);
+  // Every page comes from one template, so the long sign-up scenarios run on the four Brevo-form regions
+  // and two helper regions. The lighter page checks further down run on every region.
+  const deepRegions = regions.filter(slug => !usesHelper(slug)).concat(regions.filter(usesHelper).filter((slug, i, all) => i === 0 || i === all.length - 1));
 
   let expectedOrganisation = null;
   let countsHandler = null;
@@ -107,7 +120,7 @@ const root = path.resolve(__dirname, '..');
             return;
           }
           // Every other external request is intercepted. Never create a production signup.
-          assert.match(req.url(), /^https:\/\/37afba3a\.sibforms\.com\/serve\//);
+          assert.ok(isSignupPost(req.url(), region), 'unexpected outside request: ' + req.url());
           assert.equal(req.method(), 'POST');
           const entry = describeRequest(req);
           assertPayload(entry);
@@ -126,7 +139,7 @@ const root = path.resolve(__dirname, '..');
         expectedOrganisation = null;
         await page.goto(`${base}/${region}/`);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
-        const labels = { taranaki: 'Taranaki Funding', whanganui: 'Whanganui Funding', manawatu: 'Manawatū Funding', horowhenua: 'Horowhenua Funding' };
+        const labels = regionLabels;
         if (!countsHandler && !countsStatus) {
           await page.waitForFunction(() => {
             const el = document.getElementById('join-count');
@@ -134,6 +147,7 @@ const root = path.resolve(__dirname, '..');
           });
           const counts = { taranaki: 34, whanganui: 29, manawatu: 23, horowhenua: 7 };
           // A count under 20 stays hidden (the mocked Horowhenua count is 7).
+          // A region with no count yet (every new one) stays hidden too.
           if (counts[region] >= 20) {
             assert.equal(await page.locator('#join-count').getAttribute('hidden'), null);
             assert.equal(await page.locator('#join-count').innerText(), `${counts[region]} people have joined ${labels[region]} so far`);
@@ -143,8 +157,9 @@ const root = path.resolve(__dirname, '..');
           }
         }
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
-        assert.match(await page.locator('#signup').getAttribute('action'), /^https:\/\/37afba3a\.sibforms\.com\/serve\//);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261203b$/);
+        assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
+        assert.equal(await page.locator('#join-count').getAttribute('data-label'), regionLabels[region]);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261204a$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
@@ -160,7 +175,7 @@ const root = path.resolve(__dirname, '..');
       function waitForNativePost(page, region) {
         return page.waitForURL(url => {
           const value = url.toString();
-          return value === `${base}/${region}/thank-you.html` || value.startsWith('https://37afba3a.sibforms.com/serve/');
+          return value === `${base}/${region}/thank-you.html` || isSignupPost(value, region);
         });
       }
       async function errorVisible(page) {
@@ -183,7 +198,7 @@ const root = path.resolve(__dirname, '..');
           : route.fulfill({ status: 302, headers: { location: base + '/taranaki/thank-you.html' } })],
         ['network failure', route => route.abort('failed')]
       ];
-      for (const region of regions) {
+      for (const region of deepRegions) {
         for (const [label, handler] of scenarios) {
           const { page, context, requests, jsErrors } = await setup(region, handler);
           try {
@@ -340,8 +355,6 @@ const root = path.resolve(__dirname, '..');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       checks++;
     }
-    const regionLabels = { taranaki: 'Taranaki Funding', whanganui: 'Whanganui Funding', manawatu: 'Manawatū Funding', horowhenua: 'Horowhenua Funding' };
-    const sendDay = { taranaki: 'Monday', whanganui: 'Monday', manawatu: 'Monday', horowhenua: 'Tuesday' };
     for (const region of regions) {
       await page.goto(`${base}/${region}/thank-you.html`);
       assert.match(await page.locator('h1').innerText(), /check your email/i);
@@ -375,6 +388,13 @@ const root = path.resolve(__dirname, '..');
       }
       await page.goto(`${base}/${region}/`);
       await waitForTaste();
+      // The page names itself, lists only live neighbours, and links to the front page.
+      assert.equal(await page.locator('h1').innerText(), regionLabels[region]);
+      assert.equal(await page.locator('.regions a[href="/"]').innerText(), 'All regions');
+      for (const href of await page.locator('.regions a').evaluateAll(els => els.map(el => el.getAttribute('href')))) {
+        assert.ok(href === '/' || regions.includes(href.replace(/\//g, '')), region + ' links to a region that is not live: ' + href);
+      }
+      assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
       assert.equal(await page.locator('a[href="sample.html"]').innerText(), 'See a sample email');
       assert.equal(await page.locator('#taste').getAttribute('hidden'), null);
       assert.equal(await page.locator('#taste').isVisible(), true);
@@ -399,7 +419,7 @@ const root = path.resolve(__dirname, '..');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       checks++;
     }
-    for (const region of regions) {
+    for (const region of deepRegions) {
       for (const [label, override] of [
         ['missing', { status: 404, type: 'text/plain', body: 'Not found' }],
         ['empty', { status: 200, type: 'application/json; charset=utf-8', body: '[]' }],
@@ -444,16 +464,26 @@ const root = path.resolve(__dirname, '..');
       assert.equal((sampleHtml.match(/<!--sample-only-->[\s\S]*?<!--\/sample-only-->/g) || []).length, 2);
       assert.equal(await page.locator('.sp a').getAttribute('href'), './');
       assert.equal(await page.locator('.cta a').getAttribute('href'), './');
+      assert.equal(await page.locator('.cta a').innerText(), `Sign up for the free ${sendDay[region]} email`);
+      assert.equal(await page.locator('.h h1').innerText(), regionLabels[region]);
+      assert.doesNotMatch(sampleHtml, /\[EDITOR|DRAFT|[\u2013\u2014]/);
       checks++;
     }
-    for (const [oldPath, target] of [['/', '/taranaki/'], ['/sample.html', '/taranaki/sample.html'], ['/thank-you.html', '/taranaki/thank-you.html']]) {
+    // The front page lists every live region once, and nothing else.
+    await page.goto(base + '/');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    assert.deepEqual((await page.locator('.pick a').evaluateAll(els => els.map(el => el.getAttribute('href')))).sort(), regions.map(slug => `/${slug}/`).sort());
+    for (const region of regions) assert.equal(await page.locator(`.pick a[href="/${region}/"] b`).innerText(), editions[region].name);
+    checks++;
+    for (const [oldPath, target] of [['/sample.html', '/taranaki/sample.html'], ['/thank-you.html', '/taranaki/thank-you.html']]) {
       await page.goto(base + oldPath + '?source=old#keep');
       await page.waitForURL(base + target + '?source=old#keep'); checks++;
     }
     await page.goto(base + '/advertising/');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     assert.match(await page.locator('header').innerText(), /Ads have not started yet/);
-    for (const region of regions) assert.equal(await page.locator(`.regions a[href="/${region}/"]`).count(), 1);
+    for (const region of ['taranaki', 'whanganui', 'manawatu', 'horowhenua']) assert.equal(await page.locator(`.regions a[href="/${region}/"]`).count(), 1);
+    assert.equal(await page.locator('.regions a[href="/"]').count(), 1);
     checks++;
     await fs.mkdir(path.join(root, '_qa-output'), { recursive: true });
     await page.goto(base + '/manawatu/');

@@ -24,9 +24,10 @@
     "apply_url": "https://www.acn.org.nz/funding",
     "source_url": "https://www.acn.org.nz/funding",
     "source_quote": "11th of March - for projects taking place between mid-April & mid-August.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The 11 March 2027 date (a Thursday) comes from the yearly closing-date list on the Hiwa page; no year is printed. Quote has an en dash swapped for a hyphen. Email the application form to Hiwa (form and guide on the page). The council page says the three rounds close in July, November and April, which differs from the Hiwa page (March); Hiwa runs the scheme and lists exact dates. Decisions usually within five weeks."
+    "notes": "The 11 March 2027 date (a Thursday) comes from the yearly closing-date list on the Hiwa page; no year is printed. Quote has an en dash swapped for a hyphen. Email the application form to Hiwa (form and guide on the page). The council page says the three rounds close in July, November and April, which differs from the Hiwa page (March); Hiwa runs the scheme and lists exact dates. Decisions usually within five weeks.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "nelson-arts-heritage-partnership-grant",
@@ -47,9 +48,10 @@
     "apply_url": "https://ncc.smartygrants.com.au/httpsshapenelsongovtnzarts-heritage-partner",
     "source_url": "https://www.nelson.govt.nz/5community/3funding/artsheritage/artsheritage-partnership-grant-fund",
     "source_quote": "This fund is open year round or until the funding is exhausted.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Half the pool is ringfenced for Toi Māori or Taonga Tuku Iho Māori projects. Face to face application hui can be booked. The page still quotes the 2023/24 pool ($50,000). Projects must be delivered in the current July to June year."
+    "notes": "Half the pool is ringfenced for Toi Māori or Taonga Tuku Iho Māori projects. Face to face application hui can be booked. The page still quotes the 2023/24 pool ($50,000). Projects must be delivered in the current July to June year.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "nelson-community-events-fund",
@@ -70,9 +72,10 @@
     "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/community-events-fund",
     "source_url": "https://www.nelson.govt.nz/5community/3funding/community/community-events-fund",
     "source_quote": "funding decisions being made twice each year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "All 2026 rounds listed have closed (last one 4 October 2026, decision 3 November 2026). No 2027 dates published yet. Late applications are unlikely to be accepted."
+    "notes": "All 2026 rounds listed have closed (last one 4 October 2026, decision 3 November 2026). No 2027 dates published yet. Late applications are unlikely to be accepted.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "nelson-community-investment-fund-small-grants",
@@ -93,9 +96,10 @@
     "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/community-investment-fund",
     "source_url": "https://www.nelson.govt.nz/5community/3funding/community/community-investment-fund/1community-investment-fund-small-grants-2024-25",
     "source_quote": "open on 15 June 2026 and close on 4 October 2026 at midnight",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Round closed at midnight 4 October 2026. No next round date published."
+    "notes": "Round closed at midnight 4 October 2026. No next round date published.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "nelson-neighbourhood-project-grants",
@@ -116,9 +120,10 @@
     "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/neighbourhood-project-grants",
     "source_url": "https://www.nelson.govt.nz/5community/3funding/community/neighbourhood-project-grants",
     "source_quote": "Applications can be made at any time of the year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Contact the Community Partnerships team first to check funds remain (phone 03 539 5573)."
+    "notes": "Contact the Community Partnerships team first to check funds remain (phone 03 539 5573).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "nelson-environmental-grant-programme",
@@ -139,9 +144,10 @@
     "apply_url": "https://www.nelson.govt.nz/6environment/environmental-grant-programme",
     "source_url": "https://www.nelson.govt.nz/6environment/environmental-grant-programme",
     "source_quote": "5th October 2026 - Applications close",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed. Next round not yet published. Quote has an en dash swapped for a hyphen. Support can be money, ecological advice, traps or native plants. Contact nelson.nature@ncc.govt.nz."
+    "notes": "Closed. Next round not yet published. Quote has an en dash swapped for a hyphen. Support can be money, ecological advice, traps or native plants. Contact nelson.nature@ncc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "nelson-climate-change-grant",
@@ -162,9 +168,10 @@
     "apply_url": "https://www.nelson.govt.nz/6environment/climate-change/climate-change-grants",
     "source_url": "https://www.nelson.govt.nz/6environment/climate-change/climate-change-grants",
     "source_quote": "Climate Change Grant - 2025/2026 has now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "No date for a next round. Email climatechangeteam@ncc.govt.nz to be told when it reopens."
+    "notes": "No date for a next round. Email climatechangeteam@ncc.govt.nz to be told when it reopens.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "nelson-matariki-community-grant",
@@ -185,9 +192,10 @@
     "apply_url": "https://shape.nelson.govt.nz/matariki-community-grant",
     "source_url": "https://shape.nelson.govt.nz/matariki-community-grant",
     "source_quote": "The 2026 funding round opens Monday 23 March and closes on Monday 27 April.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed for 2026; the page shows the project as completed. 2027 dates not published. Weekdays on the page match the 2026 dates."
+    "notes": "Closed for 2026; the page shows the project as completed. 2027 dates not published. Weekdays on the page match the 2026 dates.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "tasman-community-grants",
@@ -214,9 +222,10 @@
     "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/community-grants",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/community-grants",
     "source_quote": "Applications open on 1 May and close on 31 July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page says 2026 grants are allocated and applications reopen in May 2027. 31 July 2027 is a Saturday, worked out from the yearly pattern; check the exact cut-off when the round opens. Late applications are not accepted."
+    "notes": "The page says 2026 grants are allocated and applications reopen in May 2027. 31 July 2027 is a Saturday, worked out from the yearly pattern; check the exact cut-off when the round opens. Late applications are not accepted.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-creative-communities",
@@ -243,9 +252,10 @@
     "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/creative-communities",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/creative-communities",
     "source_quote": "Applications will be available soon via the SmartyGrants platform for the 10 March funding round.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Year not printed; 10 March 2027 is a Wednesday. Apply on SmartyGrants once the form is live. Nelson City projects use the separate Nelson scheme."
+    "notes": "Year not printed; 10 March 2027 is a Wednesday. Apply on SmartyGrants once the form is live. Nelson City projects use the separate Nelson scheme.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-waste-minimisation-schools-community",
@@ -266,9 +276,10 @@
     "apply_url": "https://tasman.smartygrants.com.au/WMCA2627",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/waste-minimisation-grants/waste-minimisation-grant-for-schools-early-childhood-education-and-community-groups",
     "source_quote": "Applications are open now.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Council suggests a phone chat with its waste consultant before applying."
+    "notes": "Council suggests a phone chat with its waste consultant before applying.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-waste-minimisation-events",
@@ -289,9 +300,10 @@
     "apply_url": "https://tasman.smartygrants.com.au/WasteMinEvents",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/waste-minimisation-grants/waste-minimisation-grants-for-community-events",
     "source_quote": "Grants of up to $750 are available. Applications are open all year round",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Funding must be used within six months."
+    "notes": "Funding must be used within six months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-waste-minimisation-projects",
@@ -312,9 +324,10 @@
     "apply_url": "https://tasman.smartygrants.com.au/WasteMinProject2026",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/waste-minimisation-grants/waste-minimisation-projects-grant",
     "source_quote": "The most recent funding round closed on Sunday 27 September 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed; no next round date. Weekday on the page matches. Priority waste streams last round: construction and demolition, food and garden, electronic."
+    "notes": "Closed; no next round date. Weekday on the page matches. Priority waste streams last round: construction and demolition, food and garden, electronic.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-catchment-enhancement-fund",
@@ -335,9 +348,10 @@
     "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/catchment-enhancement-fund",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/catchment-enhancement-fund",
     "source_quote": "The Catchment Enhancement Fund is currently under review and is not accepting applications",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Under review; no reopening date given."
+    "notes": "Under review; no reopening date given.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-golden-bay-community-board-fund",
@@ -358,9 +372,10 @@
     "apply_url": "https://tasman.smartygrants.com.au/GBDF2026",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/golden-bay-community-board-discretionary-fund",
     "source_quote": "Applications are open all year, with decisions made at each meeting.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Projects must be finished within six months of funding."
+    "notes": "Projects must be finished within six months of funding.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-motueka-community-board-fund",
@@ -381,9 +396,10 @@
     "apply_url": "https://tasman.smartygrants.com.au/MDF2026",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/motueka-community-board-discretionary-fund",
     "source_quote": "Applications are open all year, with decisions made at the monthly Community Board meeting.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Projects must be finished within 12 months. Paper forms at the Motueka council office or library."
+    "notes": "Projects must be finished within 12 months. Paper forms at the Motueka council office or library.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-rural-travel-fund",
@@ -410,9 +426,10 @@
     "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/sport-nz-rural-travel-fund",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/sport-nz-rural-travel-fund",
     "source_quote": "There are two funding rounds each year, closing 30 April and 31 October.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Year not printed; 30 April 2027 is a Friday. The page intro says ages 5 to 19, the criteria say 5 to 18."
+    "notes": "Year not printed; 30 April 2027 is a Friday. The page intro says ages 5 to 19, the criteria say 5 to 18.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tasman-heritage-building-restoration-fund",
@@ -433,9 +450,10 @@
     "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/heritage-building-restoration-initiatives-fund",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/heritage-building-restoration-initiatives-fund",
     "source_quote": "Grants are available throughout the year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Paid on completion of approved work. Form is in the brochure on the page."
+    "notes": "Paid on completion of approved work. Form is in the brochure on the page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "marlborough-creative-communities",
@@ -462,9 +480,10 @@
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-creative-communities-scheme",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-creative-communities-scheme",
     "source_quote": "15 March 2027 Applications close 8am",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Page contradicts itself: the text says round 2 but the table is headed Round 1, and the later steps show 2026 years (council meeting 22 April 2026, decisions 23 April 2026) after a 15 April 2027 committee meeting. The close date looks right but confirm with the council. Note the 8am closing time."
+    "notes": "Page contradicts itself: the text says round 2 but the table is headed Round 1, and the later steps show 2026 years (council meeting 22 April 2026, decisions 23 April 2026) after a 15 April 2027 committee meeting. The close date looks right but confirm with the council. Note the 8am closing time.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "marlborough-arts-heritage-partnership-grants",
@@ -491,9 +510,10 @@
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-arts-and-heritage",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-arts-and-heritage",
     "source_quote": "13 September 2027 Applications close at 8am",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Odd line on the page: decisions advised 29 November 2027 \"within 3 working days\" of the 28 October council meeting. Enquiries creative@marlborough.govt.nz."
+    "notes": "Odd line on the page: decisions advised 29 November 2027 \"within 3 working days\" of the 28 October council meeting. Enquiries creative@marlborough.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "marlborough-community-grants",
@@ -514,9 +534,10 @@
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-community-grants",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-community-grants",
     "source_quote": "27 July 2026 Applications close at 8.00 am",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed; 2027 dates not yet published. Arts and heritage requests go to the Arts and Heritage Partnership Grants. Enquiries grantapplications@marlborough.govt.nz."
+    "notes": "Closed; 2027 dates not yet published. Arts and heritage requests go to the Arts and Heritage Partnership Grants. Enquiries grantapplications@marlborough.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "marlborough-rural-travel-fund",
@@ -537,9 +558,10 @@
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/sport-nz-rural-travel-fund",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/sport-nz-rural-travel-fund",
     "source_quote": "9 March 2026 Applications close 8am",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The listed round closed 9 March 2026; 2027 dates not yet on the page."
+    "notes": "The listed round closed 9 March 2026; 2027 dates not yet on the page.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "marlborough-working-for-nature",
@@ -566,9 +588,10 @@
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/working-for-naturemahi-mo-te-taiao",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/working-for-naturemahi-mo-te-taiao",
     "source_quote": "from the 1 to midnight on the 30 of April",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Year not printed; 30 April 2027 is a Friday. Paid as reimbursement at milestones. Outcomes by July."
+    "notes": "Year not printed; 30 April 2027 is a Friday. Paid as reimbursement at milestones. Outcomes by July.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "marlborough-community-events-fund",
@@ -589,9 +612,10 @@
     "apply_url": "https://www.marlborough.govt.nz/recreation/events/community-events-fund/community-event-fund-application-form",
     "source_url": "https://www.marlborough.govt.nz/recreation/events/community-events-fund",
     "source_quote": "This Fund is open year-round (or until funds are fully allocated)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decision usually within six weeks. Enquiries events@marlborough.govt.nz."
+    "notes": "Decision usually within six weeks. Enquiries events@marlborough.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "marlborough-sport-recreation-activity-fund",
@@ -618,9 +642,10 @@
     "apply_url": "https://www.marlborough.govt.nz/recreation/events/sport-and-recreaton-community-activity-fund",
     "source_url": "https://www.marlborough.govt.nz/recreation/events/sport-and-recreaton-community-activity-fund",
     "source_quote": "Applications close Monday 5 April 2027 (5.00 pm)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Weekday on the page matches. Decision by Friday 7 May 2027. Enquiries events@marlborough.govt.nz."
+    "notes": "Weekday on the page matches. Decision by Friday 7 May 2027. Enquiries events@marlborough.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "marlborough-small-townships-community-projects-fund",
@@ -641,9 +666,10 @@
     "apply_url": "https://www.marlborough.govt.nz/our-community/small-townships-programme/the-community-projects-fund",
     "source_url": "https://www.marlborough.govt.nz/our-community/small-townships-programme/the-community-projects-fund",
     "source_quote": "Please see below the dates for 2025 applications",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The page only lists 2025 closing dates (22 January, 21 May, 8 October 2025). No 2026 or 2027 dates found; contact the council."
+    "notes": "The page only lists 2025 closing dates (22 January, 21 May, 8 October 2025). No 2026 or 2027 dates found; contact the council.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "marlborough-lines-sponsorship",
@@ -664,9 +690,10 @@
     "apply_url": "https://www.marlboroughlines.co.nz/sponsorships",
     "source_url": "https://www.marlboroughlines.co.nz/sponsorships",
     "source_quote": "Sponsorship rounds are currently closed until further funding becomes available.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed with no reopening date."
+    "notes": "Closed with no reopening date.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "buller-community-grants",
@@ -687,9 +714,10 @@
     "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/community-grants/",
     "source_url": "https://bullerdc.govt.nz/your-council/community-funding/community-grants/",
     "source_quote": "Applications are now open for three months from 1 July - 30 October",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The 2026/27 round closed 30 October 2026. Quote has an en dash swapped for a hyphen. The council says grants are reviewed in each Long-Term Plan and may not be renewed, so no 2027 date is assumed. Email grants@bdc.govt.nz."
+    "notes": "The 2026/27 round closed 30 October 2026. Quote has an en dash swapped for a hyphen. The council says grants are reviewed in each Long-Term Plan and may not be renewed, so no 2027 date is assumed. Email grants@bdc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "buller-creative-communities",
@@ -716,9 +744,10 @@
     "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/nz-creative-communities/",
     "source_url": "https://bullerdc.govt.nz/your-council/community-funding/nz-creative-communities/",
     "source_quote": "Round 2 of 2 (FY 26/27) Opens 11 January 2027 Closes 5 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "For projects after 31 March 2027. 5 March 2027 is a Friday. Apply online, by email to grants@bdc.govt.nz or at a service centre. No screenshots or photos of forms."
+    "notes": "For projects after 31 March 2027. 5 March 2027 is a Friday. Apply online, by email to grants@bdc.govt.nz or at a service centre. No screenshots or photos of forms.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "buller-rural-travel-fund",
@@ -739,9 +768,10 @@
     "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/rural-travel-fund/",
     "source_url": "https://bullerdc.govt.nz/your-council/community-funding/rural-travel-fund/",
     "source_quote": "Applications for the 2025/26 financial year closed 02/03/2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "No 2026/27 round date published."
+    "notes": "No 2026/27 round date published.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "buller-facility-hire-fund",
@@ -762,9 +792,10 @@
     "apply_url": "https://bullerdc.govt.nz/do-it-online/facility-hire-fund-application/",
     "source_url": "https://bullerdc.govt.nz/your-council/community-funding/facility-hire-fund/",
     "source_quote": "Applications are taken throughout the year, dependent on the remaining funds.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": null
+    "notes": null,
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "dwc-community-resilience-vibrancy-fund",
@@ -793,9 +824,10 @@
     "apply_url": "https://westcoast.co.nz/development-west-coast/community-support/community-resilience-and-vibrancy-fund/",
     "source_url": "https://westcoast.co.nz/development-west-coast/community-support/community-resilience-and-vibrancy-fund/",
     "source_quote": "Round two Opens: 1 February 2027 Closes: 8 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "8 March 2027 is a Monday. Capital works, energy resilience, and beautification projects. Submit to the Buller, Grey or Westland council, not to DWC. DWC decision 12 April 2027. An Expression of Interest option exists for projects not ready. The Grey council grants page still marks this fund as Open although round one closed 3 November 2026."
+    "notes": "8 March 2027 is a Monday. Capital works, energy resilience, and beautification projects. Submit to the Buller, Grey or Westland council, not to DWC. DWC decision 12 April 2027. An Expression of Interest option exists for projects not ready. The Grey council grants page still marks this fund as Open although round one closed 3 November 2026.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "grey-community-led-vibrancy-fund",
@@ -816,9 +848,10 @@
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/a-community-led-vibrancy-fund",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/a-community-led-vibrancy-fund",
     "source_quote": "Closed: Wednesday, 30 September 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed; 2027 dates not published. Weekdays on the page match. Must include a financial report."
+    "notes": "Closed; 2027 dates not published. Weekdays on the page match. Must include a financial report.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "grey-creative-communities",
@@ -839,9 +872,10 @@
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/b-creative-communities-new-zealand",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/b-creative-communities-new-zealand",
     "source_quote": "Closed: Monday, 31 August 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Round two 2026/27 dates not yet published. Email info@greydc.govt.nz."
+    "notes": "Round two 2026/27 dates not yet published. Email info@greydc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "grey-rural-travel-fund",
@@ -862,9 +896,10 @@
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/d-sport-nz-travel-fund",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/d-sport-nz-travel-fund",
     "source_quote": "Closed: Monday 31 August 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Round two 2026/27 dates not yet published (last year round two was decided in March)."
+    "notes": "Round two 2026/27 dates not yet published (last year round two was decided in March).",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "grey-community-waste-disposal-fund",
@@ -885,9 +920,10 @@
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/e-community-waste-disposal-fund",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/e-community-waste-disposal-fund",
     "source_quote": "Funding is available through an annual application round, typically opening in June/July each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Closed until mid-2027; exact dates not published."
+    "notes": "Closed until mid-2027; exact dates not published.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "westland-creative-communities",
@@ -908,9 +944,10 @@
     "apply_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/creative-communities-funding/",
     "source_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/creative-communities-funding/",
     "source_quote": "Applications close on 12 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Round 1 closed 12 October 2026; the next round is not yet published. Email communities@westlanddc.govt.nz."
+    "notes": "Round 1 closed 12 October 2026; the next round is not yet published. Email communities@westlanddc.govt.nz.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "westland-rural-travel-fund",
@@ -937,8 +974,9 @@
     "apply_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
     "source_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
     "source_quote": "Applications Close December 13th 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "13 December 2026 is a Sunday, so getting it in by Friday 11 December is safer. Email the form to communities@westlanddc.govt.nz or drop it at the Hokitika isite."
+    "notes": "13 December 2026 is a Sunday, so getting it in by Friday 11 December is safer. Email the form to communities@westlanddc.govt.nz or drop it at the Hokitika isite.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   }
 ]

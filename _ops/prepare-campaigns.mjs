@@ -7,7 +7,9 @@ import { resolve, dirname } from 'node:path';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const output = process.argv[2] ? resolve(process.argv[2]) : resolve(root, '_campaign-build');
 await mkdir(output, { recursive: true });
-for (const region of ['taranaki', 'whanganui', 'manawatu', 'horowhenua']) {
+const pages = JSON.parse((await readFile(resolve(root, '_ops', 'regions.json'), 'utf8')).replace(/^\uFEFF/, '')).regions;
+const only = process.argv[3] ? process.argv[3].split(',') : null;
+for (const region of Object.keys(pages).filter((slug) => pages[slug].live && (!only || only.includes(slug)))) {
   const sample = await readFile(resolve(root, region, 'sample.html'), 'utf8');
   const request = /This is a public sample\. To stop receiving emails, <a data-unsubscribe-request href="[^"]+">email an unsubscribe request<\/a> from your subscribed address, or reply UNSUBSCRIBE to a newsletter\. Requests are handled by us\./g;
   if ([...sample.matchAll(request)].length !== 1) throw new Error(`${region}: expected one sample unsubscribe request`);

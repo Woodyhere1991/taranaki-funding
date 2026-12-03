@@ -24,9 +24,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/RuralHalls",
     "source_url": "https://newplymouthnz.smartygrants.com.au/RuralHalls",
     "source_quote": "Submissions close at 5:00pm 18 January 2027 (NZDT).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "For building works, health, safety and hygiene needs, and accessibility improvements. No late applications. The council's main Rural Halls Development Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/rural-halls-development-fund/) is out of date: on 3 December 2026 it still said applications for 2025 are closed. The SmartyGrants round page is the current one. Monday 18 January 2027."
+    "notes": "For building works, health, safety and hygiene needs, and accessibility improvements. No late applications. The council's main Rural Halls Development Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/rural-halls-development-fund/) is out of date: on 3 December 2026 it still said applications for 2025 are closed. The SmartyGrants round page is the current one. Monday 18 January 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-cultural-heritage-protection-fund",
@@ -53,9 +54,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/culturalheritageprotectionfund2026",
     "source_url": "https://newplymouthnz.smartygrants.com.au/culturalheritageprotectionfund2026",
     "source_quote": "Submissions close at midnight (end of day) 20 August 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Two official pages disagree. The SmartyGrants round is open and closes 20 August 2027 (a Friday). The council's fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/built-cultural-and-natural-heritage-protection-funds/) still says applications over $10,000 are closed and \"will open again in 2026\", and that applications under $10,000 need a form requested from the iwi relationships team (iwirelationships@npdc.govt.nz). Check with the council which applies before listing. Covers clearing sites, fencing, urupā water connections, erosion works, signage and similar."
+    "notes": "Two official pages disagree. The SmartyGrants round is open and closes 20 August 2027 (a Friday). The council's fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/built-cultural-and-natural-heritage-protection-funds/) still says applications over $10,000 are closed and \"will open again in 2026\", and that applications under $10,000 need a form requested from the iwi relationships team (iwirelationships@npdc.govt.nz). Check with the council which applies before listing. Covers clearing sites, fencing, urupā water connections, erosion works, signage and similar.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-natural-heritage-protection-fund",
@@ -82,9 +84,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/NaturalHeritageProtection20262027",
     "source_url": "https://newplymouthnz.smartygrants.com.au/NaturalHeritageProtection20262027",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The council fund page says applications are open year-round; the current SmartyGrants round runs to 30 June 2027. Grant covers fencing only."
+    "notes": "The council fund page says applications are open year-round; the current SmartyGrants round runs to 30 June 2027. Grant covers fencing only.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-built-heritage-protection-fund",
@@ -105,9 +108,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/BuiltHeritageFund20262027",
     "source_url": "https://newplymouthnz.smartygrants.com.au/BuiltHeritageFund20262027",
     "source_quote": "Submissions closed at midnight (end of day) 21 August 2026 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The council fund page still says applications are open and close on Friday 21 August, without a year; that date has passed. Next round not yet announced. Covers earthquake strengthening, verandas, repiling, painting and specialist work."
+    "notes": "The council fund page still says applications are open and close on Friday 21 August, without a year; that date has passed. Next round not yet announced. Covers earthquake strengthening, verandas, repiling, painting and specialist work.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-te-korowai-o-tane-planting-our-place",
@@ -134,9 +138,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/POP26-27",
     "source_url": "https://newplymouthnz.smartygrants.com.au/POP26-27",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/te-korowai-o-tane-fund/) says applications accepted 24 July 2026 to 30 June 2027. One application per property every three years. Native plants only."
+    "notes": "Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/te-korowai-o-tane-fund/) says applications accepted 24 July 2026 to 30 June 2027. One application per property every three years. Native plants only.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-community-services-and-programmes-grant",
@@ -157,9 +162,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-services-and-programmes-grant/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-services-and-programmes-grant/",
     "source_quote": "Applications closed Monday 21 September 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The council's main fund for community organisations, for public education, activities, programmes and services. Funding for up to three years. Next round not yet announced. Enquiries grants@npdc.govt.nz."
+    "notes": "The council's main fund for community organisations, for public education, activities, programmes and services. Funding for up to three years. Next round not yet announced. Enquiries grants@npdc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-community-events-grant",
@@ -180,9 +186,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-events-grant/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-events-grant/",
     "source_quote": "Applications closed on 21 September 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Helps with venue hire, promotion, equipment hire, entertainers and road closure costs. Next round not yet announced."
+    "notes": "Helps with venue hire, promotion, equipment hire, entertainers and road closure costs. Next round not yet announced.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-creative-communities",
@@ -203,9 +210,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/CCS2627R1",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/creative-communities-scheme/",
     "source_quote": "The next round of applications will be accepted 19 September to 19 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The round closed at midnight 19 October 2026 (SmartyGrants). Next round dates not yet published. Creative Taranaki offers application support."
+    "notes": "The round closed at midnight 19 October 2026 (SmartyGrants). Next round dates not yet published. Creative Taranaki offers application support.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-zero-waste-fund",
@@ -226,9 +234,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/npdc-zero-waste-fund/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/npdc-zero-waste-fund/",
     "source_quote": "Submissions closed 5:00pm 30th September 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Funded from the national waste levy. Applicants must bring other funding or in-kind support. Next round dates not shown on the visible page. Contact contact.zerowaste@npdc.govt.nz."
+    "notes": "Funded from the national waste levy. Applicants must bring other funding or in-kind support. Next round dates not shown on the visible page. Contact contact.zerowaste@npdc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-community-climate-action-fund",
@@ -249,9 +258,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-climate-action-fund/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-climate-action-fund/",
     "source_quote": "is open once per year, applications are open from 1 - 30 September 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Quote has an en dash swapped for a hyphen. The 2026 round closed 5pm 30 September 2026. Funds emissions reduction, climate resilience, education and research projects."
+    "notes": "Quote has an en dash swapped for a hyphen. The 2026 round closed 5pm 30 September 2026. Funds emissions reduction, climate resilience, education and research projects.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-whanake-grant",
@@ -272,9 +282,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/whanake-grant/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/whanake-grant/",
     "source_quote": "Applications closed 10 August 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Annual or multi-year (up to three years) grants. Next round not yet announced. Contact grants@npdc.govt.nz."
+    "notes": "Annual or multi-year (up to three years) grants. Next round not yet announced. Contact grants@npdc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-manaaki-urupa-grant",
@@ -295,9 +306,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/manaaki-urupa-grant/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/manaaki-urupa-grant/",
     "source_quote": "Applications closed 4 August 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "For ongoing care of urupā: fences, headstones, access, lawns and equipment. Not multi-year projects or wages. Next round not yet announced."
+    "notes": "For ongoing care of urupā: fences, headstones, access, lawns and equipment. Not multi-year projects or wages. Next round not yet announced.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-marae-development-grants",
@@ -318,9 +330,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/marae-development-grants/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/marae-development-grants/",
     "source_quote": "The marae development grants dates for 2026 is currently under review.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "For building works, health, safety and hygiene needs and accessibility improvements. No dates published; the page says the 2026 dates are under review."
+    "notes": "For building works, health, safety and hygiene needs and accessibility improvements. No dates published; the page says the 2026 dates are under review.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "npdc-resource-management-support-grant",
@@ -341,9 +354,10 @@
     "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/resource-management-support-grant-for-iwi-and-hapu/",
     "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/resource-management-support-grant-for-iwi-and-hapu/",
     "source_quote": "Applications are received at any time of the year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Pays for independent planning, legal, technical, cultural, valuation and monitoring advice. Speak to the council's iwi liaison or planning lead first (06 759 6060 or grants@npdc.govt.nz)."
+    "notes": "Pays for independent planning, legal, technical, cultural, valuation and monitoring advice. Speak to the council's iwi liaison or planning lead first (06 759 6060 or grants@npdc.govt.nz).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "sdc-creative-communities",
@@ -364,9 +378,10 @@
     "apply_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/creative-communities-scheme",
     "source_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/creative-communities-scheme",
     "source_quote": "Round 2 opens 29 June 2026 and closes 14 August 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Both 2026 rounds have closed. 2027 dates not yet published. The page also says rounds \"occur in March and August\". Recipients must file a project completion report within two months."
+    "notes": "Both 2026 rounds have closed. 2027 dates not yet published. The page also says rounds \"occur in March and August\". Recipients must file a project completion report within two months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "sdc-rural-travel-fund",
@@ -387,9 +402,10 @@
     "apply_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/sport-new-zealand-rural-travel-fund",
     "source_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/sport-new-zealand-rural-travel-fund",
     "source_quote": "Round 2 opens 7 September and closes 23 October",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page gives no year for round 2; 23 October has passed. Next round expected in April but no date published. Recipients must file an accountability form or are barred for three years."
+    "notes": "The page gives no year for round 2; 23 October has passed. Next round expected in April but no date published. Recipients must file an accountability form or are barred for three years.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "sdc-mayoral-relief-fund",
@@ -410,9 +426,10 @@
     "apply_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/mayoral-relief-fund",
     "source_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/mayoral-relief-fund",
     "source_quote": "To apply for the Mayoral Relief Fund, contact the Stratford District Council",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The page gives no closing date and does not say open all year. Mostly a hardship fund for people; only include for groups with care. Phone 06 765 6099."
+    "notes": "The page gives no closing date and does not say open all year. Mostly a hardship fund for people; only include for groups with care. Phone 06 765 6099.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-community-board-discretionary-fund",
@@ -439,9 +456,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
     "source_quote": "Friday 26 December 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "WEEKDAY MISMATCH: the page says \"Friday 26 December 2026\" but 26 December 2026 is a Saturday. Confirm with the council (funding@stdc.govt.nz) before listing. All 2026 district-wide closing dates (last 6 November 2026) have passed; 2027 dates not yet published. Application forms are Word or PDF files on the page."
+    "notes": "WEEKDAY MISMATCH: the page says \"Friday 26 December 2026\" but 26 December 2026 is a Saturday. Confirm with the council (funding@stdc.govt.nz) before listing. All 2026 district-wide closing dates (last 6 November 2026) have passed; 2027 dates not yet published. Application forms are Word or PDF files on the page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-creative-communities",
@@ -462,9 +480,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/creative-communities-scheme",
     "source_url": "https://www.southtaranaki.com/our-community/funding/creative-communities-scheme",
     "source_quote": "Round Two - Applications open 7 August 2026 and close on 11 September 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Both 2026 rounds have closed; 2027 dates not yet published. Funding advisor: funding@stdc.govt.nz or 0800 111 323."
+    "notes": "Both 2026 rounds have closed; 2027 dates not yet published. Funding advisor: funding@stdc.govt.nz or 0800 111 323.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-natural-environments-fund",
@@ -485,9 +504,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/natural-environments-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/natural-environments-fund",
     "source_quote": "Applications open 28 August 2026 and close 23 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Closed. Next round not yet published. Non-SNA sites need legal protection (for example QEII covenant) within 12 months."
+    "notes": "Closed. Next round not yet published. Non-SNA sites need legal protection (for example QEII covenant) within 12 months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-rural-hall-grant",
@@ -508,9 +528,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/rural-hall-grant",
     "source_url": "https://www.southtaranaki.com/our-community/funding/rural-hall-grant",
     "source_quote": "Applications open on 26 June and close 25 September",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "For insurance, maintenance and facility improvements. Currently closed."
+    "notes": "For insurance, maintenance and facility improvements. Currently closed.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-community-surveillance-system-fund",
@@ -531,9 +552,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/community-surveillance-system-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/community-surveillance-system-fund",
     "source_quote": "There is one round of Community Surveillance Funding per year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Page: opens on 26 June and closes on 25 September. For annual maintenance costs. Currently closed."
+    "notes": "Page: opens on 26 June and closes on 25 September. For annual maintenance costs. Currently closed.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-rural-travel-fund",
@@ -554,9 +576,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/sport-nz-rural-travel-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/sport-nz-rural-travel-fund",
     "source_quote": "Closing date Friday 2 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Both 2026 rounds have closed; 2027 dates not yet published. The page says there are three rounds for 2026 but lists only two. Priority for girls and young women and disabled tamariki and rangatahi."
+    "notes": "Both 2026 rounds have closed; 2027 dates not yet published. The page says there are three rounds for 2026 but lists only two. Priority for girls and young women and disabled tamariki and rangatahi.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-tangata-whenua-liaison-fund",
@@ -577,9 +600,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/tangata-whenua-liaison-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/tangata-whenua-liaison-fund",
     "source_quote": "Applications open 30 January and close 31 March",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Administered by Te Kāhui Matauraura. Expected to open again 30 January, but the page gives no year."
+    "notes": "Administered by Te Kāhui Matauraura. Expected to open again 30 January, but the page gives no year.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-urupa-maintenance-fund",
@@ -600,9 +624,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/urupa-maintenance-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/urupa-maintenance-fund",
     "source_quote": "Funding applications up to $250 can be submitted at any stage of the year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The last 2026 closing date for larger requests was 16 October 2026; 2027 dates not yet published. Annual pool rises by $5,000 a year to a $40,000 cap. No accountability form needed."
+    "notes": "The last 2026 closing date for larger requests was 16 October 2026; 2027 dates not yet published. Annual pool rises by $5,000 a year to a $40,000 cap. No accountability form needed.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "stdc-waimate-plains-development-levy",
@@ -623,9 +648,10 @@
     "apply_url": "https://www.southtaranaki.com/our-community/funding/waimate-plains-development-levy",
     "source_url": "https://www.southtaranaki.com/our-community/funding/waimate-plains-development-levy",
     "source_quote": "Round Two - Applications open 28 August 2026 and close 5 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Quote has an en dash swapped for a hyphen. Both 2026 rounds have closed; 2027 dates not yet published. Administered by the Taranaki Coastal Community Board."
+    "notes": "Quote has an en dash swapped for a hyphen. Both 2026 rounds have closed; 2027 dates not yet published. Administered by the Taranaki Coastal Community Board.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "mercury-waipipi-wind-farm-community-fund",
@@ -652,9 +678,10 @@
     "apply_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/waipipi-community-fund",
     "source_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/waipipi-community-fund",
     "source_quote": "ROUND 2, AUTUMN: 1 March to 30 April",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page gives no year; the next autumn round is expected 1 March to 30 April 2027 (a Friday). The page prints round 1 as \"1 October to 31 November\", a date that does not exist; round 1 has now closed. Apply with the PDF form on the page. Results for round 2 advised in June."
+    "notes": "The page gives no year; the next autumn round is expected 1 March to 30 April 2027 (a Friday). The page prints round 1 as \"1 October to 31 November\", a date that does not exist; round 1 has now closed. Apply with the PDF form on the page. Results for round 2 advised in June.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tet-general-grants",
@@ -708,9 +735,10 @@
     "apply_url": "https://www.trc.govt.nz/environment/working-together/landowner-funding-assistance",
     "source_url": "https://www.trc.govt.nz/environment/working-together/landowner-funding-assistance",
     "source_quote": "To check if your project is eligible for funding, please call the Council",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Covers Key Native Ecosystem support, Towards Predator-Free Taranaki trap subsidies, Environmental Enhancement Grants and Wetland Consent Fund, the STRESS erosion scheme and riparian catchment funding. The page shows no dates and does not say open all year. The site blocks some automated readers; it loaded on 3 December 2026."
+    "notes": "Covers Key Native Ecosystem support, Towards Predator-Free Taranaki trap subsidies, Environmental Enhancement Grants and Wetland Consent Fund, the STRESS erosion scheme and riparian catchment funding. The page shows no dates and does not say open all year. The site blocks some automated readers; it loaded on 3 December 2026.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-rural-community-grant-fund",
@@ -731,9 +759,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Rural-Community-Grant-Fund",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Rural-Community-Grant-Fund",
     "source_quote": "Once the funding pool is exhausted, applications will close for the year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Paper application form on the page. One application per project per year. Contact democracy@whanganui.govt.nz or 06 349 3152."
+    "notes": "Paper application form on the page. One application per project per year. Contact democracy@whanganui.govt.nz or 06 349 3152.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-creative-communities",
@@ -760,9 +789,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Creative-Communities-Scheme",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Creative-Communities-Scheme",
     "source_quote": "Close: Friday, 5 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Opens Monday 1 February 2027. For projects taking place 3 April 2027 to 3 April 2028. Apply online, by email or by post; the official form is available a month before the round opens. The council suggests talking to its community activator first."
+    "notes": "Opens Monday 1 February 2027. For projects taking place 3 April 2027 to 3 April 2028. Apply online, by email or by post; the official form is available a month before the round opens. The council suggests talking to its community activator first.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-welcoming-activities-grant",
@@ -794,9 +824,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Welcoming-Communities/Welcoming-Activities-Grant",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Welcoming-Communities/Welcoming-Activities-Grant",
     "source_quote": "The Welcoming Activities Grant is offered through four funding rounds each year",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The rounds table gives day and month only. 28 February 2027 is a Sunday. Applicants notified by 1 March (round 3) and 14 May (round 4). Not for groups that had a Welcoming grant in the past 12 months."
+    "notes": "The rounds table gives day and month only. 28 February 2027 is a Sunday. Applicants notified by 1 March (round 3) and 14 May (round 4). Not for groups that had a Welcoming grant in the past 12 months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-sport-and-recreation-facilities-fund",
@@ -823,9 +854,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Sport-and-Recreation-Facilities-Fund",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Sport-and-Recreation-Facilities-Fund",
     "source_quote": "There are two funding rounds per year. Applications close on: 30 April (annually)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Outcome advised by 13 June (April round) and 8 November (September round). Printable application form on the page."
+    "notes": "Outcome advised by 13 June (April round) and 8 November (September round). Printable application form on the page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-community-climate-action-fund",
@@ -846,9 +878,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Community-Climate-Action-Fund",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Community-Climate-Action-Fund",
     "source_quote": "Close: 13 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Seed funding for not-for-profit climate action projects. Closed; next round not yet published."
+    "notes": "Seed funding for not-for-profit climate action projects. Closed; next round not yet published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-community-contracts",
@@ -875,9 +908,10 @@
     "apply_url": "https://wdc.whanganui.govt.nz/CommunityContract/register.aspx",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Community-Contracts",
     "source_quote": "The funding round is open from 1-31 July annually",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Quote has an en dash swapped for a hyphen. 31 July 2027 is a Saturday. Register the organisation online first. No late applications."
+    "notes": "Quote has an en dash swapped for a hyphen. 31 July 2027 is a Saturday. Register the organisation online first. No late applications.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-heritage-grant-fund",
@@ -898,9 +932,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Heritage-Grant-Fund",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Heritage-Grant-Fund",
     "source_quote": "Applications close on 31 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "External heritage enhancement work only. The page still refers to the 2024/2025 year for the $150,000 pool. Next round not yet published. heritagegrantfund@whanganui.govt.nz."
+    "notes": "External heritage enhancement work only. The page still refers to the 2024/2025 year for the $150,000 pool. Next round not yet published. heritagegrantfund@whanganui.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-public-art-fund",
@@ -927,9 +962,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Public-Art-Fund",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Public-Art-Fund",
     "source_quote": "Close: Friday, 7 May 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "For projects 1 July 2027 to 1 July 2028. Book a time with the fund manager first. Recent grants ranged $7,000 to $30,000."
+    "notes": "For projects 1 July 2027 to 1 July 2028. Book a time with the fund manager first. Recent grants ranged $7,000 to $30,000.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-event-funding",
@@ -950,9 +986,10 @@
     "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Event-Funding",
     "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Event-Funding",
     "source_quote": "will open 1 April and close 31 May",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page gives no year. Decisions in June. Extra windows may open if money remains. Email the application form to the address on the page."
+    "notes": "The page gives no year. Decisions in June. Extra windows may open if money remains. Email the application form to the address on the page.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wdc-waste-minimisation-fund",
@@ -973,9 +1010,10 @@
     "apply_url": "https://wdc.whanganui.govt.nz/grants/wasteminimisation/2026.aspx",
     "source_url": "https://www.whanganui.govt.nz/Services/Recycling-and-Rubbish/Waste-Minimisation-Fund",
     "source_quote": "Both of the 2026 rounds have now closed. The next opportunity will be in 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Late or out-of-cycle applications may be considered in special cases. Contact wasteteam@whanganui.govt.nz."
+    "notes": "Late or out-of-cycle applications may be considered in special cases. Contact wasteteam@whanganui.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-community-led-initiatives-fund",
@@ -1002,9 +1040,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/CLIF2026-2027",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Community-Led-Initiatives-Fund",
     "source_quote": "Applications are open throughout the year until the fund is fully allocated",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "SmartyGrants round closes 5pm Wednesday 30 June 2027. Apply at least two months before the project starts. Priority for small, public projects led by or benefiting Māori, Pasifika, ethnic and former refugee communities, disabled people, rainbow communities, young or older people."
+    "notes": "SmartyGrants round closes 5pm Wednesday 30 June 2027. Apply at least two months before the project starts. Priority for small, public projects led by or benefiting Māori, Pasifika, ethnic and former refugee communities, disabled people, rainbow communities, young or older people.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-creative-communities",
@@ -1031,9 +1070,10 @@
     "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Creative-Communities-Scheme",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Creative-Communities-Scheme",
     "source_quote": "open from Monday 1 February to Sunday 28 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Weekdays on the page match the dates. Applications through SmartyGrants once the round opens."
+    "notes": "Weekdays on the page match the dates. Applications through SmartyGrants once the round opens.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-arts-event-fund",
@@ -1060,9 +1100,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/ArtsEvent2026_27",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Event-Fund",
     "source_quote": "Applications are open throughout the year until the fund is fully allocated",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "SmartyGrants round closes 5pm 30 June 2027. Events must have the arts as the central focus and bring economic benefit to the city. 2025-26 pool was $53,550."
+    "notes": "SmartyGrants round closes 5pm 30 June 2027. Events must have the arts as the central focus and bring economic benefit to the city. 2025-26 pool was $53,550.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-development-subsidy-fund",
@@ -1089,9 +1130,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/DevelopmentSubsidyFund",
     "source_url": "https://pncc.smartygrants.com.au/DevelopmentSubsidyFund",
     "source_quote": "Submissions close at 4:00pm 30 June 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Helps with development contributions, building consents and resource consents. The fund page (https://www.pncc.govt.nz/Community/Community-funding/Development-Subsidy-Fund) links to an older 2025-2026 form address."
+    "notes": "Helps with development contributions, building consents and resource consents. The fund page (https://www.pncc.govt.nz/Community/Community-funding/Development-Subsidy-Fund) links to an older 2025-2026 form address.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-promoting-palmy-heritage",
@@ -1118,9 +1160,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/PromotingPalmyHeritage26-27",
     "source_url": "https://pncc.smartygrants.com.au/PromotingPalmyHeritage26-27",
     "source_quote": "Submissions close at 4:00pm 30 June 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fund page: https://www.pncc.govt.nz/Community/Community-funding/Natural-and-Cultural-Heritage-Incentive-Fund. The council recommends talking to its heritage team first (heritagefund@pncc.govt.nz)."
+    "notes": "Fund page: https://www.pncc.govt.nz/Community/Community-funding/Natural-and-Cultural-Heritage-Incentive-Fund. The council recommends talking to its heritage team first (heritagefund@pncc.govt.nz).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-heritage-owner-grants",
@@ -1147,9 +1190,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/",
     "source_url": "https://pncc.smartygrants.com.au/StrentheningPalmyHeritage26-27",
     "source_quote": "Submissions close at 4:00pm 30 June 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fund page: https://www.pncc.govt.nz/Community/Community-funding/Natural-and-Cultural-Heritage-Incentive-Fund. SmartyGrants rounds: Strengthening and Protecting close 4pm 30 June 2027; Notable Palmy Trees shows \"4:00am 30 June 2027\", probably a typo, so apply earlier. Strengthening (earthquake-prone heritage buildings) is the top priority."
+    "notes": "Fund page: https://www.pncc.govt.nz/Community/Community-funding/Natural-and-Cultural-Heritage-Incentive-Fund. SmartyGrants rounds: Strengthening and Protecting close 4pm 30 June 2027; Notable Palmy Trees shows \"4:00am 30 June 2027\", probably a typo, so apply earlier. Strengthening (earthquake-prone heritage buildings) is the top priority.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-sponsorship-fund",
@@ -1170,9 +1214,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/SPFenquiry2026",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Sponsorship-Fund",
     "source_quote": "This fund is now open for applications.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Send an enquiry through SmartyGrants first. Must show quantifiable economic benefit (for example 200+ visitors staying a night)."
+    "notes": "Send an enquiry through SmartyGrants first. Must show quantifiable economic benefit (for example 200+ visitors staying a night).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-major-events-fund",
@@ -1193,9 +1238,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/MEFEnquiry",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Major-Events-Fund",
     "source_quote": "Applications are now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fill out the enquiry form; the council invites full applications where suitable. Contact mef@pncc.govt.nz."
+    "notes": "Fill out the enquiry form; the council invites full applications where suitable. Contact mef@pncc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-resource-recovery-fund",
@@ -1216,9 +1262,10 @@
     "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Resource-Recovery-Fund",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Resource-Recovery-Fund",
     "source_quote": "Our resource recovery fund is currently closed for new applications",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round not yet published. Ideas welcome at resourcerecoveryfund@pncc.govt.nz."
+    "notes": "Next round not yet published. Ideas welcome at resourcerecoveryfund@pncc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-strategic-priority-grants",
@@ -1239,9 +1286,10 @@
     "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Strategic-Priority-Grants",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Strategic-Priority-Grants",
     "source_quote": "Applications are now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Current grants run to 30 June 2028. Next round not yet announced."
+    "notes": "Current grants run to 30 June 2028. Next round not yet announced.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-arts-heart-scheme",
@@ -1262,9 +1310,10 @@
     "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Heart-Educational-Development-Project-Scheme",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Heart-Educational-Development-Project-Scheme",
     "source_quote": "Applications for the 2026 funding round closed at 4pm on Monday 7 September.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round not yet announced. First-time applicants encouraged."
+    "notes": "Next round not yet announced. First-time applicants encouraged.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-community-development-small-grants",
@@ -1285,9 +1334,10 @@
     "apply_url": "https://tepuharakeke.org.nz/what-we-do/funding",
     "source_url": "https://tepuharakeke.org.nz/what-we-do/funding",
     "source_quote": "The new funding round will open 01 May 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Council fund run by Te Pū Harakeke. Covers audit, insurance, rent, power, stationery and volunteer costs. Not wages or capital items. Priority to smaller (Tier 3 and 4) charities."
+    "notes": "Council fund run by Te Pū Harakeke. Covers audit, insurance, rent, power, stationery and volunteer costs. Not wages or capital items. Priority to smaller (Tier 3 and 4) charities.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pncc-community-development-emergency-grant",
@@ -1308,9 +1358,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/SGF-EmergencyGrant-FY2026-27",
     "source_url": "https://tepuharakeke.org.nz/what-we-do/funding",
     "source_quote": "We will endeavour to consider applications within two weeks of the request.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Very small pool. Administration costs only. The SmartyGrants form for 2026/27 closes at midnight 30 June 2027. Email Te Pū Harakeke first to discuss."
+    "notes": "Very small pool. Administration costs only. The SmartyGrants form for 2026/27 closes at midnight 30 June 2027. Email Te Pū Harakeke first to discuss.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-community-development-one-off-fund",
@@ -1337,9 +1388,10 @@
     "apply_url": "https://mdc.smartygrants.com.au",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/community-development-one-off-fund",
     "source_quote": "Rounds open 1st March - 30th March and 1st August - 30th August annually.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "A fund can only pay once for the same project or service. Not large capital works or wages for ongoing operations."
+    "notes": "A fund can only pay once for the same project or service. Not large capital works or wages for ongoing operations.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-creative-communities",
@@ -1366,9 +1418,10 @@
     "apply_url": "https://mdc.smartygrants.com.au",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/creative-communities-scheme",
     "source_quote": "Rounds close on 31st March and 31st of August annually.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Apply through the council SmartyGrants portal."
+    "notes": "Apply through the council SmartyGrants portal.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-event-fund",
@@ -1400,9 +1453,10 @@
     "apply_url": "https://mdc.smartygrants.com.au",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/event-fund",
     "source_quote": "Rounds open 1st March - 30th March, 1st June - 30th June",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Not for private or profit-making events, prizes, alcohol or capital works."
+    "notes": "Not for private or profit-making events, prizes, alcohol or capital works.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-priority-services-grants",
@@ -1423,9 +1477,10 @@
     "apply_url": "https://www.mdc.govt.nz/services/community-funding/priority-services-grants",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/priority-services-grants",
     "source_quote": "Next open for applications in October 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Current contracts run 2026 to 2028."
+    "notes": "Current contracts run 2026 to 2028.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-school-pools-fund",
@@ -1452,9 +1507,10 @@
     "apply_url": "https://mdc.smartygrants.com.au",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/school-pools-fund",
     "source_quote": "Round open 1st September - 30th September annually.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Pool chemicals only."
+    "notes": "Pool chemicals only.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-urupa-and-private-cemetery-fund",
@@ -1481,9 +1537,10 @@
     "apply_url": "https://mdc.smartygrants.com.au",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/urupa-and-private-cemetery-fund",
     "source_quote": "Round opens 15th May - 30th June annually.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Amount for the 2027 round not yet confirmed. For maintenance such as fencing, headstones, mowing and tracks."
+    "notes": "Amount for the 2027 round not yet confirmed. For maintenance such as fencing, headstones, mowing and tracks.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "manawatu-dc-waste-not-want-not-fund",
@@ -1510,9 +1567,10 @@
     "apply_url": "https://mdc.smartygrants.com.au",
     "source_url": "https://www.mdc.govt.nz/services/community-funding/waste-not-want-not-fund",
     "source_quote": "Round opens 1st June - 30th June annually.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Three categories: community, innovation, business waste reduction. Not clean-ups (except waterway clean-ups tied to education) or landfill costs."
+    "notes": "Three categories: community, innovation, business waste reduction. Not clean-ups (except waterway clean-ups tied to education) or landfill costs.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "mercury-manawatu-community-fund",
@@ -1540,9 +1598,10 @@
     "apply_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/manawatu-community-fund",
     "source_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/manawatu-community-fund",
     "source_quote": "This fund is open from 1 October to 31 October each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The 2026 round has closed. 31 October 2027 is a Sunday. Apply with the PDF form on the page. The fund area may also reach Tararua District; check the map."
+    "notes": "The 2026 round has closed. 31 October 2027 is a Sunday. Apply with the PDF form on the page. The fund area may also reach Tararua District; check the map.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "enm-environmental-initiatives-fund-small",
@@ -1572,9 +1631,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/ENMEIFSmall2026-27",
     "source_url": "https://pncc.smartygrants.com.au/ENMEIFSmall2026-27",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Run by ENM through the PNCC SmartyGrants portal. Guidelines: https://enm.org.nz/environmental-funding-criteria-and-f. One application per funding year (1 July to 30 June). No staffing costs in small grants. ENM office: admin@enm.org.nz, 06 355 0126."
+    "notes": "Run by ENM through the PNCC SmartyGrants portal. Guidelines: https://enm.org.nz/environmental-funding-criteria-and-f. One application per funding year (1 July to 30 June). No staffing costs in small grants. ENM office: admin@enm.org.nz, 06 355 0126.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "enm-environmental-initiatives-fund-large",
@@ -1598,9 +1658,10 @@
     "apply_url": "https://enm.org.nz/environmental-funding-criteria-and-f",
     "source_url": "https://enm.org.nz/environmental-funding-criteria-and-f",
     "source_quote": "Large Grants ($1,000 - $15,000): Open from February to mid-March each year.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Exact 2027 opening and closing dates not published yet. Staffing costs allowed if tied to the project."
+    "notes": "Exact 2027 opening and closing dates not published yet. Staffing costs allowed if tied to the project.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-community-events-and-programmes-fund",
@@ -1627,9 +1688,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Community-Events-and-Programmes-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Community-Events-and-Programmes-Fund",
     "source_quote": "Round two: 1 February to 3 March 2027, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Wednesday 3 March 2027. Projects can't start before May 2027. The Grants Timeframes page (https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Grants-Timeframes) gives the same date."
+    "notes": "Wednesday 3 March 2027. Projects can't start before May 2027. The Grants Timeframes page (https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Grants-Timeframes) gives the same date.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-creative-communities",
@@ -1656,9 +1718,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Creative-Communities-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Creative-Communities-Fund",
     "source_quote": "Round two: 1 February to 10 March 2027, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Wednesday 10 March 2027. Projects can't start before May 2027."
+    "notes": "Wednesday 10 March 2027. Projects can't start before May 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-waste-minimisation-fund",
@@ -1685,9 +1748,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Waste-Minimisation-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Waste-Minimisation-Fund",
     "source_quote": "Round two: 1 February to 3 March 2027, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Wednesday 3 March 2027. Projects can't start before May 2027."
+    "notes": "Wednesday 3 March 2027. Projects can't start before May 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-urupa-whanau-maintenance-fund",
@@ -1714,9 +1778,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Urupa-Whanau-Maintenance-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Urupa-Whanau-Maintenance-Fund",
     "source_quote": "1 February to 3 March 2027, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "One round a year. Projects can't start before May 2027."
+    "notes": "One round a year. Projects can't start before May 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-foxton-beach-endowment-fund",
@@ -1743,9 +1808,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Apply-for-Foxton-Beach-Endowment-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Apply-for-Foxton-Beach-Endowment-Fund",
     "source_quote": "Round two: 1 March to 31 March 2027, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Wednesday 31 March 2027. Not for day-to-day running costs, salaries or asset maintenance. Projects should expect to self-fund up to 50%."
+    "notes": "Wednesday 31 March 2027. Not for day-to-day running costs, salaries or asset maintenance. Projects should expect to self-fund up to 50%.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-major-events-fund",
@@ -1766,9 +1832,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Horowhenua-Major-Events-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Horowhenua-Major-Events-Fund",
     "source_quote": "Applications remain open until the available funding has been fully allocated.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Cannot apply once the event has started."
+    "notes": "Cannot apply once the event has started.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-operations-and-small-assets-fund",
@@ -1789,9 +1856,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Operations-and-Small-Assets-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Operations-and-Small-Assets-Fund",
     "source_quote": "Round one: 1 August to 31 August 2026, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Closed; the next round is expected in August 2027 but no date is published."
+    "notes": "Closed; the next round is expected in August 2027 but no date is published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-rural-halls-fund",
@@ -1812,9 +1880,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Rural-Halls-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Rural-Halls-Fund",
     "source_quote": "Round one: 1 August to 31 August 2026, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Closed until the next round. Hall insurance costs are eligible at low priority."
+    "notes": "Closed until the next round. Hall insurance costs are eligible at low priority.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-shannon-community-development-trust",
@@ -1835,9 +1904,10 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Shannon-Community-Development-Trust",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Shannon-Community-Development-Trust",
     "source_quote": "Round one: 1 August to 10 September 2026, 11.59pm",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Closed until the next round. An applicant representative may be asked to attend the trust meeting."
+    "notes": "Closed until the next round. An applicant representative may be asked to attend the trust meeting.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "horowhenua-youth-empowerment-fund",
@@ -1858,8 +1928,9 @@
     "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Youth-Empowerment-Fund",
     "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Youth-Empowerment-Fund",
     "source_quote": "Applications are open throughout the school year from 1 February 2026 to 31 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The 2026 fund has closed. 2027 dates not yet published."
+    "notes": "The 2026 fund has closed. 2027 dates not yet published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   }
 ]

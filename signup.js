@@ -180,14 +180,9 @@
   var el = document.getElementById('join-count');
   if (!el) return;
   var region = el.getAttribute('data-region');
-  var names = {
-    taranaki: 'Taranaki Funding',
-    whanganui: 'Whanganui Funding',
-    manawatu: 'Manawatū Funding',
-    horowhenua: 'Horowhenua Funding'
-  };
-  var label = names[region];
-  if (!label) return;
+  // The page says which edition it is, so a new region needs no change here.
+  var label = el.getAttribute('data-label');
+  if (!region || !label) return;
   function ready() {
     el.setAttribute('data-ready', '1');
   }
@@ -217,7 +212,7 @@
   var section = document.getElementById('taste');
   if (!section) return;
   var region = section.getAttribute('data-region');
-  if (!region || !/^(taranaki|whanganui|manawatu|horowhenua)$/.test(region)) return;
+  if (!region || !/^[a-z]+(-[a-z]+)*$/.test(region)) return;
   var list = document.getElementById('taste-list');
   if (!list) return;
 
