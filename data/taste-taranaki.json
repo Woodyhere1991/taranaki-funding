@@ -2,21 +2,25 @@
   {
     "title": "Taranaki Electricity Trust (TET) general grants under $100k",
     "closes": "Sun 20 Dec",
-    "url": "https://www.taranakielectricitytrust.co.nz/grants/"
+    "url": "https://www.taranakielectricitytrust.co.nz/grants/",
+    "closes_iso": "2026-12-20"
   },
   {
     "title": "Four Winds Foundation (funding needed Feb to Apr)",
     "closes": "Fri 25 Dec",
-    "url": "https://www.fourwindsfoundation.co.nz/grants/apply-here/"
+    "url": "https://www.fourwindsfoundation.co.nz/grants/apply-here/",
+    "closes_iso": "2026-12-25"
   },
   {
     "title": "NPDC Rural Halls Grant",
     "closes": "5pm Mon 18 Jan 2027",
-    "url": "https://newplymouthnz.smartygrants.com.au/"
+    "url": "https://newplymouthnz.smartygrants.com.au/RuralHalls",
+    "closes_iso": "2027-01-18"
   },
   {
     "title": "Toi Foundation round 4",
     "closes": "4pm Fri 5 Feb 2027",
-    "url": "https://toifoundation.org.nz/how-we-fund/important-information/"
+    "url": "https://toifoundation.org.nz/how-we-fund/important-information/",
+    "closes_iso": "2027-02-05"
   }
 ]

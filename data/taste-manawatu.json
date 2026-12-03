@@ -2,21 +2,25 @@
   {
     "title": "Mainland Foundation, Palmerston North (20 Jan meeting)",
     "closes": "Sun 20 Dec",
-    "url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/"
+    "url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/",
+    "closes_iso": "2026-12-20"
   },
   {
-    "title": "PNCC Community Garden fund",
+    "title": "PNCC Community Garden applications",
     "closes": "5pm Thu 31 Dec",
-    "url": "https://pncc.smartygrants.com.au/"
+    "url": "https://pncc.smartygrants.com.au/communitygarden2026",
+    "closes_iso": "2026-12-31"
   },
   {
     "title": "Lottery Fund round 3",
     "closes": "Tue 2 Feb 2027",
-    "url": "https://www.communitymatters.govt.nz/important-dia-funding-dates/"
+    "url": "https://www.communitymatters.govt.nz/important-dia-funding-dates/",
+    "closes_iso": "2027-02-02"
   },
   {
-    "title": "PNCC Community-Led Initiatives Fund",
+    "title": "PNCC Community-Led Initiatives Fund (open until the fund is used up)",
     "closes": "5pm Wed 30 Jun 2027",
-    "url": "https://www.pncc.govt.nz/Community/Community-funding/Community-Led-Initiatives-Fund"
+    "url": "https://www.pncc.govt.nz/Community/Community-funding/Community-Led-Initiatives-Fund",
+    "closes_iso": "2027-06-30"
   }
 ]

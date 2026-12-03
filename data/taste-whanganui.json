@@ -1,17 +1,20 @@
 [
   {
-    "title": "Mainland Foundation (20 Jan meeting)",
+    "title": "Mainland Foundation, Whanganui (20 Jan meeting)",
     "closes": "Sun 20 Dec",
-    "url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/"
+    "url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/",
+    "closes_iso": "2026-12-20"
   },
   {
     "title": "Tū Manawa Active Aotearoa Fast Fund (Sport Whanganui)",
     "closes": "Sun 31 Jan 2027",
-    "url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/"
+    "url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/",
+    "closes_iso": "2027-01-31"
   },
   {
     "title": "WDC Welcoming Activities Grant",
     "closes": "Sun 28 Feb 2027",
-    "url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Welcoming-Activities-Grant"
+    "url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Welcoming-Activities-Grant",
+    "closes_iso": "2027-02-28"
   }
 ]

@@ -42,7 +42,9 @@
   function prepareOrganisation() {
     var org = document.getElementById('organisation');
     if (!org) return;
-    if (org.value === '') org.removeAttribute('name');
+    var value = org.value.trim();
+    org.value = value;
+    if (value === '') org.removeAttribute('name');
     else org.setAttribute('name', 'ORGANISATION');
   }
 
@@ -64,6 +66,16 @@
       showError(transportText);
     }
   }
+
+  // Coming back with the browser's Back button can restore the page mid-signup. Put the form back to ready.
+  window.addEventListener('pageshow', function (event) {
+    if (!event.persisted) return;
+    pending = false;
+    button.disabled = false;
+    button.textContent = readyLabel;
+    form.removeAttribute('aria-busy');
+    form.removeAttribute('data-native-submit');
+  });
 
   consent.addEventListener('change', function () {
     if (consent.checked && errorEl.textContent === consentText) errorEl.textContent = '';
@@ -188,11 +200,12 @@
     return response.json();
   }).then(function (data) {
     var count = data && data[region];
-    if (typeof count !== 'number' || count < 1 || count !== Math.floor(count)) {
+    // Below 20 the number puts people off more than it reassures them, so it stays hidden.
+    if (typeof count !== 'number' || count < 20 || count !== Math.floor(count)) {
       ready();
       return;
     }
-    el.textContent = count + ' groups have joined ' + label + ' so far';
+    el.textContent = count + ' people have joined ' + label + ' so far';
     el.removeAttribute('hidden');
     ready();
   }).catch(function () {
@@ -225,6 +238,23 @@
     }
   }
 
+  // Today's date in New Zealand as YYYY-MM-DD, or '' if the browser cannot work it out.
+  function todayNz() {
+    try {
+      var value = new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
+      return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : '';
+    } catch (err) {
+      return '';
+    }
+  }
+
+  // An item with a closes_iso date (YYYY-MM-DD) stops showing the day after it closes.
+  function hasClosed(item, today) {
+    if (!today || typeof item.closes_iso !== 'string') return false;
+    var iso = item.closes_iso.trim();
+    return /^\d{4}-\d{2}-\d{2}$/.test(iso) && iso < today;
+  }
+
   function isDateCloses(value) {
     // Only prefix "Closes " when the field is a date or time, not "Open all year".
     return /^(end of\b|midnight\b|midday\b|\d{1,2}([:.]\d{2})?\s?(am|pm)\b|\d{1,2}(st|nd|rd|th)?\b|(mon|tue|wed|thu|fri|sat|sun)\b|(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b)/i.test(value);
@@ -250,8 +280,10 @@
     }
     list.textContent = '';
     var shown = 0;
+    var today = todayNz();
     items.forEach(function (item) {
       if (!item || typeof item.title !== 'string' || typeof item.closes !== 'string' || typeof item.url !== 'string') return;
+      if (hasClosed(item, today)) return;
       var title = item.title.trim();
       var closes = item.closes.trim();
       var url = item.url.trim();
@@ -263,6 +295,7 @@
       p.appendChild(document.createTextNode(' '));
       var link = document.createElement('a');
       link.setAttribute('href', url);
+      link.setAttribute('target', '_blank');
       link.setAttribute('rel', 'noopener noreferrer');
       link.textContent = title;
       p.appendChild(link);
