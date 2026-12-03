@@ -16,6 +16,7 @@
 //   <edition>.html           draft issue in the same layout as <region>/sample.html
 //   <edition>.taste.json     the three cards for the sign-up page
 //   <edition>.facebook.txt   draft Facebook post
+//   <edition>.deadlines.json  every verified, freshly checked closing date, with the districts it suits (used for invite emails)
 //
 // Drafts are drafts. An editor reads them before anything is sent or posted.
 
@@ -285,7 +286,17 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
     '',
   ].join('\n') : '';
 
-  outputs.push({ slug, html, taste, facebook });
+  // Closing dates that are safe to quote to a group, with the districts each one suits.
+  // A gaming trust suits only the districts where it has venues; anything else suits the districts it names (or all of them if national).
+  const deadlines = [...thisWeek, ...soon, ...later]
+    .filter((i) => i.rec.confidence === 'verified' && !i.hold && String(link(i.rec) || '').startsWith('https://'))
+    .map((i) => ({
+      id: i.rec.id, title: title(i.rec), type: i.rec.type, closes_iso: i.next.date, closes: closeLine(i.next), url: link(i.rec),
+      fund: i.rec.fund, who: i.rec.who_can_apply || '', national: i.rec.areas.includes('NZ'),
+      districts: i.rec.type === 'gaming-trust' ? i.venues.map((v) => v.district) : districts.filter((d) => i.rec.areas.includes('NZ') || i.rec.areas.includes(d)),
+    }));
+
+  outputs.push({ slug, html, taste, facebook, deadlines });
 
   // ----- published issue: the public sample page, which is also the email -----
   if (publishThis) {
@@ -350,6 +361,7 @@ if (!checkOnly) {
     writeFileSync(join(out, `${o.slug}.html`), o.html);
     writeFileSync(join(out, `${o.slug}.taste.json`), JSON.stringify(o.taste, null, 2) + '\n');
     writeFileSync(join(out, `${o.slug}.facebook.txt`), o.facebook);
+    writeFileSync(join(out, `${o.slug}.deadlines.json`), JSON.stringify(o.deadlines, null, 2) + '\n');
   }
   writeFileSync(join(out, 'coverage.md'), [
     `# Register coverage, built for ${today}`, '',

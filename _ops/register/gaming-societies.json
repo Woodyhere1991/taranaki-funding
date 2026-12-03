@@ -1432,18 +1432,17 @@
     "amounts": null,
     "schedule": {
       "kind": "unknown",
-      "pattern": null,
+      "pattern": "No closing dates. The board generally meets in the second week of each month to consider applications, and at least once every three months.",
       "next_closes": []
     },
     "apply_url": "https://www.maxserv.co.nz/mccfct",
     "source_url": "https://www.maxserv.co.nz/mccfct",
-    "source_quote": null,
-    "checked_on": "2026-12-03",
+    "source_quote": "generally meet on the second week of each month to consider grant applications",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
     "turnaround": null,
     "funds_policy": "Mainly for Bruce Pulman Park and its users; amateur sport in greater Auckland and north Waikato.",
-    "notes": "Paper form only, mailed to PO Box 340, Drury 2247. No closing dates or meeting dates published on its page, policy PDF (Nov 2025) or form. Outcomes notified in writing after the board meeting. Most money is likely to go to its priority recipients, so a poor fit for most groups.",
-    "dispute": "Second read on 2026-12-04 disagrees: Register says unknown with no pattern, but page states trustees generally meet monthly (minimum quarterly) for applications."
+    "notes": "Paper form only, mailed to PO Box 340, Drury 2247. No closing dates published. Outcomes notified in writing after the board meeting. Most money is likely to go to its priority recipients, so a poor fit for most groups."
   },
   {
     "id": "new-horizon-community-trust",
