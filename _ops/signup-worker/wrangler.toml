@@ -1,0 +1,25 @@
+name = "nzgrants-signup"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[observability]
+enabled = true
+
+# One visitor: at most 5 tries a minute per region.
+[[ratelimits]]
+name = "LIMIT_PER_VISITOR"
+namespace_id = "4101"
+[ratelimits.simple]
+limit = 5
+period = 60
+
+# Everyone together: at most 40 sign-ups a minute, so a flood cannot burn the day's Brevo emails.
+[[ratelimits]]
+name = "LIMIT_ALL"
+namespace_id = "4102"
+[ratelimits.simple]
+limit = 40
+period = 60
+
+# The Brevo key is a secret called BREVO_API_KEY. The account owner sets it. It is never written here.

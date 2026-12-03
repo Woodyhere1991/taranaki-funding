@@ -1,0 +1,1865 @@
+[
+  {
+    "id": "npdc-rural-halls-grant",
+    "funder": "New Plymouth District Council",
+    "fund": "Rural Halls Grant 2026-2027",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": "Rural halls in New Plymouth District.",
+    "who_can_apply": "Rural hall committees that are an incorporated society or trust. A copy of the previous year's audited annual accounts must go with the application.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-01-18",
+          "time": "5pm",
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://newplymouthnz.smartygrants.com.au/RuralHalls",
+    "source_url": "https://newplymouthnz.smartygrants.com.au/RuralHalls",
+    "source_quote": "Submissions close at 5:00pm 18 January 2027 (NZDT).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For building works, health, safety and hygiene needs, and accessibility improvements. No late applications. The council's main Rural Halls Development Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/rural-halls-development-fund/) is out of date: on 3 December 2026 it still said applications for 2025 are closed. The SmartyGrants round page is the current one. Monday 18 January 2027."
+  },
+  {
+    "id": "npdc-cultural-heritage-protection-fund",
+    "funder": "New Plymouth District Council",
+    "fund": "Cultural Heritage Protection Fund 2026",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": "Archaeological sites and sites and areas of significance to Māori in New Plymouth District.",
+    "who_can_apply": "Owners, kaitiaki and groups caring for archaeological sites, urupā, pā sites and other sites of significance to Māori.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-08-20",
+          "time": "midnight (end of day)",
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://newplymouthnz.smartygrants.com.au/culturalheritageprotectionfund2026",
+    "source_url": "https://newplymouthnz.smartygrants.com.au/culturalheritageprotectionfund2026",
+    "source_quote": "Submissions close at midnight (end of day) 20 August 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Two official pages disagree. The SmartyGrants round is open and closes 20 August 2027 (a Friday). The council's fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/built-cultural-and-natural-heritage-protection-funds/) still says applications over $10,000 are closed and \"will open again in 2026\", and that applications under $10,000 need a form requested from the iwi relationships team (iwirelationships@npdc.govt.nz). Check with the council which applies before listing. Covers clearing sites, fencing, urupā water connections, erosion works, signage and similar."
+  },
+  {
+    "id": "npdc-natural-heritage-protection-fund",
+    "funder": "New Plymouth District Council",
+    "fund": "Natural Heritage Protection Fund 2026/2027",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": "Natural areas in New Plymouth District.",
+    "who_can_apply": "Owners of natural areas needing fencing to protect them from stock damage.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "midnight (end of day)",
+          "label": "open year-round until then"
+        }
+      ]
+    },
+    "apply_url": "https://newplymouthnz.smartygrants.com.au/NaturalHeritageProtection20262027",
+    "source_url": "https://newplymouthnz.smartygrants.com.au/NaturalHeritageProtection20262027",
+    "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The council fund page says applications are open year-round; the current SmartyGrants round runs to 30 June 2027. Grant covers fencing only."
+  },
+  {
+    "id": "npdc-built-heritage-protection-fund",
+    "funder": "New Plymouth District Council",
+    "fund": "Built Heritage Protection Fund",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": "Heritage buildings and items in New Plymouth District.",
+    "who_can_apply": "Owners of heritage buildings and items.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Considered annually. The 2026/2027 round closed 21 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://newplymouthnz.smartygrants.com.au/BuiltHeritageFund20262027",
+    "source_url": "https://newplymouthnz.smartygrants.com.au/BuiltHeritageFund20262027",
+    "source_quote": "Submissions closed at midnight (end of day) 21 August 2026 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The council fund page still says applications are open and close on Friday 21 August, without a year; that date has passed. Next round not yet announced. Covers earthquake strengthening, verandas, repiling, painting and specialist work."
+  },
+  {
+    "id": "npdc-te-korowai-o-tane-planting-our-place",
+    "funder": "New Plymouth District Council",
+    "fund": "Te Korowai o Tāne, Planting our Place 2026/27",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": "Groups planting native species on their own urban property in New Plymouth District.",
+    "who_can_apply": "Community and not-for-profit groups, including schools, sports clubs, kōhanga reo, kindergartens, early childhood and play centres and marae. Plants must come from a council-approved nursery.",
+    "amounts": "Up to $5,000 excluding GST per group; $15,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "midnight (end of day)",
+          "label": "open year-round until then"
+        }
+      ]
+    },
+    "apply_url": "https://newplymouthnz.smartygrants.com.au/POP26-27",
+    "source_url": "https://newplymouthnz.smartygrants.com.au/POP26-27",
+    "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/te-korowai-o-tane-fund/) says applications accepted 24 July 2026 to 30 June 2027. One application per property every three years. Native plants only."
+  },
+  {
+    "id": "npdc-community-services-and-programmes-grant",
+    "funder": "New Plymouth District Council",
+    "fund": "Community Services and Programmes Grant",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Not-for-profit or charitable groups and organisations (registered charity not required).",
+    "amounts": "Average about $6,000, maximum $30,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual round; the 2026 round closed Monday 21 September 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-services-and-programmes-grant/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-services-and-programmes-grant/",
+    "source_quote": "Applications closed Monday 21 September 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The council's main fund for community organisations, for public education, activities, programmes and services. Funding for up to three years. Next round not yet announced. Enquiries grants@npdc.govt.nz."
+  },
+  {
+    "id": "npdc-community-events-grant",
+    "funder": "New Plymouth District Council",
+    "fund": "Community Events Grant",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Organisers of grassroots community events in New Plymouth District that are free or cost $5 or less. Not fundraising events, private or members-only events, or events eligible for Venture Taranaki major events funding.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "The 2026 round closed 21 September 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-events-grant/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-events-grant/",
+    "source_quote": "Applications closed on 21 September 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Helps with venue hire, promotion, equipment hire, entertainers and road closure costs. Next round not yet announced."
+  },
+  {
+    "id": "npdc-creative-communities",
+    "funder": "New Plymouth District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Individuals and community groups. Projects must take place in New Plymouth District and benefit local communities.",
+    "amounts": "Usually $500 to $2,500",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. The last round ran 19 September to 19 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://newplymouthnz.smartygrants.com.au/CCS2627R1",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/creative-communities-scheme/",
+    "source_quote": "The next round of applications will be accepted 19 September to 19 October 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The round closed at midnight 19 October 2026 (SmartyGrants). Next round dates not yet published. Creative Taranaki offers application support."
+  },
+  {
+    "id": "npdc-zero-waste-fund",
+    "funder": "New Plymouth District Council",
+    "fund": "NPDC Zero Waste Fund",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Individuals, organisations, businesses, schools, mana whenua and community groups based in and delivering to New Plymouth District. New waste minimisation activity only.",
+    "amounts": "Up to $15,000 excluding GST per project (contact the team first for more)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "The latest round closed 5pm 30 September 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/npdc-zero-waste-fund/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/npdc-zero-waste-fund/",
+    "source_quote": "Submissions closed 5:00pm 30th September 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funded from the national waste levy. Applicants must bring other funding or in-kind support. Next round dates not shown on the visible page. Contact contact.zerowaste@npdc.govt.nz."
+  },
+  {
+    "id": "npdc-community-climate-action-fund",
+    "funder": "New Plymouth District Council",
+    "fund": "Community Climate Action Fund",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Not-for-profit community groups, mana whenua trusts and schools based in New Plymouth District, and research institutes. Not individuals or for-profit organisations.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Open once a year, 1 to 30 September.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-climate-action-fund/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/community-climate-action-fund/",
+    "source_quote": "is open once per year, applications are open from 1 - 30 September 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Quote has an en dash swapped for a hyphen. The 2026 round closed 5pm 30 September 2026. Funds emissions reduction, climate resilience, education and research projects."
+  },
+  {
+    "id": "npdc-whanake-grant",
+    "funder": "New Plymouth District Council",
+    "fund": "Whanake Grant",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Groups and organisations whose activity, programme or service contributes to outcomes valued by whānau, hapū and iwi.",
+    "amounts": "Usually $500 to $5,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "The 2026 round closed 10 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/whanake-grant/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/whanake-grant/",
+    "source_quote": "Applications closed 10 August 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Annual or multi-year (up to three years) grants. Next round not yet announced. Contact grants@npdc.govt.nz."
+  },
+  {
+    "id": "npdc-manaaki-urupa-grant",
+    "funder": "New Plymouth District Council",
+    "fund": "Manaaki Urupā Grant",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Owners or trustees of urupā in New Plymouth District on Māori reservation, Māori freehold land or general freehold land in Māori ownership.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "The 2026 round closed 4 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/manaaki-urupa-grant/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/manaaki-urupa-grant/",
+    "source_quote": "Applications closed 4 August 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For ongoing care of urupā: fences, headstones, access, lawns and equipment. Not multi-year projects or wages. Next round not yet announced."
+  },
+  {
+    "id": "npdc-marae-development-grants",
+    "funder": "New Plymouth District Council",
+    "fund": "Marae Development Grants",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Marae registered as a reserve under Te Ture Whenua Māori Act 1993, run by an incorporated society or trust, with the previous year's audited accounts.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/marae-development-grants/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/marae-development-grants/",
+    "source_quote": "The marae development grants dates for 2026 is currently under review.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "For building works, health, safety and hygiene needs and accessibility improvements. No dates published; the page says the 2026 dates are under review."
+  },
+  {
+    "id": "npdc-resource-management-support-grant",
+    "funder": "New Plymouth District Council",
+    "fund": "Resource Management Support Grant for Iwi and Hapū",
+    "type": "council",
+    "areas": [
+      "New Plymouth District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Iwi and hapū taking part in resource consent or private plan change processes where NPDC is the consenting authority.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Applications received at any time of the year.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/resource-management-support-grant-for-iwi-and-hapu/",
+    "source_url": "https://www.npdc.govt.nz/community/community-development/funding-and-grants/resource-management-support-grant-for-iwi-and-hapu/",
+    "source_quote": "Applications are received at any time of the year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Pays for independent planning, legal, technical, cultural, valuation and monitoring advice. Speak to the council's iwi liaison or planning lead first (06 759 6060 or grants@npdc.govt.nz)."
+  },
+  {
+    "id": "sdc-creative-communities",
+    "funder": "Stratford District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Stratford District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Any individual, group or organisation meeting the criteria.",
+    "amounts": "About $20,000 a year across two rounds (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. 2026 rounds: 19 January to noon 20 February, and 29 June to 14 August.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/creative-communities-scheme",
+    "source_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/creative-communities-scheme",
+    "source_quote": "Round 2 opens 29 June 2026 and closes 14 August 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Both 2026 rounds have closed. 2027 dates not yet published. The page also says rounds \"occur in March and August\". Recipients must file a project completion report within two months."
+  },
+  {
+    "id": "sdc-rural-travel-fund",
+    "funder": "Stratford District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Stratford District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Rural sports clubs and rural school teams with young people aged 5 to 18, for travel to regular local competitions. Not regional or national events.",
+    "amounts": "About $9,500 a year across two rounds (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year, in April (winter sports) and October (summer sports).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/sport-new-zealand-rural-travel-fund",
+    "source_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/sport-new-zealand-rural-travel-fund",
+    "source_quote": "Round 2 opens 7 September and closes 23 October",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page gives no year for round 2; 23 October has passed. Next round expected in April but no date published. Recipients must file an accountability form or are barred for three years."
+  },
+  {
+    "id": "sdc-mayoral-relief-fund",
+    "funder": "Stratford District Council",
+    "fund": "Mayoral Relief Fund",
+    "type": "council",
+    "areas": [
+      "Stratford District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Mainly Stratford District residents (families and individuals) in real need. Community groups and organisations may get grants at the Mayor's discretion.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No dates; apply by contacting the council.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/mayoral-relief-fund",
+    "source_url": "https://www.stratford.govt.nz/our-district/funding-and-grants/mayoral-relief-fund",
+    "source_quote": "To apply for the Mayoral Relief Fund, contact the Stratford District Council",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page gives no closing date and does not say open all year. Mostly a hardship fund for people; only include for groups with care. Phone 06 765 6099."
+  },
+  {
+    "id": "stdc-community-board-discretionary-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "Community Board Local Discretionary Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": "Projects within a community board ward: Eltham-Kaponga, Pātea, Taranaki Coastal or Te Hāwera. A separate district-wide fund also exists.",
+    "who_can_apply": "Community groups and individuals, for a fixed-term project or event. Encourages non-profit or charitable groups.",
+    "amounts": "Remaining 2026/27 funds per board: Eltham-Kaponga $13,244, Pātea $22,045, Taranaki Coastal $21,126, Te Hāwera $14,302",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Several closing dates a year set by the boards",
+      "next_closes": [
+        {
+          "date": "2026-12-26",
+          "time": null,
+          "label": "ward boards"
+        }
+      ]
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
+    "source_quote": "Friday 26 December 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "WEEKDAY MISMATCH: the page says \"Friday 26 December 2026\" but 26 December 2026 is a Saturday. Confirm with the council (funding@stdc.govt.nz) before listing. All 2026 district-wide closing dates (last 6 November 2026) have passed; 2027 dates not yet published. Application forms are Word or PDF files on the page."
+  },
+  {
+    "id": "stdc-creative-communities",
+    "funder": "South Taranaki District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups and individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. 2026: 13 February to 13 March, and 7 August to 11 September.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/creative-communities-scheme",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/creative-communities-scheme",
+    "source_quote": "Round Two - Applications open 7 August 2026 and close on 11 September 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Both 2026 rounds have closed; 2027 dates not yet published. Funding advisor: funding@stdc.govt.nz or 0800 111 323."
+  },
+  {
+    "id": "stdc-natural-environments-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "Natural Environments Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups and individuals protecting or restoring significant natural areas, indigenous vegetation or habitats on private land.",
+    "amounts": "$5,000 to $30,000 (smaller grants case by case); up to 50% of costs for SNAs, one third for other sites",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "The 2026 round ran 28 August to 23 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/natural-environments-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/natural-environments-fund",
+    "source_quote": "Applications open 28 August 2026 and close 23 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed. Next round not yet published. Non-SNA sites need legal protection (for example QEII covenant) within 12 months."
+  },
+  {
+    "id": "stdc-rural-hall-grant",
+    "funder": "South Taranaki District Council",
+    "fund": "Rural Hall Grant",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Non-profit rural hall committees for halls on the council's eligible list. Not council-owned halls.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Opens 26 June, closes 25 September (year not stated).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/rural-hall-grant",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/rural-hall-grant",
+    "source_quote": "Applications open on 26 June and close 25 September",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For insurance, maintenance and facility improvements. Currently closed."
+  },
+  {
+    "id": "stdc-community-surveillance-system-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "Community Surveillance System Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups that own and run a community surveillance (camera) system.",
+    "amounts": "Up to $1,000 a year per camera system",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year, 26 June to 25 September.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/community-surveillance-system-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/community-surveillance-system-fund",
+    "source_quote": "There is one round of Community Surveillance Funding per year",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Page: opens on 26 June and closes on 25 September. For annual maintenance costs. Currently closed."
+  },
+  {
+    "id": "stdc-rural-travel-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Sports clubs or school teams with young people aged 5 to 19 attending regular local competitions outside school time.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026: round one 16 January to 18 February, round two 3 September to 2 October.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/sport-nz-rural-travel-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/sport-nz-rural-travel-fund",
+    "source_quote": "Closing date Friday 2 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Both 2026 rounds have closed; 2027 dates not yet published. The page says there are three rounds for 2026 but lists only two. Priority for girls and young women and disabled tamariki and rangatahi."
+  },
+  {
+    "id": "stdc-tangata-whenua-liaison-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "Tangata Whenua Liaison Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups, including tangata whenua groups and marae, for projects that build relationships between tangata whenua, the council and the people of South Taranaki.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Opens 30 January, closes 31 March (year not stated).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/tangata-whenua-liaison-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/tangata-whenua-liaison-fund",
+    "source_quote": "Applications open 30 January and close 31 March",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Administered by Te Kāhui Matauraura. Expected to open again 30 January, but the page gives no year."
+  },
+  {
+    "id": "stdc-urupa-maintenance-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "Urupā Maintenance Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Urupā owners or trustees for urupā in South Taranaki on Māori reservation, Māori freehold land or general freehold land in Māori ownership.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Up to $250: any time. Over $250: set closing dates (2026 dates have all passed).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/urupa-maintenance-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/urupa-maintenance-fund",
+    "source_quote": "Funding applications up to $250 can be submitted at any stage of the year",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The last 2026 closing date for larger requests was 16 October 2026; 2027 dates not yet published. Annual pool rises by $5,000 a year to a $40,000 cap. No accountability form needed."
+  },
+  {
+    "id": "stdc-waimate-plains-development-levy",
+    "funder": "South Taranaki District Council",
+    "fund": "Waimate Plains Development Levy",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": "Former Waimate Plains District (Taranaki Coastal ward area).",
+    "who_can_apply": "Non-profit groups developing community or recreation facilities on council-owned land or reserves that the public can use.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. 2026: 10 April to 8 May, and 28 August to 5 October.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/waimate-plains-development-levy",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/waimate-plains-development-levy",
+    "source_quote": "Round Two - Applications open 28 August 2026 and close 5 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Quote has an en dash swapped for a hyphen. Both 2026 rounds have closed; 2027 dates not yet published. Administered by the Taranaki Coastal Community Board."
+  },
+  {
+    "id": "mercury-waipipi-wind-farm-community-fund",
+    "funder": "Mercury",
+    "fund": "Waipipi Wind Farm Community Fund",
+    "type": "other",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": "Pātea Ward of South Taranaki District only (around the wind farm, including Waverley and Waitōtara).",
+    "who_can_apply": "Organisations and projects benefiting the community around the wind farm: schools, halls, marae, sports clubs, rest homes and similar.",
+    "amounts": "About $30,000 a year (CPI-adjusted), split across two rounds",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Round 1 (spring) from 1 October; round 2 (autumn) 1 March to 30 April.",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "round 2 autumn, opens 1 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/waipipi-community-fund",
+    "source_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/waipipi-community-fund",
+    "source_quote": "ROUND 2, AUTUMN: 1 March to 30 April",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page gives no year; the next autumn round is expected 1 March to 30 April 2027 (a Friday). The page prints round 1 as \"1 October to 31 November\", a date that does not exist; round 1 has now closed. Apply with the PDF form on the page. Results for round 2 advised in June."
+  },
+  {
+    "id": "tet-general-grants",
+    "funder": "Taranaki Electricity Trust (TET)",
+    "fund": "General Grants",
+    "type": "energy-trust",
+    "areas": [
+      "New Plymouth District",
+      "Stratford District",
+      "South Taranaki District"
+    ],
+    "area_note": "The old Taranaki Electric Power Board area only: north past Uruti, Waitara, Inglewood, Stratford, Eltham, south to Te Roti, west to Awatuna, east past Whangamōmona. Not all of New Plymouth or South Taranaki. Use the address map on the grants page.",
+    "who_can_apply": "Organisations and individuals for charitable purposes benefiting people in the Trust area. Schools and early childhood centres apply in a separate annual education round.",
+    "amounts": "Monthly round for requests under $100,000",
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Under $100,000: closes on the 20th of each month. $100,000 and over: once a year on 20 August.",
+      "next_closes": [
+        {
+          "date": "2026-12-20",
+          "time": null,
+          "label": "monthly close, under $100,000"
+        }
+      ]
+    },
+    "apply_url": "https://tet.fluxx.io/",
+    "source_url": "https://www.taranakielectricitytrust.co.nz/grants/",
+    "source_quote": "Applications for under $100,000 close on the 20th of each month.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "20 December 2026 is a Sunday; no time of day is published. Apply through the TET Fluxx portal. Large ($100,000+) applications closed 20 August 2026. Strategic Project Grants open all year. Tertiary scholarships and mobility scooter grants are for individuals."
+  },
+  {
+    "id": "trc-landowner-funding-assistance",
+    "funder": "Taranaki Regional Council",
+    "fund": "Landowner funding assistance (biodiversity, wetlands, erosion and riparian programmes)",
+    "type": "council",
+    "areas": [
+      "New Plymouth District",
+      "Stratford District",
+      "South Taranaki District"
+    ],
+    "area_note": "Taranaki region. Some programmes are limited to certain catchments or zones.",
+    "who_can_apply": "Landowners, including groups that own or manage land, protecting native ecosystems, wetlands, erosion-prone hill country or stream banks. Programme-based, not a general community grant.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No rounds or closing dates published; call the council to check eligibility.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.trc.govt.nz/environment/working-together/landowner-funding-assistance",
+    "source_url": "https://www.trc.govt.nz/environment/working-together/landowner-funding-assistance",
+    "source_quote": "To check if your project is eligible for funding, please call the Council",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Covers Key Native Ecosystem support, Towards Predator-Free Taranaki trap subsidies, Environmental Enhancement Grants and Wetland Consent Fund, the STRESS erosion scheme and riparian catchment funding. The page shows no dates and does not say open all year. The site blocks some automated readers; it loaded on 3 December 2026."
+  },
+  {
+    "id": "wdc-rural-community-grant-fund",
+    "funder": "Whanganui Rural Community Board (Whanganui District Council)",
+    "fund": "Rural Community Grant Fund",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": "Rural areas of Whanganui District.",
+    "who_can_apply": "Rural community projects. Priority to community organisations, charities, not-for-profit societies, iwi, marae, schools and social enterprises. At least 50% co-funding needed (volunteer time counts).",
+    "amounts": "Up to $1,000 per project",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Available each year until the pool runs out; considered at the next board meeting.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Rural-Community-Grant-Fund",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Rural-Community-Grant-Fund",
+    "source_quote": "Once the funding pool is exhausted, applications will close for the year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Paper application form on the page. One application per project per year. Contact democracy@whanganui.govt.nz or 06 349 3152."
+  },
+  {
+    "id": "wdc-creative-communities",
+    "funder": "Whanganui District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Local arts projects meeting Creative New Zealand criteria. See the application guide for who can apply.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-05",
+          "time": null,
+          "label": "opens Monday 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Creative-Communities-Scheme",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Creative-Communities-Scheme",
+    "source_quote": "Close: Friday, 5 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Opens Monday 1 February 2027. For projects taking place 3 April 2027 to 3 April 2028. Apply online, by email or by post; the official form is available a month before the round opens. The council suggests talking to its community activator first."
+  },
+  {
+    "id": "wdc-welcoming-activities-grant",
+    "funder": "Whanganui District Council",
+    "fund": "Welcoming Activities Grant",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups, organisations and collaborations based in Whanganui District whose activity benefits newcomers (recent migrants, former refugees, international students).",
+    "amounts": "Up to $1,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Four rounds a year, closing 31 July, 30 September, 28 February and 30 April.",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "round 3"
+        },
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "round 4"
+        }
+      ]
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Welcoming-Communities/Welcoming-Activities-Grant",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Welcoming-Communities/Welcoming-Activities-Grant",
+    "source_quote": "The Welcoming Activities Grant is offered through four funding rounds each year",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The rounds table gives day and month only. 28 February 2027 is a Sunday. Applicants notified by 1 March (round 3) and 14 May (round 4). Not for groups that had a Welcoming grant in the past 12 months."
+  },
+  {
+    "id": "wdc-sport-and-recreation-facilities-fund",
+    "funder": "Whanganui District Council",
+    "fund": "Sport and Recreation Facilities Fund",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Groups improving council-owned or part-owned sport and recreation facilities in Whanganui District. Must have other funding partners.",
+    "amounts": "Council share up to 30 to 40% of project cost",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 30 April and 30 September annually.",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Sport-and-Recreation-Facilities-Fund",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Sport-and-Recreation-Facilities-Fund",
+    "source_quote": "There are two funding rounds per year. Applications close on: 30 April (annually)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Outcome advised by 13 June (April round) and 8 November (September round). Printable application form on the page."
+  },
+  {
+    "id": "wdc-community-climate-action-fund",
+    "funder": "Whanganui District Council",
+    "fund": "Community Climate Action Fund",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community organisations, iwi or hapū groups, schools and early childhood centres, social enterprises and not-for-profit businesses.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "The 2026 round ran 1 September to 13 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Community-Climate-Action-Fund",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Community-Climate-Action-Fund",
+    "source_quote": "Close: 13 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Seed funding for not-for-profit climate action projects. Closed; next round not yet published."
+  },
+  {
+    "id": "wdc-community-contracts",
+    "funder": "Whanganui District Council",
+    "fund": "Community Contracts",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups and organisations partnering with the council to deliver health, safety and wellbeing services.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 31 July each year.",
+      "next_closes": [
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": "opens 1 July 2027"
+        }
+      ]
+    },
+    "apply_url": "https://wdc.whanganui.govt.nz/CommunityContract/register.aspx",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Community-Contracts",
+    "source_quote": "The funding round is open from 1-31 July annually",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Quote has an en dash swapped for a hyphen. 31 July 2027 is a Saturday. Register the organisation online first. No late applications."
+  },
+  {
+    "id": "wdc-heritage-grant-fund",
+    "funder": "Whanganui District Council",
+    "fund": "Heritage Grant Fund",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Owners of heritage buildings listed in the District Plan (or exceptional cases), including council or Crown buildings used by non-government organisations.",
+    "amounts": "Up to 50% of costs over $15,000, or up to 80% under $15,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. The latest round closed 31 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Heritage-Grant-Fund",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Heritage-Grant-Fund",
+    "source_quote": "Applications close on 31 October 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "External heritage enhancement work only. The page still refers to the 2024/2025 year for the $150,000 pool. Next round not yet published. heritagegrantfund@whanganui.govt.nz."
+  },
+  {
+    "id": "wdc-public-art-fund",
+    "funder": "Whanganui District Council",
+    "fund": "Public Art Fund",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Artists and community partners delivering site-specific public art in Whanganui. Match funding (cash or in-kind) equal to the request is required.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-05-07",
+          "time": null,
+          "label": "opens Monday 5 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Public-Art-Fund",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Public-Art-Fund",
+    "source_quote": "Close: Friday, 7 May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For projects 1 July 2027 to 1 July 2028. Book a time with the fund manager first. Recent grants ranged $7,000 to $30,000."
+  },
+  {
+    "id": "wdc-event-funding",
+    "funder": "Whanganui District Council",
+    "fund": "Event Funding",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Event organisers whose events bring economic benefit and visitors to Whanganui.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Application window opens 1 April and closes 31 May, for events from 1 July to 30 June.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Event-Funding",
+    "source_url": "https://www.whanganui.govt.nz/Community-and-Places/Funding-Opportunities/Event-Funding",
+    "source_quote": "will open 1 April and close 31 May",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page gives no year. Decisions in June. Extra windows may open if money remains. Email the application form to the address on the page."
+  },
+  {
+    "id": "wdc-waste-minimisation-fund",
+    "funder": "Whanganui District Council",
+    "fund": "Waste Minimisation Fund",
+    "type": "council",
+    "areas": [
+      "Whanganui District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community-led, public-good and commercial waste minimisation projects in Whanganui District.",
+    "amounts": "Up to 60% of project cost for community projects (40% commercial); $60,000 a year across two rounds",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year; both 2026 rounds have closed.",
+      "next_closes": []
+    },
+    "apply_url": "https://wdc.whanganui.govt.nz/grants/wasteminimisation/2026.aspx",
+    "source_url": "https://www.whanganui.govt.nz/Services/Recycling-and-Rubbish/Waste-Minimisation-Fund",
+    "source_quote": "Both of the 2026 rounds have now closed. The next opportunity will be in 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Late or out-of-cycle applications may be considered in special cases. Contact wasteteam@whanganui.govt.nz."
+  },
+  {
+    "id": "pncc-community-led-initiatives-fund",
+    "funder": "Palmerston North City Council",
+    "fund": "Community-Led Initiatives Fund 2026-27",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Registered organisations (charitable trust, incorporated society or social enterprise). Unregistered groups can apply under an umbrella organisation.",
+    "amounts": "Average $500 to $10,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open all year until the fund is used up.",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "5pm",
+          "label": "or earlier if the fund runs out"
+        }
+      ]
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/CLIF2026-2027",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Community-Led-Initiatives-Fund",
+    "source_quote": "Applications are open throughout the year until the fund is fully allocated",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "SmartyGrants round closes 5pm Wednesday 30 June 2027. Apply at least two months before the project starts. Priority for small, public projects led by or benefiting Māori, Pasifika, ethnic and former refugee communities, disabled people, rainbow communities, young or older people."
+  },
+  {
+    "id": "pncc-creative-communities",
+    "funder": "Palmerston North City Council",
+    "fund": "Creative Communities Scheme (round 2, 2026/27)",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Arts and cultural projects taking place within Palmerston North City Council boundaries. Not projects already funded by Creative New Zealand.",
+    "amounts": "$111,765 total pool for 2026/27; last round grants $1,200 to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "opens Monday 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Creative-Communities-Scheme",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Creative-Communities-Scheme",
+    "source_quote": "open from Monday 1 February to Sunday 28 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Weekdays on the page match the dates. Applications through SmartyGrants once the round opens."
+  },
+  {
+    "id": "pncc-arts-event-fund",
+    "funder": "Palmerston North City Council",
+    "fund": "Arts Event Fund 2026-27",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Organisers of arts events of regional or national significance held in Palmerston North. First-time applicants welcome.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open all year until the fund is used up.",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "5pm",
+          "label": "or earlier if the fund runs out"
+        }
+      ]
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/ArtsEvent2026_27",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Event-Fund",
+    "source_quote": "Applications are open throughout the year until the fund is fully allocated",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "SmartyGrants round closes 5pm 30 June 2027. Events must have the arts as the central focus and bring economic benefit to the city. 2025-26 pool was $53,550."
+  },
+  {
+    "id": "pncc-development-subsidy-fund",
+    "funder": "Palmerston North City Council",
+    "fund": "Development Subsidy Fund 2026-2027",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Local community and voluntary organisations based in Palmerston North developing land, buildings or facilities they own.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Opens at the start of the financial year and stays open until fully allocated.",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "4pm",
+          "label": "or earlier if the fund runs out"
+        }
+      ]
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/DevelopmentSubsidyFund",
+    "source_url": "https://pncc.smartygrants.com.au/DevelopmentSubsidyFund",
+    "source_quote": "Submissions close at 4:00pm 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Helps with development contributions, building consents and resource consents. The fund page (https://www.pncc.govt.nz/Community/Community-funding/Development-Subsidy-Fund) links to an older 2025-2026 form address."
+  },
+  {
+    "id": "pncc-promoting-palmy-heritage",
+    "funder": "Palmerston North City Council",
+    "fund": "Natural and Cultural Heritage Incentive Fund: Promoting Palmy Heritage 2026-2027",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community-led heritage education, research or promotion projects.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "4pm",
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/PromotingPalmyHeritage26-27",
+    "source_url": "https://pncc.smartygrants.com.au/PromotingPalmyHeritage26-27",
+    "source_quote": "Submissions close at 4:00pm 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fund page: https://www.pncc.govt.nz/Community/Community-funding/Natural-and-Cultural-Heritage-Incentive-Fund. The council recommends talking to its heritage team first (heritagefund@pncc.govt.nz)."
+  },
+  {
+    "id": "pncc-heritage-owner-grants",
+    "funder": "Palmerston North City Council",
+    "fund": "Natural and Cultural Heritage Incentive Fund: Strengthening and Protecting Palmy Heritage, Notable Palmy Trees 2026-2027",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Owners of heritage buildings, sites, street character buildings or notable trees listed in the District Plan.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "4pm",
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/",
+    "source_url": "https://pncc.smartygrants.com.au/StrentheningPalmyHeritage26-27",
+    "source_quote": "Submissions close at 4:00pm 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fund page: https://www.pncc.govt.nz/Community/Community-funding/Natural-and-Cultural-Heritage-Incentive-Fund. SmartyGrants rounds: Strengthening and Protecting close 4pm 30 June 2027; Notable Palmy Trees shows \"4:00am 30 June 2027\", probably a typo, so apply earlier. Strengthening (earthquake-prone heritage buildings) is the top priority."
+  },
+  {
+    "id": "pncc-sponsorship-fund",
+    "funder": "Palmerston North City Council",
+    "fund": "Sponsorship Fund",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Legal entities (trusts, companies, incorporated societies) with an activity, project or event of regional or national importance that profiles Palmerston North and brings visitors.",
+    "amounts": "Up to $10,000, and no more than 50% of total funding",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open now; enquire first. No closing date published.",
+      "next_closes": []
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/SPFenquiry2026",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Sponsorship-Fund",
+    "source_quote": "This fund is now open for applications.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Send an enquiry through SmartyGrants first. Must show quantifiable economic benefit (for example 200+ visitors staying a night)."
+  },
+  {
+    "id": "pncc-major-events-fund",
+    "funder": "Palmerston North City Council",
+    "fund": "Major Events Fund",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Events that showcase Palmerston North and increase visitors.",
+    "amounts": "$10,000 to $30,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Closed; enquiries accepted and applicants may be invited to apply.",
+      "next_closes": []
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/MEFEnquiry",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Major-Events-Fund",
+    "source_quote": "Applications are now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fill out the enquiry form; the council invites full applications where suitable. Contact mef@pncc.govt.nz."
+  },
+  {
+    "id": "pncc-resource-recovery-fund",
+    "funder": "Palmerston North City Council",
+    "fund": "Resource Recovery Fund",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups and small businesses with projects in Palmerston North that reduce, reuse or recycle waste.",
+    "amounts": "$2,500 to $15,000 per project; $40,000 a year",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Contestable once a year.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Resource-Recovery-Fund",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Resource-Recovery-Fund",
+    "source_quote": "Our resource recovery fund is currently closed for new applications",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round not yet published. Ideas welcome at resourcerecoveryfund@pncc.govt.nz."
+  },
+  {
+    "id": "pncc-strategic-priority-grants",
+    "funder": "Palmerston North City Council",
+    "fund": "Strategic Priority Grants",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community organisations, including social enterprises, whose outcomes contribute to the council's goals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Three-year grants running 1 July 2025 to 30 June 2028.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Strategic-Priority-Grants",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Strategic-Priority-Grants",
+    "source_quote": "Applications are now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Current grants run to 30 June 2028. Next round not yet announced."
+  },
+  {
+    "id": "pncc-arts-heart-scheme",
+    "funder": "Palmerston North Performing Arts Trust (administered by Palmerston North City Council)",
+    "fund": "Arts Heart Educational Development Project Scheme",
+    "type": "foundation",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Performing arts organisations running workshops, summer schools or master classes for talented young performers.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual round. The 2026 round closed 4pm Monday 7 September 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Heart-Educational-Development-Project-Scheme",
+    "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Heart-Educational-Development-Project-Scheme",
+    "source_quote": "Applications for the 2026 funding round closed at 4pm on Monday 7 September.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round not yet announced. First-time applicants encouraged."
+  },
+  {
+    "id": "pncc-community-development-small-grants",
+    "funder": "Te Pū Harakeke Community Collective Manawatū (for Palmerston North City Council)",
+    "fund": "Community Development Small Grants Fund",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Local communities (under an umbrella entity) and for-purpose organisations based in Palmerston North. Not sports clubs, political parties or public sector bodies.",
+    "amounts": "Up to $5,000 excluding GST for essential administration costs",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual round; the next opens 1 May 2027.",
+      "next_closes": []
+    },
+    "apply_url": "https://tepuharakeke.org.nz/what-we-do/funding",
+    "source_url": "https://tepuharakeke.org.nz/what-we-do/funding",
+    "source_quote": "The new funding round will open 01 May 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Council fund run by Te Pū Harakeke. Covers audit, insurance, rent, power, stationery and volunteer costs. Not wages or capital items. Priority to smaller (Tier 3 and 4) charities."
+  },
+  {
+    "id": "pncc-community-development-emergency-grant",
+    "funder": "Te Pū Harakeke Community Collective Manawatū (for Palmerston North City Council)",
+    "fund": "Community Development Emergency Grant",
+    "type": "council",
+    "areas": [
+      "Palmerston North City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Groups meeting the Small Grants Fund criteria that face unexpected costs or loss of revenue threatening their survival.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Considered as needed, usually within two weeks.",
+      "next_closes": []
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/SGF-EmergencyGrant-FY2026-27",
+    "source_url": "https://tepuharakeke.org.nz/what-we-do/funding",
+    "source_quote": "We will endeavour to consider applications within two weeks of the request.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Very small pool. Administration costs only. The SmartyGrants form for 2026/27 closes at midnight 30 June 2027. Email Te Pū Harakeke first to discuss."
+  },
+  {
+    "id": "manawatu-dc-community-development-one-off-fund",
+    "funder": "Manawatū District Council",
+    "fund": "Community Development One-Off Fund",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": "Projects in the Manawatū rating district (council map on the page).",
+    "who_can_apply": "Preferably incorporated societies or registered charitable trusts; individuals, groups, volunteer-led organisations and networks considered.",
+    "amounts": "Up to $5,000; $25,769 in 2026/27 across two rounds",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: 1 to 30 March and 1 to 30 August.",
+      "next_closes": [
+        {
+          "date": "2027-03-30",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mdc.smartygrants.com.au",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/community-development-one-off-fund",
+    "source_quote": "Rounds open 1st March - 30th March and 1st August - 30th August annually.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "A fund can only pay once for the same project or service. Not large capital works or wages for ongoing operations."
+  },
+  {
+    "id": "manawatu-dc-creative-communities",
+    "funder": "Manawatū District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups, for arts projects in the Manawatū rating district.",
+    "amounts": "$36,772 in 2026/27 across two rounds (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 31 August.",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mdc.smartygrants.com.au",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/creative-communities-scheme",
+    "source_quote": "Rounds close on 31st March and 31st of August annually.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Apply through the council SmartyGrants portal."
+  },
+  {
+    "id": "manawatu-dc-event-fund",
+    "funder": "Manawatū District Council",
+    "fund": "Event Fund",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Preferably incorporated societies or charitable trusts; individuals, volunteer groups, schools, clubs and networks considered. Events must be in the Manawatū rating district.",
+    "amounts": "$119,000 in 2026/27 across three rounds (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Three rounds a year: 1 to 30 March, 1 to 30 June, 1 to 30 September.",
+      "next_closes": [
+        {
+          "date": "2027-03-30",
+          "time": null,
+          "label": "opens 1 March 2027"
+        },
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "opens 1 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mdc.smartygrants.com.au",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/event-fund",
+    "source_quote": "Rounds open 1st March - 30th March, 1st June - 30th June",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Not for private or profit-making events, prizes, alcohol or capital works."
+  },
+  {
+    "id": "manawatu-dc-priority-services-grants",
+    "funder": "Manawatū District Council",
+    "fund": "Priority Services Grants",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Organisations delivering essential services, programmes or activities across the Manawatū rating district.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Three-year grants; next open October 2027.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mdc.govt.nz/services/community-funding/priority-services-grants",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/priority-services-grants",
+    "source_quote": "Next open for applications in October 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Current contracts run 2026 to 2028."
+  },
+  {
+    "id": "manawatu-dc-school-pools-fund",
+    "funder": "Manawatū District Council",
+    "fund": "School Pools Fund",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Schools in the Manawatū rating district whose pool is open for community use.",
+    "amounts": "Up to $300 for pool chemicals; $2,102 in 2026/27",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, 1 to 30 September.",
+      "next_closes": [
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": "opens 1 September 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mdc.smartygrants.com.au",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/school-pools-fund",
+    "source_quote": "Round open 1st September - 30th September annually.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Pool chemicals only."
+  },
+  {
+    "id": "manawatu-dc-urupa-and-private-cemetery-fund",
+    "funder": "Manawatū District Council",
+    "fund": "Urupā and Private Cemetery Fund",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Recognised kaitiaki or managing groups of existing urupā, and trustees or caretakers of private cemeteries, in the Manawatū rating district.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, 15 May to 30 June.",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "opens 15 May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mdc.smartygrants.com.au",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/urupa-and-private-cemetery-fund",
+    "source_quote": "Round opens 15th May - 30th June annually.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Amount for the 2027 round not yet confirmed. For maintenance such as fencing, headstones, mowing and tracks."
+  },
+  {
+    "id": "manawatu-dc-waste-not-want-not-fund",
+    "funder": "Manawatū District Council",
+    "fund": "Waste Not Want Not Fund",
+    "type": "council",
+    "areas": [
+      "Manawatū District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups, businesses, researchers and individuals with waste minimisation projects in the Manawatū rating district.",
+    "amounts": "Individuals up to $15,000; 2027/28 pool not yet confirmed",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, 1 to 30 June.",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "opens 1 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mdc.smartygrants.com.au",
+    "source_url": "https://www.mdc.govt.nz/services/community-funding/waste-not-want-not-fund",
+    "source_quote": "Round opens 1st June - 30th June annually.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Three categories: community, innovation, business waste reduction. Not clean-ups (except waterway clean-ups tied to education) or landfill costs."
+  },
+  {
+    "id": "mercury-manawatu-community-fund",
+    "funder": "Mercury",
+    "fund": "Manawatū Community Fund",
+    "type": "other",
+    "areas": [
+      "Palmerston North City",
+      "Manawatū District"
+    ],
+    "area_note": "Communities near Mercury's wind farms above Ashhurst and Palmerston North; the application form map shows the area. Preference for places closest to the wind farms.",
+    "who_can_apply": "Organisations and projects benefiting local communities.",
+    "amounts": "$30,000 a year (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 31 October each year.",
+      "next_closes": [
+        {
+          "date": "2027-10-31",
+          "time": null,
+          "label": "opens 1 October 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/manawatu-community-fund",
+    "source_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/manawatu-community-fund",
+    "source_quote": "This fund is open from 1 October to 31 October each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The 2026 round has closed. 31 October 2027 is a Sunday. Apply with the PDF form on the page. The fund area may also reach Tararua District; check the map."
+  },
+  {
+    "id": "enm-environmental-initiatives-fund-small",
+    "funder": "Environment Network Manawatū (ENM)",
+    "fund": "Environmental Initiatives Fund: Small Grants 2026-27",
+    "type": "other",
+    "areas": [
+      "Palmerston North City",
+      "Manawatū District",
+      "Horowhenua District",
+      "Tararua District"
+    ],
+    "area_note": "Projects within the Manawatū River catchment: Palmerston North, Manawatū, most of Horowhenua and Tararua. Check the map on the ENM page.",
+    "who_can_apply": "Anyone, including individuals and small groups.",
+    "amounts": "Up to $1,000 plus GST",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Usually open all year while funds last.",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "midnight (end of day)",
+          "label": "or earlier if funds run out"
+        }
+      ]
+    },
+    "apply_url": "https://pncc.smartygrants.com.au/ENMEIFSmall2026-27",
+    "source_url": "https://pncc.smartygrants.com.au/ENMEIFSmall2026-27",
+    "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Run by ENM through the PNCC SmartyGrants portal. Guidelines: https://enm.org.nz/environmental-funding-criteria-and-f. One application per funding year (1 July to 30 June). No staffing costs in small grants. ENM office: admin@enm.org.nz, 06 355 0126."
+  },
+  {
+    "id": "enm-environmental-initiatives-fund-large",
+    "funder": "Environment Network Manawatū (ENM)",
+    "fund": "Environmental Initiatives Fund: Large Grants",
+    "type": "other",
+    "areas": [
+      "Palmerston North City",
+      "Manawatū District",
+      "Horowhenua District",
+      "Tararua District"
+    ],
+    "area_note": "Projects within the Manawatū River catchment: Palmerston North, Manawatū, most of Horowhenua and Tararua.",
+    "who_can_apply": "Organisations (legal entity helps but is not required; umbrella organisations accepted).",
+    "amounts": "$1,000 to $15,000 plus GST",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Open February to mid-March each year.",
+      "next_closes": []
+    },
+    "apply_url": "https://enm.org.nz/environmental-funding-criteria-and-f",
+    "source_url": "https://enm.org.nz/environmental-funding-criteria-and-f",
+    "source_quote": "Large Grants ($1,000 - $15,000): Open from February to mid-March each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Exact 2027 opening and closing dates not published yet. Staffing costs allowed if tied to the project."
+  },
+  {
+    "id": "horowhenua-community-events-and-programmes-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Community Events and Programmes Fund (round 2)",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community not-for-profit and voluntary organisations, community and social development programmes, and individuals. Not schools or major events.",
+    "amounts": "Average $500 to $3,000; $40,000 this round",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-03",
+          "time": "11.59pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Community-Events-and-Programmes-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Community-Events-and-Programmes-Fund",
+    "source_quote": "Round two: 1 February to 3 March 2027, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Wednesday 3 March 2027. Projects can't start before May 2027. The Grants Timeframes page (https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Grants-Timeframes) gives the same date."
+  },
+  {
+    "id": "horowhenua-creative-communities",
+    "funder": "Horowhenua District Council",
+    "fund": "Creative Communities Scheme (round 2)",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups with local arts projects.",
+    "amounts": "No set limit; most grants under $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-10",
+          "time": "11.59pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Creative-Communities-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Creative-Communities-Fund",
+    "source_quote": "Round two: 1 February to 10 March 2027, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Wednesday 10 March 2027. Projects can't start before May 2027."
+  },
+  {
+    "id": "horowhenua-waste-minimisation-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Waste Minimisation Grant (round 2)",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Organisations with waste minimisation projects in Horowhenua. Not groups with unfinished projects or overdue reports from a past round.",
+    "amounts": "$10,000 a year across two rounds (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-03",
+          "time": "11.59pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Waste-Minimisation-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Waste-Minimisation-Fund",
+    "source_quote": "Round two: 1 February to 3 March 2027, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Wednesday 3 March 2027. Projects can't start before May 2027."
+  },
+  {
+    "id": "horowhenua-urupa-whanau-maintenance-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Urupā Whānau Maintenance Fund",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Smaller whānau urupā in Horowhenua (proof of title or Māori Land Court record needed). The 12 Horowhenua marae get separate non-contestable grants.",
+    "amounts": "$30,000 a year in total, of which $24,000 is non-contestable marae grants",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-03",
+          "time": "11.59pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Urupa-Whanau-Maintenance-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Urupa-Whanau-Maintenance-Fund",
+    "source_quote": "1 February to 3 March 2027, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "One round a year. Projects can't start before May 2027."
+  },
+  {
+    "id": "horowhenua-foxton-beach-endowment-fund",
+    "funder": "Te Awahou Foxton Community Board (Horowhenua District Council)",
+    "fund": "Foxton Beach Endowment Fund (round 2)",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": "Projects in the Kere Kere Ward that benefit Foxton Beach.",
+    "who_can_apply": "Community groups, trusts, incorporated societies, charities, community-led groups and iwi and hapū organisations with a clear Foxton Beach connection. Not projects mainly benefiting individuals.",
+    "amounts": "Up to 50% of the fund's income each round (the August 2026 round had up to $107,000)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": "11.59pm",
+          "label": "opens 1 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Apply-for-Foxton-Beach-Endowment-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Apply-for-Foxton-Beach-Endowment-Fund",
+    "source_quote": "Round two: 1 March to 31 March 2027, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Wednesday 31 March 2027. Not for day-to-day running costs, salaries or asset maintenance. Projects should expect to self-fund up to 50%."
+  },
+  {
+    "id": "horowhenua-major-events-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Horowhenua Major Events Fund",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Organisers of events that bring visitors and economic benefit to Horowhenua; preference for Tier One events.",
+    "amounts": "$50,000 a year (total pool)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open from 1 July until the year's funding is fully allocated.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Horowhenua-Major-Events-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Horowhenua-Major-Events-Fund",
+    "source_quote": "Applications remain open until the available funding has been fully allocated.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Cannot apply once the event has started."
+  },
+  {
+    "id": "horowhenua-operations-and-small-assets-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Operations and Small Assets Fund",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community not-for-profit and voluntary organisations and community programmes.",
+    "amounts": "Average $500 to $3,000; $50,000 a year",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; the 2026 round ran 1 to 31 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Operations-and-Small-Assets-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Operations-and-Small-Assets-Fund",
+    "source_quote": "Round one: 1 August to 31 August 2026, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed; the next round is expected in August 2027 but no date is published."
+  },
+  {
+    "id": "horowhenua-rural-halls-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Rural Halls Grant",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "The nine original Horowhenua rural hall societies first; other community hubs, marae and facilities at lower priority.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; the 2026 round ran 1 to 31 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Rural-Halls-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Rural-Halls-Fund",
+    "source_quote": "Round one: 1 August to 31 August 2026, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed until the next round. Hall insurance costs are eligible at low priority."
+  },
+  {
+    "id": "horowhenua-shannon-community-development-trust",
+    "funder": "Shannon Community Development Trust (Horowhenua District Council)",
+    "fund": "Shannon Community Development Grant",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": "Shannon township residents only.",
+    "who_can_apply": "Organisations and individuals providing cultural, sporting, environmental or social services to the Shannon area.",
+    "amounts": "Usually $300 to $2,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; the 2026 round ran 1 August to 10 September 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Shannon-Community-Development-Trust",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Shannon-Community-Development-Trust",
+    "source_quote": "Round one: 1 August to 10 September 2026, 11.59pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed until the next round. An applicant representative may be asked to attend the trust meeting."
+  },
+  {
+    "id": "horowhenua-youth-empowerment-fund",
+    "funder": "Horowhenua District Council",
+    "fund": "Youth Empowerment Fund",
+    "type": "council",
+    "areas": [
+      "Horowhenua District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Young people aged 13 to 24 who live or go to school in Horowhenua, with a fund-holder such as a school or organisation. Community projects and group development (up to $2,000) and personal development (up to $500).",
+    "amounts": "Up to $2,000 for projects; $17,000 a year",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026: open 1 February to 31 October with cut-offs 30 April, 31 July and 31 October.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Youth-Empowerment-Fund",
+    "source_url": "https://www.horowhenua.govt.nz/CommunityPlaces/Grants-Community-Funding/Council-Facilitated-Funds/Youth-Empowerment-Fund",
+    "source_quote": "Applications are open throughout the school year from 1 February 2026 to 31 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The 2026 fund has closed. 2027 dates not yet published."
+  }
+]
