@@ -109,6 +109,15 @@ for (const rec of records) {
   if (first && first.id !== rec.id) note('warn', rec, 'Looks like the same fund as ' + first.id + ' in ' + first.__file);
   else if (!first) byName.set(key, rec);
 }
+// Two files pointing at the same official page with a similar fund name.
+const pageKey = (u) => String(u || '').replace(/^https?:\/\/(www\.)?/, '').replace(/[\/#?]+$/, '').toLowerCase();
+const byPage = new Map();
+for (const rec of records) {
+  const key = pageKey(rec.source_url) + ' | ' + norm(rec.fund).split(' ').slice(0, 2).join(' ');
+  const first = byPage.get(key);
+  if (first && first.__file !== rec.__file) note('warn', rec, `Same source page and a similar name to ${first.id} in ${first.__file}. Check it is not the same fund twice`);
+  else if (!first) byPage.set(key, rec);
+}
 
 // ---------- helpers ----------
 const DAY = 86400000;

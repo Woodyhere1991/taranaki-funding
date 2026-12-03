@@ -1707,36 +1707,6 @@
     "notes": "Grants page says community grants are now closed. Exact 2027 dates are not published, and the site banner still shows an old 2022 date. Phone 04 569 6113 for forms."
   },
   {
-    "id": "nikau-foundation-grants-round",
-    "funder": "Nikau Foundation",
-    "fund": "Annual Grants Round",
-    "type": "foundation",
-    "areas": [
-      "Wellington City",
-      "Porirua City",
-      "Lower Hutt City",
-      "Upper Hutt City",
-      "Kāpiti Coast District",
-      "Masterton District",
-      "Carterton District",
-      "South Wairarapa District"
-    ],
-    "area_note": "Organisations based in, or delivering a large part of their services in, the Greater Wellington region.",
-    "who_can_apply": "Organisations with a charitable purpose. Not individuals. Few funds for schools, sport, arts, music or scouts.",
-    "amounts": "Usually $3,000 to $7,500; up to $30,000 for work in Porirua",
-    "schedule": {
-      "kind": "closed",
-      "pattern": "One grants round a year",
-      "next_closes": []
-    },
-    "apply_url": "https://www.nikaufoundation.nz/funding-hub",
-    "source_url": "https://www.nikaufoundation.nz/funding-hub",
-    "source_quote": "Applications for our 2026 Grants Round are now closed.",
-    "checked_on": "2026-12-03",
-    "confidence": "partly",
-    "notes": "2027 round dates not published. One application per organisation (branches may each apply). Region-wide, so it may also appear in the regional file. Enquiries: grants@nikaufoundation.nz."
-  },
-  {
     "id": "tg-macarthy-general-grants",
     "funder": "TG Macarthy Trust (administered by Public Trust)",
     "fund": "General Grants (contestable)",

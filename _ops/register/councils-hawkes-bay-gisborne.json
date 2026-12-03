@@ -981,32 +981,6 @@
     "notes": "The apply button is added to the page on 15 February 2027. Decisions before 28 April 2027."
   },
   {
-    "id": "hawkes-bay-foundation-annual-round",
-    "funder": "Hawke's Bay Foundation",
-    "fund": "Annual Funding Round (includes The Tindall Foundation)",
-    "type": "foundation",
-    "areas": [
-      "Napier City",
-      "Hastings District",
-      "Central Hawke's Bay District",
-      "Wairoa District"
-    ],
-    "area_note": "Hawke's Bay Regional Council area: Hastings, Napier, Wairoa and Central Hawke's Bay.",
-    "who_can_apply": "Registered charities or groups with a charitable purpose. Excluded: individuals, schools, general marae operations, animal welfare, groups serving very few people.",
-    "amounts": "Up to $15,000 unless Trustees approve more",
-    "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "One round a year, opening early May and closing early June.",
-      "next_closes": []
-    },
-    "apply_url": "https://hawkesbayfoundation.org.nz/grant/how-to-apply-for-funding/",
-    "source_url": "https://hawkesbayfoundation.org.nz/grant/how-to-apply-for-funding/",
-    "source_quote": "Applications open early May and close early June each year.",
-    "checked_on": "2026-12-03",
-    "confidence": "partly",
-    "notes": "2026 round closed. Exact 2027 dates not published; the infoodle application form was not active on 3 Dec 2026. Decisions in early September."
-  },
-  {
     "id": "joan-fernie-charitable-trust",
     "funder": "Joan Fernie Charitable Trust",
     "fund": "Annual Community Funding Round",
