@@ -93,11 +93,21 @@ for (const rec of records) {
   }
   for (const text of strings({ ...rec, apply_url: '', source_url: '' })) {
     const mail = text.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}/);
-    if (mail && !/^(grants?|info|funding|admin|enquir|office|hello|contact|applications?|community|trust|support)/i.test(mail[0])) {
+    if (mail && /^[a-z]+[._][a-z]+@/i.test(mail[0])) {
       note('warn', rec, `Check this email is a generic one, not a person: ${mail[0]}`);
       break;
     }
   }
+}
+
+// The same fund written up by two researchers, under two ids.
+const norm = (t) => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const byName = new Map();
+for (const rec of records) {
+  const key = norm(rec.funder) + ' | ' + norm(rec.fund);
+  const first = byName.get(key);
+  if (first && first.id !== rec.id) note('warn', rec, 'Looks like the same fund as ' + first.id + ' in ' + first.__file);
+  else if (!first) byName.set(key, rec);
 }
 
 // ---------- helpers ----------
