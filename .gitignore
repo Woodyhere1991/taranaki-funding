@@ -5,3 +5,4 @@ _qa-output/
 node_modules/
 
 _ops/register/_build/
+_ops/register/_snapshots/

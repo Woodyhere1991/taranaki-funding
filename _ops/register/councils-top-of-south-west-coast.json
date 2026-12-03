@@ -1,0 +1,944 @@
+[
+  {
+    "id": "nelson-creative-communities",
+    "funder": "Nelson City Council (administered by Hiwa, formerly Arts Council Nelson)",
+    "fund": "Nelson City Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": "Projects in Nelson City. Tasman has its own separate scheme.",
+    "who_can_apply": "Groups or individuals with arts projects that meet the participation, diversity or young people criteria.",
+    "amounts": "Usually up to $1,500, larger requests considered",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Three rounds a year, closing 11 March, 10 July and 11 November.",
+      "next_closes": [
+        {
+          "date": "2027-03-11",
+          "time": null,
+          "label": "for projects mid-April to mid-August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.acn.org.nz/funding",
+    "source_url": "https://www.acn.org.nz/funding",
+    "source_quote": "11th of March - for projects taking place between mid-April & mid-August.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The 11 March 2027 date (a Thursday) comes from the yearly closing-date list on the Hiwa page; no year is printed. Quote has an en dash swapped for a hyphen. Email the application form to Hiwa (form and guide on the page). The council page says the three rounds close in July, November and April, which differs from the Hiwa page (March); Hiwa runs the scheme and lists exact dates. Decisions usually within five weeks."
+  },
+  {
+    "id": "nelson-arts-heritage-partnership-grant",
+    "funder": "Nelson City Council",
+    "fund": "Arts/Heritage Partnership Grant Fund",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": "Activities must be inside the Nelson City Council area.",
+    "who_can_apply": "Community groups and individuals delivering arts or heritage projects. Around 50% match funding expected (volunteer time counts).",
+    "amounts": "Generally $500 to $4,000",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open year round until funding runs out; assessed on a rolling basis.",
+      "next_closes": []
+    },
+    "apply_url": "https://ncc.smartygrants.com.au/httpsshapenelsongovtnzarts-heritage-partner",
+    "source_url": "https://www.nelson.govt.nz/5community/3funding/artsheritage/artsheritage-partnership-grant-fund",
+    "source_quote": "This fund is open year round or until the funding is exhausted.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Half the pool is ringfenced for Toi Māori or Taonga Tuku Iho Māori projects. Face to face application hui can be booked. The page still quotes the 2023/24 pool ($50,000). Projects must be delivered in the current July to June year."
+  },
+  {
+    "id": "nelson-community-events-fund",
+    "funder": "Nelson City Council",
+    "fund": "Community Events Fund",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Organisations running community events in Nelson.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Several closing dates a year; 2026 rounds closed 12 April, 14 June and 4 October.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/community-events-fund",
+    "source_url": "https://www.nelson.govt.nz/5community/3funding/community/community-events-fund",
+    "source_quote": "funding decisions being made twice each year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "All 2026 rounds listed have closed (last one 4 October 2026, decision 3 November 2026). No 2027 dates published yet. Late applications are unlikely to be accepted."
+  },
+  {
+    "id": "nelson-community-investment-fund-small-grants",
+    "funder": "Nelson City Council",
+    "fund": "Community Investment Fund Small Grants",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups with projects in Nelson that reduce poverty, social isolation or housing hardship, or improve access to work and learning.",
+    "amounts": "Up to $10,000, most between $2,000 and $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "The 2026-27 round ran 15 June to 4 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/community-investment-fund",
+    "source_url": "https://www.nelson.govt.nz/5community/3funding/community/community-investment-fund/1community-investment-fund-small-grants-2024-25",
+    "source_quote": "open on 15 June 2026 and close on 4 October 2026 at midnight",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round closed at midnight 4 October 2026. No next round date published."
+  },
+  {
+    "id": "nelson-neighbourhood-project-grants",
+    "funder": "Nelson City Council",
+    "fund": "Neighbourhood Project Grants",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": "Projects within Nelson City Council boundaries, led by people living there.",
+    "who_can_apply": "Informal and formal neighbourhood and community groups; individuals can talk to the team. 50% match required. Schools only with clear neighbourhood benefit.",
+    "amounts": "Up to $500 matching funds",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Any time of year until the annual budget is spent.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/neighbourhood-project-grants",
+    "source_url": "https://www.nelson.govt.nz/5community/3funding/community/neighbourhood-project-grants",
+    "source_quote": "Applications can be made at any time of the year",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Contact the Community Partnerships team first to check funds remain (phone 03 539 5573)."
+  },
+  {
+    "id": "nelson-environmental-grant-programme",
+    "funder": "Nelson City Council",
+    "fund": "Environmental Grant Programme",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": "Projects inside the Nelson City Council boundary (not Richmond).",
+    "who_can_apply": "Groups and individuals, including landowners, restoring or protecting the local environment. Not CCOs.",
+    "amounts": "Up to $20,000 per project; under $5,000 more likely to succeed except erosion projects",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year; the 2026-27 round ran 7 September to 5 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.nelson.govt.nz/6environment/environmental-grant-programme",
+    "source_url": "https://www.nelson.govt.nz/6environment/environmental-grant-programme",
+    "source_quote": "5th October 2026 - Applications close",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed. Next round not yet published. Quote has an en dash swapped for a hyphen. Support can be money, ecological advice, traps or native plants. Contact nelson.nature@ncc.govt.nz."
+  },
+  {
+    "id": "nelson-climate-change-grant",
+    "funder": "Nelson City Council",
+    "fund": "Climate Change Grant",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups and businesses with projects that cut emissions or build climate resilience in Nelson.",
+    "amounts": "$50,000 total pool (2025/26)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.nelson.govt.nz/6environment/climate-change/climate-change-grants",
+    "source_url": "https://www.nelson.govt.nz/6environment/climate-change/climate-change-grants",
+    "source_quote": "Climate Change Grant - 2025/2026 has now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No date for a next round. Email climatechangeteam@ncc.govt.nz to be told when it reopens."
+  },
+  {
+    "id": "nelson-matariki-community-grant",
+    "funder": "Nelson City Council",
+    "fund": "Matariki Community Grant",
+    "type": "council",
+    "areas": [
+      "Nelson City"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community initiatives celebrating Matariki. Not individuals, private events, businesses, government agencies or political parties.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Yearly round; 2026 round ran 23 March to 27 April.",
+      "next_closes": []
+    },
+    "apply_url": "https://shape.nelson.govt.nz/matariki-community-grant",
+    "source_url": "https://shape.nelson.govt.nz/matariki-community-grant",
+    "source_quote": "The 2026 funding round opens Monday 23 March and closes on Monday 27 April.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed for 2026; the page shows the project as completed. 2027 dates not published. Weekdays on the page match the 2026 dates."
+  },
+  {
+    "id": "tasman-community-grants",
+    "funder": "Tasman District Council",
+    "fund": "Community Grants",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": "Projects in Tasman or benefiting Tasman residents.",
+    "who_can_apply": "Organisations, not individuals, for a specific project. Categories include community development, arts and heritage, events, youth, social services, environment, emergency services and sport facilities.",
+    "amounts": "Category pools $16,000 to $35,000; sport facility grants up to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Opens 1 May, closes 31 July each year.",
+      "next_closes": [
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": "2027 round (opens May 2027)"
+        }
+      ]
+    },
+    "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/community-grants",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/community-grants",
+    "source_quote": "Applications open on 1 May and close on 31 July each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page says 2026 grants are allocated and applications reopen in May 2027. 31 July 2027 is a Saturday, worked out from the yearly pattern; check the exact cut-off when the round opens. Late applications are not accepted."
+  },
+  {
+    "id": "tasman-creative-communities",
+    "funder": "Tasman District Council",
+    "fund": "Tasman Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Arts projects that meet the participation, diversity or young people criteria; see the scheme guide.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Three rounds a year, closing 10 March, 10 July and 10 November.",
+      "next_closes": [
+        {
+          "date": "2027-03-10",
+          "time": null,
+          "label": "March round"
+        }
+      ]
+    },
+    "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/creative-communities",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/creative-communities",
+    "source_quote": "Applications will be available soon via the SmartyGrants platform for the 10 March funding round.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Year not printed; 10 March 2027 is a Wednesday. Apply on SmartyGrants once the form is live. Nelson City projects use the separate Nelson scheme."
+  },
+  {
+    "id": "tasman-waste-minimisation-schools-community",
+    "funder": "Tasman District Council",
+    "fund": "Waste Minimisation Grant for Schools, Early Childhood Education and Community Groups",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Tasman schools, early childhood centres and community groups under a legal entity.",
+    "amounts": "Typically about $500, up to $1,000",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Applications open now; funds must be used within 12 months.",
+      "next_closes": []
+    },
+    "apply_url": "https://tasman.smartygrants.com.au/WMCA2627",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/waste-minimisation-grants/waste-minimisation-grant-for-schools-early-childhood-education-and-community-groups",
+    "source_quote": "Applications are open now.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Council suggests a phone chat with its waste consultant before applying."
+  },
+  {
+    "id": "tasman-waste-minimisation-events",
+    "funder": "Tasman District Council",
+    "fund": "Waste Minimisation Grants for Community Events",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Not-for-profits, schools, charities and voluntary community groups running events in Tasman. Not individuals.",
+    "amounts": "Up to $750",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year; apply 30 days before the event.",
+      "next_closes": []
+    },
+    "apply_url": "https://tasman.smartygrants.com.au/WasteMinEvents",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/waste-minimisation-grants/waste-minimisation-grants-for-community-events",
+    "source_quote": "Grants of up to $750 are available. Applications are open all year round",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funding must be used within six months."
+  },
+  {
+    "id": "tasman-waste-minimisation-projects",
+    "funder": "Tasman District Council",
+    "fund": "Waste Minimisation Projects Grant",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Legal entities such as schools, iwi, charities, businesses or social enterprises with larger waste projects.",
+    "amounts": "Typically $5,000 or more",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Rounds advertised on the page when available.",
+      "next_closes": []
+    },
+    "apply_url": "https://tasman.smartygrants.com.au/WasteMinProject2026",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/waste-minimisation-grants/waste-minimisation-projects-grant",
+    "source_quote": "The most recent funding round closed on Sunday 27 September 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed; no next round date. Weekday on the page matches. Priority waste streams last round: construction and demolition, food and garden, electronic."
+  },
+  {
+    "id": "tasman-catchment-enhancement-fund",
+    "funder": "Tasman District Council",
+    "fund": "Catchment Enhancement Fund",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Landowners and catchment groups improving freshwater health.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/catchment-enhancement-fund",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/catchment-enhancement-fund",
+    "source_quote": "The Catchment Enhancement Fund is currently under review and is not accepting applications",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Under review; no reopening date given."
+  },
+  {
+    "id": "tasman-golden-bay-community-board-fund",
+    "funder": "Tasman District Council (Golden Bay Community Board)",
+    "fund": "Golden Bay Community Board Discretionary Fund",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": "Golden Bay / Mohua ward.",
+    "who_can_apply": "Groups with projects, events or initiatives in the Golden Bay Community Board area.",
+    "amounts": "Up to $500 for projects not started by the Board",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year; apply three weeks before a Board meeting.",
+      "next_closes": []
+    },
+    "apply_url": "https://tasman.smartygrants.com.au/GBDF2026",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/golden-bay-community-board-discretionary-fund",
+    "source_quote": "Applications are open all year, with decisions made at each meeting.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Projects must be finished within six months of funding."
+  },
+  {
+    "id": "tasman-motueka-community-board-fund",
+    "funder": "Tasman District Council (Motueka Community Board)",
+    "fund": "Motueka Community Board Discretionary Fund",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": "Motueka Community Board area.",
+    "who_can_apply": "Groups with local projects in the Motueka area.",
+    "amounts": "Up to $700",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year; decided at monthly Board meetings; apply three weeks before.",
+      "next_closes": []
+    },
+    "apply_url": "https://tasman.smartygrants.com.au/MDF2026",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/motueka-community-board-discretionary-fund",
+    "source_quote": "Applications are open all year, with decisions made at the monthly Community Board meeting.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Projects must be finished within 12 months. Paper forms at the Motueka council office or library."
+  },
+  {
+    "id": "tasman-rural-travel-fund",
+    "funder": "Tasman District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Rural sports club and school teams with juniors aged 5 to 18, for travel to regular local competition. Not coaches, practice, or regional and national events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 30 April and 31 October.",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "April round"
+        }
+      ]
+    },
+    "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/sport-nz-rural-travel-fund",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/sport-nz-rural-travel-fund",
+    "source_quote": "There are two funding rounds each year, closing 30 April and 31 October.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Year not printed; 30 April 2027 is a Friday. The page intro says ages 5 to 19, the criteria say 5 to 18."
+  },
+  {
+    "id": "tasman-heritage-building-restoration-fund",
+    "funder": "Tasman District Council",
+    "fund": "Heritage Building Restoration Initiatives Fund",
+    "type": "council",
+    "areas": [
+      "Tasman District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Owners of buildings listed in the Tasman heritage schedule (repiling, painting, roofing, guttering, earthquake strengthening, fire protection).",
+    "amounts": "Up to $500; up to $1,000 for large earthquake strengthening",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Available year round; apply before work begins.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/heritage-building-restoration-initiatives-fund",
+    "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/heritage-building-restoration-initiatives-fund",
+    "source_quote": "Grants are available throughout the year",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Paid on completion of approved work. Form is in the brochure on the page."
+  },
+  {
+    "id": "marlborough-creative-communities",
+    "funder": "Marlborough District Council",
+    "fund": "Marlborough Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Arts projects meeting Creative New Zealand criteria and the council arts strategy pathways.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year.",
+      "next_closes": [
+        {
+          "date": "2027-03-15",
+          "time": "8am",
+          "label": "round 2, 2026-27 (opens 15 February 2027)"
+        }
+      ]
+    },
+    "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-creative-communities-scheme",
+    "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-creative-communities-scheme",
+    "source_quote": "15 March 2027 Applications close 8am",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Page contradicts itself: the text says round 2 but the table is headed Round 1, and the later steps show 2026 years (council meeting 22 April 2026, decisions 23 April 2026) after a 15 April 2027 committee meeting. The close date looks right but confirm with the council. Note the 8am closing time."
+  },
+  {
+    "id": "marlborough-arts-heritage-partnership-grants",
+    "funder": "Marlborough District Council",
+    "fund": "Arts and Heritage Partnership Grants",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Not-for-profit organisations, iwi and established community groups serving the arts or heritage sectors. One application per organisation a year; applicant must contribute money.",
+    "amounts": "Generally $500 to $5,000 ($50,000 pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year.",
+      "next_closes": [
+        {
+          "date": "2027-09-13",
+          "time": "8am",
+          "label": "opens 16 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-arts-and-heritage",
+    "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-arts-and-heritage",
+    "source_quote": "13 September 2027 Applications close at 8am",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Odd line on the page: decisions advised 29 November 2027 \"within 3 working days\" of the 28 October council meeting. Enquiries creative@marlborough.govt.nz."
+  },
+  {
+    "id": "marlborough-community-grants",
+    "funder": "Marlborough District Council",
+    "fund": "Community Grants",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Not-for-profit organisations, iwi and community groups in community welfare, social services, sport and recreation. Applicant must contribute money.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year; the 2026 round ran 26 June to 27 July (8am close).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-community-grants",
+    "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-community-grants",
+    "source_quote": "27 July 2026 Applications close at 8.00 am",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed; 2027 dates not yet published. Arts and heritage requests go to the Arts and Heritage Partnership Grants. Enquiries grantapplications@marlborough.govt.nz."
+  },
+  {
+    "id": "marlborough-rural-travel-fund",
+    "funder": "Marlborough District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Rural sport club and school club teams aged 5 to 18 needing help with transport to local competition. Not individuals; 50% contribution required.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year; the 2026 round ran 9 February to 9 March (8am close).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/sport-nz-rural-travel-fund",
+    "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/sport-nz-rural-travel-fund",
+    "source_quote": "9 March 2026 Applications close 8am",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The listed round closed 9 March 2026; 2027 dates not yet on the page."
+  },
+  {
+    "id": "marlborough-working-for-nature",
+    "funder": "Marlborough District Council",
+    "fund": "Mahi mō te Taiao / Working for Nature Grant",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community-led projects that protect and restore native habitats, including pest and weed control.",
+    "amounts": "$138,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 30 April each year, closing at midnight.",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": "midnight",
+          "label": "2027 round"
+        }
+      ]
+    },
+    "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/working-for-naturemahi-mo-te-taiao",
+    "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/working-for-naturemahi-mo-te-taiao",
+    "source_quote": "from the 1 to midnight on the 30 of April",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Year not printed; 30 April 2027 is a Friday. Paid as reimbursement at milestones. Outcomes by July."
+  },
+  {
+    "id": "marlborough-community-events-fund",
+    "funder": "Marlborough District Council",
+    "fund": "Community Events Fund",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Marlborough community groups, organisations and individuals (NZ citizens or residents) running free or low-cost community events. Applicant must contribute money.",
+    "amounts": "No maximum; likely $2,000 to $3,000",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open year round until funds are allocated.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.marlborough.govt.nz/recreation/events/community-events-fund/community-event-fund-application-form",
+    "source_url": "https://www.marlborough.govt.nz/recreation/events/community-events-fund",
+    "source_quote": "This Fund is open year-round (or until funds are fully allocated)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Decision usually within six weeks. Enquiries events@marlborough.govt.nz."
+  },
+  {
+    "id": "marlborough-sport-recreation-activity-fund",
+    "funder": "Marlborough District Council",
+    "fund": "Sport and Recreation Community Activity Fund",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Event organisers, local clubs and organisations creating low-cost sport and community activities in Marlborough.",
+    "amounts": "$30,000 pool",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year.",
+      "next_closes": [
+        {
+          "date": "2027-04-05",
+          "time": "5pm",
+          "label": "2026/27 round (opens Monday 1 March 2027)"
+        }
+      ]
+    },
+    "apply_url": "https://www.marlborough.govt.nz/recreation/events/sport-and-recreaton-community-activity-fund",
+    "source_url": "https://www.marlborough.govt.nz/recreation/events/sport-and-recreaton-community-activity-fund",
+    "source_quote": "Applications close Monday 5 April 2027 (5.00 pm)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Weekday on the page matches. Decision by Friday 7 May 2027. Enquiries events@marlborough.govt.nz."
+  },
+  {
+    "id": "marlborough-small-townships-community-projects-fund",
+    "funder": "Marlborough District Council",
+    "fund": "Small Townships Programme Community Projects Fund",
+    "type": "council",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": "Small townships and communities, not Blenheim, Picton/Waikawa or townships already on the Small Townships Programme.",
+    "who_can_apply": "Groups representing a small township or community, for low-cost outdoor public space projects.",
+    "amounts": "Up to about $20,000 per project (about $75,000 a year in total)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Several closing dates a year.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.marlborough.govt.nz/our-community/small-townships-programme/the-community-projects-fund",
+    "source_url": "https://www.marlborough.govt.nz/our-community/small-townships-programme/the-community-projects-fund",
+    "source_quote": "Please see below the dates for 2025 applications",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page only lists 2025 closing dates (22 January, 21 May, 8 October 2025). No 2026 or 2027 dates found; contact the council."
+  },
+  {
+    "id": "marlborough-lines-sponsorship",
+    "funder": "Marlborough Lines",
+    "fund": "Community sponsorship",
+    "type": "other",
+    "areas": [
+      "Marlborough District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Marlborough organisations or people with initiatives in youth education and employment, regional events or the environment.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds when open: applications 1 May to 30 October decided in November; 1 November to 30 April decided in May.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.marlboroughlines.co.nz/sponsorships",
+    "source_url": "https://www.marlboroughlines.co.nz/sponsorships",
+    "source_quote": "Sponsorship rounds are currently closed until further funding becomes available.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed with no reopening date."
+  },
+  {
+    "id": "buller-community-grants",
+    "funder": "Buller District Council",
+    "fund": "Community Grant Fund",
+    "type": "council",
+    "areas": [
+      "Buller District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community groups and volunteer organisations delivering projects, events or services in Buller. Not individuals; once per financial year.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, 1 July to 30 October.",
+      "next_closes": []
+    },
+    "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/community-grants/",
+    "source_url": "https://bullerdc.govt.nz/your-council/community-funding/community-grants/",
+    "source_quote": "Applications are now open for three months from 1 July - 30 October",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2026/27 round closed 30 October 2026. Quote has an en dash swapped for a hyphen. The council says grants are reviewed in each Long-Term Plan and may not be renewed, so no 2027 date is assumed. Email grants@bdc.govt.nz."
+  },
+  {
+    "id": "buller-creative-communities",
+    "funder": "Buller District Council",
+    "fund": "NZ Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Buller District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Community-based arts projects in Buller. Groups must give their latest financial statement.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds each financial year.",
+      "next_closes": [
+        {
+          "date": "2027-03-05",
+          "time": null,
+          "label": "round 2 of 2026/27 (opens 11 January 2027)"
+        }
+      ]
+    },
+    "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/nz-creative-communities/",
+    "source_url": "https://bullerdc.govt.nz/your-council/community-funding/nz-creative-communities/",
+    "source_quote": "Round 2 of 2 (FY 26/27) Opens 11 January 2027 Closes 5 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For projects after 31 March 2027. 5 March 2027 is a Friday. Apply online, by email to grants@bdc.govt.nz or at a service centre. No screenshots or photos of forms."
+  },
+  {
+    "id": "buller-rural-travel-fund",
+    "funder": "Buller District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Buller District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Junior sports teams in rural Buller, for travel subsidies. Not individuals or commercial activities; once per financial year.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/rural-travel-fund/",
+    "source_url": "https://bullerdc.govt.nz/your-council/community-funding/rural-travel-fund/",
+    "source_quote": "Applications for the 2025/26 financial year closed 02/03/2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No 2026/27 round date published."
+  },
+  {
+    "id": "buller-facility-hire-fund",
+    "funder": "Buller District Council",
+    "fund": "Facility Hire Fund",
+    "type": "council",
+    "areas": [
+      "Buller District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Non-profit community events using council facilities. Not commercial activities; once per financial year.",
+    "amounts": "$200 if charging entry, $400 if not ($3,832 pool)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Throughout the year while funds last; apply at least a week before the event.",
+      "next_closes": []
+    },
+    "apply_url": "https://bullerdc.govt.nz/do-it-online/facility-hire-fund-application/",
+    "source_url": "https://bullerdc.govt.nz/your-council/community-funding/facility-hire-fund/",
+    "source_quote": "Applications are taken throughout the year, dependent on the remaining funds.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": null
+  },
+  {
+    "id": "dwc-community-resilience-vibrancy-fund",
+    "funder": "Development West Coast",
+    "fund": "Community Resilience and Vibrancy Fund",
+    "type": "community-trust",
+    "areas": [
+      "Buller District",
+      "Grey District",
+      "Westland District"
+    ],
+    "area_note": "Projects in the West Coast region; $1 million pool for each of Buller, Grey and Westland. Apply through your district council.",
+    "who_can_apply": "West Coast not-for-profits, charities and community organisations with proper governance; councils for projects beyond business as usual.",
+    "amounts": "$10,000 to $300,000, up to 65% of project costs",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One-off fund with two rounds.",
+      "next_closes": [
+        {
+          "date": "2027-03-08",
+          "time": null,
+          "label": "round two (opens 1 February 2027)"
+        }
+      ]
+    },
+    "apply_url": "https://westcoast.co.nz/development-west-coast/community-support/community-resilience-and-vibrancy-fund/",
+    "source_url": "https://westcoast.co.nz/development-west-coast/community-support/community-resilience-and-vibrancy-fund/",
+    "source_quote": "Round two Opens: 1 February 2027 Closes: 8 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "8 March 2027 is a Monday. Capital works, energy resilience, and beautification projects. Submit to the Buller, Grey or Westland council, not to DWC. DWC decision 12 April 2027. An Expression of Interest option exists for projects not ready. The Grey council grants page still marks this fund as Open although round one closed 3 November 2026."
+  },
+  {
+    "id": "grey-community-led-vibrancy-fund",
+    "funder": "Grey District Council",
+    "fund": "Community-Led Vibrancy Fund (formerly Contestable Fund)",
+    "type": "council",
+    "areas": [
+      "Grey District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Established community-led volunteer groups, clubs and associations doing work in Grey District spaces or district-wide events that Council would otherwise fund.",
+    "amounts": "$25,000 pool, most grants under $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Yearly round; the council grants guide says applications generally open in August. The 2026 round ran 1 to 30 September.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/a-community-led-vibrancy-fund",
+    "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/a-community-led-vibrancy-fund",
+    "source_quote": "Closed: Wednesday, 30 September 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed; 2027 dates not published. Weekdays on the page match. Must include a financial report."
+  },
+  {
+    "id": "grey-creative-communities",
+    "funder": "Grey District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Grey District"
+    ],
+    "area_note": "Projects within the Grey District rate-paying area.",
+    "who_can_apply": "Artists, craftspeople, community groups, non-profits and organisations with creative projects.",
+    "amounts": "$11,712.90 for round one 2026/27",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year; round one 2026/27 ran 1 to 31 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/b-creative-communities-new-zealand",
+    "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/b-creative-communities-new-zealand",
+    "source_quote": "Closed: Monday, 31 August 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round two 2026/27 dates not yet published. Email info@greydc.govt.nz."
+  },
+  {
+    "id": "grey-rural-travel-fund",
+    "funder": "Grey District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Grey District"
+    ],
+    "area_note": null,
+    "who_can_apply": "School and sports club teams in the Grey District with players aged 5 to 18, for travel to regular local competition. Not individuals, coaches or officials.",
+    "amounts": "$9,500 across rounds one and two",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year; round one 2026/27 ran 1 to 31 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/d-sport-nz-travel-fund",
+    "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/d-sport-nz-travel-fund",
+    "source_quote": "Closed: Monday 31 August 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round two 2026/27 dates not yet published (last year round two was decided in March)."
+  },
+  {
+    "id": "grey-community-waste-disposal-fund",
+    "funder": "Grey District Council",
+    "fund": "Community Waste Disposal Fund",
+    "type": "council",
+    "areas": [
+      "Grey District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Churches, welfare and community support groups, sports clubs and community organisations, for landfill costs at McLeans Pit.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Annual round, typically opening June or July; 2026/27 ran 1 to 31 July 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/e-community-waste-disposal-fund",
+    "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/e-community-waste-disposal-fund",
+    "source_quote": "Funding is available through an annual application round, typically opening in June/July each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed until mid-2027; exact dates not published."
+  },
+  {
+    "id": "westland-creative-communities",
+    "funder": "Westland District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Westland District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Individuals (NZ citizens or residents) and groups with arts projects in Westland.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Twice a year; council says grants are advertised in March and August.",
+      "next_closes": []
+    },
+    "apply_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/creative-communities-funding/",
+    "source_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/creative-communities-funding/",
+    "source_quote": "Applications close on 12 October 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round 1 closed 12 October 2026; the next round is not yet published. Email communities@westlanddc.govt.nz."
+  },
+  {
+    "id": "westland-rural-travel-fund",
+    "funder": "Westland District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Westland District"
+    ],
+    "area_note": null,
+    "who_can_apply": "Junior school and club sports teams in Westland, for travel to local competition outside school time.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2026-12-13",
+          "time": null,
+          "label": "2026/27 round"
+        }
+      ]
+    },
+    "apply_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
+    "source_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
+    "source_quote": "Applications Close December 13th 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "13 December 2026 is a Sunday, so getting it in by Friday 11 December is safer. Email the form to communities@westlanddc.govt.nz or drop it at the Hokitika isite."
+  }
+]

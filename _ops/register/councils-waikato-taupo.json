@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "hamilton-community-initiatives-grants",
+    "funder": "Hamilton City Council",
+    "fund": "Community Initiatives Grants",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Groups within the city boundary delivering for Hamiltonians.",
+    "who_can_apply": "Legally constituted not-for-profit groups (charitable trust or incorporated society) with at least three board members, operating 12 months or more. Recipients cannot also get a Community Services Grant. No individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, in March and July",
+      "next_closes": []
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/",
+    "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/cig",
+    "source_quote": "The grant rounds will occur in March and July each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The July 2026 round closed at midnight 30 August 2026 (portal). No date yet for the March 2027 round. The fund list card says 'Up to $180,000', which looks like the pool, not a per-grant cap; the page gives no per-grant maximum. Covers services, small capital items, repairs, and community events or cultural festivals. Help: funding@hcc.govt.nz."
+  },
+  {
+    "id": "hamilton-community-services-grant",
+    "funder": "Hamilton City Council",
+    "fund": "Community Services Grant",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Services or events in Hamilton.",
+    "who_can_apply": "Community groups with legal entity status operating more than 12 months that provide key services in Hamilton or host free or low-cost community events. No individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/",
+    "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/community-services-grants",
+    "source_quote": "This Community Services Grant round closes 30 June 2026 .",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2026 round ran 1 to 30 June 2026 and is closed. The page does not say when the next round opens or how often it runs. The fund list card says 'Up to $200,000', which looks like the pool. If you had other council community grants in the last 12 months, check eligibility with funding@hcc.govt.nz."
+  },
+  {
+    "id": "hamilton-creative-communities",
+    "funder": "Hamilton City Council (run by Creative Waikato)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "The arts project or event must be held in Hamilton. Applicants can live anywhere in New Zealand.",
+    "who_can_apply": "Individuals or groups who are New Zealand citizens or permanent residents. Projects need creative outcomes people can take part in or experience.",
+    "amounts": "No limit; average grant around $2,000, a larger grant around $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, in February and August",
+      "next_closes": [
+        {
+          "date": "2027-02-26",
+          "time": "5pm",
+          "label": "February 2027 round, opens Monday 25 January 2027 at 12pm"
+        },
+        {
+          "date": "2027-08-27",
+          "time": "5pm",
+          "label": "August 2027 round, opens Monday 19 July 2027 at 12pm"
+        }
+      ]
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/",
+    "source_url": "https://creativewaikato.co.nz/creative-resources/funding/hcc-ccs",
+    "source_quote": "Closes Friday 26 February 2027 at 5pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Weekdays on the Creative Waikato page match the dates. The form only appears on the council SmartyGrants portal once a round opens. Creative Waikato suggests first-time applicants contact them first (hello@creativewaikato.co.nz). Earliest project start for the February round is Monday 12 April 2027. The council's own CCS page still links to the February 2026 form."
+  },
+  {
+    "id": "hamilton-development-contribution-fund",
+    "funder": "Hamilton City Council",
+    "fund": "Development Contribution Fund (2026/27)",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Small community developments on sites in Hamilton.",
+    "who_can_apply": "Legally constituted not-for-profit groups (charitable trust or incorporated society), operating 12 months or more, offering free or low-cost services in Hamilton, that were charged a development contribution on a small build (generally 30 square metres or less). No individuals.",
+    "amounts": "Up to $10,000 (fund page); the fund list card says up to $20,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "midnight (end of day)",
+          "label": "2026/27 round, open now"
+        }
+      ]
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/202627DCF",
+    "source_url": "https://hamilton.smartygrants.com.au/202627DCF",
+    "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Only offsets a development contribution charge; no other costs. Contact the council development contributions team (DCO@hcc.govt.nz) before applying. Amount conflict: the fund page says up to $10,000 but the fund list card says up to $20,000. The fund page also says it opens twice a year."
+  },
+  {
+    "id": "hamilton-welcoming-communities-fund",
+    "funder": "Hamilton City Council",
+    "fund": "Welcoming Communities Fund (2026/27)",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Projects welcoming newcomers to Hamilton.",
+    "who_can_apply": "Not-for-profit groups (charitable trust or incorporated society) operating 12 months or more. Groups that do not qualify may apply under an umbrella organisation. For new projects that fit the Welcoming Plan outcomes.",
+    "amounts": "Up to $5,000 per grant",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open until funds run out; applications assessed at regular intervals",
+      "next_closes": [
+        {
+          "date": "2027-06-01",
+          "time": "midnight (end of day)",
+          "label": "or earlier if funds are used up"
+        }
+      ]
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/202627WCF",
+    "source_url": "https://hamilton.smartygrants.com.au/202627WCF",
+    "source_quote": "Submissions close at midnight (end of day) 1 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The council fund page says the round stays open until all funds are allocated, so it may close before 1 June 2027. That page still has old text saying it would close 'until 30 June 2024'. The fund list card says 'Up to $75,000', which looks like the pool. Decisions take 4 to 8 weeks. Help: funding@hcc.govt.nz."
+  },
+  {
+    "id": "hamilton-waste-minimisation-fund",
+    "funder": "Hamilton City Council",
+    "fund": "Waste Minimisation Fund",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Projects within Hamilton or for the benefit of the Hamilton community.",
+    "who_can_apply": "Community groups, businesses, iwi and Māori organisations, schools and other groups in or benefiting Hamilton. Must be a legal entity or under an umbrella legal entity. No personal bank accounts.",
+    "amounts": "Standard $1,000 to $5,000; special projects $5,000 to $15,000; $100,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year (2026 round ran 23 March to 17 April)",
+      "next_closes": []
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/",
+    "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/waste-minimisation-fund",
+    "source_quote": "The fund is open from 23 March - 17 April 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2026 round closed at midnight 17 April 2026 (portal). No 2027 dates published yet."
+  },
+  {
+    "id": "hamilton-event-sponsorship-fund",
+    "funder": "Hamilton City Council",
+    "fund": "Event Sponsorship Fund",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Events held in Hamilton that bring visitors to the city.",
+    "who_can_apply": "Event organisers running events that attract significant visitor numbers and high-profile coverage for Hamilton. Not for operating shortfalls.",
+    "amounts": "Over $5,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Yearly; the 2027/28 round opens in 2027",
+      "next_closes": []
+    },
+    "apply_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/event-sponsorship-fund",
+    "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/event-sponsorship-fund",
+    "source_quote": "The 2027/2028 Event Sponsorship Fund will open for applications in 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2026/27 sponsorships are already decided. No 2027 opening date published. Aimed at visitor-attracting events, not small community events. The page says over $5,000, though some listed 2026/27 awards were $4,000 to $5,000."
+  },
+  {
+    "id": "hamilton-community-partnership-agreements",
+    "funder": "Hamilton City Council",
+    "fund": "Community Partnership Agreements (three-year funding)",
+    "type": "council",
+    "areas": [
+      "Hamilton City"
+    ],
+    "area_note": "Groups providing key services or community spaces in Hamilton.",
+    "who_can_apply": "Legally constituted not-for-profit groups (charitable trust or incorporated society) with at least three board members, operating 12 months or more, providing gathering spaces, key services or established arts or cultural events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Three-year agreements; current period July 2024 to June 2027",
+      "next_closes": []
+    },
+    "apply_url": "https://hamilton.smartygrants.com.au/",
+    "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/community-partnership-agreements",
+    "source_quote": "covers the period from July 2024 - June 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Formerly multi-year grants. Closed. The page does not say when the round for the next period opens. The fund list card shows 'Up to TBC'."
+  },
+  {
+    "id": "dv-bryant-trust-stockmans-grants",
+    "funder": "DV Bryant Trust",
+    "fund": "Stockmans Grants",
+    "type": "other",
+    "areas": [
+      "Hamilton City",
+      "Waikato District",
+      "Waipā District",
+      "Matamata-Piako District",
+      "Hauraki District",
+      "Thames-Coromandel District",
+      "Ōtorohanga District",
+      "Waitomo District",
+      "South Waikato District",
+      "Taupō District"
+    ],
+    "area_note": "Groups operating in the Waikato region; the trust publishes a boundary map (bryanttrust.co.nz/assets/DV-Bryant-Trust-region-map.pdf) that could not be read as text, so check edge areas against it. Hamilton-based trust.",
+    "who_can_apply": "Community-led groups delivering directly to their communities, focused on inequity, inclusion and disadvantaged groups. No individuals, political or faith ministry work. Sport, arts and mainstream education only where tackling disadvantage. One application per 12 months.",
+    "amounts": "Up to $20,000; typical grant $3,000 to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Several rounds a year (six in 2026, about every two months)",
+      "next_closes": []
+    },
+    "apply_url": "https://www.bryanttrust.co.nz/funding",
+    "source_url": "https://www.bryanttrust.co.nz/funding",
+    "source_quote": "Grant round 6: Opens 9 October - closes 13 November",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "All 2026 rounds are closed (last closed 13 November 2026). 2027 round dates not yet published. Apply through the trust's SmartyGrants portal. The page range '$3,000 - $5,000' already used a hyphen."
+  },
+  {
+    "id": "dv-bryant-trust-eoi",
+    "funder": "DV Bryant Trust",
+    "fund": "Expression of Interest for new and innovative initiatives (2026)",
+    "type": "other",
+    "areas": [
+      "Hamilton City",
+      "Waikato District",
+      "Waipā District",
+      "Matamata-Piako District",
+      "Hauraki District",
+      "Thames-Coromandel District",
+      "Ōtorohanga District",
+      "Waitomo District",
+      "South Waikato District",
+      "Taupō District"
+    ],
+    "area_note": "Groups operating in the Waikato region; check the trust's boundary map for edge areas. Hamilton-based trust.",
+    "who_can_apply": "Community groups with new and innovative initiatives that strongly fit the trust's funding priorities. No individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2026-12-31",
+          "time": "3pm",
+          "label": "EOI 2026"
+        }
+      ]
+    },
+    "apply_url": "https://bryanttrust.smartygrants.com.au/EOI2026",
+    "source_url": "https://bryanttrust.smartygrants.com.au/",
+    "source_quote": "Submissions close 3:00pm 31 December 2026 (NZDT).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For requests outside the Stockmans grant pathway. Read the trust's funding priorities document before applying. Amount not stated."
+  },
+  {
+    "id": "wrc-natural-heritage-fund",
+    "funder": "Waikato Regional Council",
+    "fund": "Natural Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Hamilton City",
+      "Waikato District",
+      "Waipā District",
+      "Matamata-Piako District",
+      "Hauraki District",
+      "Thames-Coromandel District",
+      "Ōtorohanga District",
+      "Waitomo District",
+      "South Waikato District",
+      "Taupō District",
+      "Rotorua Lakes District",
+      "Ruapehu District"
+    ],
+    "area_note": "Projects must be within Waikato Regional Council's boundaries (per search-result summaries; the page itself could not be read). Taupō, Rotorua Lakes and Ruapehu districts are only partly inside the Waikato region, so groups there should check their project site is inside the regional boundary.",
+    "who_can_apply": "Community-led, collaborative projects with long-term, landscape-scale environmental benefits (from search-result summary, not read on the page).",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://waikatoregion.smartygrants.com.au/",
+    "source_url": "https://www.waikatoregion.govt.nz/community/funding-and-scholarships/natural-heritage-fund/",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "The council website (waikatoregion.govt.nz) blocked every load with a bot check (CAPTCHA), so this page was not read. The council's SmartyGrants portal (waikatoregion.smartygrants.com.au) loaded and said: no rounds available at the moment. A search-result summary of this page mentioned requests of at least $40,000 over up to four years and a next round opening 18 January 2027 and closing 15 February 2027, but this was not read on the page, so it is not listed as a date. Re-check before publishing."
+  },
+  {
+    "id": "wrc-environmental-initiatives-fund",
+    "funder": "Waikato Regional Council",
+    "fund": "Environmental Initiatives Fund",
+    "type": "council",
+    "areas": [
+      "Hamilton City",
+      "Waikato District",
+      "Waipā District",
+      "Matamata-Piako District",
+      "Hauraki District",
+      "Thames-Coromandel District",
+      "Ōtorohanga District",
+      "Waitomo District",
+      "South Waikato District",
+      "Taupō District",
+      "Rotorua Lakes District",
+      "Ruapehu District"
+    ],
+    "area_note": "Projects must be within Waikato Regional Council's boundaries (per search-result summaries; the page itself could not be read). Taupō, Rotorua Lakes and Ruapehu districts are only partly inside the Waikato region, so groups there should check their project site is inside the regional boundary.",
+    "who_can_apply": "Community groups with projects that improve ecological outcomes or provide environmental education (from search-result summary, not read on the page).",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://waikatoregion.smartygrants.com.au/",
+    "source_url": "https://www.waikatoregion.govt.nz/community/funding-and-scholarships/natural-heritage-partnership-programme/environmental-initiatives-fund/",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "The council website (waikatoregion.govt.nz) blocked every load with a bot check (CAPTCHA), so this page was not read. The council's SmartyGrants portal (waikatoregion.smartygrants.com.au) loaded and said: no rounds available at the moment. A search-result summary said the 2026 round ran 2 to 24 June 2026 and is closed, with grants of $1,000 to $40,000. Not read on the page. Re-check before publishing."
+  },
+  {
+    "id": "wrc-small-scale-community-initiatives-fund",
+    "funder": "Waikato Regional Council",
+    "fund": "Small Scale Community Initiatives Fund",
+    "type": "council",
+    "areas": [
+      "Hamilton City",
+      "Waikato District",
+      "Waipā District",
+      "Matamata-Piako District",
+      "Hauraki District",
+      "Thames-Coromandel District",
+      "Ōtorohanga District",
+      "Waitomo District",
+      "South Waikato District",
+      "Taupō District",
+      "Rotorua Lakes District",
+      "Ruapehu District"
+    ],
+    "area_note": "Projects must be within Waikato Regional Council's boundaries (per search-result summaries; the page itself could not be read). Taupō, Rotorua Lakes and Ruapehu districts are only partly inside the Waikato region, so groups there should check their project site is inside the regional boundary.",
+    "who_can_apply": "Small community groups or individuals doing predator or pest plant control; mainly for materials (from search-result summary, not read on the page).",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://waikatoregion.smartygrants.com.au/",
+    "source_url": "https://www.waikatoregion.govt.nz/community/funding-and-scholarships/natural-heritage-partnership-programme/small-scale-community-initiatives-fund/",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "The council website (waikatoregion.govt.nz) blocked every load with a bot check (CAPTCHA), so this page was not read. The council's SmartyGrants portal (waikatoregion.smartygrants.com.au) loaded and said: no rounds available at the moment. A search-result summary said grants up to $5,000 and a next round opening 7 May 2027 and closing 31 May 2027, but this was not read on the page. Re-check before publishing. Generic contact reported: smallscalefund@waikatoregion.govt.nz (not confirmed on the page)."
+  },
+  {
+    "id": "waikato-dc-community-board-committee-funding",
+    "funder": "Waikato District Council (community boards and community committees)",
+    "fund": "Community Boards and Community Committee Funding",
+    "type": "council",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Event or project in the area of one of these: Huntly, Ngāruawāhia, Taupiri, Tuakau, Raglan and Rural-Port Waikato Community Boards, or the Meremere and Te Kauwhata Community Committees. Groups outside these areas use the Rural Ward Fund.",
+    "who_can_apply": "Community groups, non-commercial groups and voluntary organisations. Individuals and commercial entities are not accepted. Schools may be considered where the Ministry of Education will not fully fund the project and the wider community benefits.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "Applications go to the board or committee chair or funding representative two weeks before its next scheduled meeting. Raglan Community Board considers applications each quarter.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/waikato-district-council-discretionary-grants-fund",
+    "source_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/waikato-district-council-discretionary-grants-fund",
+    "source_quote": "Applications for Raglan are deliberated by the Board each quarter",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No closing dates are published. The two-weeks-before-meeting rule comes from the council's Discretionary Funding Guidelines PDF (dated 2019/2021), linked from the page, so it may be out of date. Check each board's meeting dates on the council site. Download the application form from the page and send it to the relevant board or committee chair (contacts listed on the page). Council halls managed by hall committees that receive a targeted rate are not eligible. No retrospective funding."
+  },
+  {
+    "id": "waikato-dc-rural-ward-fund",
+    "funder": "Waikato District Council",
+    "fund": "Rural Ward Fund",
+    "type": "council",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Projects and community initiatives outside the Community Board and Community Committee catchments (rural wards).",
+    "who_can_apply": "Not-for-profit voluntary organisations, registered charitable trusts, registered charitable entities and incorporated societies.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Next round opens in 2027, dates not yet confirmed",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/rural-ward-funding",
+    "source_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/rural-ward-funding",
+    "source_quote": "The next funding round will open in 2027. Dates are yet to be confirmed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Allocated by the council's Community Voice and Choice Committee. Needs current written quotes, a project budget, latest annual accounts and evidence the committee or board supports the request. Enquiries: cldworkshops@waidc.govt.nz."
+  },
+  {
+    "id": "waikato-dc-creative-communities",
+    "funder": "Waikato District Council (Creative New Zealand funds)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Project must take place within Waikato District.",
+    "who_can_apply": "Individuals or groups. Individuals must be New Zealand citizens or permanent residents. Projects already funded through Creative New Zealand's other programmes are not eligible.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Last round opened 21 July and closed 8 September 2026 (extended)",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/creative-communities-new-zealand-funding-scheme",
+    "source_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/creative-communities-new-zealand-funding-scheme",
+    "source_quote": "This round has been extended and will now close on 8 September 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page still shows the 2026 round, which closed on Tuesday 8 September 2026. No next round date is published. Project must finish within 12 months of approval and must not have started before funding is approved. Enquiries: Creative.Communities@waidc.govt.nz."
+  },
+  {
+    "id": "waikato-dc-waste-minimisation-fund",
+    "funder": "Waikato District Council",
+    "fund": "Waste Minimisation Fund",
+    "type": "council",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Organisations based in the district.",
+    "who_can_apply": "Local businesses, early childhood centres, kura kaupapa Māori, schools, adult educators, community groups and marae. Individuals are not eligible.",
+    "amounts": "$100,000 a year (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; 2026 round opened Wednesday 22 April and closed Friday 22 May 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/waste-minimisation-fund",
+    "source_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/waste-minimisation-fund",
+    "source_quote": "Applications open Wednesday 22 April and close Friday 22 May 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funded from the waste levy. 2027 round dates not published. Projects such as food waste reduction, reuse and repair, education and waste reduction trials. Enquiries: waste.services@waidc.govt.nz."
+  },
+  {
+    "id": "waikato-dc-community-litter-fund",
+    "funder": "Waikato District Council",
+    "fund": "Community Litter Fund",
+    "type": "council",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Litter clean-ups within Waikato District.",
+    "who_can_apply": "Community groups, schools, sports clubs and other organisations running litter clean-ups.",
+    "amounts": "Covers litter disposal costs only (no equipment, rewards or transport)",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/community-litter-fund",
+    "source_url": "https://www.waikatodistrict.govt.nz/services-facilities/community-development/funding/community-litter-fund",
+    "source_quote": "strictly limited to covering the costs of litter disposal only",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page gives no dates or rounds; it appears to take applications at any time but does not say so. Apply with the online form or the PDF form sent to events@waidc.govt.nz."
+  },
+  {
+    "id": "waikato-dc-meridian-power-up-te-uku",
+    "funder": "Meridian Energy",
+    "fund": "Power Up Te Uku (Te Uku Community Fund)",
+    "type": "other",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Projects in Raglan (Whāingaroa), Te Mata, Waitetuna and Te Uku, near the Te Uku wind farm.",
+    "who_can_apply": "Projects in the fund area that meet at least one fund objective, such as environment, non-profit or volunteer services, learning, sport and recreation, or health. The page does not say whether individuals can apply.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://meridianenergy.co.nz/community-support/fund/te-uku",
+    "source_url": "https://meridianenergy.co.nz/community-support/fund/te-uku",
+    "source_quote": "The call for applications for Power Up Te Uku is closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Run by an energy company (not an energy trust). No next round date is published; the page has a register-interest form. Enquiries: community@meridianenergy.co.nz."
+  },
+  {
+    "id": "waikato-dc-raglan-food-co-community-fund",
+    "funder": "Raglan Food Co",
+    "fund": "RFC Community Fund",
+    "type": "other",
+    "areas": [
+      "Waikato District"
+    ],
+    "area_note": "Organisation or project based in Whāingaroa Raglan or a small nearby community such as Te Uku, Te Mata, Ruapuke or Waitetuna.",
+    "who_can_apply": "Organisations or projects whose work aligns with two or more of the UN Sustainable Development Goals and is fully vegan-friendly (no meat, dairy or animal products). The page does not say whether individuals can apply.",
+    "amounts": "$10,000 a year in total; grant size varies",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Applications reviewed quarterly, in March, June, September and December",
+      "next_closes": []
+    },
+    "apply_url": "https://raglanfoodco.com/for-good/rfc-community-fund/",
+    "source_url": "https://raglanfoodco.com/for-good/rfc-community-fund/",
+    "source_quote": "Applications are reviewed quarterly (March, June, September, December) by the RFC leadership team.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "A local business's community fund. No cut-off date is given for each quarterly review. Funded projects are promoted on the company's website and social media."
+  },
+  {
+    "id": "waipa-cambridge-community-board-discretionary",
+    "funder": "Waipā District Council (Cambridge Community Board)",
+    "fund": "Community Discretionary Fund (Cambridge Community Board)",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "Applicants must have a physical base in Cambridge or Maungatautari.",
+    "who_can_apply": "Not-for-profit groups, clubs or organisations providing a local community or welfare service that benefits the wider Waipā community. Private clubs and businesses are not eligible. No lobby groups, professional sport or personal or commercial gain.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026/27 round ran Friday 11 September to Friday 9 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/community-discretionary-fund",
+    "source_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/community-discretionary-fund",
+    "source_quote": "opens on Friday, September 11, 2026 and closes on Friday, October 9, 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page heading still reads 2026/27 funding round open, but the stated closing date (Friday 9 October 2026) has passed. Next round not published. 2025/26 grants ranged from about $500 to $3,200. No retrospective funding; overdue accountability forms block new applications."
+  },
+  {
+    "id": "waipa-te-awamutu-kihikihi-community-board-discretionary",
+    "funder": "Waipā District Council (Te Awamutu and Kihikihi Community Board)",
+    "fund": "Community Discretionary Fund (Te Awamutu and Kihikihi Community Board)",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "Applicants must have a physical base in the Te Awamutu, Kihikihi or Kakepuku Wards.",
+    "who_can_apply": "Not-for-profit groups, clubs or organisations providing a local community or welfare service that benefits the wider Waipā community. Private clubs and businesses are not eligible. Capital or operational costs.",
+    "amounts": "Up to $5,000 plus GST",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026/27 round ran Friday 11 September to Friday 9 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/community-discretionary-fund",
+    "source_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/community-discretionary-fund",
+    "source_quote": "opens on Friday, September 11, 2026 and closes on Friday, October 9, 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page heading still reads 2026/27 funding round open, but the stated closing date has passed. Next round not published. No retrospective funding, lobby groups or professional sport."
+  },
+  {
+    "id": "waipa-pirongia-ward-committee-discretionary",
+    "funder": "Waipā District Council (Pirongia Ward Committee)",
+    "fund": "Community Discretionary Fund (Pirongia Ward Committee)",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "Based within, or delivering services within, the Pirongia Ward Committee area (parts of Waipā where residents do not vote for a community board).",
+    "who_can_apply": "Not-for-profit groups, clubs or organisations providing a local community or welfare service that benefits the wider Waipā community. Private clubs and businesses are not eligible.",
+    "amounts": "Up to $4,000 plus GST per funding round",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026/27 round ran Friday 11 September to Friday 9 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/community-discretionary-fund",
+    "source_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/community-discretionary-fund",
+    "source_quote": "opens on Friday, September 11, 2026 and closes on Friday, October 9, 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page heading still reads 2026/27 funding round open, but the stated closing date has passed. Next round not published."
+  },
+  {
+    "id": "waipa-creative-communities",
+    "funder": "Waipā District Council (Creative New Zealand funds)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "The arts project or event must be held in Waipā.",
+    "who_can_apply": "Any group, organisation or individual that meets the criteria; applicants must be New Zealand citizens or permanent residents. Grants are not for individual gain. Projects to develop facilities are excluded.",
+    "amounts": "Usually $500 to $5,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year; next round March 2027",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/creativecommunitiesschemefunding",
+    "source_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/creativecommunitiesschemefunding",
+    "source_quote": "The next funding round will be in March 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The September 2026 round has closed. The exact opening and closing dates of the March 2027 round are not published yet. Once open, email the completed form to info@waipadc.govt.nz. First-time applicants are encouraged to contact the council first."
+  },
+  {
+    "id": "waipa-district-promotion-fund",
+    "funder": "Waipā District Council",
+    "fund": "District Promotion Fund",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "A significant part of the event must take place in Waipā.",
+    "who_can_apply": "Event organisers whose event attracts visitors to Waipā and delivers economic benefit. Events already funded through another Waipā District Council fund are not considered.",
+    "amounts": "$75,000 available (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026/27 round closed 5pm Friday 21 August 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/district-promotion-fund",
+    "source_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/district-promotion-fund",
+    "source_quote": "District Promotion Fund closed",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page gives key dates without a year (applications close 5pm, Friday, August 21; committee meets Monday September 14); these weekdays fit 2026 and the round covers events held before 30 June 2027. Next round not published. Enquiries: events@waipadc.govt.nz."
+  },
+  {
+    "id": "waipa-heritage-fund",
+    "funder": "Waipā District Council",
+    "fund": "Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "Heritage in the Waipā district.",
+    "who_can_apply": "Community members or groups working to safeguard Waipā's environmental, cultural or historical heritage. Past grants went to private owners as well as groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 30 June and 30 December",
+      "next_closes": [
+        {
+          "date": "2026-12-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/heritagefund",
+    "source_url": "https://www.waipadc.govt.nz/our-services/grants-and-funding/heritagefund",
+    "source_quote": "two contestable funding rounds each year closing 30 June and 30 December",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Page says Heritage Fund now open. 30 December 2026 is a Wednesday, between Christmas and New Year, so council offices may be closed; email the form. Covers physical works on heritage buildings, objects, native vegetation, habitats, cultural or archaeological sites, and specialist advice. Submit the 2026 form to info@waipadc.govt.nz or a council office in Te Awamutu or Cambridge. Past grants mostly $1,000 to $20,000."
+  },
+  {
+    "id": "waipa-waste-minimisation-community-fund",
+    "funder": "Waipā District Council",
+    "fund": "Waste Minimisation Community Fund",
+    "type": "council",
+    "areas": [
+      "Waipā District"
+    ],
+    "area_note": "Initiative or project for the community in the Waipā district.",
+    "who_can_apply": "Individuals, community groups, businesses, iwi and Māori organisations, and education providers.",
+    "amounts": "$50,000 (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Offered once a year between March and April; exact dates confirmed at the start of the year",
+      "next_closes": []
+    },
+    "apply_url": "https://www.wastelesswaipa.co.nz/reduce-your-waste/waste-for-groups-businesses/waste-minimisation-community-fund",
+    "source_url": "https://www.wastelesswaipa.co.nz/reduce-your-waste/waste-for-groups-businesses/waste-minimisation-community-fund",
+    "source_quote": "offered annually between March - April (exact dates are confirmed at the start of the year)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Quote: dash changed to hyphen. The 2026 round is closed. Run on the council's Waste Less Waipā site. Does not fund landfill disposal or recycling bins. Enquiries: wastefund@waipadc.govt.nz."
+  },
+  {
+    "id": "mpdc-single-year-community-grants",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Single-Year Community Grants",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Community-based projects in the Matamata-Piako district.",
+    "who_can_apply": "Community groups and organisations for one-off projects, events, programmes or activities with a set start and finish date. Check the policy for full eligibility.",
+    "amounts": "$30,000 set aside over two rounds (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, opening 8 April and 8 September 2027, each open for five weeks",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-login",
+    "source_url": "https://mpdc.govt.nz/grants-and-funding/community-grants-policy",
+    "source_quote": "two funding rounds annually; they open 8 April and 8 September 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The current round is closed. The page gives opening dates and says each round is open five weeks, but prints no closing date. Committee hearings 26 May and 27 October 2027. Costs incurred before the hearing are not funded. Apply through the council online grants portal (register first). A revised 2027 policy takes effect 1 July 2027; the 2024 policy applies until then. Phone 0800 746 467."
+  },
+  {
+    "id": "mpdc-multi-year-community-grants",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Multi-Year Community Grants",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Matamata-Piako district.",
+    "who_can_apply": "Community groups and organisations providing ongoing facilities, infrastructure and services with community benefit. Check the policy for full eligibility.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Applied for every three years",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-login",
+    "source_url": "https://mpdc.govt.nz/grants-and-funding/multi-year-grants",
+    "source_quote": "Applications for the 2027/28-2029/30 funding round is now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The round for 2027/28 to 2029/30 has closed. The next round would be about three years away; no date is published. Amounts are not stated on the page."
+  },
+  {
+    "id": "mpdc-creative-communities",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Arts and cultural projects in the Matamata-Piako district.",
+    "who_can_apply": "Projects that support access and participation, diversity, or young people (under 18) in the arts. The page does not say whether individuals can apply; check the Creative New Zealand guide.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, opening 3 February and 29 June 2027, each open for five weeks",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-login",
+    "source_url": "https://mpdc.govt.nz/grants-and-funding/creative-communities-funding",
+    "source_quote": "they open on 3 February and 29 June 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The current round is closed; the next opens 3 February 2027. The page says each round is open five weeks but prints no closing date. Committee hearings 25 March and 24 August 2027. Costs incurred before the hearing are not funded. Funded by Creative New Zealand. Apply through the council online grants portal."
+  },
+  {
+    "id": "mpdc-pride-of-place-community-led-initiatives",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Pride of Place Community-led Initiatives Grant",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Initiatives that benefit people in the Matamata-Piako district. Projects outside the district are not funded.",
+    "who_can_apply": "Not-for-profit groups, organisations and individuals running small-scale events, programmes, temporary installations or activities open to the public.",
+    "amounts": "Up to $2,000 per application; $30,000 a year district-wide (total pool)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year until the fund is fully allocated",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-login",
+    "source_url": "https://mpdc.govt.nz/filelink/fileman-files/OurServices/Grants/CommunityLedInitiativeGrants/final-2025-2026-pride-of-place-community-led-initiatives-grant-policy-13-.pdf",
+    "source_quote": "Applications are open throughout the year until the fund is fully allocated.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Apply at least two months before the initiative starts. Funded by the Department of Internal Affairs. The policy says the pool is $30,000 a year for 2024 to 2027. Talk to the council Pride of Place team first (generic address prideofplace@mpdc.govt.nz, or 07 884 0060). No entry fees, fundraising or profit-making initiatives. Fund page: https://mpdc.govt.nz/grants-and-funding/community-led-initiative-grant-application"
+  },
+  {
+    "id": "mpdc-natural-cultural-built-heritage-grant",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Natural, Cultural and Built Heritage Grant",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Heritage, natural features and protected trees in the Matamata-Piako district.",
+    "who_can_apply": "Owners and community organisations for plans, reports and one-off projects protecting natural, cultural or built heritage, and community organisations with resource consent costs. Check the policy for full eligibility.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No rounds; apply any time, funded first in, first served",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-login",
+    "source_url": "https://mpdc.govt.nz/grants-and-funding/heritage-buildings-and-protected-trees-funding",
+    "source_quote": "applications can be made at any time during the year",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funding is allocated on a first-in basis, so it can run out. Work on protected trees must be done by a council-approved arborist. A revised 2027 policy takes effect 1 July 2027. Amounts are not stated on the page. A printable form is also offered."
+  },
+  {
+    "id": "mpdc-mayoral-fund",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Mayoral Fund",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Projects that benefit the Matamata-Piako district.",
+    "who_can_apply": "Individuals or groups with projects, initiatives or events benefiting the district, including people representing the district at events. Not for private gain or business.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-and-funding",
+    "source_url": "https://mpdc.govt.nz/filelink/fileman-files/OurServices/Grants/28-08-update-mayoral-fund-policy-2026-adopted-26-august-2026.pdf",
+    "source_quote": "Any grant provided will be at the discretion of the Mayor",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Grants are at the Mayor's discretion under the Mayoral Fund Policy 2026 (in effect from 1 September 2026). The policy gives no rounds or closing dates and the council page gives no application steps; ask the council (0800 746 467). Costs already incurred are not funded."
+  },
+  {
+    "id": "mpdc-te-kotuitui-grant",
+    "funder": "Matamata-Piako District Council",
+    "fund": "Te Kōtuitui Grant (Matariki and Waitangi Day initiatives)",
+    "type": "council",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Matamata-Piako district.",
+    "who_can_apply": "Organisations or individuals endorsed by a member of Te Manawhenua Forum, an iwi trust chief executive or similar, for initiatives focused on or honouring Matariki or Waitangi Day.",
+    "amounts": "$5,000 over two rounds (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, opening 1 April and 1 November, each open for four weeks",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-and-funding/te-kotuitu-grant",
+    "source_url": "https://mpdc.govt.nz/component/content/article/116-our-services-a-z/grants-and-funding/4691-te-kotuitui-grant?Itemid=647",
+    "source_quote": "The two funding rounds open on 1 April and 1 November 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page says the round is closed. The 2026 rounds opened 1 April and 1 November 2026 for four weeks; no closing date is printed and 2027 dates are not yet published. The application form appears only when a round opens. Endorsement is required before applying."
+  },
+  {
+    "id": "mpdc-mackie-memorial-trusts",
+    "funder": "Dr Lawrence and Elsie Mackie Memorial Trusts (administered by Matamata-Piako District Council)",
+    "fund": "Dr Lawrence and Elsie Mackie Memorial Trust grants",
+    "type": "foundation",
+    "areas": [
+      "Matamata-Piako District"
+    ],
+    "area_note": "Te Aroha and surrounding country areas: Elstow, Manawaru, Mangaiti, Ngarua, Springdale, Te Aroha West, Wairakau, Waihou and Waitoa.",
+    "who_can_apply": "Groups or individuals, for charitable purposes such as help for the sick, aged or poor, education, libraries, sport and recreation, and related buildings.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Trustees meet once every two years, in July; applications open in June 2027",
+      "next_closes": []
+    },
+    "apply_url": "https://mpdc.govt.nz/grants-login",
+    "source_url": "https://mpdc.govt.nz/grants-and-funding/dr-lawrence-a-elsie-mackie-memorial-trusts",
+    "source_quote": "Applications are open in June 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Next round opens June 2027 for consideration at the July 2027 trustee meeting. No closing date is published yet. Apply through the council online grants portal."
+  },
+  {
+    "id": "hauraki-district-event-fund",
+    "funder": "Hauraki District Council",
+    "fund": "District Event Fund",
+    "type": "council",
+    "areas": [
+      "Hauraki District"
+    ],
+    "area_note": "Events in the Hauraki District.",
+    "who_can_apply": "Community organisations, event committees, sports clubs, arts and cultural groups, marae and iwi organisations, community trusts and incorporated societies, and schools running community events.",
+    "amounts": "No set minimum or maximum; depends on the event and available funds",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Four rounds a year, each covering events in a later four-month window",
+      "next_closes": [
+        {
+          "date": "2027-01-11",
+          "time": null,
+          "label": "round 2 2026/27, for events March to June"
+        },
+        {
+          "date": "2027-04-12",
+          "time": null,
+          "label": "round 3 2026/27, for events June to September"
+        },
+        {
+          "date": "2027-07-12",
+          "time": null,
+          "label": "round 1 2027/28, for events September to December"
+        },
+        {
+          "date": "2027-10-11",
+          "time": null,
+          "label": "round 2 2027/28, for events December to March"
+        }
+      ]
+    },
+    "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_quote": "Round 2 2026/27 Monday, 23 November Monday, 11 January Mid-February",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The table gives day and month without a year; years taken from the round labels, and every printed weekday matches (11 January 2027, 12 April 2027, 12 July 2027 and 11 October 2027 are all Mondays). Decisions about a month after each deadline. Email applications to the generic address info@hauraki-dc.govt.nz or deliver to a council office. The fund guidelines PDF says the fund is always open, which differs from the four-round table on the web page; the web page is the newer source."
+  },
+  {
+    "id": "hauraki-conservation-heritage-fund",
+    "funder": "Hauraki District Council",
+    "fund": "Conservation and Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Hauraki District"
+    ],
+    "area_note": "Features listed in the Hauraki District Plan (Heritage Features, Significant Natural Areas, Outstanding Natural Features, Significant Trees).",
+    "who_can_apply": "Owners of a listed heritage feature, significant natural area, outstanding natural feature or significant tree. Check the District Plan maps to see if a property qualifies. Private owners can apply.",
+    "amounts": "Up to $17,000 a year (total pool); generally up to $5,000 per project per round",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: open 1 February to 28 February and 1 August to 31 August",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "February 2027 round, opens 1 February"
+        },
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": "August 2027 round, opens 1 August"
+        }
+      ]
+    },
+    "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_quote": "February 2027 - Funding round opens 1 February and closes 28 February",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Dash changed to hyphen in the quote. 28 February 2027 is a Sunday (the page prints no weekday). The per-project cap of $5,000 comes from the fund guidelines PDF. For painting, repairs and restoration of heritage features, fencing, weed and pest control and planting."
+  },
+  {
+    "id": "hauraki-creative-communities",
+    "funder": "Hauraki District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Hauraki District"
+    ],
+    "area_note": "Arts projects involving Hauraki District communities.",
+    "who_can_apply": "Anyone whose project meets at least one criterion: broad community involvement, diversity, or young people (under 18). Schools can apply for projects outside normal school activities.",
+    "amounts": "No maximum; grants usually $500 to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, advertised in February and July/August",
+      "next_closes": []
+    },
+    "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding/creative-communities-scheme",
+    "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding/creative-communities-scheme",
+    "source_quote": "applications are advertised in February and July/August each year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round 1 of 2026/27 closed 4pm Friday 11 September 2026 (weekday matches). The next round is expected to be advertised in February 2027; no date is published yet. Apply by email (generic address info@hauraki-dc.govt.nz) or post."
+  },
+  {
+    "id": "hauraki-public-arts-fund",
+    "funder": "Hauraki District Council",
+    "fund": "Public Arts Fund",
+    "type": "council",
+    "areas": [
+      "Hauraki District"
+    ],
+    "area_note": "Public art in a public place or on private land in the public realm in the Hauraki District.",
+    "who_can_apply": "Artists and organisations proposing to create and display public art that meets the Public Arts Policy. Individuals can apply.",
+    "amounts": "Up to $30,000 a year (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year",
+      "next_closes": [
+        {
+          "date": "2027-03-15",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_quote": "The Hauraki District Council Public Arts Fund is open until 15th March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "15 March 2027 is a Monday (the page prints no weekday). Read the Public Arts Policy before applying. Email applications to the generic address info@hauraki-dc.govt.nz (attention Grants Administrator) or drop at a service centre."
+  },
+  {
+    "id": "hauraki-discretionary-grant",
+    "funder": "Hauraki District Council",
+    "fund": "Discretionary Grant Funding",
+    "type": "council",
+    "areas": [
+      "Hauraki District"
+    ],
+    "area_note": "Community projects of significant value to the Hauraki community.",
+    "who_can_apply": "Community groups with projects or costs of significant value to the Hauraki community. Must show other fundraising and a reasonable share of own funds, and why other funding is not available.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Considered case by case; no rounds published",
+      "next_closes": []
+    },
+    "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding",
+    "source_quote": "dealt with on a case-by-case basis",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No closing dates or rounds are stated, so treated as open all year; confirm with the council. Talk to the council Community Advocacy Officer first, as other funding may suit better. Uniforms are not funded. Email the generic address info@hauraki-dc.govt.nz or post to PO Box 17, Paeroa."
+  },
+  {
+    "id": "hauraki-community-development-grant",
+    "funder": "Hauraki District Council",
+    "fund": "Community Development Grant",
+    "type": "council",
+    "areas": [
+      "Hauraki District"
+    ],
+    "area_note": "Hauraki District or a specific town in it.",
+    "who_can_apply": "Community groups whose projects build business growth and connection or community vibrancy and pride. The council says the fund is in the first instance for GO Waihi, the Paeroa Business Association and Connecting the Plains.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding/community-development-grant",
+    "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding/community-development-grant",
+    "source_quote": "The Community Development Grant closed at 5pm on 9 October 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed 5pm Friday 9 October 2026. No next round is published. Mostly aimed at three named town and business groups, so open applications from other groups may be limited."
+  },
+  {
+    "id": "tcdc-district-event-fund",
+    "funder": "Thames-Coromandel District Council",
+    "fund": "District Events Fund",
+    "type": "council",
+    "areas": [
+      "Thames-Coromandel District"
+    ],
+    "area_note": "Events on the Coromandel.",
+    "who_can_apply": "Event organisers who can show the event will bring at least 2,000 visitor days to the Coromandel or equal economic impact. The page does not set out other eligibility.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.tcdc.govt.nz/files/assets/public/v/1/our-council/forms-library/f/district-events-sponsorship-application-form_proof2.pdf",
+    "source_url": "https://www.tcdc.govt.nz/Our-Community/Funding-Sponsorship-and-Grants/Open-funds/District-Event-Fund",
+    "source_quote": "See if your event meets the criteria for our District Events Fund.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Listed by the council as an open fund, but neither the page nor the application form gives rounds, closing dates or amounts. Aimed at larger events with potential to become iconic to the Coromandel. Contact the council events team on 07 868 0200."
+  },
+  {
+    "id": "tcdc-creative-communities",
+    "funder": "Thames-Coromandel District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Thames-Coromandel District"
+    ],
+    "area_note": "Arts projects in the Thames-Coromandel District.",
+    "who_can_apply": "Projects meeting one or more of the scheme criteria. Funding goes to projects rather than people; the page does not say whether individuals can apply.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.tcdc.govt.nz/Our-Community/Funding-Sponsorship-and-Grants/Closed-funds/Creative-Communities-Scheme/Forms-and-Guides",
+    "source_url": "https://www.tcdc.govt.nz/Our-Community/Funding-Sponsorship-and-Grants/Closed-funds/Creative-Communities-Scheme",
+    "source_quote": "Applications for the 2026 funding round to cover projects from 1 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2026 round has closed (council news gave the close as Friday 28 August 2026, weekday matches; decisions 23 September 2026). It covered projects from 1 October 2026 to 1 October 2027. Recent years have had one round a year, but the page does not say so and no next date is published. Creative Coromandel assesses applications for the council."
+  },
+  {
+    "id": "tcdc-community-board-discretionary-funds",
+    "funder": "Thames-Coromandel District Council community boards",
+    "fund": "Community board discretionary funds (Thames, Coromandel-Colville, Mercury Bay, Tairua-Pāuanui, Whangamatā)",
+    "type": "council",
+    "areas": [
+      "Thames-Coromandel District"
+    ],
+    "area_note": "Each community board funds its own ward.",
+    "who_can_apply": "Not stated on any official funding page.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.tcdc.govt.nz/Our-Community/Funding-Sponsorship-and-Grants",
+    "source_url": "https://www.tcdc.govt.nz/Our-Council/News-Media-and-Public-Notices/Latest-News/WWU-14-AUGUST-2026",
+    "source_quote": "approved discretionary funding totalling $18,000",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "CONFLICT on official pages. The council funding page says community board grants were eliminated in the 2023/24 Annual Plan and no contestable grant funding is available. But council news of 14 August 2026 reports Tairua-Pāuanui, Whangamatā, Thames and Mercury Bay boards approving discretionary funding requests in August 2026 (Whangamatā had about $85,000 left for 2026/27). No application page, form or deadline was found. A new community funding policy was consulted on in March to May 2026; adoption not confirmed. Ask the council on 07 868 0200.",
+    "dispute": "Funding page says board grants eliminated; council news shows boards granting discretionary funds in 2026"
+  },
+  {
+    "id": "tcdc-seagull-centre-community-grants",
+    "funder": "Seagull Centre (Thames)",
+    "fund": "Seagull Centre Community Grants",
+    "type": "other",
+    "areas": [
+      "Thames-Coromandel District"
+    ],
+    "area_note": "Not stated on the page. Past recipients are Thames and Coromandel groups.",
+    "who_can_apply": "Not stated on the current page. Past recipients were community and environmental groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.seagullcentre.co.nz/community-grants",
+    "source_url": "https://www.seagullcentre.co.nz/community-grants",
+    "source_quote": "This year, we're pressing pause on our Community Grants programme.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Paused: no round this year; support is going to the Hauraki Repair and Reuse Centre instead. The page does not say when grants will return. Generic contact info@seagullcentre.co.nz. Apostrophe in quote straightened."
+  },
+  {
+    "id": "otorohanga-community-grants-fund",
+    "funder": "Ōtorohanga District Council",
+    "fund": "Ōtorohanga District Community Grants Fund (round 2, 2026/27)",
+    "type": "council",
+    "areas": [
+      "Ōtorohanga District"
+    ],
+    "area_note": "Project must benefit the Ōtorohanga District community; priority to projects taking place in the district.",
+    "who_can_apply": "Community groups, non-profits and organisations. Informal groups need a registered non-profit or a business to act as umbrella organisation. Groups funded in the previous round cannot apply.",
+    "amounts": "Up to $5,000 per application. $50,024 left for round 2 (of $101,974 for the year).",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply any time; two committee decision rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": "midnight",
+          "label": "round 2 2026/27, decisions April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://engage.otodc.govt.nz/otorohanga-community-grant-r2-2023-2024",
+    "source_url": "https://engage.otodc.govt.nz/otorohanga-community-grant-r2-2023-2024",
+    "source_quote": "you have till midnight 28 February 2027 to get your application in.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "28 February 2027 is a Sunday (page gives no weekday). Applications are accepted all year on the Connecting Ōtorohanga portal (free account needed). Applications in by the cut-off go to the next Grants Committee meeting; later ones roll to the following round. Committee meets April 2027; projects cannot start before then. Any line item over $3,000 needs two quotes from different suppliers. The page also says late applications roll to a round in the first quarter of 2027 (date TBC), which looks like an old line; the sister funds say August 2027."
+  },
+  {
+    "id": "otorohanga-creative-communities",
+    "funder": "Ōtorohanga District Council (Creative New Zealand funds)",
+    "fund": "Creative Communities Scheme (round 2, 2026/27)",
+    "type": "council",
+    "areas": [
+      "Ōtorohanga District"
+    ],
+    "area_note": "Project must take place in Ōtorohanga District and its benefits be largely felt there.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) and groups, including community groups, non-profits and organisations. Projects already funded by Creative New Zealand are not eligible.",
+    "amounts": "No maximum; most applications are $2,000 to $5,000. $8,962 left for round 2.",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply any time; two committee decision rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": "midnight",
+          "label": "round 2 2026/27, decisions April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://engage.otodc.govt.nz/creative-communities-fund-round-2-2023-2024",
+    "source_url": "https://engage.otodc.govt.nz/creative-communities-fund-round-2-2023-2024",
+    "source_quote": "you have till midnight 28 February 2027 to get your application in.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "28 February 2027 is a Sunday (page gives no weekday). Applications are accepted all year on the Connecting Ōtorohanga portal (free account needed). Applications in by the cut-off go to the next Grants Committee meeting; later ones roll to the following round. Committee meets April 2027 (date TBC); projects cannot start before May 2027. Late applications roll to a round around August 2027 (TBC)."
+  },
+  {
+    "id": "otorohanga-rural-travel-fund",
+    "funder": "Ōtorohanga District Council (Sport NZ funds)",
+    "fund": "Sport NZ Rural Travel Fund (round 2, 2026/27)",
+    "type": "council",
+    "areas": [
+      "Ōtorohanga District"
+    ],
+    "area_note": "Teams, clubs and schools based in Ōtorohanga District.",
+    "who_can_apply": "Junior teams, clubs and schools (players aged 5 to 18) for travel to regular local competition and practice. Individuals, parents, rep teams and annual regional or national events are excluded.",
+    "amounts": "$6,500 left for round 2 (of $9,500 for the year). Covers van hire and petrol.",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply any time; two committee decision rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": "midnight",
+          "label": "round 2 2026/27, decisions April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://engage.otodc.govt.nz/sport-nz-rural-travel-fund-round-2-2023-2024",
+    "source_url": "https://engage.otodc.govt.nz/sport-nz-rural-travel-fund-round-2-2023-2024",
+    "source_quote": "you have till midnight 28 February 2027 to get your application in.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "28 February 2027 is a Sunday (page gives no weekday). Applications are accepted all year on the Connecting Ōtorohanga portal (free account needed). Applications in by the cut-off go to the next Grants Committee meeting; later ones roll to the following round. Costs before the April 2027 decision are not covered. Late applications roll to the August 2027 round (TBC)."
+  },
+  {
+    "id": "otorohanga-ora-contestable-fund",
+    "funder": "Ōtorohanga District Council",
+    "fund": "Ōtorohanga Ora - Contestable Fund",
+    "type": "council",
+    "areas": [
+      "Ōtorohanga District"
+    ],
+    "area_note": "Ōtorohanga District.",
+    "who_can_apply": "Seasonal events and initiatives significant to Māori and the wider community. The page does not say who can apply.",
+    "amounts": "$100,000 contestable pool over two years",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two-year Better Off Fund pool, now fully allocated",
+      "next_closes": []
+    },
+    "apply_url": "https://engage.otodc.govt.nz/otorohanga-ora-contestable-fund",
+    "source_url": "https://engage.otodc.govt.nz/otorohanga-ora-contestable-fund",
+    "source_quote": "These funds have now been exhausted and fully allocated.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fund name has an en dash on the page; dash changed to hyphen. Opened 1 January 2024. The page says a third year may be possible if surplus funds remain, but no reopening is announced."
+  },
+  {
+    "id": "waitomo-creative-communities",
+    "funder": "Waitomo District Council (Creative New Zealand funds)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Waitomo District"
+    ],
+    "area_note": "Project must take place in Waitomo District or its benefits be largely felt there.",
+    "who_can_apply": "Arts and cultural projects. The page does not say whether individuals can apply; check the application guide. Projects already funded by Creative New Zealand are not eligible.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, in April and October; each opens on the 1st and closes on the 1st of the next month",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/creative-communities-arts-funding-scheme/",
+    "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/creative-communities-arts-funding-scheme/",
+    "source_quote": "two rounds each year, in April and October. The rounds open on the first",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Last round closed 1 November 2026. No 2027 date is published; if the stated pattern holds the next round opens 1 April and closes 1 May 2027 (a Saturday), but confirm with the council. The council policy says rounds fall in May and November. Amount not stated on the page."
+  },
+  {
+    "id": "waitomo-rural-travel-fund",
+    "funder": "Waitomo District Council (Sport NZ funds)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Waitomo District"
+    ],
+    "area_note": "Rural youth in Waitomo District.",
+    "who_can_apply": "Organisations with junior teams travelling to local sport competition.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, in October (council policy)",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/sports-and-recreation-new-zealand-sparc-rural-travel-fund/",
+    "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/sports-and-recreation-new-zealand-sparc-rural-travel-fund/",
+    "source_quote": "Applications closed on 1 November 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2026 round closed Sunday 1 November 2026. The Community and Partnerships Fund Policy says the fund runs once a year in October. No 2027 date published. Amount not stated."
+  },
+  {
+    "id": "waitomo-dc-tynan-trust",
+    "funder": "DC Tynan Trust (application process run by Waitomo District Council)",
+    "fund": "DC Tynan Trust grants",
+    "type": "other",
+    "areas": [
+      "Waitomo District"
+    ],
+    "area_note": "Organisations located in the Te Kūiti Urban Ward only.",
+    "who_can_apply": "Community organisations delivering or supporting social, cultural, educational or recreational activities. Priority to capital projects. One application every three years.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open once a year, 1 July to 1 August",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/d-c-tynan-trust/",
+    "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/d-c-tynan-trust/",
+    "source_quote": "Applications are from 1 July to 1 August. Applications are now Closed!",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closed for 2026. If the yearly pattern holds the next round closes 1 August 2027 (a Sunday), but no 2027 date is published. A bequest to the former Te Kuiti Borough Council. Phone 0800 932 4357."
+  },
+  {
+    "id": "waitomo-multi-year-community-partnership",
+    "funder": "Waitomo District Council",
+    "fund": "Multi-Year Community Partnership Grant",
+    "type": "council",
+    "areas": [
+      "Waitomo District"
+    ],
+    "area_note": "Organisations whose work benefits Waitomo District.",
+    "who_can_apply": "Non-profit incorporated organisations (for example incorporated societies, charitable trusts). Covers operating costs; capital projects and debt repayment excluded.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Three-year grant; council policy timeline opens 1 July, closes 1 August",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/community-and-partnerships-fund/multi-year-community-partnership-grant/",
+    "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/community-and-partnerships-fund/multi-year-community-partnership-grant/",
+    "source_quote": "The Multi-Year Community Partnership Grant is for a three-year period.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Last round 1 July to 1 August 2024. Next round is in 2027; exact dates not published, but the policy's indicative timeline is 1 July to 1 August. The page also says: The next round is not until 2027."
+  },
+  {
+    "id": "south-waikato-community-investment-contracts",
+    "funder": "South Waikato District Council",
+    "fund": "Community Investment Contracts (Community Vibrancy, and Capability and Capacity Development)",
+    "type": "council",
+    "areas": [
+      "South Waikato District"
+    ],
+    "area_note": "Based in or delivering projects in South Waikato District.",
+    "who_can_apply": "Community groups, trusts, incorporated societies, charitable organisations, and schools for projects that benefit the wider community. Not for individuals, operating costs or debt.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Yearly request for proposals; latest round closed 14 September",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southwaikato.govt.nz/our-council/grants-and-funding/community-investment-contracts",
+    "source_url": "https://www.southwaikato.govt.nz/our-council/grants-and-funding/community-investment-contracts",
+    "source_quote": "The latest round of applications closed 14 September.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Page gives no year for the 14 September close (2026 documents are linked, so likely 2026). The same page also says the last round closed on 23 September 2025. No next round date. Apply by emailing the form to communitycontracts@southwaikato.govt.nz or dropping it at a council office. Two streams: Community Vibrancy (events and activities) and Capability and Capacity Development (training and governance for groups)."
+  },
+  {
+    "id": "south-waikato-creative-communities",
+    "funder": "South Waikato District Council (Creative New Zealand funds)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "South Waikato District"
+    ],
+    "area_note": "South Waikato District.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups, for arts projects.",
+    "amounts": "Up to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southwaikato.govt.nz/our-council/grants-and-funding/creative-community-funding-scheme",
+    "source_url": "https://www.southwaikato.govt.nz/our-council/grants-and-funding/creative-community-funding-scheme",
+    "source_quote": "Round 1 ran from 3 August 2026 to 5 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round 2 2026/27 dates not yet published. Last year round 2 opened 5 January 2026 and closed 6 March 2026. Enquiries: CCS@southwaikato.govt.nz. Application form is a PDF on the page."
+  },
+  {
+    "id": "south-waikato-swift-community-contribution",
+    "funder": "South Waikato Investment Fund Trust (SWIFT)",
+    "fund": "SWIFT Community Contribution",
+    "type": "foundation",
+    "areas": [
+      "South Waikato District"
+    ],
+    "area_note": "Charitable organisations in or serving South Waikato District.",
+    "who_can_apply": "Charitable organisations with community projects showing long-term impact, ideally with partners. Scholarships and business programmes are separate.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.swift.org.nz/contribution/",
+    "source_url": "https://www.swift.org.nz/contribution/",
+    "source_quote": "Are you a Charitable Organisation in or serving the South Waikato?",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No rounds, dates or amounts published; the page asks groups to get in touch first. General address info@swift.org.nz. Based in Tokoroa."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-taupo-east-rural-community-grant",
+    "fund": "Taupō/Taupō East Rural Community Grant",
+    "area_note": "Projects that benefit the community in the Taupō and Taupō East Rural wards.",
+    "who_can_apply": "Not-for-profit or charitable organisations, or individuals, using the funds to benefit the local community and contribute to council community outcomes.",
+    "amounts": "Up to $5,000 per application; $150,000 a year split across two rounds of $75,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
+      "next_closes": []
+    },
+    "apply_url": "https://grants.taupodc.govt.nz/",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/taupo-taupo-east-rural-community-grant",
+    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
+    "confidence": "partly",
+    "notes": "Next round dates not yet published. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz. Decided by the Taupō/Taupō East Rural Grant Distribution Committee. Excludes food or catering, insurance, alcohol, prize money and some other costs (see eligibility criteria page)."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-turangi-tongariro-community-grant",
+    "fund": "Tūrangi/Tongariro Community Grant",
+    "area_note": "Projects that benefit the community in the Tūrangi Tongariro ward.",
+    "who_can_apply": "Not-for-profit or charitable organisations, or individuals, using the funds to benefit the local community and contribute to council community outcomes.",
+    "amounts": "Up to $5,000 per application; $50,000 a year split across two rounds of $25,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
+      "next_closes": []
+    },
+    "apply_url": "https://grants.taupodc.govt.nz/",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/turangitongariro-tt-community-grant",
+    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
+    "confidence": "partly",
+    "notes": "Next round dates not yet published. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz. Decided by the Tūrangi Tongariro Grant Distribution Committee."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-mangakino-pouakani-community-grant",
+    "fund": "Mangakino-Pouakani Community Grant",
+    "area_note": "Projects that benefit the community in the Mangakino Pouakani area.",
+    "who_can_apply": "Not-for-profit or charitable organisations, or individuals, using the funds to benefit the local community and contribute to council community outcomes.",
+    "amounts": "Up to $5,000 per application; $40,000 a year split across two rounds of $20,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
+      "next_closes": []
+    },
+    "apply_url": "https://grants.taupodc.govt.nz/",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/mangakino-pouakani-community-grant",
+    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
+    "confidence": "partly",
+    "notes": "Next round dates not yet published. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz. Decided by the Mangakino Pouakani Representative Group."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-creative-communities-scheme",
+    "fund": "Creative Communities Scheme",
+    "area_note": "Project must take place within Taupō District and benefit local communities.",
+    "who_can_apply": "Arts projects that boost participation, celebrate diversity or engage young people. Projects already funded through other Creative New Zealand programmes are not eligible. Past recipients include individuals as well as groups.",
+    "amounts": "About $39,000 a year from Creative New Zealand across two rounds, plus a one-off $50,000 council contribution this financial year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
+      "next_closes": []
+    },
+    "apply_url": "https://grants.taupodc.govt.nz/",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/creative-communities-scheme",
+    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
+    "confidence": "partly",
+    "notes": "Next round dates not yet published. Funding allocated by the Creative Taupō committee. Project must not start before funding is approved and must be completed within 12 months. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-waste-minimisation-fund",
+    "fund": "Waste Minimisation Fund",
+    "area_note": "Projects based within Taupō District that mainly benefit the Taupō community.",
+    "who_can_apply": "Individuals, schools, businesses, iwi or Māori groups, community groups, early childhood centres and other community organisations in the district. Not for individuals funding private projects, operating costs or ongoing projects.",
+    "amounts": "Up to $2,000 from an annual contestable fund of $10,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://grants.taupodc.govt.nz/",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/waste-minimisation-fund",
+    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
+    "confidence": "partly",
+    "notes": "Next round dates not yet published. The page lists 2026 recipients from a March/April 2026 round as well, so there may be more than one round a year, but the page does not state a pattern. Litter pick-ups and waste disposal are not funded. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-sport-nz-rural-travel-fund",
+    "fund": "Sport NZ Rural Travel Fund",
+    "area_note": "Rural sports clubs and rural school teams in Taupō District.",
+    "who_can_apply": "Rural sports clubs and rural school teams with young people aged 5 to 18, for travel to regular local competitions outside school time. Not for regional or national events.",
+    "amounts": "About $16,000 a year in one funding round",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year (last closed in February)",
+      "next_closes": []
+    },
+    "apply_url": "https://grants.taupodc.govt.nz/",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/sport-nz-rural-travel-fund",
+    "source_quote": "closed at 4.30pm Monday 23 February 2026",
+    "confidence": "partly",
+    "notes": "The 2027 round date is not yet published; the last round closed 4.30pm Monday 23 February 2026 (weekday checked). Outcome emailed within one month of closing. Funding team: funding@taupo.govt.nz."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-accelerator-fund",
+    "fund": "Accelerator Fund",
+    "area_note": "Funds must benefit the Taupō District community.",
+    "who_can_apply": "Not-for-profit, charitable organisations. Organisations that have already received this grant cannot reapply.",
+    "amounts": "Up to $20,000 a year for three years; $160,000 a year to eight recipients",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Three-year agreements; last round closed 10 December 2024",
+      "next_closes": []
+    },
+    "apply_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/accelerator-fund",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/accelerator-fund",
+    "source_quote": "Applications for the Accelerator Fund closed at 4.30pm on Tuesday 10 December 2024.",
+    "confidence": "partly",
+    "notes": "Closed. Current agreements run until June 2027 and new agreements are decided after the council long-term planning process; no reopening date published. Covers operational costs."
+  },
+  {
+    "funder": "Taupō District Council",
+    "type": "council",
+    "areas": [
+      "Taupō District"
+    ],
+    "checked_on": "2026-12-03",
+    "id": "taupo-strategic-partnership-fund",
+    "fund": "Strategic Partnership Fund",
+    "area_note": "Funds must benefit the Taupō District community.",
+    "who_can_apply": "Not-for-profit, charitable organisations that advance council strategic outcomes and give expert advice on core programmes.",
+    "amounts": "$300,000 a year to five recipients",
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/strategic-partnership-fund",
+    "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/strategic-partnership-fund",
+    "source_quote": "Applications to this fund are not currently being accepted.",
+    "confidence": "partly",
+    "notes": "Closed with no reopening date published. Current partner amounts are per year until June 2027."
+  },
+  {
+    "id": "taupo-geyser-taupo-fund",
+    "funder": "Geyser Community Foundation",
+    "fund": "Taupō Fund",
+    "type": "foundation",
+    "areas": [
+      "Taupō District"
+    ],
+    "area_note": "Activities focused on, or directly benefiting, the Taupō community including Tūrangi and Mangakino.",
+    "who_can_apply": "Incorporated societies, registered charities and schools or kura. Not individuals, arts (see Arts Fund) or sports costs.",
+    "amounts": "$7,300 in total in 2026; no gift over 50% of the funds available",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year: opens 1 June, closes midnight 30 June",
+      "next_closes": []
+    },
+    "apply_url": "https://geysercommunityfoundation.my.site.com/fundingprograms/s/",
+    "source_url": "https://geysercf.org.nz/get/taupo-fund/",
+    "source_quote": "Applications open 1 June and close midnight 30 June.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The foundation is based in Rotorua and also runs Rotorua funds, so check for a duplicate in the Rotorua records. The 2026 round closed 30 June 2026. The 2027 dates are not confirmed on the page yet (pattern only), so the next close is not listed. Covers operational and project costs; not land, buildings, vehicles or capital works. Apply through the foundation grants portal."
+  },
+  {
+    "id": "taupo-geyser-arts-fund",
+    "funder": "Geyser Community Foundation",
+    "fund": "Arts Fund",
+    "type": "foundation",
+    "areas": [
+      "Rotorua Lakes District",
+      "Taupō District"
+    ],
+    "area_note": "Applicants must live or be based in the Rotorua or Taupō districts.",
+    "who_can_apply": "Organisations or individuals in the Rotorua or Taupō districts, for arts participation including creative, literary, music, performing and visual arts.",
+    "amounts": "$4,550 total annual value",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year in the Geyser funding round: opens 1 June, closes 30 June",
+      "next_closes": []
+    },
+    "apply_url": "https://geysercommunityfoundation.my.site.com/fundingprograms/s/",
+    "source_url": "https://geysercf.org.nz/get/",
+    "source_quote": "Applications open 1 June and close on 30 June each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Rotorua-based foundation; also covers Rotorua, so check for a duplicate in the Rotorua records. The 2026 round closed 30 June 2026 (2026 funding summary page). Dates and values subject to change."
+  },
+  {
+    "id": "taupo-geyser-tindall-foundation-round",
+    "funder": "Geyser Community Foundation (for The Tindall Foundation)",
+    "fund": "The Tindall Foundation Funding Round (Rotorua and Taupō)",
+    "type": "foundation",
+    "areas": [
+      "Rotorua Lakes District",
+      "Taupō District"
+    ],
+    "area_note": "Projects or services in the Rotorua and Taupō districts, including Tūrangi, Mangakino, Reporoa, Murupara, Minginui and Kaingaroa.",
+    "who_can_apply": "Local community organisations with grassroots, whānau-centred projects in early years, youth development, family or whānau wellbeing, or community. Not individuals, sport, arts, capital assets or core health or education.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year: opens 1 March, closes 31 March",
+      "next_closes": []
+    },
+    "apply_url": "https://geysercommunityfoundation.my.site.com/fundingprograms/s/",
+    "source_url": "https://geysercf.org.nz/get/",
+    "source_quote": "Applications open 1 March and close 31 March.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The fund page shows the 2026 round (closed midnight 31 March 2026) and the summary page gives the 1 to 31 March pattern without a year, so the 2027 round is not confirmed. Geyser is the Local Donation Manager for The Tindall Foundation. Rotorua-based foundation; check for a duplicate in the Rotorua or national records. Amount not stated on the official page."
+  }
+]
