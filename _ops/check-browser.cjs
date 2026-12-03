@@ -32,7 +32,7 @@ const root = path.resolve(__dirname, '..');
   const base = `http://127.0.0.1:${server.address().port}`;
   let browser;
   let checks = 0;
-  const regions = ['taranaki', 'whanganui', 'manawatu'];
+  const regions = ['taranaki', 'whanganui', 'manawatu', 'horowhenua'];
 
   let expectedOrganisation = null;
   let countsHandler = null;
@@ -101,7 +101,7 @@ const root = path.resolve(__dirname, '..');
           if (req.url().startsWith(base + '/')) return route.continue();
           if (/^https:\/\/nzgrants-counts\.nakiwreckremoval\.workers\.dev\/?$/.test(req.url())) {
             assert.equal(req.method(), 'GET');
-            const body = countsHandler ? countsHandler() : JSON.stringify({ taranaki: 34, whanganui: 19, manawatu: 13 });
+            const body = countsHandler ? countsHandler() : JSON.stringify({ taranaki: 34, whanganui: 29, manawatu: 23, horowhenua: 7 });
             const status = countsStatus || 200;
             await route.fulfill({ status, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body });
             return;
@@ -126,18 +126,25 @@ const root = path.resolve(__dirname, '..');
         expectedOrganisation = null;
         await page.goto(`${base}/${region}/`);
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
-        const labels = { taranaki: 'Taranaki Funding', whanganui: 'Whanganui Funding', manawatu: 'Manawatū Funding' };
+        const labels = { taranaki: 'Taranaki Funding', whanganui: 'Whanganui Funding', manawatu: 'Manawatū Funding', horowhenua: 'Horowhenua Funding' };
         if (!countsHandler && !countsStatus) {
           await page.waitForFunction(() => {
             const el = document.getElementById('join-count');
-            return el && el.getAttribute('data-ready') === '1' && !el.hasAttribute('hidden') && el.textContent.includes('groups have joined');
+            return el && el.getAttribute('data-ready') === '1';
           });
-          const counts = { taranaki: 34, whanganui: 19, manawatu: 13 };
-          assert.equal(await page.locator('#join-count').innerText(), `${counts[region]} groups have joined ${labels[region]} so far`);
+          const counts = { taranaki: 34, whanganui: 29, manawatu: 23, horowhenua: 7 };
+          // A count under 20 stays hidden (the mocked Horowhenua count is 7).
+          if (counts[region] >= 20) {
+            assert.equal(await page.locator('#join-count').getAttribute('hidden'), null);
+            assert.equal(await page.locator('#join-count').innerText(), `${counts[region]} people have joined ${labels[region]} so far`);
+          } else {
+            assert.equal(await page.locator('#join-count').getAttribute('hidden'), '');
+            assert.equal(await page.locator('#join-count').innerText(), '');
+          }
         }
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.match(await page.locator('#signup').getAttribute('action'), /^https:\/\/37afba3a\.sibforms\.com\/serve\//);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261203$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261203b$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
@@ -333,16 +340,17 @@ const root = path.resolve(__dirname, '..');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       checks++;
     }
-    const regionLabels = { taranaki: 'Taranaki Funding', whanganui: 'Whanganui Funding', manawatu: 'Manawatū Funding' };
+    const regionLabels = { taranaki: 'Taranaki Funding', whanganui: 'Whanganui Funding', manawatu: 'Manawatū Funding', horowhenua: 'Horowhenua Funding' };
+    const sendDay = { taranaki: 'Monday', whanganui: 'Monday', manawatu: 'Monday', horowhenua: 'Tuesday' };
     for (const region of regions) {
       await page.goto(`${base}/${region}/thank-you.html`);
       assert.match(await page.locator('h1').innerText(), /check your email/i);
-      assert.match(await page.locator('body').innerText(), /After you confirm, your first Monday email is on its way/);
+      assert.ok((await page.locator('body').innerText()).includes(`After you confirm, your first ${sendDay[region]} email is on its way`));
       assert.doesNotMatch(await page.locator('body').innerText(), /Once you have confirmed your subscription/);
       await page.goto(`${base}/${region}/confirmed.html`);
       assert.equal(await page.locator('h1').innerText(), "You're in!");
       assert.equal(await page.title(), "You're in! | " + regionLabels[region]);
-      assert.match(await page.locator('body').innerText(), /Thanks for confirming\. Your first .+ Funding email will arrive next Monday morning/);
+      assert.ok((await page.locator('body').innerText()).includes(`Thanks for confirming. Your first ${regionLabels[region]} email will arrive next ${sendDay[region]} morning`));
       assert.equal(await page.locator('a.share').getAttribute('href'), `https://nzgrants.org/share/?r=${region}`);
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       checks++;
@@ -358,6 +366,13 @@ const root = path.resolve(__dirname, '..');
       // The page hides an item the day after its closes_iso date, so only expect the ones still open.
       const taste = JSON.parse(await fs.readFile(path.join(root, 'data', `taste-${region}.json`), 'utf8')).filter(item => !(item.closes_iso && item.closes_iso < todayNz));
       assert.ok(taste.length > 0, `every item in data/taste-${region}.json has closed; refresh it`);
+      // The date is typed twice per item (closes and closes_iso). They must agree.
+      for (const item of taste) {
+        if (!item.closes_iso) continue;
+        const d = new Date(item.closes_iso + 'T12:00:00Z');
+        const expected = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getUTCDay()] + ' ' + d.getUTCDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getUTCMonth()];
+        assert.ok(item.closes.includes(expected), `${region}: "${item.closes}" does not match closes_iso ${item.closes_iso} (${expected})`);
+      }
       await page.goto(`${base}/${region}/`);
       await waitForTaste();
       assert.equal(await page.locator('a[href="sample.html"]').innerText(), 'See a sample email');
@@ -424,12 +439,22 @@ const root = path.resolve(__dirname, '..');
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       assert.match(await page.locator('[data-unsubscribe-request]').getAttribute('href'), /^mailto:nzfundinglist@gmail.com\?subject=UNSUBSCRIBE/);
       assert.equal(await page.getByRole('heading', { name: 'Tip of the week' }).count(), 1);
+      // The website-only banner and sign-up button, each inside sample-only markers so they never reach an email.
+      const sampleHtml = await fs.readFile(path.join(root, region, 'sample.html'), 'utf8');
+      assert.equal((sampleHtml.match(/<!--sample-only-->[\s\S]*?<!--\/sample-only-->/g) || []).length, 2);
+      assert.equal(await page.locator('.sp a').getAttribute('href'), './');
+      assert.equal(await page.locator('.cta a').getAttribute('href'), './');
       checks++;
     }
     for (const [oldPath, target] of [['/', '/taranaki/'], ['/sample.html', '/taranaki/sample.html'], ['/thank-you.html', '/taranaki/thank-you.html']]) {
       await page.goto(base + oldPath + '?source=old#keep');
       await page.waitForURL(base + target + '?source=old#keep'); checks++;
     }
+    await page.goto(base + '/advertising/');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    assert.match(await page.locator('header').innerText(), /Ads have not started yet/);
+    for (const region of regions) assert.equal(await page.locator(`.regions a[href="/${region}/"]`).count(), 1);
+    checks++;
     await fs.mkdir(path.join(root, '_qa-output'), { recursive: true });
     await page.goto(base + '/manawatu/');
     await page.screenshot({ path: path.join(root, '_qa-output', 'manawatu-phone.png'), fullPage: true });

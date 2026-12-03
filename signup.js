@@ -42,7 +42,9 @@
   function prepareOrganisation() {
     var org = document.getElementById('organisation');
     if (!org) return;
-    if (org.value === '') org.removeAttribute('name');
+    var value = org.value.trim();
+    org.value = value;
+    if (value === '') org.removeAttribute('name');
     else org.setAttribute('name', 'ORGANISATION');
   }
 
@@ -198,11 +200,12 @@
     return response.json();
   }).then(function (data) {
     var count = data && data[region];
-    if (typeof count !== 'number' || count < 1 || count !== Math.floor(count)) {
+    // Below 20 the number puts people off more than it reassures them, so it stays hidden.
+    if (typeof count !== 'number' || count < 20 || count !== Math.floor(count)) {
       ready();
       return;
     }
-    el.textContent = (count === 1 ? '1 group has joined ' : count + ' groups have joined ') + label + ' so far';
+    el.textContent = count + ' people have joined ' + label + ' so far';
     el.removeAttribute('hidden');
     ready();
   }).catch(function () {
