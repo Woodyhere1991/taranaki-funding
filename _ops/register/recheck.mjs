@@ -32,7 +32,7 @@ const today = value('--date') || new Date().toLocaleDateString('en-CA', { timeZo
 const AGY = process.env.AGY_PATH || 'C:\\Users\\nakiw\\agy\\bin\\agy.exe';
 const NEAR_DAYS = 70; // every closing date this close must be found on the page
 
-const SKIP = new Set(['districts.json', 'gaming-societies-by-district.json']);
+const SKIP = new Set(['districts.json', 'gaming-societies-by-district.json', 'tips.json']);
 const files = readdirSync(here).filter((f) => f.endsWith('.json') && !SKIP.has(f)).sort();
 const data = {};
 const records = [];

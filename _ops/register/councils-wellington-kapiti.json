@@ -24,9 +24,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/creative-communities",
     "source_quote": "Closes: Thursday 25 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Opens Wednesday 16 December 2026. Decision 8 April 2027. The funding calendar says online applications close at 5pm on the closing date. Apply through the council Funding Portal."
+    "notes": "Opens Wednesday 16 December 2026. Decision 8 April 2027. The funding calendar says online applications close at 5pm on the closing date. Apply through the council Funding Portal.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-community-outcomes-under-5000",
@@ -58,9 +59,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Opens: 27 January 2027 Closes: 1 April 2027 Decision: 3 May 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Dates come from the council funding calendar. The fund's own page does not yet show 2027 small-grant dates, and its 2026 dates (8 September to 22 October) differ from the calendar's (9 July to 4 September), so confirm with the council before publishing. Funding team: funding@wcc.govt.nz."
+    "notes": "Dates come from the council funding calendar. The fund's own page does not yet show 2027 small-grant dates, and its 2026 dates (8 September to 22 October) differ from the calendar's (9 July to 4 September), so confirm with the council before publishing. Funding team: funding@wcc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-community-outcomes-over-5000",
@@ -83,7 +85,8 @@
     "source_quote": "Tahua Whaihua Hapori - over $5000 Opens: 27 January 2027 Closes: 27 February 2027",
     "checked_on": "2026-12-03",
     "confidence": "partly",
-    "notes": "CONFLICTING DATES on official pages. The funding calendar says opens 27 January, closes 27 February 2027 (a Saturday). The fund's own page says opens 15 February 2027, apply by 5pm 11 March 2027, decision May 2027 to be confirmed. Do not publish a date until the council confirms which is right. Pool as of 20 May 2026: $64,564 (Priority 1) and $174,307 (Priority 2)."
+    "notes": "CONFLICTING DATES on official pages. The funding calendar says opens 27 January, closes 27 February 2027 (a Saturday). The fund's own page says opens 15 February 2027, apply by 5pm 11 March 2027, decision May 2027 to be confirmed. Do not publish a date until the council confirms which is right. Pool as of 20 May 2026: $64,564 (Priority 1) and $174,307 (Priority 2).",
+    "dispute": "Second read on 2026-12-04 disagrees: Register lacks upcoming closing date; page lists new round closing 2027-02-27."
   },
   {
     "id": "wcc-community-outcomes-multi-year",
@@ -110,9 +113,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/tahua-whaihua-hapori-multi-year-funding",
     "source_quote": "Closes: Friday 26 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fully contestable: current multi-year partners must reapply too. Decision 19 May 2027. Date matches the funding calendar."
+    "notes": "Fully contestable: current multi-year partners must reapply too. Decision 19 May 2027. Date matches the funding calendar.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-sports-event-partnership",
@@ -139,9 +143,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/sports-event-partnership-fund",
     "source_quote": "Closes: Monday 01 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decision 5 April 2027. Enquiries: sportseventfund@wcc.govt.nz."
+    "notes": "Decision 5 April 2027. Enquiries: sportseventfund@wcc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-arts-culture-project",
@@ -168,9 +173,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Arts and Culture Project Opens: 1 February 2027 Closes: 11 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Date from the council funding calendar; the fund page itself still shows the round that closed 1 October 2026. Decision 19 May 2027. Project must be finished within 12 months."
+    "notes": "Date from the council funding calendar; the fund page itself still shows the round that closed 1 October 2026. Decision 19 May 2027. Project must be finished within 12 months.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-arts-culture-living-wage",
@@ -197,9 +203,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Arts and Culture Living Wage Opens: 1 February 2027 Closes: 11 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Date from the funding calendar; the fund page says it follows the same deadlines as the Project Fund. Decision 19 May 2027."
+    "notes": "Date from the funding calendar; the fund page says it follows the same deadlines as the Project Fund. Decision 19 May 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-tawa-community-grants",
@@ -226,9 +233,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Tawa Community Board Opens: 1 February 2027 Closes: 11 March 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Date from the funding calendar; the fund page still shows the 2026 round. Decision 17 May 2027. Will not usually fund subscriptions, rent or debt."
+    "notes": "Date from the funding calendar; the fund page still shows the 2026 round. Decision 17 May 2027. Will not usually fund subscriptions, rent or debt.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-betty-campbell-accommodation",
@@ -255,9 +263,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/betty-campbell-accommodation-assistance-grants",
     "source_quote": "Closes: Thursday 20 May 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Decision 9 July 2027. Matches the funding calendar."
+    "notes": "Decision 9 July 2027. Matches the funding calendar.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-arts-culture-annual-stability",
@@ -284,9 +293,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/arts-and-culture-annual-stability-fund",
     "source_quote": "Closes: Friday 25 June 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Invitation only, so not open to most groups. Decision about mid September 2027 (page and calendar differ by one day)."
+    "notes": "Invitation only, so not open to most groups. Decision about mid September 2027 (page and calendar differ by one day).",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-ch-izard-bequest",
@@ -313,9 +323,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/ch-izard-bequest",
     "source_quote": "Closes: 13 August 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Administered by the council for the trustee. Decision 20 September 2027."
+    "notes": "Administered by the council for the trustee. Decision 20 September 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-wellington-venues-subsidy",
@@ -336,9 +347,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/wellington-venues-subsidy",
     "source_quote": "Applications accepted all throughout the year and are considered each month",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Get a quote from Venues Wellington first."
+    "notes": "Get a quote from Venues Wellington first.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-community-events-sponsorship",
@@ -359,9 +371,10 @@
     "apply_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/community-events-sponsorship",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/community-events-sponsorship",
     "source_quote": "We request that organisers approach us at least 2-3 months prior to the event.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Short-notice requests are unlikely to be accepted."
+    "notes": "Short-notice requests are unlikely to be accepted.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-natural-environment-fund",
@@ -382,9 +395,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/natural-environment-fund",
     "source_quote": "Opened: 1 September Closed: 9 October Decision: 9 December",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The next round's dates are not published. Contact the council before applying; some planting and pest work is done by council teams instead."
+    "notes": "The next round's dates are not published. Contact the council before applying; some planting and pest work is done by council teams instead.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-climate-sustainability-fund",
@@ -405,9 +419,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/climate-and-sustainability-fund",
     "source_quote": "Closed: 28 September 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round dates not published. Enquiries: climateaction@wcc.govt.nz."
+    "notes": "Next round dates not published. Enquiries: climateaction@wcc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-waste-minimisation-fund",
@@ -428,9 +443,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/waste-minimisation-fund",
     "source_quote": "closed Thursday 15 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round dates not published."
+    "notes": "Next round dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-stone-soup-fund",
@@ -451,9 +467,10 @@
     "apply_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/stone-soup-fund",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/stone-soup-fund",
     "source_quote": "your application is due 14 days before the scheduled Stone Soup hui",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Exact hui dates are not published; application forms come from the council's sustainability team."
+    "notes": "Exact hui dates are not published; application forms come from the council's sustainability team.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-community-facility-partnership",
@@ -474,9 +491,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/community-facility-partnership-fund",
     "source_quote": "Opens: To be confirmed",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Opening, closing and decision dates all to be confirmed."
+    "notes": "Opening, closing and decision dates all to be confirmed.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-sports-facility-partnership",
@@ -497,9 +515,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/sports-facility-partnership-fund",
     "source_quote": "Opens: May 2027 (TBC)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Fully allocated for 2026/27. Early talks with council officers encouraged."
+    "notes": "Fully allocated for 2026/27. Early talks with council officers encouraged.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "wcc-arts-culture-multi-year",
@@ -520,9 +539,10 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/arts-and-culture-multi-year-funding",
     "source_quote": "Opens: 2028",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Three-year funding cycles."
+    "notes": "Three-year funding cycles.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-creative-communities",
@@ -549,9 +569,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/creative-communications-scheme-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/creative-communications-scheme-fund",
     "source_quote": "Funding Round Open 22 January - 21 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "21 February 2027 is a Sunday; the funding calendar says the portal deadline is 11.59pm on the closing date. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years."
+    "notes": "21 February 2027 is a Sunday; the funding calendar says the portal deadline is 11.59pm on the closing date. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-community-arts-culture",
@@ -578,9 +599,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-arts-and-culture-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-arts-and-culture-fund",
     "source_quote": "Funding Round Open 22 January - 21 February 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "For operating and admin costs of ongoing programmes. 21 February 2027 is a Sunday. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years."
+    "notes": "For operating and admin costs of ongoing programmes. 21 February 2027 is a Sunday. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-community-climate-action",
@@ -607,9 +629,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-climate-action-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-climate-action-fund",
     "source_quote": "Fund Open 19 March - 18 April 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Funds carbon reduction and waste minimisation projects. 18 April 2027 is a Sunday. Decision by 1 June 2027. Replaces the old Community Engagement Fund. The council's November 2026 note says 2027 round dates may change from previous years."
+    "notes": "Funds carbon reduction and waste minimisation projects. 18 April 2027 is a Sunday. Decision by 1 June 2027. Replaces the old Community Engagement Fund. The council's November 2026 note says 2027 round dates may change from previous years.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-low-carbon-acceleration",
@@ -636,9 +659,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/low-carbon-acceleration-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/low-carbon-acceleration-fund",
     "source_quote": "Fund Open 19 March - 18 April 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page still has an old line about opening 1 May 2026; the 2027 dates match the funding calendar. Enquiries: LCAfund@huttcity.govt.nz."
+    "notes": "The page still has an old line about opening 1 May 2026; the 2027 dates match the funding calendar. Enquiries: LCAfund@huttcity.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-mouri-ora",
@@ -665,9 +689,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mouri-ora-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mouri-ora-fund",
     "source_quote": "Funding Round Open 01-31 July 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Combines the old Mahia Atu Community and Partnership funds. 31 July 2027 is a Saturday. Decision by 30 September 2027."
+    "notes": "Combines the old Mahia Atu Community and Partnership funds. 31 July 2027 is a Saturday. Decision by 30 September 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-kakano-fund",
@@ -688,9 +713,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/kakano-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/kakano-fund",
     "source_quote": "The fund closes on the 20th of each month.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Talk to the Funding Advisor first (funding@huttcity.govt.nz). Decisions within 10 days of the monthly close. Quotes and a meeting with a funding officer are required."
+    "notes": "Talk to the Funding Advisor first (funding@huttcity.govt.nz). Decisions within 10 days of the monthly close. Quotes and a meeting with a funding officer are required.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-community-events-support",
@@ -711,9 +737,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/events-support-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/events-support-fund",
     "source_quote": "The fund is open year-round (subject to available funding)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Does not fund food, drink, prizes, equipment, uniforms or travel."
+    "notes": "Does not fund food, drink, prizes, equipment, uniforms or travel.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-marae-emergency-resilience",
@@ -734,9 +761,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/resilient-communities-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/resilient-communities-fund",
     "source_quote": "Funding Round Open 01-May to 01 June 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The funding calendar lists 2027 for open, close and decision, with no exact dates yet."
+    "notes": "The funding calendar lists 2027 for open, close and decision, with no exact dates yet.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-christmas-event-support",
@@ -759,7 +787,8 @@
     "source_quote": null,
     "checked_on": "2026-12-03",
     "confidence": "partly",
-    "notes": "The page shows no open or closing dates. Grant must be used in December. Check with funding@huttcity.govt.nz before listing."
+    "notes": "The page shows no open or closing dates. Grant must be used in December. Check with funding@huttcity.govt.nz before listing.",
+    "dispute": "Second read on 2026-12-04 disagrees: Register says status unknown, but page states fund closed after 2026-09-29."
   },
   {
     "id": "hcc-matariki-fund",
@@ -780,9 +809,10 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/matariki-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/matariki-fund",
     "source_quote": "Applications have now closed for 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "2027 dates not published."
+    "notes": "2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-heritage-grant-fund",
@@ -803,9 +833,10 @@
     "apply_url": "https://www.huttcity.govt.nz/arts-and-culture/heritage/heritage-fund",
     "source_url": "https://www.huttcity.govt.nz/arts-and-culture/heritage/heritage-fund",
     "source_quote": "Applications close: 30 June 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round dates not published."
+    "notes": "Next round dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hcc-mayoral-grants",
@@ -849,9 +880,10 @@
     "apply_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Community-Grants",
     "source_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Community-Grants",
     "source_quote": "Our application dates for 2027 have not been set yet.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Enquiries: funding@uhcc.govt.nz."
+    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Enquiries: funding@uhcc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "uhcc-creative-communities",
@@ -872,9 +904,10 @@
     "apply_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Creative-Communities",
     "source_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Creative-Communities",
     "source_quote": "applications closed on 2 November 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Enquiries: funding@uhcc.govt.nz."
+    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Enquiries: funding@uhcc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "uhcc-waste-minimisation-grant",
@@ -895,9 +928,10 @@
     "apply_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/waste-minimisation-grant",
     "source_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/waste-minimisation-grant",
     "source_quote": "Applications for funding are now closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Next round dates not published. Enquiries: sustainability@uhcc.govt.nz."
+    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Next round dates not published. Enquiries: sustainability@uhcc.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pcc-creative-communities",
@@ -941,9 +975,10 @@
     "apply_url": "https://poriruacity.govt.nz/services/community-support/event-funding-and-sponsorship/",
     "source_url": "https://poriruacity.govt.nz/services/community-support/event-funding-and-sponsorship/",
     "source_quote": "Applications close 4.30pm Sunday 7 June 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "That round covered events held before 30 June 2027. Next round not published."
+    "notes": "That round covered events held before 30 June 2027. Next round not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pcc-young-peoples-fund-tier-2",
@@ -964,9 +999,10 @@
     "apply_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
     "source_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
     "source_quote": "Tier 2 applications are open from 17 August - 18 September 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Enquiries: grants@poriruacity.govt.nz."
+    "notes": "Enquiries: grants@poriruacity.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pcc-young-peoples-fund-tier-1",
@@ -987,9 +1023,10 @@
     "apply_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
     "source_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
     "source_quote": "Tier 1 - for larger long-term projects (available in 2027)",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Enquiries: grants@poriruacity.govt.nz."
+    "notes": "Enquiries: grants@poriruacity.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pcc-waste-minimisation-tier-1",
@@ -1010,9 +1047,10 @@
     "apply_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
     "source_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
     "source_quote": "Tier 1 funding round open 1-31 October 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Amount from the council's Waste Minimisation Fund Guidelines 2026 PDF. Enquiries: reducewaste@poriruacity.govt.nz."
+    "notes": "Amount from the council's Waste Minimisation Fund Guidelines 2026 PDF. Enquiries: reducewaste@poriruacity.govt.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "pcc-waste-minimisation-tier-2",
@@ -1033,9 +1071,10 @@
     "apply_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
     "source_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
     "source_quote": "Applications will be assessed throughout the year, pausing for the summer period",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Not assessed over December and January. One Tier 1 or Tier 2 grant per financial year. Amount from the 2026 guidelines PDF."
+    "notes": "Not assessed over December and January. One Tier 1 or Tier 2 grant per financial year. Amount from the 2026 guidelines PDF.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-community-grants",
@@ -1056,9 +1095,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-grants/",
     "source_quote": "5pm, Tuesday 24 March 2026 - Closing of applications",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round dates not published."
+    "notes": "Next round dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-creative-communities",
@@ -1079,9 +1119,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/creative-communities-scheme/",
     "source_quote": "The fund opens twice a year (early February and June), and closes four weeks later.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Round 1 2026/27 closed 5pm Monday 27 July 2026. Exact 2027 dates are not published; the stated pattern points to a round opening early February 2027."
+    "notes": "Round 1 2026/27 closed 5pm Monday 27 July 2026. Exact 2027 dates are not published; the stated pattern points to a round opening early February 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-major-events-fund",
@@ -1108,9 +1149,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/MajorEventsFund2026",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/kapiti-major-events-fund/",
     "source_quote": "11.59pm, Wednesday 31 March 2027 - application close",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page timeline has a typo saying 'Monday 1 March 2026' for opening; elsewhere it says 1 March 2027 (a Monday). Recipients notified 25 June 2027."
+    "notes": "The page timeline has a typo saying 'Monday 1 March 2026' for opening; elsewhere it says 1 March 2027 (a Monday). Recipients notified 25 June 2027.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-heritage-fund",
@@ -1131,9 +1173,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/HeritageFundRound2",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/heritage-fund/",
     "source_quote": "Opening of 2027/28 applications will be in June 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "2026 round closed Monday 20 July 2026. Recent grants were up to $5,000."
+    "notes": "2026 round closed Monday 20 July 2026. Recent grants were up to $5,000.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-arts-sustainability-fund",
@@ -1154,9 +1197,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/arts-sustainability-fund/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/arts-sustainability-fund/",
     "source_quote": "We expect the next funding round to open in 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Fully allocated for 2025/26 and 2026/27."
+    "notes": "Fully allocated for 2025/26 and 2026/27.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-less-waste-small-projects",
@@ -1177,9 +1221,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/2026_Small_Community_Projects",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/lesswastegrants/",
     "source_quote": "Small community projects fund - Open all year round",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Funded by the waste levy, not rates."
+    "notes": "Funded by the waste levy, not rates.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-less-waste-community-projects",
@@ -1200,9 +1245,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/lesswastegrants/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/lesswastegrants/",
     "source_quote": "Community project grants - Closed 22 June",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round dates not published."
+    "notes": "Next round dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-facility-hire-remission",
@@ -1223,9 +1269,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/districtwide-facility-hire-remission-grants/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/districtwide-facility-hire-remission-grants/",
     "source_quote": "Applications for this grant closed Monday 3 August 2026.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Must apply before the event."
+    "notes": "Must apply before the event.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-museum-heritage-development",
@@ -1246,9 +1293,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/museum-and-heritage-development/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/museum-and-heritage-development/",
     "source_quote": "Applications are closed for this round.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round not published; ideas can be discussed with the council's Arts and Heritage Advisor at any time."
+    "notes": "Next round not published; ideas can be discussed with the council's Arts and Heritage Advisor at any time.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-social-investment",
@@ -1269,9 +1317,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/social-investment/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/social-investment/",
     "source_quote": "This fund is currently closed.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round not published."
+    "notes": "Next round not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-maori-economic-development",
@@ -1292,9 +1341,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/maori-economic-development-grants-fund/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/maori-economic-development-grants-fund/",
     "source_quote": "5pm, Sunday 22 March 2026 - Closing of applications",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Next round not published."
+    "notes": "Next round not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-climate-action-grants",
@@ -1315,9 +1365,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/climate-action-grants/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/climate-action-grants/",
     "source_quote": "The Climate Action Grants have ended.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "The page says any future round will be published there."
+    "notes": "The page says any future round will be published there.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-housing-seed-fund",
@@ -1338,9 +1389,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-and-affordable-housing-seed-fund/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-and-affordable-housing-seed-fund/",
     "source_quote": "was available in 2024 and 2026 and has now ended",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Funded from the government's Better Off Funding, which has run out."
+    "notes": "Funded from the government's Better Off Funding, which has run out.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-otaki-cb-discretionary",
@@ -1361,9 +1413,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/ocb-grants",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/otaki-community-board-grants/",
     "source_quote": "Submit your application at least eight working days before the Ōtaki Community Board meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website."
+    "notes": "Board meeting dates are on the council website.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-paekakariki-cb-grant",
@@ -1384,9 +1437,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/pcb2024",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paekakariki-community-board-grants/",
     "source_quote": "Submit your application at least eight working days before the Paekākāriki Community Board meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website."
+    "notes": "Board meeting dates are on the council website.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-campe-estate-grant",
@@ -1407,9 +1461,10 @@
     "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paekakariki-community-board-grants/",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paekakariki-community-board-grants/",
     "source_quote": "Organisations and people who help the Paekākāriki community, especially young people, can apply",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website. Ask the council's governance team how to apply."
+    "notes": "Board meeting dates are on the council website. Ask the council's governance team how to apply.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-paraparaumu-cb-discretionary",
@@ -1430,9 +1485,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/parcb",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paraparaumu-community-board-grants/",
     "source_quote": "Submit your applications at least eight working days before the Paraparaumu Community Board meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website."
+    "notes": "Board meeting dates are on the council website.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-raumati-cb-discretionary",
@@ -1453,9 +1509,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/rcb2425",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/raumati-community-board-grants/",
     "source_quote": "Discretionary Grants Fund applications are open.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website."
+    "notes": "Board meeting dates are on the council website.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-vision-raumati",
@@ -1476,9 +1533,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/rcbvisiongrants",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/raumati-community-board-grants/",
     "source_quote": "Vision Raumati Grants Fund application are open.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website."
+    "notes": "Board meeting dates are on the council website.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-waikanae-promotion-fund",
@@ -1499,9 +1557,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/waikanaepromotionfund",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/waikanae-community-board-grants/",
     "source_quote": "Submit your application at least eight working days before the Waikanae Community Board meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website. Needs at least 3 quotes for items bought."
+    "notes": "Board meeting dates are on the council website. Needs at least 3 quotes for items bought.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-waikanae-cb-discretionary",
@@ -1522,9 +1581,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/waikanaediscretionaryfund",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/waikanae-community-board-grants/",
     "source_quote": "Submit your application at least eight working days before the Waikanae Community Board meeting",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Board meeting dates are on the council website."
+    "notes": "Board meeting dates are on the council website.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "kcdc-waikanae-capital-improvement",
@@ -1545,9 +1605,10 @@
     "apply_url": "https://kapiticoast.smartygrants.com.au/CIF202526",
     "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/waikanae-community-board-grants/",
     "source_quote": "The Waikanae Capital Improvement Fund is closed for applications until 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": null
+    "notes": null,
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "gwrc-kapiti-cef",
@@ -1568,9 +1629,10 @@
     "apply_url": "https://mygw.gw.govt.nz/",
     "source_url": "https://www.gw.govt.nz/your-region/funding-and-awards/kapiti-community-environment-fund/",
     "source_quote": "Applications close - 5pm Sunday 11 October 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. 2027 dates not published."
+    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. 2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "gwrc-porirua-cef",
@@ -1592,9 +1654,10 @@
     "apply_url": "https://mygw.gw.govt.nz/",
     "source_url": "https://www.gw.govt.nz/your-region/funding-and-awards/te-awarua-o-porirua-community-environment-fund/",
     "source_quote": "Applications close - Sunday 13 September 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. Run with the Porirua Harbour Accord partners. 2027 dates not published."
+    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. Run with the Porirua Harbour Accord partners. 2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "gwrc-hutt-valley-cef",
@@ -1616,9 +1679,10 @@
     "apply_url": "https://mygw.gw.govt.nz/",
     "source_url": "https://www.gw.govt.nz/your-region/funding-and-awards/te-awa-kairangihutt-valley-community-environment-fund/",
     "source_quote": "Applications close - 5pm Sunday 16 August 2026",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. 2027 dates not published."
+    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. 2027 dates not published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "gwrc-student-action-project-fund",
@@ -1646,9 +1710,10 @@
     "apply_url": "https://transact.gw.govt.nz/student-action-project-fund/details",
     "source_url": "https://www.gw.govt.nz/your-region/education/",
     "source_quote": "If you would like to apply for this non-competitive grant, please fill out the application",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Covers materials such as native plants and traps, and approved contractors. Amount not stated. Region-wide, so it may also belong in the regional file. Enquiries: biodiversity@gw.govt.nz. Merged from two researchers on 2026-12-03; areas combined."
+    "notes": "Covers materials such as native plants and traps, and approved contractors. Amount not stated. Region-wide, so it may also belong in the regional file. Enquiries: biodiversity@gw.govt.nz. Merged from two researchers on 2026-12-03; areas combined.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "gwrc-student-transport-grant",
@@ -1676,9 +1741,10 @@
     "apply_url": "https://transact.gw.govt.nz/student-transport-fund/details",
     "source_url": "https://www.gw.govt.nz/your-region/education/",
     "source_quote": "There is a maximum of $500 per year available for up to 90 students",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Region-wide, so it may also belong in the regional file. Enquiries: biodiversity@gw.govt.nz. Merged from two researchers on 2026-12-03; areas combined."
+    "notes": "Region-wide, so it may also belong in the regional file. Enquiries: biodiversity@gw.govt.nz. Merged from two researchers on 2026-12-03; areas combined.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "hutt-mana-charitable-trust-grants",
@@ -1702,9 +1768,10 @@
     "apply_url": "https://hmct.org.nz/grants",
     "source_url": "https://hmct.org.nz/",
     "source_quote": "There are two grant rounds each year. March and September.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Grants page says community grants are now closed. Exact 2027 dates are not published, and the site banner still shows an old 2022 date. Phone 04 569 6113 for forms."
+    "notes": "Grants page says community grants are now closed. Exact 2027 dates are not published, and the site banner still shows an old 2022 date. Phone 04 569 6113 for forms.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tg-macarthy-general-grants",
@@ -1740,9 +1807,10 @@
     "apply_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
     "source_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
     "source_quote": "Upcoming general grant round dates 1-31 October 2026 1-28 February 2027 1-30 June 2027",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "verified",
-    "notes": "One application per calendar year. Apply through SmartyGrants; the link appears on the page while a round is open. Outcomes 6 to 8 weeks after close. Time of day not stated. 28 February 2027 is a Sunday. Schools and ECEs mostly get regular grants instead. Covers a wider area, so it should probably sit in the regional file too."
+    "notes": "One application per calendar year. Apply through SmartyGrants; the link appears on the page while a round is open. Outcomes 6 to 8 weeks after close. Time of day not stated. 28 February 2027 is a Sunday. Schools and ECEs mostly get regular grants instead. Covers a wider area, so it should probably sit in the regional file too.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "tg-macarthy-investment-funding",
@@ -1767,8 +1835,9 @@
     "apply_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
     "source_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
     "source_quote": "The round will open annually in March, starting in 2027.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "confidence": "partly",
-    "notes": "Enquiries: TGM-Trust@publictrust.co.nz."
+    "notes": "Enquiries: TGM-Trust@publictrust.co.nz.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   }
 ]

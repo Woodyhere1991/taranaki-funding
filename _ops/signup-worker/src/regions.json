@@ -1,1 +1,97 @@
-{}
+{
+  "rangitikei-ruapehu": {
+    "name": "Rangitīkei and Ruapehu Funding",
+    "listId": 10,
+    "templateId": 43
+  },
+  "tararua": {
+    "name": "Tararua Funding",
+    "listId": 11,
+    "templateId": 44
+  },
+  "kapiti": {
+    "name": "Kāpiti Funding",
+    "listId": 12,
+    "templateId": 45
+  },
+  "wellington": {
+    "name": "Wellington and Hutt Valley Funding",
+    "listId": 13,
+    "templateId": 46
+  },
+  "wairarapa": {
+    "name": "Wairarapa Funding",
+    "listId": 14,
+    "templateId": 47
+  },
+  "hawkes-bay": {
+    "name": "Hawke's Bay Funding",
+    "listId": 15,
+    "templateId": 48
+  },
+  "gisborne": {
+    "name": "Tairāwhiti Gisborne Funding",
+    "listId": 16,
+    "templateId": 49
+  },
+  "waikato": {
+    "name": "Waikato Funding",
+    "listId": 17,
+    "templateId": 50
+  },
+  "taupo": {
+    "name": "Taupō Funding",
+    "listId": 18,
+    "templateId": 51
+  },
+  "bay-of-plenty": {
+    "name": "Bay of Plenty Funding",
+    "listId": 19,
+    "templateId": 52
+  },
+  "northland": {
+    "name": "Northland Funding",
+    "listId": 20,
+    "templateId": 53
+  },
+  "auckland": {
+    "name": "Auckland Funding",
+    "listId": 21,
+    "templateId": 54
+  },
+  "nelson-tasman": {
+    "name": "Nelson Tasman Funding",
+    "listId": 22,
+    "templateId": 55
+  },
+  "marlborough": {
+    "name": "Marlborough Funding",
+    "listId": 23,
+    "templateId": 56
+  },
+  "west-coast": {
+    "name": "West Coast Funding",
+    "listId": 24,
+    "templateId": 57
+  },
+  "canterbury": {
+    "name": "Canterbury Funding",
+    "listId": 25,
+    "templateId": 58
+  },
+  "south-canterbury": {
+    "name": "South Canterbury and Waitaki Funding",
+    "listId": 26,
+    "templateId": 59
+  },
+  "otago": {
+    "name": "Otago Funding",
+    "listId": 27,
+    "templateId": 60
+  },
+  "southland": {
+    "name": "Southland Funding",
+    "listId": 28,
+    "templateId": 61
+  }
+}

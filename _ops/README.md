@@ -45,8 +45,30 @@ Before pushing, run `node --check signup.js` and `git diff --check`. Review and 
 
 References: [Brevo signup configuration](https://help.brevo.com/hc/en-us/articles/208771869-Create-a-sign-up-form-in-Brevo), [Brevo unsubscribe placeholder](https://help.brevo.com/hc/en-us/articles/209553645-Insert-a-custom-unsubscribe-link-in-your-emails).
 
+## All of New Zealand (from 4 December 2026)
+
+There are 23 regional editions covering every district. The front page (nzgrants.org) lists them all.
+
+- The first four (Taranaki, Whanganui, Manawatū, Horowhenua) sign people up through their own Brevo form and their weekly issue is written by the editor.
+- The other 19 sign people up through the sign-up helper (`_ops/signup-worker`, a small Cloudflare Worker) and their weekly issue is built from the register (`"issue": "register"` in `_ops/regions.json`).
+- Send days are spread across the week because the email provider caps how many emails go out in a day: Monday for the first three, Tuesday for the lower North Island, Wednesday for the central and eastern North Island, Thursday for Northland, Auckland and the top of the South, Friday for the rest of the South Island. The day is in `_ops/register/districts.json`.
+
 ## Region pages come from one template
 
-Each region's sign-up, thank-you and confirmed pages are made by `node _ops/make-region.mjs <region>` from `_ops/templates/` and the facts in `_ops/regions.json` and `_ops/register/districts.json`. Change the template or the facts, then re-make the pages. Do not hand-edit those three pages. `node _ops/make-region.mjs --check` proves the live pages still match.
+Every region's sign-up, thank-you and confirmed pages, plus the front page, the sitemap and the share page's list of regions, are made by `node _ops/make-region.mjs --all` from `_ops/templates/` and the facts in `_ops/regions.json` and `_ops/register/districts.json`. Change the template or the facts, then run it again. Do not edit those pages by hand: `node _ops/make-region.mjs --check` fails if a file on disk differs from what the templates make.
 
-The national funder register and the draft builder are in `_ops/register/` (see its README).
+To add a region: give it a send day in `districts.json`; in `regions.json` give it a covers line, its neighbours (`near`), a place in `homeOrder`, its own Brevo list and confirmation template (`brevo`), `"issue": "register"` and `"live": true`. Then run `node _ops/make-region.mjs --all`, `node _ops/register/build.mjs --publish --only <region>`, `node _ops/signup-worker/sync-regions.mjs`, deploy the helper, and run the tests. `signup.js`, the share page, the sitemap, the campaign script and the browser test all read the region list, so nothing else needs editing.
+
+## The weekly run
+
+`node _ops/weekly.mjs` does the whole preparation in one go and sends nothing:
+
+1. Re-check: reads every fund's official page again. A fund is renewed only when the page still backs it up. Unsure ones get a second read by a different AI model. The rest go stale.
+2. Build: checks the register, writes a draft for every region, and publishes the sample email for each register-built region, dated its next send day. Only verified funds checked in the last 7 days go in.
+3. Pages: proves the made pages still match the templates.
+4. Emails: turns each sample page into the email body in `_campaign-build/`.
+5. Summary: `_ops/register/_build/weekly-summary.md`.
+
+Run it once a week, before the first send day. Then run `node _ops/check-browser.cjs`, and only after the owner's yes: publish the changed pages and load the emails into Brevo. A region the build calls too thin keeps last week's sample until a person looks at it.
+
+The national funder register and the builder are in `_ops/register/` (see its README).

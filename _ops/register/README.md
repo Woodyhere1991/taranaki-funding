@@ -60,3 +60,9 @@ The build writes to `_ops/register/_build/` (not kept in git): a draft issue, th
 Always build for the send date, not the day you run it, so nothing that closes before the email goes out is listed.
 
 Drafts are drafts. Nothing here sends an email or posts anywhere. An editor reads each draft, writes the tip, and the owner says yes before anything goes out.
+
+## Publishing a region's weekly issue
+
+`node _ops/register/build.mjs --publish` writes `<region>/sample.html` and `data/taste-<region>.json` for every live region whose issue is `"register"` in `_ops/regions.json`. Each issue is dated its next send day. Only verified funds checked in the last 7 days go in, so nothing is left for an editor to fix; a partly verified, stale or disputed fund is simply left out. A region with fewer than 8 funds, or nothing closing soon, is not published and keeps its last issue.
+
+The tip of the week rotates by week. The first tip in the rotation is made from the gaming venue list; the rest are in `tips.json`. `--tip venues` or `--tip 3` picks one, and `--only kapiti,otago` publishes just those regions.

@@ -1,11 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nzgrants.org/</loc></url>
   <url><loc>https://nzgrants.org/taranaki/</loc></url>
   <url><loc>https://nzgrants.org/whanganui/</loc></url>
   <url><loc>https://nzgrants.org/manawatu/</loc></url>
   <url><loc>https://nzgrants.org/horowhenua/</loc></url>
+  <url><loc>https://nzgrants.org/rangitikei-ruapehu/</loc></url>
+  <url><loc>https://nzgrants.org/tararua/</loc></url>
+  <url><loc>https://nzgrants.org/kapiti/</loc></url>
+  <url><loc>https://nzgrants.org/wellington/</loc></url>
+  <url><loc>https://nzgrants.org/wairarapa/</loc></url>
+  <url><loc>https://nzgrants.org/hawkes-bay/</loc></url>
+  <url><loc>https://nzgrants.org/gisborne/</loc></url>
+  <url><loc>https://nzgrants.org/waikato/</loc></url>
+  <url><loc>https://nzgrants.org/taupo/</loc></url>
+  <url><loc>https://nzgrants.org/bay-of-plenty/</loc></url>
+  <url><loc>https://nzgrants.org/northland/</loc></url>
+  <url><loc>https://nzgrants.org/auckland/</loc></url>
+  <url><loc>https://nzgrants.org/nelson-tasman/</loc></url>
+  <url><loc>https://nzgrants.org/marlborough/</loc></url>
+  <url><loc>https://nzgrants.org/west-coast/</loc></url>
+  <url><loc>https://nzgrants.org/canterbury/</loc></url>
+  <url><loc>https://nzgrants.org/south-canterbury/</loc></url>
+  <url><loc>https://nzgrants.org/otago/</loc></url>
+  <url><loc>https://nzgrants.org/southland/</loc></url>
   <url><loc>https://nzgrants.org/taranaki/sample.html</loc></url>
   <url><loc>https://nzgrants.org/whanganui/sample.html</loc></url>
   <url><loc>https://nzgrants.org/manawatu/sample.html</loc></url>
   <url><loc>https://nzgrants.org/horowhenua/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/rangitikei-ruapehu/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/tararua/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/kapiti/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/wellington/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/wairarapa/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/hawkes-bay/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/gisborne/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/waikato/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/taupo/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/bay-of-plenty/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/northland/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/auckland/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/nelson-tasman/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/marlborough/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/west-coast/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/canterbury/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/south-canterbury/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/otago/sample.html</loc></url>
+  <url><loc>https://nzgrants.org/southland/sample.html</loc></url>
 </urlset>
