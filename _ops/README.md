@@ -44,3 +44,9 @@ With Node.js and Playwright available, run `node _ops/check-browser.cjs`. If Pla
 Before pushing, run `node --check signup.js` and `git diff --check`. Review and commit only intended files. Check the remote branch has not advanced before a normal, non-force push. Then verify the Pages build commit and the live changed files. `_ops`, `_campaign-build` and `_qa-output` are excluded from the Pages site; generated files are git-ignored. No secrets or subscriber data belong in any of these public source files.
 
 References: [Brevo signup configuration](https://help.brevo.com/hc/en-us/articles/208771869-Create-a-sign-up-form-in-Brevo), [Brevo unsubscribe placeholder](https://help.brevo.com/hc/en-us/articles/209553645-Insert-a-custom-unsubscribe-link-in-your-emails).
+
+## Region pages come from one template
+
+Each region's sign-up, thank-you and confirmed pages are made by `node _ops/make-region.mjs <region>` from `_ops/templates/` and the facts in `_ops/regions.json` and `_ops/register/districts.json`. Change the template or the facts, then re-make the pages. Do not hand-edit those three pages. `node _ops/make-region.mjs --check` proves the live pages still match.
+
+The national funder register and the draft builder are in `_ops/register/` (see its README).
