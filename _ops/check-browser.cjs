@@ -137,7 +137,7 @@ const root = path.resolve(__dirname, '..');
         }
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.match(await page.locator('#signup').getAttribute('action'), /^https:\/\/37afba3a\.sibforms\.com\/serve\//);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261202$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261203$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
@@ -354,7 +354,10 @@ const root = path.resolve(__dirname, '..');
       });
     }
     for (const region of regions) {
-      const taste = JSON.parse(await fs.readFile(path.join(root, 'data', `taste-${region}.json`), 'utf8'));
+      const todayNz = new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
+      // The page hides an item the day after its closes_iso date, so only expect the ones still open.
+      const taste = JSON.parse(await fs.readFile(path.join(root, 'data', `taste-${region}.json`), 'utf8')).filter(item => !(item.closes_iso && item.closes_iso < todayNz));
+      assert.ok(taste.length > 0, `every item in data/taste-${region}.json has closed; refresh it`);
       await page.goto(`${base}/${region}/`);
       await waitForTaste();
       assert.equal(await page.locator('a[href="sample.html"]').innerText(), 'See a sample email');
@@ -366,7 +369,18 @@ const root = path.resolve(__dirname, '..');
         assert.equal(await row.locator('b').innerText(), `Closes ${taste[i].closes}:`);
         assert.equal(await row.locator('a').innerText(), taste[i].title);
         assert.equal(await row.locator('a').getAttribute('href'), taste[i].url);
+        assert.equal(await row.locator('a').getAttribute('target'), '_blank');
       }
+      // Coming back with the Back button (page restored from memory) must not leave the button stuck.
+      await page.evaluate(() => {
+        const b = document.querySelector('#signup button[type=submit]');
+        b.disabled = true; b.textContent = 'Signing you up...';
+        document.getElementById('signup').setAttribute('aria-busy', 'true');
+        window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+      });
+      assert.equal(await page.locator('#signup button[type=submit]').isDisabled(), false);
+      assert.equal(await page.locator('#signup button[type=submit]').innerText(), "Sign me up, it's free");
+      assert.equal(await page.locator('#signup').getAttribute('aria-busy'), null);
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       checks++;
     }
@@ -390,7 +404,8 @@ const root = path.resolve(__dirname, '..');
         body: JSON.stringify([
           { title: '<img src=x onerror=alert(1)>Unsafe', closes: 'Mon 30 Nov', url: 'https://example.org/official' },
           { title: 'Skip me', closes: 'Tue 1 Dec', url: 'javascript:alert(1)' },
-          { title: 'Also skip', closes: 'Wed 2 Dec', url: 'http://example.org/insecure' }
+          { title: 'Also skip', closes: 'Wed 2 Dec', url: 'http://example.org/insecure' },
+          { title: 'Closed already', closes: 'Mon 5 Jan 2026', closes_iso: '2026-01-05', url: 'https://example.org/closed' }
         ])
       };
       await page.goto(`${base}/${region}/`);
