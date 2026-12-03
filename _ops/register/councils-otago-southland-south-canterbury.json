@@ -1,0 +1,3457 @@
+[
+  {
+    "id": "timaru-community-development-fund",
+    "funder": "Timaru District Council",
+    "fund": "Community Development Fund (round one 2027)",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Initiatives in the Timaru District.",
+    "who_can_apply": "Community organisations with a formal legal structure or not-for-profit organisations. For initiatives that enhance quality of life in communities.",
+    "amounts": "Up to $30,000 per application, subject to availability",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-26",
+          "time": null,
+          "label": "round one 2027"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/CDR12027",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/council-funding",
+    "source_quote": "8 February 2027 26 February 2027 20 April 2027 25 May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Council page table: opens 8 February, closes 26 February (a Friday), committee meeting 20 April, decision 25 May 2027. Two small conflicts: the SmartyGrants round page says it opens at 8am on 9 February 2027 (8 February is the Waitangi Day holiday), and the same council page still says rounds are in April and October. The closing date itself is not contradicted. No closing time is published. Apply on SmartyGrants. Enquiries: fundingenquiries@timdc.govt.nz."
+  },
+  {
+    "id": "timaru-community-local-event-fund",
+    "funder": "Timaru District Council",
+    "fund": "Community Local Event Fund (round one 2027)",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "One-off events located in the Timaru District.",
+    "who_can_apply": "Community organisations with a formal legal structure, including incorporated societies, trusts and companies. For one-off community-empowering events.",
+    "amounts": "Up to $10,000 per application",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-26",
+          "time": null,
+          "label": "round one 2027"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/CLER12027",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/council-funding",
+    "source_quote": "8 February 2027 26 February 2027 20 April 2027 25 May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2027 dates table on the council page sits under both the Community Development Fund and this fund, and the SmartyGrants round 'Community Local Events Round One 2027' opens at the same time. Same conflicts as the Community Development Fund: SmartyGrants says it opens 8am 9 February 2027 (council page says 8 February), and the page still says rounds are in April and October. Closing date 26 February 2027 (a Friday) is not contradicted. No closing time published."
+  },
+  {
+    "id": "timaru-creative-communities",
+    "funder": "Timaru District Council (Creative New Zealand)",
+    "fund": "Creative Communities Scheme (round one 2027)",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Arts projects in the Timaru District.",
+    "who_can_apply": "Arts projects under the Creative Communities Scheme rules. The council page does not say whether individuals can apply; check the Creative Communities Scheme Guide.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Round one January 2027; round two date not yet published",
+      "next_closes": [
+        {
+          "date": "2027-01-22",
+          "time": null,
+          "label": "round one 2027, opens 5 January"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/LocalArtsR127",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/creative-communities",
+    "source_quote": "Round One 5 January 2027 22 January 2027 4 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Opens 5 January 2027 (SmartyGrants: 8am, round called 'Local Arts Round One 2027'), closes Friday 22 January 2027, meeting 4 March 2027. Round two dates are blank on the page. Past recipients must report on earlier projects before applying again."
+  },
+  {
+    "id": "timaru-youth-initiatives-fund",
+    "funder": "Timaru District Council",
+    "fund": "Youth Initiatives Funding (round one 2027)",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Projects in the Timaru District for young people aged 12 to 25.",
+    "who_can_apply": "Community groups, individuals, school groups or social enterprises, for activity-based projects for youth aged 12 to 25. Initiatives must be promoted as smokefree and vapefree.",
+    "amounts": "$10,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, in February and September",
+      "next_closes": [
+        {
+          "date": "2027-02-09",
+          "time": null,
+          "label": "round one 2027, opens 18 January"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/YIR12027",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/youth-initiatives-funding",
+    "source_quote": "Round One 18 January 2027 9 February 2027 18 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Opens 18 January 2027 (SmartyGrants: 8am), closes Tuesday 9 February 2027, meeting 18 March 2027. Round two dates are blank on the page."
+  },
+  {
+    "id": "timaru-quick-response-fund",
+    "funder": "Timaru District Council",
+    "fund": "Quick Response Fund 2026/27",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Community-focused projects in the Timaru District.",
+    "who_can_apply": "Individuals or community groups, for situations outside the normal rounds, emergencies or unforeseen needs.",
+    "amounts": "Up to $500 per application; $3,000 a year in total",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open continuously until the $3,000 yearly allocation is used",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "5pm",
+          "label": "2026/27 round ends"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/QR27",
+    "source_url": "https://timaru.smartygrants.com.au/QR27",
+    "source_quote": "Submissions close at 5:00pm 30 June 2027 (NZST).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Council page: open continuously until the maximum allocation of $3,000 per year is reached, so it may close earlier. The SmartyGrants round closes 5pm Wednesday 30 June 2027."
+  },
+  {
+    "id": "timaru-geraldine-community-board-targeted-rate-fund",
+    "funder": "Timaru District Council",
+    "fund": "Geraldine Community Board Targeted Rate Fund",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Geraldine Community Board area. The Geraldine Community Board decides.",
+    "who_can_apply": "Community-led initiatives supported by the community board. The application must be in the same name as the verified bank account.",
+    "amounts": "Varies with the targeted rate collected and unspent reserves; no maximum stated",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open year-round, subject to available funds",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "5pm",
+          "label": "2026/27 form closes; fund open year-round"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/CBTR2027",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/community-board-targeted-rate-fund",
+    "source_quote": "Applications can be received year-round and are all subject to available funds",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "One SmartyGrants form serves all three boards (Geraldine, Pleasant Point, Temuka); the 2026/27 form closes 5pm Wednesday 30 June 2027. Applicants are told which board meeting will consider the application and may attend. Enquiries: governance@timdc.govt.nz."
+  },
+  {
+    "id": "timaru-pleasant-point-community-board-targeted-rate-fund",
+    "funder": "Timaru District Council",
+    "fund": "Pleasant Point Community Board Targeted Rate Fund",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Pleasant Point Community Board area. The Pleasant Point Community Board decides.",
+    "who_can_apply": "Community-led initiatives supported by the community board. The application must be in the same name as the verified bank account.",
+    "amounts": "Varies with the targeted rate collected and unspent reserves; no maximum stated",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open year-round, subject to available funds",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "5pm",
+          "label": "2026/27 form closes; fund open year-round"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/CBTR2027",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/community-board-targeted-rate-fund",
+    "source_quote": "Applications can be received year-round and are all subject to available funds",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "One SmartyGrants form serves all three boards (Geraldine, Pleasant Point, Temuka); the 2026/27 form closes 5pm Wednesday 30 June 2027. Applicants are told which board meeting will consider the application and may attend. Enquiries: governance@timdc.govt.nz."
+  },
+  {
+    "id": "timaru-temuka-community-board-targeted-rate-fund",
+    "funder": "Timaru District Council",
+    "fund": "Temuka Community Board Targeted Rate Fund",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Temuka Community Board area. The Temuka Community Board decides.",
+    "who_can_apply": "Community-led initiatives supported by the community board. The application must be in the same name as the verified bank account.",
+    "amounts": "Varies with the targeted rate collected and unspent reserves; no maximum stated",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open year-round, subject to available funds",
+      "next_closes": [
+        {
+          "date": "2027-06-30",
+          "time": "5pm",
+          "label": "2026/27 form closes; fund open year-round"
+        }
+      ]
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/CBTR2027",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/community-board-targeted-rate-fund",
+    "source_quote": "Applications can be received year-round and are all subject to available funds",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "One SmartyGrants form serves all three boards (Geraldine, Pleasant Point, Temuka); the 2026/27 form closes 5pm Wednesday 30 June 2027. Applicants are told which board meeting will consider the application and may attend. Enquiries: governance@timdc.govt.nz."
+  },
+  {
+    "id": "timaru-heritage-protection-fund",
+    "funder": "Timaru District Council",
+    "fund": "Heritage Protection Fund",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Buildings identified in the Timaru District Plan as having heritage value.",
+    "who_can_apply": "Individuals and groups who own heritage buildings listed in the District Plan, for preserving the exterior or structural work.",
+    "amounts": "Normally up to $5,000",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Applications can be made at any time",
+      "next_closes": []
+    },
+    "apply_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/built-heritage-protection-fund",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/built-heritage-protection-fund",
+    "source_quote": "Application can be made at any time.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Apply in writing on the prescribed form to the council's Planning Unit. Approved funding is refunded after the work is completed and sighted. Enquiries: enquiry@timdc.govt.nz. Page last updated June 2023."
+  },
+  {
+    "id": "timaru-significant-natural-areas-fund",
+    "funder": "Timaru District Council",
+    "fund": "Significant Natural Areas Fund (Category One: landowner and community projects)",
+    "type": "council",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Land within the Timaru District Council boundaries.",
+    "who_can_apply": "Landowners and community groups, for fencing, weed and pest control, enhancement or covenanting of significant natural areas. Landowners generally contribute at least 50%.",
+    "amounts": "Up to $10,000 (excl GST) per project; $30,000 a year in Category One",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Applications accepted any time; may be funded late or deferred to the next financial year",
+      "next_closes": []
+    },
+    "apply_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/natural-areas",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/natural-areas",
+    "source_quote": "If you have a SNA restoration project in mind, please send through an application.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "No closing date. Application form is a PDF on the page. Enquiries to the duty planner: enquiry@timdc.govt.nz."
+  },
+  {
+    "id": "timaru-thomas-hobson-trust",
+    "funder": "Thomas Hobson Trust (administered by Public Trust, applications through Timaru District Council)",
+    "fund": "Thomas Hobson Trust grants",
+    "type": "foundation",
+    "areas": [
+      "Timaru District"
+    ],
+    "area_note": "Organisations within the former Geraldine County (Temuka and Geraldine ridings).",
+    "who_can_apply": "Organisations, mainly for capital works (new works, extensions, improvements), not maintenance. Fundraising must be well advanced.",
+    "amounts": "Varies; usually less than $20,000 per riding",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year; the 2026 round ran 28 September to 30 October",
+      "next_closes": []
+    },
+    "apply_url": "https://timaru.smartygrants.com.au/",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/thomas-hobson-trust",
+    "source_quote": "28 September 2026 30 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2026 round closed Friday 30 October 2026; the Temuka and Geraldine Community Boards consider applications and decisions are due 9 December 2026. The next round's dates are not yet published."
+  },
+  {
+    "id": "ad-hally-trust-annual-round",
+    "funder": "AD Hally Trust (administered by Perpetual Guardian, Timaru District Council liaison)",
+    "fund": "Albert Daniel Hally Trust annual funding round",
+    "type": "foundation",
+    "areas": [
+      "Timaru District",
+      "Mackenzie District",
+      "Waimate District"
+    ],
+    "area_note": "Charitable purposes benefiting the people of South Canterbury.",
+    "who_can_apply": "Charitable institutions, community groups and organisations with charitable objectives benefiting South Canterbury (relief of poverty, education, religion, other community purposes).",
+    "amounts": "Around $60,000 per round in total, varies with investment earnings",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year",
+      "next_closes": [
+        {
+          "date": "2027-04-16",
+          "time": null,
+          "label": "opens 25 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://perpetualguardian.fluxx.io/user_sessions/new",
+    "source_url": "https://www.timaru.govt.nz/community/community-and-culture/community-funding/ad-hally-trust",
+    "source_quote": "Applications Open Applications Close 25 March 2027 16 April 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page heading reads 'In 2025 the dates are' but the table shows 25 March 2027 to 16 April 2027 (Thursday to Friday), so the dates look updated and the heading stale. Confirm before relying on it. Apply online through the Perpetual Guardian Funding Hub (register first). Areas assume South Canterbury means the Timaru, Mackenzie and Waimate districts; the page says only 'South Canterbury'. Support: philanthropy@pgtrust.co.nz."
+  },
+  {
+    "id": "waimate-community-grant",
+    "funder": "Waimate District Council and Ahu Community Trust",
+    "fund": "Community Grant",
+    "type": "council",
+    "areas": [
+      "Waimate District"
+    ],
+    "area_note": "Projects undertaken in the Waimate District.",
+    "who_can_apply": "Clubs or organisations only. Must show local input (fundraising, volunteer labour or materials) and include reviewed annual accounts, two quotes and minutes.",
+    "amounts": "Up to $10,000 per application; $60,000 a year across two rounds of $30,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year; each round is advertised when it opens",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waimatedc.govt.nz/community/grants/waimate-district-council-community-grant",
+    "source_url": "https://www.waimatedc.govt.nz/community/grants/waimate-district-council-community-grant",
+    "source_quote": "This grant will be advertised when the next round of funding is available.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No round dates published. Enquiries: grants@waimatedc.govt.nz."
+  },
+  {
+    "id": "waimate-sports-grant",
+    "funder": "Waimate District Council",
+    "fund": "Sports Grant",
+    "type": "council",
+    "areas": [
+      "Waimate District"
+    ],
+    "area_note": "Waimate District.",
+    "who_can_apply": "Organisations that do not qualify for the Creative Communities Scheme, for sport projects (coach training, new initiatives, equipment, outside expertise). Individual costs must be applied for by the club.",
+    "amounts": "$10,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Each round is advertised when it opens",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waimatedc.govt.nz/community/grants/wdc-sports-grant",
+    "source_url": "https://www.waimatedc.govt.nz/community/grants/wdc-sports-grant",
+    "source_quote": "This grant will be advertised when the next round of funding is available.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No round dates published. Requires audited financial statements no more than 12 months old and a quote. Enquiries: grants@waimatedc.govt.nz."
+  },
+  {
+    "id": "waimate-heritage-grant",
+    "funder": "Waimate District Council",
+    "fund": "Heritage Grant",
+    "type": "council",
+    "areas": [
+      "Waimate District"
+    ],
+    "area_note": "Heritage sites, buildings and trees in the Waimate District.",
+    "who_can_apply": "Owners of heritage buildings, sites or notable trees; priority to those in public ownership such as community groups, incorporated societies and trusts. Council-owned sites excluded.",
+    "amounts": "Up to 50% of project cost, maximum $1,000; $5,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Six-monthly, typically February and August; each round advertised",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waimatedc.govt.nz/community/grants/heritage-grant",
+    "source_url": "https://www.waimatedc.govt.nz/community/grants/heritage-grant",
+    "source_quote": "Council receives applications on a six-monthly basis, typically in February and August each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No current round dates published. Two written quotes required. Enquiries: grants@waimatedc.govt.nz."
+  },
+  {
+    "id": "waimate-recreational-track-grant",
+    "funder": "Waimate District Council",
+    "fund": "Recreational Track Grant",
+    "type": "council",
+    "areas": [
+      "Waimate District"
+    ],
+    "area_note": "Publicly accessible tracks in the Waimate District.",
+    "who_can_apply": "Groups developing new tracks or maintaining and improving existing ones, including signage and GIS mapping. Must be collaborative and show community support.",
+    "amounts": "$20,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Six-monthly, typically February and August; each round advertised",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waimatedc.govt.nz/community/grants/recreational-track-grant",
+    "source_url": "https://www.waimatedc.govt.nz/community/grants/recreational-track-grant",
+    "source_quote": "Council receives applications on a six-monthly basis, typically in February and August each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No current round dates published. Two written quotes required. Enquiries: grants@waimatedc.govt.nz."
+  },
+  {
+    "id": "waimate-creative-communities",
+    "funder": "Waimate District Council (Creative New Zealand)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Waimate District"
+    ],
+    "area_note": "Arts projects taking place in the Waimate District.",
+    "who_can_apply": "Arts or creative cultural projects under the Creative Communities Scheme rules. The page does not say whether individuals can apply; check the application guide.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Six-monthly, typically March and September",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waimatedc.govt.nz/community/grants/creative-communities-nz-grant",
+    "source_url": "https://www.waimatedc.govt.nz/community/grants/creative-communities-nz-grant",
+    "source_quote": "Council receives applications on a six-monthly basis, typically in March and September each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No current round dates published. Printed forms at the Waimate Event Centre, 15 Paul Street. Enquiries: grants@waimatedc.govt.nz."
+  },
+  {
+    "id": "waimate-rural-travel-fund",
+    "funder": "Waimate District Council (Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Waimate District"
+    ],
+    "area_note": "Rural teams in the Waimate District.",
+    "who_can_apply": "Rural sports clubs and rural school teams with young people aged 5 to 19, for travel to regular local competitions. Not for regional or national events.",
+    "amounts": "$9,500 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Each round is advertised when it opens",
+      "next_closes": []
+    },
+    "apply_url": "https://www.waimatedc.govt.nz/community/grants/sport-nz-rural-travel-fund",
+    "source_url": "https://www.waimatedc.govt.nz/community/grants/sport-nz-rural-travel-fund",
+    "source_quote": "This grant will be advertised when the next round of funding is available.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No round dates published. Enquiries: grants@waimatedc.govt.nz."
+  },
+  {
+    "id": "mackenzie-twizel-community-board-grant",
+    "funder": "Mackenzie District Council",
+    "fund": "Twizel Community Board Grant",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Projects or events in the Twizel Community Board area. The Twizel Community Board decides.",
+    "who_can_apply": "Not-for-profit organisations, preferably incorporated societies or trusts; informal organisations and individuals may also apply. For specific projects, events or facility maintenance.",
+    "amounts": "Up to $500 per grant",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply by the deadline before each community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/community-board-grant-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/community-board-grant",
+    "source_quote": "2026 deadline dates to be advised.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Applications go on the agenda of the next community board meeting; late ones roll to the following meeting. The page has not published deadline dates (it still says 2026 dates to be advised). Meeting dates are on the council calendar. Enquiries: info@mackenzie.govt.nz."
+  },
+  {
+    "id": "mackenzie-tekapo-community-board-grant",
+    "funder": "Mackenzie District Council",
+    "fund": "Tekapo Community Board Grant",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Projects or events in the Tekapo Community Board area. The Tekapo Community Board decides.",
+    "who_can_apply": "Not-for-profit organisations, preferably incorporated societies or trusts; informal organisations and individuals may also apply. For specific projects, events or facility maintenance.",
+    "amounts": "No upper limit stated",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply by the deadline before each community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/community-board-grant-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/community-board-grant",
+    "source_quote": "2026 deadline dates to be advised.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Applications go on the agenda of the next community board meeting; late ones roll to the following meeting. The page has not published deadline dates (it still says 2026 dates to be advised). Meeting dates are on the council calendar. Enquiries: info@mackenzie.govt.nz."
+  },
+  {
+    "id": "mackenzie-fairlie-community-board-grant",
+    "funder": "Mackenzie District Council",
+    "fund": "Fairlie Community Board Grant",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Projects or events in the Fairlie Community Board area. The Fairlie Community Board decides.",
+    "who_can_apply": "Not-for-profit organisations, preferably incorporated societies or trusts; informal organisations and individuals may also apply. For specific projects, events or facility maintenance.",
+    "amounts": "Up to $250 per grant",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply by the deadline before each community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/community-board-grant-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/community-board-grant",
+    "source_quote": "2026 deadline dates to be advised.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Applications go on the agenda of the next community board meeting; late ones roll to the following meeting. The page has not published deadline dates (it still says 2026 dates to be advised). Meeting dates are on the council calendar. Enquiries: info@mackenzie.govt.nz."
+  },
+  {
+    "id": "mackenzie-creative-communities",
+    "funder": "Mackenzie District Council (Creative New Zealand)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Arts projects in or benefiting the Mackenzie District.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups, for arts projects meeting the participation, diversity or young people criteria.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "First 2026/27 round closed 19 August 2026; next round not announced",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/creative-communities-scheme-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/creative-communities-scheme",
+    "source_quote": "first 2026/2027 funding round opened Monday 6 July 2026, closed Wednesday 19 August 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Weekdays on the page match the dates. No second 2026/27 round date published yet."
+  },
+  {
+    "id": "mackenzie-genesis-tekapo-township-fund",
+    "funder": "Genesis Energy, administered by Mackenzie District Council and the Tekapo Community Board",
+    "fund": "Genesis Tekapo Township Fund",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Projects promoting the Tekapo township.",
+    "who_can_apply": "Non-profit bodies able to account for funds; projects must promote Tekapo township and be completed within the year.",
+    "amounts": "$30,000 available in the round",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Application dates to be advised",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/grants-genesis-tekapo-township-grant-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/genesis-tekapo-township-fund",
+    "source_quote": "Application dates to be advised.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No round dates published. The Tekapo Community Board recommends allocations to the council."
+  },
+  {
+    "id": "mackenzie-heritage-protection-fund",
+    "funder": "Mackenzie District Council",
+    "fund": "Heritage Protection Fund",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Heritage items in the Mackenzie District Plan schedules, protected trees, archaeological and wāhi tapu sites.",
+    "who_can_apply": "Owners or managers of eligible heritage buildings, items, places or trees, for preservation, enhancement or research and education projects.",
+    "amounts": "$5,000 a year in total",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "No round currently advertised",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/heritage-protection-fund-grant-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/heritage-protection-fund",
+    "source_quote": "There is currently no advertised funding round for this fund.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page's hidden code still holds a 20 April to 18 May 2026 round, but the visible text says no round is advertised. At least two quotes required."
+  },
+  {
+    "id": "mackenzie-rural-travel-fund",
+    "funder": "Mackenzie District Council (Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Mackenzie District"
+    ],
+    "area_note": "Teams in the Mackenzie District.",
+    "who_can_apply": "Sports clubs and school teams with young people aged 5 to 18 (page wording), for transport to regular local competitions.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual round; 2026 round closed 20 April 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/grants-online-forms/sport-nz-rural-travel-fund-application-online-form",
+    "source_url": "https://www.mackenzie.govt.nz/community/grants-and-scholarships/sport-nz-rural-travel-fund",
+    "source_quote": "Applications for 2026 closed on Monday 20 April.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Next round not announced. The page says ages 5 to 18; other councils' pages for the same Sport NZ fund say 5 to 19."
+  },
+  {
+    "id": "waitaki-community-group-grants",
+    "funder": "Waitaki District Council",
+    "fund": "Community Group Grants",
+    "type": "council",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Non-profit groups based in the Waitaki District.",
+    "who_can_apply": "Non-profit organisations and groups based in the Waitaki District, for one-off project costs. Ongoing funding not considered.",
+    "amounts": "$75,000 a year across both rounds",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-03-08",
+          "time": null,
+          "label": "round one, opens 8 February 2027"
+        },
+        {
+          "date": "2027-09-02",
+          "time": null,
+          "label": "round two, opens 2 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Community-Group-Grants",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Community-Group-Grants",
+    "source_quote": "Round one: 8 February 2027 - 8 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same dates on the council's 2027 grant schedule. Closes Monday 8 March and Thursday 2 September 2027. A small yearly amount can also cover council fees (road closures, special licences). Apply online or email grantsadmin@waitaki.govt.nz."
+  },
+  {
+    "id": "waitaki-creative-communities",
+    "funder": "Waitaki District Council (Creative New Zealand)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Arts projects taking place in the Waitaki District.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups, for arts projects meeting the participation, diversity or young people criteria.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-03-15",
+          "time": null,
+          "label": "round one, opens 15 February 2027"
+        },
+        {
+          "date": "2027-09-09",
+          "time": null,
+          "label": "round two, opens 9 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Creative-Communities-Scheme",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Creative-Communities-Scheme",
+    "source_quote": "Opens 15 February 2027 - 15 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same dates on the 2027 grant schedule. Closes Monday 15 March and Thursday 9 September 2027. Contact grantsadmin@waitaki.govt.nz."
+  },
+  {
+    "id": "waitaki-donald-nellye-malcolm-trust",
+    "funder": "Donald and Nellye Malcolm Trust (administered by Waitaki District Council)",
+    "fund": "Donald and Nellye Malcolm Trust grant",
+    "type": "foundation",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "North Otago only; Waihemo is excluded.",
+    "who_can_apply": "Charitable and not-for-profit organisations. Individuals cannot apply.",
+    "amounts": "Usually small amounts to many organisations; no figure stated",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year",
+      "next_closes": [
+        {
+          "date": "2027-09-13",
+          "time": null,
+          "label": "opens 16 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Donald-Nellye-Malcolm-Trust",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Donald-Nellye-Malcolm-Trust",
+    "source_quote": "Applications open 16 August 2027 and close 13 September 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same dates on the 2027 grant schedule. Closes Monday 13 September 2027; committee meets late September. Printable PDF form."
+  },
+  {
+    "id": "waitaki-rural-travel-fund",
+    "funder": "Waitaki District Council (Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Rural teams in the Waitaki District.",
+    "who_can_apply": "Rural sports clubs and rural school teams with young people aged 5 to 19, for travel to local competitions. Individuals not eligible.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year",
+      "next_closes": [
+        {
+          "date": "2027-04-29",
+          "time": null,
+          "label": "opens 1 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Sport-NZ-Rural-Travel-fund",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Sport-NZ-Rural-Travel-fund",
+    "source_quote": "The grant application opens on 1 April 2027 and closes on 29 April 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same dates on the 2027 grant schedule. Closes Thursday 29 April 2027."
+  },
+  {
+    "id": "waitaki-heritage-fund",
+    "funder": "Waitaki District Council",
+    "fund": "Waitaki Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Heritage buildings and historic sites in the Waitaki District.",
+    "who_can_apply": "Owners of listed heritage buildings or land with historic sites. Council or Crown-owned properties excluded.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-04-29",
+          "time": null,
+          "label": "opens 1 February 2027"
+        },
+        {
+          "date": "2027-09-27",
+          "time": null,
+          "label": "opens 26 July 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Waitaki-Heritage-Fund",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Waitaki-Heritage-Fund",
+    "source_quote": "Opens 1 February 2027 - 29 April 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same dates on the 2027 grant schedule. Closes Thursday 29 April and Monday 27 September 2027. The 'How to apply' section lower on the page still lists the 2026 dates. Emergency applications may be made at any time. Advice: heritage@waitaki.govt.nz."
+  },
+  {
+    "id": "waitaki-biodiversity-fund",
+    "funder": "Waitaki District Council",
+    "fund": "Waitaki Biodiversity Fund",
+    "type": "council",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Indigenous biodiversity in the Waitaki District, mainly on private land.",
+    "who_can_apply": "Landowners protecting covenanted land or Significant Natural Areas (fencing, covenants, pest and weed control).",
+    "amounts": "$30,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Three-month windows, twice a year",
+      "next_closes": [
+        {
+          "date": "2027-02-03",
+          "time": null,
+          "label": "opened 3 November 2026"
+        },
+        {
+          "date": "2027-08-02",
+          "time": null,
+          "label": "opens May 2027"
+        },
+        {
+          "date": "2028-02-03",
+          "time": null,
+          "label": "opens 3 November 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/biodiversity-fund",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/biodiversity-fund",
+    "source_quote": "Opens 3 November 2026 - 3 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Open now; closes Wednesday 3 February 2027. Closing dates match on both official pages, but the opening date of the May 2027 round differs: the fund page says 5 May, the 2027 grant schedule says 3 May. Contact planning@waitaki.govt.nz."
+  },
+  {
+    "id": "waitaki-waste-minimisation-fund",
+    "funder": "Waitaki District Council",
+    "fund": "Waitaki Waste Minimisation Fund",
+    "type": "council",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Projects located in or benefiting the Waitaki District.",
+    "who_can_apply": "Individuals, community groups, businesses, iwi and Māori organisations and education providers, for waste minimisation projects (not clean-ups or ongoing costs).",
+    "amounts": "Up to $5,000 (excl GST) per project; $30,000 a year in total",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year",
+      "next_closes": [
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": "opens 2 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Waitaki-Waste-Minimisation-Fund",
+    "source_url": "https://www.waitaki.govt.nz/About-Waitaki/Living-here/Supporting-our-community/Community-Grants-and-Awards/Waitaki-Waste-Minimisation-Fund",
+    "source_quote": "The fund opens for applications on 2 August 2027 and closes 31 August 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same dates on the 2027 grant schedule. Closes Tuesday 31 August 2027. A separate Waste Minimisation Education Fund is for schools and ECEs only (not listed)."
+  },
+  {
+    "id": "aoraki-foundation-major-grant-round",
+    "funder": "Aoraki Foundation",
+    "fund": "Major Grant Round",
+    "type": "foundation",
+    "areas": [
+      "Timaru District",
+      "Mackenzie District",
+      "Waimate District"
+    ],
+    "area_note": "South Canterbury.",
+    "who_can_apply": "Local not-for-profits, community groups and charitable organisations.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One major round a year; the 2026 round closed 2 October",
+      "next_closes": []
+    },
+    "apply_url": "https://www.aorakifoundation.org.nz/apply-for-a-grant",
+    "source_url": "https://www.aorakifoundation.org.nz/apply-for-a-grant",
+    "source_quote": "Our 2026 major grant closed on the 2nd of October.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2026 decisions by 30 November and payments by 20 December 2026. Next round dates not published; the foundation advertises rounds and has a mailing list. Areas assume South Canterbury means the Timaru, Mackenzie and Waimate districts. Its Waimate District Fund is still building and not yet making grants."
+  },
+  {
+    "id": "mercury-oamaru-community-fund",
+    "funder": "Mercury",
+    "fund": "Ōamaru Community Fund",
+    "type": "other",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Ōamaru community.",
+    "who_can_apply": "Community organisations, for events, projects and initiatives showing manaakitanga, kaitiakitanga or sustainability.",
+    "amounts": "Up to $5,000 in the May 2027 round; grants typically $200 to $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "From November 2027, rounds in May and November each year",
+      "next_closes": [
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": "May 2027 round, 1 to 31 May"
+        }
+      ]
+    },
+    "apply_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/oamaru-community-fund",
+    "source_url": "https://www.mercury.co.nz/about-us/partnerships/community-funds/oamaru-community-fund",
+    "source_quote": "the next funding round will be held in May 2027, instead of March",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The November 2026 round closed 5pm 30 November 2026. The May 2027 round runs 1 to 31 May 2027 (Monday close); no closing time stated for it (the November round closed at 5pm). The table shows the May amount as '$,5000' (a typo for $5,000). Apply with the PDF form on the page."
+  },
+  {
+    "id": "meridian-power-up-waitaki",
+    "funder": "Meridian Energy",
+    "fund": "Power Up Waitaki community fund",
+    "type": "other",
+    "areas": [
+      "Mackenzie District",
+      "Waitaki District"
+    ],
+    "area_note": "From Aoraki Mount Cook to Waitaki Bridge, including Twizel, Ōmarama, Otematata, Kurow, Hakataramea, Duntroon, Ikawai, Papakaio and Glenavy.",
+    "who_can_apply": "Projects supporting sustainable community development (environment, non-profit sustainability, learning, sport and recreation, health). Page does not spell out applicant types.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Applications closed; register interest for the next call",
+      "next_closes": []
+    },
+    "apply_url": "https://www.meridianenergy.co.nz/community-support/fund/waitaki",
+    "source_url": "https://www.meridianenergy.co.nz/community-support/fund/waitaki",
+    "source_quote": "The call for applications for Power Up Waitaki is closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No next round date published. Questions: community.fund@meridianenergy.co.nz."
+  },
+  {
+    "id": "network-waitaki-community-group-sponsorship",
+    "funder": "Network Waitaki",
+    "fund": "Community Group Sponsorship Programme",
+    "type": "other",
+    "areas": [
+      "Waitaki District"
+    ],
+    "area_note": "Network Waitaki's region; the page does not define the area.",
+    "who_can_apply": "Community groups (projects such as community health care, sport facilities, disability inclusion, arts and education).",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026 programme closed; next programme not announced",
+      "next_closes": []
+    },
+    "apply_url": "https://www.networkwaitaki.co.nz/company/sponsorship/",
+    "source_url": "https://www.networkwaitaki.co.nz/company/sponsorship/",
+    "source_quote": "Applications for our 2026 Community Group Sponsorship Programme are now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "A separate Individual Sponsorship Programme (due 31 March and 30 September) is for individuals and not listed. Queries: sponsorship@networkwaitaki.co.nz."
+  },
+  {
+    "id": "alpine-energy-community-sponsorship",
+    "funder": "Alpine Energy",
+    "fund": "Community sponsorship",
+    "type": "other",
+    "areas": [
+      "Timaru District",
+      "Mackenzie District",
+      "Waimate District"
+    ],
+    "area_note": "Alpine Energy's South Canterbury network area; not confirmed on a current page.",
+    "who_can_apply": null,
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.alpineenergy.co.nz/",
+    "source_url": "https://www.alpineenergy.co.nz/corporate/community-funding",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "Alpine Energy's community funding and sponsorship pages now return 404 (page not found), and the site menu no longer links to any community funding page; only old sponsorship stories remain. Treat as not currently taking applications until the company publishes a programme."
+  },
+  {
+    "id": "dcc-community-grants",
+    "funder": "Dunedin City Council",
+    "fund": "Community Grants Scheme",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Groups serving residents of Ōtepoti Dunedin.",
+    "who_can_apply": "Non-profit organisations serving social, educational, cultural or environmental wellbeing. Incorporated societies or trusts preferred; informal groups may apply. Must fund at least 30% of the project. One project per year. Schools, kindergartens and churches only for facilities used by outside groups 20 hours a week.",
+    "amounts": "Under $5,000; most $500 to $3,000. Facilities upgrades up to $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Closes the last Friday in March and the last Friday in September",
+      "next_closes": [
+        {
+          "date": "2027-03-26",
+          "time": "5pm",
+          "label": "March round"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/funding-and-grants",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/funding-and-grants",
+    "source_quote": "Applications are due the last Friday in March, and the last Friday in September.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the stated pattern (last Friday of March 2027 is 26 March). The DCC grants calendar says applications are accepted until 5pm on the closing date. Decisions in May and November. You can apply to either this scheme or the Small Project scheme in a year, not both. New applicants should talk to a Community Advisor first (03 477 4000)."
+  },
+  {
+    "id": "dcc-small-project-grants",
+    "funder": "Dunedin City Council",
+    "fund": "Small Project Grants",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Projects in Dunedin.",
+    "who_can_apply": "Community or arts groups; incorporated societies or trusts preferred but informal groups may apply. Must match the grant 50% (volunteer hours, donated goods or funds). One-off events are not eligible. Food is excluded.",
+    "amounts": "Up to $500",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No closing date; processed as received, first come first served until funds run out (financial year ends June)",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/small-project-grants",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/small-project-grants",
+    "source_quote": "There is no closing date as grants are processed as they are received",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Holiday break: the page says applications will not be processed from 14 December 2026 to 20 January 2027, but further down says 20 December to 20 January, and the DCC grants calendar says 15 December to 30 January. Apply before mid-December or expect to wait. You can apply to either this or the main Community Grants scheme in a year, not both."
+  },
+  {
+    "id": "dcc-neighbourhood-matching-grant",
+    "funder": "Dunedin City Council",
+    "fund": "Neighbourhood Matching Grant",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Neighbourhoods and close communities in Dunedin.",
+    "who_can_apply": "Neighbourhood groups running activities or projects that bring local people together (for example street events, community gardens, benches, holiday programmes). No alcohol, fundraisers, costumes, religious or political events, or travel. Nothing already done.",
+    "amounts": "Up to $500 per activity; at most two applications in any 12 months",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply any time; decision within 10 working days",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/neighbourhood-matching-grant",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/neighbourhood-matching-grant",
+    "source_quote": "The DCC will make a decision on your grant application within 10 working days",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Not processed from 14 December 2026 to 20 January 2027. Grants are paid as a work order: the council pays your supplier directly, so you need a written quote. Talk to a Community Advisor first (03 477 4000)."
+  },
+  {
+    "id": "dcc-place-based-community-grants",
+    "funder": "Dunedin City Council",
+    "fund": "Place-based Community Grants Fund",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Groups based in and working for a defined Dunedin suburb, group of suburbs or rural area.",
+    "who_can_apply": "Place-based community groups taking a whole-of-community approach in their area. Can be informal with a fund-holder. Not interest-based groups (age, religion, culture or ethnicity) and not community boards. Must provide at least 30% of the resources.",
+    "amounts": "No maximum stated",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, open 1 July to 5pm 31 July",
+      "next_closes": [
+        {
+          "date": "2027-07-31",
+          "time": "5pm",
+          "label": "opens 1 July 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/place-based-community-grants-fund",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/place-based-community-grants-fund/place-based-community-grants-fund-criteria",
+    "source_quote": "Applications are open from 1 July and will close at 5pm on 31 July.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the yearly pattern; 31 July 2027 is a Saturday. New applicants must talk to DCC staff first (community@dcc.govt.nz or 03 477 4000). Groups in community board areas should show a link with their board."
+  },
+  {
+    "id": "dcc-community-event-grants",
+    "funder": "Dunedin City Council",
+    "fund": "Community Event Grants",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Events staged within Dunedin city boundaries.",
+    "who_can_apply": "Event organisers; incorporated societies or trusts preferred but individuals and businesses may apply. The event itself cannot be commercial, a conference or a meeting. Must fund at least 50% (in-kind counts).",
+    "amounts": "Up to $10,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds: last Friday of March (events from 1 June) and last Friday of September (events after 1 December), 5pm",
+      "next_closes": [
+        {
+          "date": "2027-03-26",
+          "time": "5pm",
+          "label": "for events held from 1 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/events-funding",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/events-funding/community-event-grants",
+    "source_quote": "applications closing on the last Friday of March and the last Friday of September",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the stated pattern. New events should contact the Events Team first (events@dcc.govt.nz, 03 477 4000). No catering, prize money or facility costs."
+  },
+  {
+    "id": "dcc-major-community-events",
+    "funder": "Dunedin City Council",
+    "fund": "Major Community Events funding (over $10,000)",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Events in Dunedin.",
+    "who_can_apply": "Organisers of large community festivals or events expected to draw 2,000 to 10,000 or more people.",
+    "amounts": "More than $10,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, closing around 15 May",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/events-funding",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/events-funding",
+    "source_quote": "The next funding round for Major Community Events closes 5pm on Friday 15 May.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page gives no year. 15 May was a Friday in 2026, but 15 May 2027 is a Saturday, so the text is likely left over from the 2026 round. Date left out until the council publishes the 2027 date. Contact the Events Team before applying (events@dcc.govt.nz)."
+  },
+  {
+    "id": "dcc-premier-events",
+    "funder": "Dunedin City Council",
+    "fund": "Premier Events funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Events in Dunedin that attract visitors.",
+    "who_can_apply": "Organisers of events that bring significant visitor numbers, spend and national or international profile to Dunedin.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, closing around 15 May",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/events-funding",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/events-funding",
+    "source_quote": "The next funding round for Premier Events closes 5pm on Friday 15 May.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page gives no year. 15 May 2027 is a Saturday, so \"Friday 15 May\" matches 2026, not 2027. Date left out until the council confirms. Aimed at visitor-attracting events rather than small community events."
+  },
+  {
+    "id": "dcc-city-service-city-project-grants",
+    "funder": "Dunedin City Council",
+    "fund": "City Service and City Project Grants",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Organisations with a presence in Dunedin.",
+    "who_can_apply": "City Service: key organisations critical to Dunedin with good governance and community support (core operating costs). City Project: projects meeting the Community or Arts grants criteria. Events are not eligible. City Service Arts: formally constituted arts organisations only.",
+    "amounts": "In 2022, $455,800 went to 20 organisations (average about $19,800)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "City Service Arts grants close 15 May",
+      "next_closes": [
+        {
+          "date": "2027-05-15",
+          "time": "5pm",
+          "label": "City Service Arts grants"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/city-service-and-city-project-grants",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/city-service-and-city-project-grants",
+    "source_quote": "City Service Arts Grants applications close 5pm on the 15th May.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page only gives a closing date for City Service Arts grants; it does not say when other City Service or City Project applications close. 15 May 2027 is a Saturday. Talk to a Community Advisor or Ara Toi advisor before applying (03 477 4000)."
+  },
+  {
+    "id": "dcc-arts-grants",
+    "funder": "Dunedin City Council",
+    "fund": "DCC Arts Grants",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Arts projects that take place in and benefit Dunedin.",
+    "who_can_apply": "Not-for-profit groups or organisations; individuals or informal groups only under an umbrella organisation. Only one DCC grant (Arts, Community, Small Arts, Community Events, Small Community Project, Professional Theatre) per year.",
+    "amounts": "Up to $5,000; most around $3,000 ($50,500 a year in total)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "5pm last Friday of March (projects starting after 31 May) and last Friday of September (projects starting after 30 November)",
+      "next_closes": [
+        {
+          "date": "2027-03-26",
+          "time": "5pm",
+          "label": "projects starting after 31 May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/dcc-arts-grants",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/dcc-arts-grants",
+    "source_quote": "5pm on the last Friday of March (for projects starting after 31 May).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the stated pattern. Talk to an Ara Toi Creative Advisor first (aratoi@dcc.govt.nz, 03 477 4000)."
+  },
+  {
+    "id": "dcc-creative-communities",
+    "funder": "Dunedin City Council (Creative New Zealand)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Projects that take place in and benefit Dunedin.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents), informal groups and formal organisations. Projects with other Creative New Zealand funding are not eligible.",
+    "amounts": "About $93,000 a year in total; grants usually around $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "5pm last Friday of March and last Friday of September",
+      "next_closes": [
+        {
+          "date": "2027-03-26",
+          "time": "5pm",
+          "label": "projects starting after 31 May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/creative-communities-funding",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/creative-communities-funding",
+    "source_quote": "5pm on the last Friday of March (for projects starting after 31 May).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the stated pattern. Current local priorities: strong community interaction, projects outside the central city, and Māori, tagata moana and marginalised communities. Contact Ara Toi (aratoi@dcc.govt.nz)."
+  },
+  {
+    "id": "dcc-small-arts-grants",
+    "funder": "Dunedin City Council",
+    "fund": "Small Arts Grants",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Arts projects that take place in and benefit Dunedin.",
+    "who_can_apply": "Not-for-profit groups that are legal entities; individuals or informal groups only under an umbrella organisation.",
+    "amounts": "Up to $500",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Processed as received until the yearly pool runs out",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/small-arts-grants2",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/small-arts-grants2",
+    "source_quote": "Funding fully allocated for the 2026/2027 financial year (ending June 2027)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed because the 2026/27 pool is used up. The page gives no reopening date; the new financial year starts July 2027, so check then. Applications are also not processed 1 December to 30 January."
+  },
+  {
+    "id": "dcc-professional-theatre-fund",
+    "funder": "Dunedin City Council",
+    "fund": "Professional Theatre Fund",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Theatre made and presented in Dunedin.",
+    "who_can_apply": "Not-for-profit groups of experienced theatre practitioners with a track record; individuals only under an umbrella organisation.",
+    "amounts": "Up to $20,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, 5pm last Friday of September",
+      "next_closes": [
+        {
+          "date": "2027-09-24",
+          "time": "5pm",
+          "label": "projects starting after 30 November 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/professional-theatre-fund",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/arts-funding/professional-theatre-fund",
+    "source_quote": "5pm on the last Friday of September (for projects starting after 30 November)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the stated pattern. Work presented outside Ōtepoti cannot be funded. Talk to Ara Toi first (aratoi@dcc.govt.nz)."
+  },
+  {
+    "id": "dcc-biodiversity-fund",
+    "funder": "Dunedin City Council",
+    "fund": "Dunedin Biodiversity Fund",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Projects in Dunedin city.",
+    "who_can_apply": "Landowners and community groups protecting or growing native biodiversity (pest control, fencing, planting).",
+    "amounts": "Up to half the project cost, maximum $5,000; paid after costs are incurred",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds: open 1 March to the last working day of March, and 1 September to the last working day of September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/biodiversity-funding",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/biodiversity-funding",
+    "source_quote": "Fund open for applications 1 - final working day of March (decisions made mid-May)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date worked out from the pattern: the last working day of March 2027 is Wednesday 31 March. The page was last updated June 2024. In the quote, a dash on the page was replaced with a hyphen. Contact biodiversity@dcc.govt.nz."
+  },
+  {
+    "id": "dcc-heritage-fund",
+    "funder": "Dunedin City Council and Heritage New Zealand Pouhere Taonga",
+    "fund": "Dunedin Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Historic places in Dunedin.",
+    "who_can_apply": "Owners of historic places in Dunedin, including private owners, trusts and societies. No work already started; GST not funded.",
+    "amounts": "Recent grants ranged from $1,500 to $35,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Four rounds a year; emergency works any time",
+      "next_closes": [
+        {
+          "date": "2027-01-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-10-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/heritage-fund2",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/heritage-fund2",
+    "source_quote": "The next funding round closes: 31 January 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "All four 2027 dates are listed on the page. 31 January 2027 is a Sunday. Download the form and email heritage@dcc.govt.nz; a Heritage Advisor can help (03 477 4000)."
+  },
+  {
+    "id": "dcc-waste-minimisation-small-project",
+    "funder": "Dunedin City Council",
+    "fund": "Small Waste Minimisation Project Grant",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Activities in Dunedin.",
+    "who_can_apply": "Schools, not-for-profits, charitable and voluntary groups registered as an incorporated society or charity. Individuals cannot apply. One waste grant per group each year (1 July to 30 June).",
+    "amounts": "Up to $500 ($10,000 a year in total)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year; only considered 1 February to 11 December",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/waste-minimisation-funds",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/waste-minimisation-funds",
+    "source_quote": "Applications for the Small Waste Minimisation Project Grant are open all year round",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications received 12 December to 31 January wait until February. Talk to the Waste Minimisation Officer first (03 477 4000)."
+  },
+  {
+    "id": "dcc-waste-minimisation-community",
+    "funder": "Dunedin City Council",
+    "fund": "Waste Minimisation Community Grant",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Activities in Dunedin.",
+    "who_can_apply": "Schools, not-for-profits, charitable and voluntary groups registered as an incorporated society or charity. Individuals cannot apply. Must contribute at least 20%.",
+    "amounts": "Up to $5,000 ($60,000 a year in total)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds: last Friday in March, and September",
+      "next_closes": [
+        {
+          "date": "2027-03-26",
+          "time": "5pm",
+          "label": "projects starting after 1 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/waste-minimisation-funds",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/waste-minimisation-funds",
+    "source_quote": "5pm on the last Friday in March and 5pm Sunday 28 September",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "March date worked out from the stated pattern. The September date on the page is out of date: 28 September was a Sunday in 2025 but is a Monday in 2026 and a Tuesday in 2027. Check the September date with the council."
+  },
+  {
+    "id": "dcc-rates-relief-grants",
+    "funder": "Dunedin City Council",
+    "fund": "Rates Relief Grants for community groups",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Facilities that mainly benefit Dunedin residents.",
+    "who_can_apply": "Non-government, not-for-profit groups that make their property available for wider community use. Not fully non-rateable properties, gaming or betting licence holders, residential housing, or clubs mainly for adult entertainment.",
+    "amounts": "A rates discount; varies with assessment",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, open 1 October to 31 October",
+      "next_closes": [
+        {
+          "date": "2027-10-31",
+          "time": "5pm",
+          "label": "opens 1 October 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/rates-relief",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0007/1286827/DCC-Grants-Calendar.pdf",
+    "source_quote": "Applications open 1 October and close 31 October",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date from the yearly pattern in the DCC grants calendar; 31 October 2027 is a Sunday. The fund page confirms the 2026 round closed 5pm 31 October."
+  },
+  {
+    "id": "dcc-puaka-matariki-festival-funding",
+    "funder": "Dunedin City Council",
+    "fund": "Dunedin Puaka Matariki Festival contestable funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Events in the Ōtepoti festival programme.",
+    "who_can_apply": "Community groups, schools, artists, cultural organisations, marae and venues running festival events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year before the festival; 2027 details not yet published",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/services/funding-and-grants/puaka-matariki",
+    "source_url": "https://www.dunedin.govt.nz/services/funding-and-grants/puaka-matariki",
+    "source_quote": "Applications for the 2026 Puaka Matariki Festival funding round have now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page says 2027 funding information will be published there when available."
+  },
+  {
+    "id": "dcc-mosgiel-taieri-community-board-fund",
+    "funder": "Dunedin City Council (Mosgiel-Taieri Community Board)",
+    "fund": "Mosgiel-Taieri Community Board funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Mosgiel-Taieri Community Board area. Projects must benefit the wider Mosgiel-Taieri community.",
+    "who_can_apply": "Organisations with a project or event that benefits the wider board area. Funding is not given for work already done or for wages.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least two weeks before a Board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/council/community-boards/mosgiel-taieri",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0011/920729/MTCB-funding-application1.pdf",
+    "source_quote": "Applications should be received at least two weeks before the Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applicants must contribute at least 30%. One grant per organisation per financial year. Email the form to gsoteam@dcc.govt.nz. The 2026 meeting dates on the form end with 9 December 2026, so that deadline has passed; 2027 dates not yet published."
+  },
+  {
+    "id": "dcc-otago-peninsula-community-board-fund",
+    "funder": "Dunedin City Council (Otago Peninsula Community Board)",
+    "fund": "Otago Peninsula Community Board funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Otago Peninsula Community Board area. Projects must benefit the wider Otago Peninsula community.",
+    "who_can_apply": "Organisations with a project or event that benefits the wider board area. Funding is not given for work already done or for wages.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least two weeks before a Board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/council/community-boards/otago-peninsula",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0009/264438/funding-application-and-guidelines.pdf",
+    "source_quote": "Applications should be received at least two weeks before the Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applicants must contribute at least 30% for requests over $1,500. One grant per organisation per financial year. Email the form to gsoteam@dcc.govt.nz. The last 2026 meeting listed was 1 December 2026; 2027 dates not yet published."
+  },
+  {
+    "id": "dcc-saddle-hill-community-board-fund",
+    "funder": "Dunedin City Council (Saddle Hill Community Board)",
+    "fund": "Saddle Hill Community Board funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Saddle Hill Community Board area. Projects must benefit the wider Saddle Hill community.",
+    "who_can_apply": "Organisations with a project or event that benefits the wider board area. Funding is not given for work already done or for wages.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No closing date stated; applications go to Board meetings",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/council/community-boards/saddle-hill",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0011/148277/SHCB-funding-application-form-2026.pdf",
+    "source_quote": "may not receive more than one grant from the Board within a financial year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The form does not say how far ahead of a meeting to apply; ask gsoteam@dcc.govt.nz. One grant per organisation per financial year."
+  },
+  {
+    "id": "dcc-strath-taieri-community-board-fund",
+    "funder": "Dunedin City Council (Strath Taieri Community Board)",
+    "fund": "Strath Taieri Community Board funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Strath Taieri Community Board area. Projects must benefit the wider Strath Taieri community.",
+    "who_can_apply": "Organisations with a project or event that benefits the wider board area. Funding is not given for work already done or for wages.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least two weeks before a Board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/council/community-boards/strath-taieri",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0004/148279/2026-STCB-funding-application.pdf",
+    "source_quote": "Applications should be received at least two weeks before the Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applicants must contribute at least 30%. One grant per organisation per financial year. Email the form to gsoteam@dcc.govt.nz. The last 2026 meeting listed was 2 December 2026; 2027 dates not yet published."
+  },
+  {
+    "id": "dcc-waikouaiti-coast-community-board-fund",
+    "funder": "Dunedin City Council (Waikouaiti Coast Community Board)",
+    "fund": "Waikouaiti Coast Community Board funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Waikouaiti Coast Community Board area. Projects must benefit the wider Waikouaiti Coast community.",
+    "who_can_apply": "Organisations with a project or event that benefits the wider board area. Funding is not given for work already done or for wages.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least two weeks before a Board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/council/community-boards/waikouaiti-coast",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0006/148281/WCCB-Funding-Application-2026.pdf",
+    "source_quote": "Applications should be received at least two weeks before the Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applicants must contribute at least 30%. One grant per organisation per financial year. Email the form to gsoteam@dcc.govt.nz. Board meeting dates are on the DCC meeting calendar."
+  },
+  {
+    "id": "dcc-west-harbour-community-board-fund",
+    "funder": "Dunedin City Council (West Harbour Community Board)",
+    "fund": "West Harbour Community Board funding",
+    "type": "council",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "West Harbour Community Board area. Projects must benefit the wider West Harbour community.",
+    "who_can_apply": "Organisations with a project or event that benefits the wider board area. Funding is not given for work already done or for wages.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "No closing date stated; applications go to Board meetings",
+      "next_closes": []
+    },
+    "apply_url": "https://www.dunedin.govt.nz/council/community-boards/west-harbour",
+    "source_url": "https://www.dunedin.govt.nz/__data/assets/pdf_file/0005/148190/WHCB-funding-application-form-2026.pdf",
+    "source_quote": "may not receive more than one grant from the Board within a financial year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The board page says its funding application and guidelines are being updated. The form does not say how far ahead of a meeting to apply; ask gsoteam@dcc.govt.nz."
+  },
+  {
+    "id": "clutha-creative-communities",
+    "funder": "Clutha District Council (Creative New Zealand)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Clutha District"
+    ],
+    "area_note": "Projects that take place in and benefit the Clutha District.",
+    "who_can_apply": "Individuals, groups or organisations.",
+    "amounts": "Usually $200 to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Up to three rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-03-28",
+          "time": null,
+          "label": "round 2"
+        },
+        {
+          "date": "2027-06-20",
+          "time": null,
+          "label": "additional round, only if required"
+        }
+      ]
+    },
+    "apply_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/creative-communities",
+    "source_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/creative-communities",
+    "source_quote": "Round 2 Closes 28 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "28 March 2027 and 20 June 2027 are both Sundays. Round 1 closed 6 September 2026. Contact help.desk@cluthadc.govt.nz."
+  },
+  {
+    "id": "clutha-rural-travel-fund",
+    "funder": "Clutha District Council (Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Clutha District"
+    ],
+    "area_note": "Rural clubs and schools in the Clutha District.",
+    "who_can_apply": "Rural sport clubs and rural school teams with young people aged 5 to 19 travelling to local competitions (not regional or national events).",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year, closing early November for the next calendar year of travel",
+      "next_closes": []
+    },
+    "apply_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/sport-nz-rural-travel-fund",
+    "source_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/sport-nz-rural-travel-fund",
+    "source_quote": "The closing date is Friday 6th November 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The 2026 round (for travel in 2027) has closed. Contact 0800 801 350 or help.desk@cluthadc.govt.nz."
+  },
+  {
+    "id": "clutha-tlcc-community-fund",
+    "funder": "Clutha District Council",
+    "fund": "TLCC Community Fund",
+    "type": "council",
+    "areas": [
+      "Clutha District"
+    ],
+    "area_note": "Tuapeka-Lawrence area only.",
+    "who_can_apply": "Formally established community groups in the Tuapeka-Lawrence area, for a specific project that benefits the wider community, enhances the area or encourages tourism. Individuals are not eligible. One grant per 12 months.",
+    "amounts": "$5,000 available per round (total)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": []
+    },
+    "apply_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/tlcc-community-fund",
+    "source_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/tlcc-community-fund",
+    "source_quote": "There will be two funding rounds available each year, with $5,000.00 available per round.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2026 rounds closed 20 May and 4 November 2026. 2027 dates not yet published. Funded from a donation by the former Tuapeka-Lawrence Community Company. Contact 0800 801 350."
+  },
+  {
+    "id": "clutha-biodiversity-fund",
+    "funder": "Clutha District Council",
+    "fund": "Biodiversity Fund",
+    "type": "council",
+    "areas": [
+      "Clutha District"
+    ],
+    "area_note": "Clutha District.",
+    "who_can_apply": "Mainly landowners protecting or enhancing biodiversity; the policy does not exclude community groups.",
+    "amounts": "Up to 50% of project costs",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/biodiversity-fund",
+    "source_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/biodiversity-fund",
+    "source_quote": "a Biodiversity Fund for activities that protect or enhance biodiversity in the Clutha District",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No closing dates or rounds are stated on the page, the form or the policy; decisions are made by council staff. Ask Regulatory Services on 03 419 0200."
+  },
+  {
+    "id": "clutha-facility-hire-rent-reimbursement",
+    "funder": "Clutha District Council",
+    "fund": "Reimbursement of Community Facility Hire and Rents",
+    "type": "council",
+    "areas": [
+      "Clutha District"
+    ],
+    "area_note": "Clutha District.",
+    "who_can_apply": "Non-profit organisations whose project or service benefits Clutha residents. Hire reimbursement is for one-off projects or events, not regular use.",
+    "amounts": "Up to $1,500 per organisation per financial year for hall hire, and up to $1,500 for rent of council property",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply within six months of the activity",
+      "next_closes": []
+    },
+    "apply_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/reimbursement-of-community-facility-hire-and-rents",
+    "source_url": "https://www.cluthadc.govt.nz/community/grants-and-funding/reimbursement-of-community-facility-hire-and-rents",
+    "source_quote": "Council will only consider applications which are received within six months of the activity.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Council fees and charges are not reimbursed. Contact 03 419 0200."
+  },
+  {
+    "id": "orc-eco-fund",
+    "funder": "Otago Regional Council",
+    "fund": "ECO Fund (Environment Community Otago)",
+    "type": "council",
+    "areas": [
+      "Dunedin City",
+      "Clutha District",
+      "Central Otago District",
+      "Queenstown-Lakes District",
+      "Waitaki District"
+    ],
+    "area_note": "Otago region. Projects must be located in Otago (the Waitaki District is only partly in Otago).",
+    "who_can_apply": "Incorporated societies, registered charitable trusts and iwi or hapū for all categories. Resident groups, unincorporated groups, schools and private landholders only in some categories. Not government agencies or councils.",
+    "amounts": "$919,800 in total for 2026. General category up to $50,000; scaling up for biodiversity $50,000 to $150,000; smaller categories up to $15,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; 2026 round ran 16 March to 19 April",
+      "next_closes": []
+    },
+    "apply_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund",
+    "source_url": "https://www.orc.govt.nz/environment/enhancing-and-protecting/grants-and-funding/eco-fund",
+    "source_quote": "Applications for the 2026 ECO Fund have closed",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "2027 dates not yet published. Applicants with an overdue report are not eligible. Contact ecofund@orc.govt.nz or 0800 474 082."
+  },
+  {
+    "id": "orc-consent-fees-support",
+    "funder": "Otago Regional Council",
+    "fund": "Financial support for resource consent fees (environmental enhancement projects)",
+    "type": "council",
+    "areas": [
+      "Dunedin City",
+      "Clutha District",
+      "Central Otago District",
+      "Queenstown-Lakes District",
+      "Waitaki District"
+    ],
+    "area_note": "Otago region.",
+    "who_can_apply": "Community and catchment groups with environmental enhancement projects (for example wetland restoration, riparian planting, waterway fencing) that need a resource consent.",
+    "amounts": "Up to $50,000 a year in total",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply any time after a pre-application meeting; decision within 10 working days",
+      "next_closes": []
+    },
+    "apply_url": "https://www.orc.govt.nz/consents-and-compliance/consent-help-and-user-guides/information-for-catchment-and-community-groups/consent-funding-for-environmental-enhancement",
+    "source_url": "https://www.orc.govt.nz/consents-and-compliance/consent-help-and-user-guides/information-for-catchment-and-community-groups/consent-funding-for-environmental-enhancement",
+    "source_quote": "You will hear the outcome of your application within 10 working days",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Covers consent processing fees, not project costs. Book a pre-application meeting first (consent.enquiries@orc.govt.nz, 0800 474 082)."
+  },
+  {
+    "id": "clutha-foundation-general-round",
+    "funder": "Clutha Foundation",
+    "fund": "General Funding Round (community funds)",
+    "type": "foundation",
+    "areas": [
+      "Clutha District"
+    ],
+    "area_note": "Organisations operating within the Clutha District.",
+    "who_can_apply": "Registered charities or not-for-profits working for people, communities or the environment in Clutha. Not individuals, operational costs, retrospective costs or work outside Clutha.",
+    "amounts": "$34,650 went to 17 groups in the 2026/27 round (total)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; 2026 round opened Monday 13 July and closed Monday 7 September",
+      "next_closes": []
+    },
+    "apply_url": "https://www.cluthafoundation.org.nz/apply/",
+    "source_url": "https://www.cluthafoundation.org.nz/apply/",
+    "source_quote": "Clutha Foundation has one general funding round per year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funding for 2026/27 is closed; 2027 dates not yet published. Covers the General Fund plus the Milton Bruce, Tuapeka Lawrence, Kaitangata and Owaka and Districts community funds. Apply through the online portal."
+  },
+  {
+    "id": "aurora-energy-sponsorship",
+    "funder": "Aurora Energy",
+    "fund": "Sponsorship programme",
+    "type": "other",
+    "areas": [
+      "Dunedin City",
+      "Central Otago District",
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Aurora network area: Ōtepoti Dunedin, Central Otago, Wānaka and Tāhuna Queenstown.",
+    "who_can_apply": "Community initiatives, especially energy, education and STEM. Not political or religious campaigns, businesses, completed projects, travel or fundraising costs, individuals or small teams.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://auroraenergy.co.nz/who-we-are/our-sponsorship-programme/sponsorship-criteria/",
+    "source_url": "https://auroraenergy.co.nz/who-we-are/our-sponsorship-programme/sponsorship-criteria/",
+    "source_quote": "If your initiative aligns with our focus areas and delivers clear community benefit",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Sponsorship, not a grant round. The pages publish no application form, deadline or amounts; they only invite groups to get in touch. Contact Aurora through its website."
+  },
+  {
+    "id": "alexander-mcmillan-trust",
+    "funder": "Alexander McMillan Trust",
+    "fund": "Grants",
+    "type": "foundation",
+    "areas": [
+      "Dunedin City"
+    ],
+    "area_note": "Dunedin; may also cover the wider Otago area (not confirmed).",
+    "who_can_apply": null,
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.gallawaycookallan.nz/trusts",
+    "source_url": "https://www.gallawaycookallan.nz/trusts",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "Dunedin trust administered through a law firm. Its page would not load on 3 December 2026 (server error 521), so who can apply, area and timing are not confirmed. The DCC Heritage Fund page lists it as a funder trusts and societies can approach."
+  },
+  {
+    "id": "codc-cromwell-community-board-community-grants",
+    "funder": "Central Otago District Council (Cromwell Community Board)",
+    "fund": "Cromwell Community Board Community Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Project must benefit the Cromwell ward (Cromwell, Bannockburn, Pisa Moorings, Lowburn, Tarras). District-wide projects apply to the Council instead.",
+    "who_can_apply": "Community groups and organisations with community-led projects that support social, cultural, environmental or economic well-being. The guide says any group or individual may apply.",
+    "amounts": "$42,874 left of $51,455 for 2026/27 (as at 8 October 2026)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Each board may also have a small Chairperson's Fund for urgent needs between rounds; contact the council."
+  },
+  {
+    "id": "codc-cromwell-community-board-promotions-events-grants",
+    "funder": "Central Otago District Council (Cromwell Community Board)",
+    "fund": "Cromwell Community Board Promotions and Events Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Event or promotion in the Cromwell ward (Cromwell, Bannockburn, Pisa Moorings, Lowburn, Tarras). There is no district-wide events grant.",
+    "who_can_apply": "Organisers of events or promotions that enhance the experience of locals and visitors. The guide says any group or individual may apply. Not eligible for multi-year funding.",
+    "amounts": "2026/27 budget fully allocated ($0 left of $109,310); indicative 2027/28 budget is listed in the guide",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Events likely to draw more than 1500 people should talk to Tourism Central Otago first (tourism@codc.govt.nz). Events can apply in March for an event in the following financial year."
+  },
+  {
+    "id": "codc-vincent-community-board-community-grants",
+    "funder": "Central Otago District Council (Vincent Community Board)",
+    "fund": "Vincent Community Board Community Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Project must benefit the Vincent ward (Alexandra, Clyde, Omakau, Ophir, St Bathans, Lauder and surrounds). District-wide projects apply to the Council instead.",
+    "who_can_apply": "Community groups and organisations with community-led projects that support social, cultural, environmental or economic well-being. The guide says any group or individual may apply.",
+    "amounts": "$9,510 left of $39,106 for 2026/27 (as at 8 October 2026)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Each board may also have a small Chairperson's Fund for urgent needs between rounds; contact the council."
+  },
+  {
+    "id": "codc-vincent-community-board-promotions-events-grants",
+    "funder": "Central Otago District Council (Vincent Community Board)",
+    "fund": "Vincent Community Board Promotions and Events Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Event or promotion in the Vincent ward (Alexandra, Clyde, Omakau, Ophir, St Bathans, Lauder and surrounds). There is no district-wide events grant.",
+    "who_can_apply": "Organisers of events or promotions that enhance the experience of locals and visitors. The guide says any group or individual may apply. Not eligible for multi-year funding.",
+    "amounts": "$41,165 left of $51,455 for 2026/27 (as at 8 October 2026)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Events likely to draw more than 1500 people should talk to Tourism Central Otago first (tourism@codc.govt.nz). Events can apply in March for an event in the following financial year."
+  },
+  {
+    "id": "codc-teviot-valley-community-board-community-grants",
+    "funder": "Central Otago District Council (Teviot Valley Community Board)",
+    "fund": "Teviot Valley Community Board Community Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Project must benefit the Teviot Valley ward (Roxburgh, Millers Flat, Ettrick, Lake Roxburgh Village). District-wide projects apply to the Council instead.",
+    "who_can_apply": "Community groups and organisations with community-led projects that support social, cultural, environmental or economic well-being. The guide says any group or individual may apply.",
+    "amounts": "About $3,000 for 2026/27 (indicative only, per the guide)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Each board may also have a small Chairperson's Fund for urgent needs between rounds; contact the council."
+  },
+  {
+    "id": "codc-teviot-valley-community-board-promotions-events-grants",
+    "funder": "Central Otago District Council (Teviot Valley Community Board)",
+    "fund": "Teviot Valley Community Board Promotions and Events Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Event or promotion in the Teviot Valley ward (Roxburgh, Millers Flat, Ettrick, Lake Roxburgh Village). There is no district-wide events grant.",
+    "who_can_apply": "Organisers of events or promotions that enhance the experience of locals and visitors. The guide says any group or individual may apply. Not eligible for multi-year funding.",
+    "amounts": "About $2,000 for 2026/27 (indicative only, per the guide)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Events likely to draw more than 1500 people should talk to Tourism Central Otago first (tourism@codc.govt.nz). Events can apply in March for an event in the following financial year."
+  },
+  {
+    "id": "codc-maniototo-community-board-community-grants",
+    "funder": "Central Otago District Council (Maniototo Community Board)",
+    "fund": "Maniototo Community Board Community Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Project must benefit the Maniototo ward (Ranfurly, Naseby, Wedderburn, Oturehua, Patearoa, Kyeburn, Waipiata). District-wide projects apply to the Council instead.",
+    "who_can_apply": "Community groups and organisations with community-led projects that support social, cultural, environmental or economic well-being. The guide says any group or individual may apply.",
+    "amounts": "$2,895 left of $6,895 for 2026/27 (as at 8 October 2026)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Each board may also have a small Chairperson's Fund for urgent needs between rounds; contact the council."
+  },
+  {
+    "id": "codc-maniototo-community-board-promotions-events-grants",
+    "funder": "Central Otago District Council (Maniototo Community Board)",
+    "fund": "Maniototo Community Board Promotions and Events Grants",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Event or promotion in the Maniototo ward (Ranfurly, Naseby, Wedderburn, Oturehua, Patearoa, Kyeburn, Waipiata). There is no district-wide events grant.",
+    "who_can_apply": "Organisers of events or promotions that enhance the experience of locals and visitors. The guide says any group or individual may apply. Not eligible for multi-year funding.",
+    "amounts": "$2,146 left of $5,146 for 2026/27 (as at 8 October 2026)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Events likely to draw more than 1500 people should talk to Tourism Central Otago first (tourism@codc.govt.nz). Events can apply in March for an event in the following financial year."
+  },
+  {
+    "id": "codc-district-community-grants",
+    "funder": "Central Otago District Council",
+    "fund": "Community Grants (district-wide, decided by Council)",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Projects that benefit the Central Otago district as a whole. Ward-only projects apply to the relevant community board.",
+    "who_can_apply": "Community groups and organisations with community-led projects that support social, cultural, environmental or economic well-being. The guide says any group or individual may apply.",
+    "amounts": "$24,602 left of $155,394 for 2026/27 (as at 8 October 2026)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: one closes in July (decisions September), one closes in March (decisions May)",
+      "next_closes": [
+        {
+          "date": "2027-03-07",
+          "time": "5pm",
+          "label": "decisions May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "close at 5pm on Sunday 7 March 2027 for a decision in May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications can be sent any time but are only considered at the March or July round. You must register on the council online services site to apply. Guide to Grants (budgets as at 8 October 2026) is linked from the page. The page calls this the \"first round of the 2026/27\" grants, but its own pattern says the first round closes in July and the second in March, so the round name looks wrong; the date itself (Sunday 7 March 2027, 5pm) matches its weekday. Council has no district-wide promotions and events grant. Multi-year community grants are next considered from July 2027."
+  },
+  {
+    "id": "codc-creative-communities",
+    "funder": "Central Otago District Council (with Creative New Zealand)",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Arts and cultural projects in the Central Otago district.",
+    "who_can_apply": "Groups and individuals running local arts or cultural projects that are accessible to the community. Check the Creative New Zealand guidelines linked from the page.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year (page says deadlines are in March and August)",
+      "next_closes": [
+        {
+          "date": "2027-02-12",
+          "time": "4pm",
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding/CREATIVE-COMM",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "Applications for the next funding round close on Friday 12 February 2027 at 4pm.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The same page says deadlines are \"March and August each year\" but gives a February date for the next round. The weekday matches (Friday). Confirm with the council before publishing. Amount not stated on the page."
+  },
+  {
+    "id": "codc-rural-travel-fund",
+    "funder": "Central Otago District Council (with Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Junior teams from the Central Otago district travelling to local sports competitions.",
+    "who_can_apply": "Junior sports teams (members aged 5 to 18, per the guidelines) travelling to local competitions outside school time. Not for individuals.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Decided once a year",
+      "next_closes": [
+        {
+          "date": "2027-08-13",
+          "time": "4pm",
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding/SPORT-TRAVEL",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "applications closing on Friday 13 August 2027 at 4pm",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Weekday matches. Amount per team not stated on the page; see the Rural Travel Fund Guidelines PDF linked from the page."
+  },
+  {
+    "id": "codc-trail-funding",
+    "funder": "Central Otago District Council",
+    "fund": "Trail Funding (trail maintenance grants)",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "Trails in the Cromwell, Vincent and Teviot wards, on public land or with public access by legal easement, not maintained by the council. Otago Central Rail Trail excluded.",
+    "who_can_apply": "Volunteer-led trail groups. Repairs and maintenance only, not new trails. Two current quotes needed.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Applications open 1 August to 1 September each year",
+      "next_closes": [
+        {
+          "date": "2027-09-01",
+          "time": null,
+          "label": "window opens 1 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding/TRAIL-FUNDING",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "Applications open: 1 August to 1 September each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The 2027 date is worked out from the yearly pattern on the page (1 September 2027 is a Wednesday); no 2027 date is printed. A 3-year work programme is recommended with each application."
+  },
+  {
+    "id": "codc-maniototo-trust-fund",
+    "funder": "Central Otago District Council (Maniototo Community Board)",
+    "fund": "Maniototo Trust Fund",
+    "type": "council",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "The Maniototo (Māniatoto) area.",
+    "who_can_apply": "Organisations needing help with capital works and improvements.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Grants decided twice a year at joint distribution meetings in May and December",
+      "next_closes": []
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding/FUND-MANIOTOTO?",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "These funding distribution meetings are held in May and December of each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No closing date on the web page. The application form PDF says \"Applications Close: Friday 6 November\" with no year (6 November 2026 was a Friday, so that round has passed). The closing date for the May 2027 meeting is not published. Same application form as the Community Trust of Maniototo."
+  },
+  {
+    "id": "community-trust-of-maniototo",
+    "funder": "Community Trust of Maniototo",
+    "fund": "Community Trust of Maniototo grants",
+    "type": "foundation",
+    "areas": [
+      "Central Otago District"
+    ],
+    "area_note": "The Maniototo (Māniatoto) area.",
+    "who_can_apply": "Organisations (and individuals) holding or attending events and carrying out operational activities.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Grants decided twice a year at joint distribution meetings in May and December",
+      "next_closes": []
+    },
+    "apply_url": "https://mycodc.codc.govt.nz/do-it-online/grants-funding/FUND-MANIOTOTO?",
+    "source_url": "https://www.codc.govt.nz/services/funding-grants",
+    "source_quote": "These funding distribution meetings are held in May and December of each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Independent charitable trust set up by the former Maniototo County Council; applications go through the CODC Ranfurly Service Centre. The application form PDF says \"Applications Close: Friday 6 November\" with no year (passed for 2026). Closing date for the May 2027 meeting not published."
+  },
+  {
+    "id": "qldc-community-fund",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "QLDC Community Fund",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Queenstown Lakes district.",
+    "who_can_apply": "Not-for-profits, charities and community groups that enhance local wellbeing. Operational or project funding.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 30 April each year",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "window 1 to 30 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://qldc.smartygrants.com.au/",
+    "source_url": "https://qldc.smartygrants.com.au/",
+    "source_quote": "QLDC funding rounds open for applications from 1-30 April each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "QLDC website pages (qldc.govt.nz) were blocked by a bot check on 3 December 2026, so the fund page itself could not be read. The pattern comes from the official QLDC SmartyGrants portal, which also said no rounds were open. The 2027 date is worked out from that yearly pattern (30 April 2027 is a Friday); confirm on the fund page before publishing. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "qldc-events-fund",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "QLDC Events Fund",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Events in the Queenstown Lakes district.",
+    "who_can_apply": "Commercial and community event organisers.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 30 April each year",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "window 1 to 30 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://qldc.smartygrants.com.au/",
+    "source_url": "https://qldc.smartygrants.com.au/",
+    "source_quote": "QLDC funding rounds open for applications from 1-30 April each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "QLDC website pages (qldc.govt.nz) were blocked by a bot check on 3 December 2026, so the fund page itself could not be read. The pattern comes from the official QLDC SmartyGrants portal, which also said no rounds were open. The 2027 date is worked out from that yearly pattern (30 April 2027 is a Friday); confirm on the fund page before publishing. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "qldc-heritage-incentive-grant",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "QLDC Heritage Incentive Grant",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Listed heritage assets (natural and built) in the Queenstown Lakes district.",
+    "who_can_apply": "The portal says it supports anyone looking to preserve or enhance listed heritage assets, so owners and individuals may be eligible as well as groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 30 April each year",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "window 1 to 30 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://qldc.smartygrants.com.au/",
+    "source_url": "https://qldc.smartygrants.com.au/",
+    "source_quote": "QLDC funding rounds open for applications from 1-30 April each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "QLDC website pages (qldc.govt.nz) were blocked by a bot check on 3 December 2026, so the fund page itself could not be read. The pattern comes from the official QLDC SmartyGrants portal, which also said no rounds were open. The 2027 date is worked out from that yearly pattern (30 April 2027 is a Friday); confirm on the fund page before publishing. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "qldc-waste-minimisation-community-fund",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "Waste Minimisation Community Fund",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Initiatives across the Queenstown Lakes district.",
+    "who_can_apply": "Groups running initiatives that promote sustainable use of resources and waste reduction.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open 1 to 30 April each year",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "window 1 to 30 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://qldc.smartygrants.com.au/",
+    "source_url": "https://qldc.smartygrants.com.au/",
+    "source_quote": "QLDC funding rounds open for applications from 1-30 April each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "QLDC website pages (qldc.govt.nz) were blocked by a bot check on 3 December 2026, so the fund page itself could not be read. The pattern comes from the official QLDC SmartyGrants portal, which also said no rounds were open. The 2027 date is worked out from that yearly pattern (30 April 2027 is a Friday); confirm on the fund page before publishing. Contact communityfunding@qldc.govt.nz. Fund page: https://www.qldc.govt.nz/services/rubbish-recycling/waste-minimisation-community-fund (not read)."
+  },
+  {
+    "id": "qldc-arts-culture-heritage-funds",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "Arts, Culture and Heritage Funds (may include the Creative Communities Scheme)",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Queenstown Lakes district.",
+    "who_can_apply": "Not read. Check the fund page.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.qldc.govt.nz/community/community-funding/arts-culture-and-heritage-funds",
+    "source_url": "https://www.qldc.govt.nz/community/community-funding/arts-culture-and-heritage-funds",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "Listed on the QLDC Community Funding page (read on 3 December 2026), but the fund page was blocked by a bot check, so no dates, amounts or rules could be read. Not listed on the SmartyGrants portal front page. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "qldc-get-active-community-grant",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "Get Active Community Grant",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Queenstown Lakes district.",
+    "who_can_apply": "Not read. Check the fund page.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.qldc.govt.nz/community/community-funding/get-active-community-grant",
+    "source_url": "https://www.qldc.govt.nz/community/community-funding/get-active-community-grant",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "Listed on the QLDC Community Funding page (read on 3 December 2026), but the fund page was blocked by a bot check, so no dates, amounts or rules could be read. Not listed on the SmartyGrants portal front page. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "qldc-local-community-support-fund",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "Local Community Support Fund",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Queenstown Lakes district.",
+    "who_can_apply": "Not read. Check the fund page.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.qldc.govt.nz/community/community-funding/local-community-support-fund",
+    "source_url": "https://www.qldc.govt.nz/community/community-funding/local-community-support-fund",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "Listed on the QLDC Community Funding page (read on 3 December 2026), but the fund page was blocked by a bot check, so no dates, amounts or rules could be read. Not listed on the SmartyGrants portal front page. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "qldc-rural-travel-fund",
+    "funder": "Queenstown Lakes District Council",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Queenstown Lakes district.",
+    "who_can_apply": "Junior sports teams (Sport NZ scheme). Details not read.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.qldc.govt.nz/community/community-funding/sports-nz-rural-travel-fund",
+    "source_url": "https://www.qldc.govt.nz/community/community-funding/sports-nz-rural-travel-fund",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "unverified",
+    "notes": "Listed on the QLDC Community Funding page (read on 3 December 2026), but the fund page was blocked by a bot check, so no dates, amounts or rules could be read. Not listed on the SmartyGrants portal front page. Contact communityfunding@qldc.govt.nz."
+  },
+  {
+    "id": "45south-zqn-community-fund",
+    "funder": "45South Foundation (formerly Wakatipu Community Foundation) for Queenstown Airport",
+    "fund": "ZQN Community Fund (Queenstown Airport)",
+    "type": "foundation",
+    "areas": [
+      "Queenstown-Lakes District",
+      "Central Otago District"
+    ],
+    "area_note": "Not-for-profits based in the Queenstown Lakes or Central Otago districts, or national groups whose project benefits those communities.",
+    "who_can_apply": "Charitable organisations, incorporated societies, Māori authorities, schools or registered charities. Individuals, political, religious and lobby groups are excluded.",
+    "amounts": "$1,000 to $5,000 ($50,000 a year in total)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open once a year, March to April",
+      "next_closes": [
+        {
+          "date": "2027-04-09",
+          "time": null,
+          "label": "opens 8 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.45south.org/funds-and-initiatives/queenstown-airport-community-fund-",
+    "source_url": "https://www.queenstownairport.co.nz/corporate/sustainability-community/zqn-community-fund/",
+    "source_quote": "Applications will be open from 8 March 2027 to 9 April 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funds awarded late May 2027. The 45South fund page still shows the 2025 dates (2 March to 7 April 2025), so rely on the airport page; the form is posted on the 45South page when open. Enquiries: grants@45south.org."
+  },
+  {
+    "id": "45south-impact100-whakatipu",
+    "funder": "45South Foundation (Impact100 Whakatipu)",
+    "fund": "Impact100 Whakatipu grant",
+    "type": "foundation",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Local charities operating in the Whakatipu.",
+    "who_can_apply": "Local charities. Expressions of interest are open; full applications are by invitation only.",
+    "amounts": "At least $100,000 a year (amount depends on donations)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Expressions of interest open in late May and close at the end of June each year",
+      "next_closes": []
+    },
+    "apply_url": "https://www.impact100whakatipu.org/",
+    "source_url": "https://www.45south.org/applyforfunds",
+    "source_quote": "Expressions of Interest open 21 May and close 30 June",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2026 dates (EOI 21 May to 30 June, full applications by invitation close 18 August) have passed. 2027 dates not yet published. The Impact100 website would not load (bot check)."
+  },
+  {
+    "id": "45south-love-queenstown-impact-grants",
+    "funder": "45South Foundation and Love Queenstown",
+    "fund": "Love Queenstown Impact Grants",
+    "type": "foundation",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Whakatipu (Queenstown) area.",
+    "who_can_apply": "Organisations working in conservation and sustainability (grassroots environmental action).",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Applications invited each year in July",
+      "next_closes": []
+    },
+    "apply_url": "https://www.45south.org/applyforfunds",
+    "source_url": "https://www.45south.org/applyforfunds",
+    "source_quote": "Applications are invited from organisations working in the conservation and sustainability arena annually in July.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No exact 2027 closing date published. 2026 recipients have been announced."
+  },
+  {
+    "id": "45south-love-wanaka-impact-grants",
+    "funder": "45South Foundation and Love Wānaka",
+    "fund": "Love Wānaka Impact Grants",
+    "type": "foundation",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Wānaka and Upper Clutha area.",
+    "who_can_apply": "Organisations working in conservation and sustainability (grassroots environmental action).",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Applications invited each year in July",
+      "next_closes": []
+    },
+    "apply_url": "https://www.45south.org/applyforfunds",
+    "source_url": "https://www.45south.org/applyforfunds",
+    "source_quote": "Applications are invited from organisations working in the conservation and sustainability arena annually in July.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "No exact 2027 closing date published. Love Wānaka announced its 2026 Impact Grant recipients on lovewanaka.co.nz."
+  },
+  {
+    "id": "wanaka-ap-foundation-rural-development-wellbeing-grant",
+    "funder": "Wānaka A&P Foundation (Upper Clutha A&P Society)",
+    "fund": "Rural Development and Well-being Grant",
+    "type": "foundation",
+    "areas": [
+      "Queenstown-Lakes District"
+    ],
+    "area_note": "Upper Clutha.",
+    "who_can_apply": "Non-profit groups with projects supporting environmental protection, sustainable practices, community infrastructure and local economic resilience in the rural sector. (A separate grant for individuals is not listed here.)",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year, closing at the end of August",
+      "next_closes": []
+    },
+    "apply_url": "https://www.wanakaap.co.nz/foundation/",
+    "source_url": "https://www.wanakaap.co.nz/foundation/",
+    "source_quote": "Applications for 2027 closed on August 31st 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The 2027 grant round closed on Monday 31 August 2026; the next round date is not published. Past grants were $5,000 to $10,000. Grant information PDF linked from the page."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "icc-community-wellbeing-fund",
+    "funder": "Invercargill City Council",
+    "fund": "Community Wellbeing Fund",
+    "type": "council",
+    "areas": [
+      "Invercargill City"
+    ],
+    "area_note": "Projects and events that benefit Invercargill (the council area, including Bluff).",
+    "who_can_apply": "Groups and organisations with a project, event or activity that fits the council vision. The page does not say whether individuals can apply; check the fund policy and framework.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Five rounds a year; closing dates published in a table on the fund page",
+      "next_closes": [
+        {
+          "date": "2027-02-12",
+          "time": null,
+          "label": "2026/27 round 4"
+        },
+        {
+          "date": "2027-05-14",
+          "time": null,
+          "label": "2026/27 round 5"
+        },
+        {
+          "date": "2027-07-23",
+          "time": null,
+          "label": "2027/28 round 1"
+        },
+        {
+          "date": "2027-09-17",
+          "time": null,
+          "label": "2027/28 round 2"
+        },
+        {
+          "date": "2027-11-12",
+          "time": null,
+          "label": "2027/28 round 3"
+        }
+      ]
+    },
+    "apply_url": "https://www.icc.govt.nz/community/community-funding/community-wellbeing-fund",
+    "source_url": "https://www.icc.govt.nz/community/community-funding/community-wellbeing-fund",
+    "source_quote": "Applications close 12 February 2027",
+    "confidence": "verified",
+    "notes": "Dates read from the round table on the fund page (round 4 assessed 4 March 2027, round 5 assessed 3 June 2027). No closing time is given. The pool was $465,000 for 2025/26; no per-grant maximum is stated. Apply through the form on the page or the PDF application form. Queries: wellbeing@icc.govt.nz. Small slip on the page: the 2025/2026 outcomes section says rounds took place in the \"2026/2027 year\"."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "icc-creative-communities",
+    "funder": "Invercargill City Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Invercargill City"
+    ],
+    "area_note": "Local arts and cultural projects in Invercargill.",
+    "who_can_apply": "Groups and individuals running local arts or cultural projects (Creative New Zealand scheme rules; past grants include individuals).",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Four rounds a year, closing on the last day of January, April, July and October",
+      "next_closes": [
+        {
+          "date": "2027-01-31",
+          "time": null,
+          "label": "2026/27 round 3"
+        },
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "2026/27 round 4"
+        },
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": "2027/28 round 1"
+        },
+        {
+          "date": "2027-10-31",
+          "time": null,
+          "label": "2027/28 round 2"
+        }
+      ]
+    },
+    "apply_url": "https://www.icc.govt.nz/community/community-funding/creative-communities-scheme",
+    "source_url": "https://www.icc.govt.nz/community/community-funding/creative-communities-scheme",
+    "source_quote": "There are four funding rounds for each financial year.",
+    "confidence": "verified",
+    "notes": "Dates from the round table on the page: round 3 closes 31 January 2027 (assessed 18 February), round 4 closes 30 April 2027 (assessed 20 May). 31 January 2027 and 31 October 2027 are Sundays and 31 July 2027 a Saturday; the page gives no weekday or time. Apply by emailing the form to creative@icc.govt.nz. Most past grants were $5,000 or less."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "icc-community-waste-minimisation",
+    "funder": "WasteNet Southland (Invercargill City, Southland District and Gore District councils)",
+    "fund": "Community Waste Minimisation Fund 2026-27",
+    "type": "council",
+    "areas": [
+      "Invercargill City",
+      "Southland District",
+      "Gore District"
+    ],
+    "area_note": "Projects must take place within the Southland region and benefit the Southland community.",
+    "who_can_apply": "Community groups, businesses, iwi and Māori organisations, and education providers in Southland. Must be a legal entity or under an umbrella legal entity.",
+    "amounts": "$100,000 pool for 2026/27 (excluding GST)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year; the 2026-27 round was open 28 September to 20 November 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.icc.govt.nz/community/community-funding/waste-minimisation-fund",
+    "source_url": "https://www.icc.govt.nz/community/community-funding/waste-minimisation-fund",
+    "source_quote": "Will be open between 28 September and 20 November 2026.",
+    "confidence": "partly",
+    "notes": "Closed. The 2027-28 round has not been announced. Run by WasteNet for all three Southland councils; applications by email to wastenet@icc.govt.nz. The Gore District Council page still links the 2025 guidelines and says applications are closed. Projects must align with the Southland Waste Management and Minimisation Plan 2026-2032; litter clean-ups and disposal projects are not funded."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "icc-city-centre-heritage-funds",
+    "funder": "Invercargill City Council",
+    "fund": "City Centre heritage building funds (Built Heritage, Seismic Strengthening, Repainting)",
+    "type": "council",
+    "areas": [
+      "Invercargill City"
+    ],
+    "area_note": "Heritage buildings in the Invercargill City Centre Heritage Area.",
+    "who_can_apply": "Owners of recognised heritage buildings in the City Centre Heritage Area. Not a general community grant.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Built Heritage Fund paused for 2025-26; Seismic Strengthening Fund round closed 1 June 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.icc.govt.nz/community/community-funding/heritage-funding/city-centre-built-heritage-fund",
+    "source_url": "https://www.icc.govt.nz/community/community-funding/heritage-funding/city-centre-built-heritage-fund",
+    "source_quote": "The Built Heritage Fund has been paused for 2025-2026 fiscal year",
+    "confidence": "partly",
+    "notes": "No next round is published. The page still says the next Seismic Strengthening round \"will close 1 June 2026\", which has passed. Application forms on the page are dated 2019 to 2024. Ask the council before applying."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-ardlussa",
+    "funder": "Southland District Council (Ardlussa Community Board)",
+    "fund": "Ardlussa Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Ardlussa Community Board area of Southland District.",
+    "who_can_apply": "Groups do not have to be a legal entity. Individuals considered case by case. Must be for not-for-profit purposes.",
+    "amounts": "$6,522 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing 30 September",
+      "next_closes": [
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/ardlussa/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/ardlussa/",
+    "source_quote": "There is one funding round per year which closes on 30th September.",
+    "confidence": "verified",
+    "notes": "No cap on requests. Applications usually go to the board in early or mid December. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-fiordland",
+    "funder": "Southland District Council (Fiordland Community Board)",
+    "fund": "Fiordland Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Fiordland Community Board area of Southland District.",
+    "who_can_apply": "Not-for-profit community organisations, legal entity or informal group, with access to a bank account. Individuals are not funded.",
+    "amounts": "$45,000 available per year (over three rounds); requests $500 to $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Three rounds a year, closing 31 January, 31 May and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-01-31",
+          "time": "midnight (end of day)",
+          "label": "January 2027 round"
+        },
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://southland.smartygrants.com.au/FiordlandCPF0127",
+    "source_url": "https://southland.smartygrants.com.au/FiordlandCPF0127",
+    "source_quote": "Submissions close at midnight (end of day) 31 January 2027 (NZDT).",
+    "confidence": "verified",
+    "notes": "Requests of $500 to $5,000. No salaries, room hire or catering. The January 2027 round is open now on SmartyGrants. 31 January 2027 is a Sunday. The board page gives the same three closing dates each year. Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-northern",
+    "funder": "Southland District Council (Northern Community Board)",
+    "fund": "Northern Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Northern Community Board area of Southland District.",
+    "who_can_apply": "Groups do not have to be a legal entity. Individuals considered case by case.",
+    "amounts": "$6,245 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing 31 August",
+      "next_closes": [
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/northern/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/northern/",
+    "source_quote": "There is one funding round per year with the following closing date: 31 August.",
+    "confidence": "verified",
+    "notes": "No cap on requests. Applications usually go to the board in October. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-oraka-aparima",
+    "funder": "Southland District Council (Ōraka Aparima Community Board)",
+    "fund": "Ōraka Aparima Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Ōraka Aparima Community Board area of Southland District.",
+    "who_can_apply": "Groups do not have to be a legal entity.",
+    "amounts": "$12,488 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing 31 August",
+      "next_closes": [
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/oraka-aparima/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/oraka-aparima/",
+    "source_quote": "There is one funding round per year with the following closing date: 31 August.",
+    "confidence": "verified",
+    "notes": "No cap on requests. Applications usually go to the board in October. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-oreti",
+    "funder": "Southland District Council (Ōreti Community Board)",
+    "fund": "Ōreti Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Ōreti Community Board area of Southland District.",
+    "who_can_apply": "Applicants do not have to be a legal entity. Must directly benefit the Ōreti Community Board area.",
+    "amounts": "$30,648 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/oreti/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/oreti/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 30 September.",
+    "confidence": "verified",
+    "notes": "No cap on requests. Not for fundraising events, council-owned facilities, room hire or catering. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-stewart-island-rakiura",
+    "funder": "Southland District Council (Stewart Island Rakiura Community Board)",
+    "fund": "Stewart Island Rakiura Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Stewart Island Rakiura Community Board area of Southland District.",
+    "who_can_apply": "Not-for-profit community groups (legal entity or informal) with their own bank account. Individuals are not funded.",
+    "amounts": "$4,514 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing 31 October",
+      "next_closes": [
+        {
+          "date": "2027-10-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/stewart-island-rakiura/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/stewart-island-rakiura/",
+    "source_quote": "There is one funding round per year with the following closing date: 31 October.",
+    "confidence": "verified",
+    "notes": "Up to 50% of total project cost. No operational costs. Applications usually go to the board in December. 31 October 2027 is a Sunday. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-tuatapere-te-waewae",
+    "funder": "Southland District Council (Tuatapere Te Waewae Community Board)",
+    "fund": "Tuatapere Te Waewae Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Tuatapere Te Waewae Community Board area of Southland District.",
+    "who_can_apply": "Community groups do not have to be a legal entity. Individuals considered case by case. Must be for not-for-profit purposes.",
+    "amounts": "$13,309 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 31 August",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/tuatapere-te-waewae/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/tuatapere-te-waewae/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 31 August.",
+    "confidence": "verified",
+    "notes": "No cap on requests. Some self-fundraising expected. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-waihopai-toetoe",
+    "funder": "Southland District Council (Waihōpai Toetoe Community Board)",
+    "fund": "Waihōpai Toetoe Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Waihōpai Toetoe Community Board area of Southland District.",
+    "who_can_apply": "Applicants do not have to be a legal entity. Must be not for profit with community benefit.",
+    "amounts": "$22,857 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/waihopai-toetoe/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/waihopai-toetoe/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 30 September.",
+    "confidence": "verified",
+    "notes": "No cap on requests. No salaries or operating costs. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-cpf-wallace-takitimu",
+    "funder": "Southland District Council (Wallace Takitimu Community Board)",
+    "fund": "Wallace Takitimu Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Projects benefiting the Wallace Takitimu Community Board area of Southland District.",
+    "who_can_apply": "Groups do not have to be a legal entity.",
+    "amounts": "$20,998 available per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 31 August",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/wallace-takitimu/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/community-partnership-fund/wallace-takitimu/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 31 August.",
+    "confidence": "verified",
+    "notes": "No cap on requests. Applications usually go to the board in June or October. Dates are the yearly closing dates stated on the board page; the SmartyGrants form for the next round was not yet open on 3 December 2026 (the page links the last round's form). Apply online through SmartyGrants. Help: funding@southlanddc.govt.nz or 0800 732 732."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-district-initiatives-fund",
+    "funder": "Southland District Council",
+    "fund": "District Initiatives Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Initiatives that benefit Southland District as a whole or a significant part of it, not just one town.",
+    "who_can_apply": "Non-profit community organisations and community groups regardless of legal status. Southland-based groups have priority. No religious activities, fundraising events or school curriculum activities.",
+    "amounts": "About $65,000 a year over two rounds; operational grants usually capped at $5,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/district-initiatives-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/district-initiatives-fund/",
+    "source_quote": "there will be two funding rounds per year closing on 31 March and 30 September",
+    "confidence": "verified",
+    "notes": "Subsidy scheme: applicants contribute to costs. One approved application per 12 months. Decisions usually at May and November council meetings. Apply on SmartyGrants; the next round's form was not yet open on 3 December 2026."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-creative-communities",
+    "funder": "Southland District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Arts projects benefiting communities in the Southland District Council area.",
+    "who_can_apply": "Groups and individuals involved in arts and culture. Individuals must be NZ citizens or permanent residents.",
+    "amounts": "No limit, but most grants are under $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/creative-communities-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/creative-communities-fund/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 30 September.",
+    "confidence": "verified",
+    "notes": "Projects must finish within 12 months of approval. Committee meets 4 to 6 weeks after closing. Apply on SmartyGrants."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-rural-travel-fund",
+    "funder": "Southland District Council (for Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Rural school and club teams based in the Southland District Council area.",
+    "who_can_apply": "Sports club teams and school-based club teams with young people aged 5 to 18. Not individuals, and not travel to regional or national events or in-school competitions.",
+    "amounts": "About $13,900 a year over two rounds; grants usually $400 to $1,500",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/sport-new-zealand-rural-travel-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/sport-new-zealand-rural-travel-fund/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 30 September.",
+    "confidence": "verified",
+    "notes": "Decisions usually at May and November council meetings. Apply on SmartyGrants."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-district-heritage-fund",
+    "funder": "Southland District Council",
+    "fund": "Southland District Heritage Fund (interim one-off round)",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Heritage projects that benefit the Southland District Council area and are significant regionally.",
+    "who_can_apply": "Heritage organisations, preferably a constituted body such as a trust or incorporated society.",
+    "amounts": "Normally up to $10,000; more may be considered for large projects of outstanding merit",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One-off interim round",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/southland-district-heritage-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/southland-district-heritage-fund/",
+    "source_quote": "Applications close on 31 March 2027",
+    "confidence": "verified",
+    "notes": "One-off round while heritage services are reviewed after the Southland Regional Heritage Committee was dissolved. Apply with the editable PDF form on the page. No ongoing administration or maintenance costs; nothing retrospective."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-stewart-island-visitor-levy",
+    "funder": "Southland District Council (Stewart Island Visitor Levy Committee)",
+    "fund": "Stewart Island Rakiura Visitor Levy Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Stewart Island Rakiura, including Ulva Island.",
+    "who_can_apply": "Non-profit organisations, local and central government, and island residents, ratepayers or tenants (community projects category). Commercial projects unlikely to be funded.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing on the second Friday of May",
+      "next_closes": [
+        {
+          "date": "2027-05-14",
+          "time": null,
+          "label": "second Friday of May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/stewart-island-rakiura-visitor-levy/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/stewart-island-rakiura-visitor-levy/",
+    "source_quote": "one funding round per year closing on the second Friday of May each year.",
+    "confidence": "verified",
+    "notes": "14 May 2027 is worked out from the stated rule (second Friday of May); the page does not print the 2027 date. Projects must benefit visitors or reduce visitor effects on the island environment. Operational costs and wages can be considered. Decisions usually by end of June."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-northern-southland-development-fund",
+    "funder": "Southland District Council",
+    "fund": "Northern Southland Development Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "Five Rivers Ward and the Dipton community levy area (map on the page).",
+    "who_can_apply": "Groups with charitable or community projects for residents of the fund area. Priority to new ventures.",
+    "amounts": "About $10,000 available a year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing 31 March",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/northern-southland-development-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/northern-southland-development-fund/",
+    "source_quote": "There is one funding round per year with the following closing date: 31 March.",
+    "confidence": "verified",
+    "notes": "Funded by Meridian Energy (White Hill wind farm). Decided at the June Northern Community Board meeting. Nothing retrospective. Apply on SmartyGrants."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-john-beange-fund",
+    "funder": "Southland District Council (John Beange Fund committee)",
+    "fund": "John Beange Fund",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "The John Beange geographic boundary (map PDF on the page).",
+    "who_can_apply": "Recognised community groups and individuals in the area, or projects for residents there. Purpose: relief of people in physical or financial need, and education.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, closing 31 March",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/john-beange-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/john-beange-fund/",
+    "source_quote": "There is one funding round per year with the following closing date: 31 March.",
+    "confidence": "verified",
+    "notes": "Subsidy scheme: applicants contribute. Decisions by end of May. The committee may consider applications at other times."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-ohai-railway-fund",
+    "funder": "Southland District Council",
+    "fund": "Ohai Railway Fund (organisations)",
+    "type": "council",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "The former Ohai Railway Board area.",
+    "who_can_apply": "Organisations, for community facilities, programmes, events, employment and public utilities in the area. A separate stream covers individuals (education).",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, closing 31 March and 30 September",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/ohai-railway-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/ohai-railway-fund/",
+    "source_quote": "two funding rounds per year with the following closing dates: 31 March and 30 September.",
+    "confidence": "verified",
+    "notes": "Committee usually meets early May and early November. Operating costs only as part of a specific project."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "southland-dc-mayoral-relief-fund-resilience",
+    "funder": "Southland District Council (Southland, Gore and Invercargill mayors)",
+    "fund": "Southland Mayoral Relief Fund: Community Resilience Projects",
+    "type": "council",
+    "areas": [
+      "Invercargill City",
+      "Southland District",
+      "Gore District"
+    ],
+    "area_note": "Groups based in, or providing services in, Invercargill City, Southland District or Gore District.",
+    "who_can_apply": "Community groups, iwi organisations and not-for-profit organisations. No private or commercial gain.",
+    "amounts": "Typically $500 to $5,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One-off round, open 12 October to 6 November 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/southland-mayoral-relief-fund/",
+    "source_url": "https://www.southlanddc.govt.nz/council/funding-and-grants/funding-and-grants-2/southland-mayoral-relief-fund/",
+    "source_quote": "Applications open on 12 October 2026 and close on 6 November 2026.",
+    "confidence": "partly",
+    "notes": "Closed. Remaining money from the October 2025 storm relief fund, for one-off emergency preparedness projects. No further round announced."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "gore-coster-fund",
+    "funder": "Gore District Council",
+    "fund": "Coster Fund (Mataura)",
+    "type": "council",
+    "areas": [
+      "Gore District"
+    ],
+    "area_note": "Projects in Mataura that benefit its people.",
+    "who_can_apply": "Not-for-profit organisations only. Private individuals not eligible. No operational costs.",
+    "amounts": "Up to 50% of total project cost",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.goredc.govt.nz/council/grants-funding",
+    "source_url": "https://www.goredc.govt.nz/council/grants-funding",
+    "source_quote": "Applications can be submitted at any time.",
+    "confidence": "partly",
+    "notes": "CONFLICT: the council page says applications can be submitted at any time, but the 2025 application form linked from it says applications close at 5pm Friday 24 April 2026. Ask the council which applies. Send the form to the council email address shown on the page."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "gore-creative-communities",
+    "funder": "Gore District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Gore District"
+    ],
+    "area_note": "Arts and cultural activities in Gore District.",
+    "who_can_apply": "Any group, organisation or individual that meets the scheme criteria.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.goredc.govt.nz/council/grants-funding",
+    "source_url": "https://www.goredc.govt.nz/council/grants-funding",
+    "source_quote": "Applications close on Friday 25 September.",
+    "confidence": "partly",
+    "notes": "The last round closed Friday 25 September 2026 (weekday matches; the form says 25 September 2026). The page still says applications are open, for projects between August and January, and gives no next date or number of rounds a year. Check with the council."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "gore-rural-travel-fund",
+    "funder": "Gore District Council (for Sport NZ)",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Gore District"
+    ],
+    "area_note": "Rural sports clubs and school teams within Gore District.",
+    "who_can_apply": "Rural club and school teams with players aged 5 to 19, for travel to local competitions out of school time. Not regional or national events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.goredc.govt.nz/council/grants-funding",
+    "source_url": "https://www.goredc.govt.nz/council/grants-funding",
+    "source_quote": "Applications for the current funding round are open until Friday 09 October 2026.",
+    "confidence": "partly",
+    "notes": "The Summer Round 2026 closed Friday 9 October 2026 (weekday matches). No next date published. The heading says Summer Round but the text says the fund subsidises winter sport travel, and it gives ages 5 to 19 where the Southland District page says 5 to 18. Check with the council."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "es-biodiversity-community-group-grant",
+    "funder": "Environment Southland",
+    "fund": "Biodiversity Community Group Grant",
+    "type": "council",
+    "areas": [
+      "Invercargill City",
+      "Southland District",
+      "Gore District"
+    ],
+    "area_note": "Projects based in Southland, especially in priority ecosystems and ecological corridors.",
+    "who_can_apply": "Volunteer community groups, not-for-profit organisations, rūnaka, iwi and other indigenous groups. Must be a registered charitable trust, a constituted group with a bank account and records, or fiscally sponsored.",
+    "amounts": "Up to $10,000 per project per year, covering up to 70% of costs",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Opens 1 July, closes 1 May each year",
+      "next_closes": [
+        {
+          "date": "2027-05-01",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.es.govt.nz/about-us/funding-and-support/biodiversity-community-group-grants",
+    "source_url": "https://www.es.govt.nz/about-us/funding-and-support/biodiversity-community-group-grants",
+    "source_quote": "Applications close on 1st May each year",
+    "confidence": "verified",
+    "notes": "1 May 2027 is a Saturday. Needs a landowner agreement if not your land, and a health and safety plan. The page says funds must be spent by 30 June; the applicant guide says projects completed and invoiced between 1 July and 30 May. Contact service@es.govt.nz."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "es-mataura-catchment-group-grants",
+    "funder": "Environment Southland",
+    "fund": "Mataura Catchment Group Grants",
+    "type": "council",
+    "areas": [
+      "Gore District",
+      "Southland District"
+    ],
+    "area_note": "Catchment groups within the Mataura catchment freshwater management unit (covers parts of Gore District and Southland District).",
+    "who_can_apply": "Catchment groups only. Individual landowners are not eligible.",
+    "amounts": "Up to $5,000 per catchment group per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Apply any time up to 31 July each year",
+      "next_closes": [
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.es.govt.nz/about-us/funding-and-support/mataura-catchment-group-grants",
+    "source_url": "https://www.es.govt.nz/about-us/funding-and-support/mataura-catchment-group-grants",
+    "source_quote": "Applications can be submitted any time by the deadline of 31st of July each year.",
+    "confidence": "verified",
+    "notes": "31 July 2027 is a Saturday. Projects on water quality, climate resilience, biodiversity or soil conservation. Email the form to service@es.govt.nz with \"Mataura Catchment Group Grants\" in the subject. The July 2026 flyer also says applications close 31 July each year. The page does not name districts; the area list is based on where the Mataura catchment lies."
+  },
+  {
+    "checked_on": "2026-12-03",
+    "id": "emma-sellars-charitable-trust",
+    "funder": "Estate of Emma Agnes Sellars Charitable Trust (Public Trust)",
+    "fund": "Emma Agnes Sellars Charitable Trust grants",
+    "type": "foundation",
+    "areas": [
+      "Southland District"
+    ],
+    "area_note": "The trust's \"Southland District\": Wallace County, Winton, Stewart Island and most of the old Southland County, plus Foveaux Strait islands. Invercargill and Gore are not named.",
+    "who_can_apply": "Charitable or educational organisations (registered charity or incorporated society) relieving poverty or hardship. Individuals, sports organisations and service clubs are not eligible.",
+    "amounts": "2025 round: about $30,000 in total, grants $3,000 to $10,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Grants every two years (2025, 2027, 2029); the 2025 round ran 16 June to 29 August",
+      "next_closes": []
+    },
+    "apply_url": "https://www.publictrust.co.nz/grants/estate-of-emma-agnes-sellars-charitable-trust/",
+    "source_url": "https://www.publictrust.co.nz/grants/estate-of-emma-agnes-sellars-charitable-trust/",
+    "source_quote": "The trust offers grants every two years, being 2025, 2027, 2029 etc.",
+    "confidence": "partly",
+    "notes": "Next round expected in 2027 but dates not yet published. The 2025 round on Public Trust SmartyGrants closed 5pm 29 August 2025. Queries: funding@publictrust.co.nz."
+  }
+]
