@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "napier-creative-communities",
+    "funder": "Napier City Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Napier City"
+    ],
+    "area_note": "Projects for the Napier community. Projects involving Napier and Hastings residents can also apply to Hastings for different parts of the project.",
+    "who_can_apply": "Groups, organisations and individuals. Individuals must be NZ citizens or permanent residents.",
+    "amounts": "Most grants $500 to $2,500",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year, opening in January (projects starting after 1 April) and August (projects starting after 1 October). Closing dates not yet published.",
+      "next_closes": []
+    },
+    "apply_url": "https://napier.smartygrants.com.au/",
+    "source_url": "https://www.napier.govt.nz/napier/grants/creative-communities/",
+    "source_quote": "There are two funding rounds per annum that open in January",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "On 3 Dec 2026 the page still said the next round opens August 2026, and the SmartyGrants portal showed no open rounds. The January 2027 round's closing date is not published yet; recheck in January. Applications through SmartyGrants only; no late applications."
+  },
+  {
+    "id": "napier-community-initiatives-fund",
+    "funder": "Napier City Council",
+    "fund": "Community Initiatives Fund",
+    "type": "council",
+    "areas": [
+      "Napier City"
+    ],
+    "area_note": "Initiatives that benefit the people of Napier, delivered within 12 months of approval.",
+    "who_can_apply": "Not-for-profit, charitable and voluntary organisations with a formal legal structure, and social enterprises. Replaces the old Community Services and Community Development Grants.",
+    "amounts": "Up to $20,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://napier.smartygrants.com.au/",
+    "source_url": "https://www.napier.govt.nz/napier/grants/community-initiatives-fund/",
+    "source_quote": "Applications for the next funding round open August 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Page text looks out of date: on 3 Dec 2026 it still said the next round opens August 2026, and the portal showed no open rounds. The 2026 portal round was named for February. Next opening and closing dates not published."
+  },
+  {
+    "id": "napier-waste-minimisation-small",
+    "funder": "Napier City Council",
+    "fund": "Waste Minimisation Fund: small grants, Waste System Setup and Recycling Collection Support",
+    "type": "council",
+    "areas": [
+      "Napier City"
+    ],
+    "area_note": "Projects that reduce waste in Napier.",
+    "who_can_apply": "Anyone in Napier: charities, businesses, community groups, events, individuals. The Waste System Setup and Recycling Collection Support pools are for schools, marae and community groups.",
+    "amounts": "Small grants up to $10,000; Waste System Setup up to $4,000; Recycling Collection Support up to $3,000",
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Open 1 February to 30 November 2027. Applications close on the last day of each month, February to November, and are assessed by the 10th of the next month.",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "February intake"
+        },
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": "March intake"
+        },
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "April intake"
+        },
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": "May intake"
+        },
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "June intake"
+        }
+      ]
+    },
+    "apply_url": "https://napier.smartygrants.com.au/",
+    "source_url": "https://www.napier.govt.nz/napier/grants/waste-minimisation-fund/",
+    "source_quote": "Applications close on the last day of the month",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed for 2026; reopens 1 February 2027. 28 February 2027 is a Sunday. The page states the month-end pattern for small grants; it gives the same 1 Feb to 30 Nov 2027 open period for the schools, marae and community pools. Enquiries: wasteteam@napier.govt.nz."
+  },
+  {
+    "id": "napier-waste-minimisation-large",
+    "funder": "Napier City Council",
+    "fund": "Waste Minimisation Fund: large grants",
+    "type": "council",
+    "areas": [
+      "Napier City"
+    ],
+    "area_note": "Projects that reduce waste in Napier.",
+    "who_can_apply": "Anyone in Napier: charities, businesses, community groups, events, individuals.",
+    "amounts": "Over $10,000 and up to $50,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year, assessed in March and October.",
+      "next_closes": [
+        {
+          "date": "2027-03-14",
+          "time": null,
+          "label": "opens 1 February 2027"
+        },
+        {
+          "date": "2027-09-19",
+          "time": null,
+          "label": "opens 1 August 2027"
+        }
+      ]
+    },
+    "apply_url": "https://napier.smartygrants.com.au/",
+    "source_url": "https://www.napier.govt.nz/napier/grants/waste-minimisation-fund/",
+    "source_quote": "1 Feb 2027 - 14 Mar 2027 and 1 August 2027 - 19 September 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Quote copied from the Key dates in 2027 section; the page uses an en dash in the first range, shown here as a hyphen. Both closing dates fall on a Sunday."
+  },
+  {
+    "id": "napier-three-year-partnership",
+    "funder": "Napier City Council",
+    "fund": "Three-Year Community Partnership Agreements",
+    "type": "council",
+    "areas": [
+      "Napier City"
+    ],
+    "area_note": "Organisations delivering ongoing services to Napier.",
+    "who_can_apply": "Established not-for-profit community and voluntary organisations with a track record and strong management.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Contestable every three years. Current agreements run 2025 to 2028.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.napier.govt.nz/napier/grants/three-year-community-partnership-agreements/",
+    "source_url": "https://www.napier.govt.nz/napier/grants/three-year-community-partnership-agreements/",
+    "source_quote": "Successful Recipients for 2025-2028",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page lists 2025-2028 recipients and says applications are called again after three years. No date for the next call is published."
+  },
+  {
+    "id": "napier-youth-events-fund",
+    "funder": "Napier City Council (Napier Youth Council)",
+    "fund": "Youth Events Fund",
+    "type": "council",
+    "areas": [
+      "Napier City"
+    ],
+    "area_note": null,
+    "who_can_apply": "For youth-led events.",
+    "amounts": "$5,000 total pool",
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.napier.govt.nz/napier/community-development/get-invoved/youth-services/youth-events-fund/",
+    "source_url": "https://www.napier.govt.nz/napier/grants/",
+    "source_quote": "The fund is now fully allocated and applications are closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Council says it will update the page if more funding becomes available."
+  },
+  {
+    "id": "hastings-city-centre-vibrancy-fund",
+    "funder": "Hastings District Council",
+    "fund": "City Centre Vibrancy Fund",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Activities must take place in the Hastings city centre.",
+    "who_can_apply": "Groups running art, performances, pop-up events, festivals or street activations that bring people into the city centre.",
+    "amounts": "Average grant usually less than $5,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. Round 2 ran 24 August to 24 September 2026 for projects from 1 January to 30 June 2027.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/city-centre-vibrancy-fund/",
+    "source_quote": "There are two funding rounds per year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Next round dates not published. Enquiries: communitygrants@hdc.govt.nz."
+  },
+  {
+    "id": "hastings-single-year-community-grants",
+    "funder": "Hastings District Council",
+    "fund": "Single Year Community Grants",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Must take place within Hastings district.",
+    "who_can_apply": "Legal entities. Schools only for non-curriculum projects. Political parties, CCOs and government bodies excluded.",
+    "amounts": "Up to $15,000 per year",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Next round opens March 2027. Closing date not yet published.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/community-grants-fund/",
+    "source_quote": "The next round opens March 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Closing date for the March 2027 round not published; recheck in March."
+  },
+  {
+    "id": "hastings-multi-year-strategic-partnership",
+    "funder": "Hastings District Council",
+    "fund": "Multi-year Strategic Community Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Hastings district.",
+    "who_can_apply": "Groups that have previously received a Single Year Community Grant and show proven community impact.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Multi-year agreements; current recipients are on 2024-27 agreements.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/community-grants-fund/",
+    "source_quote": "Applications are now closed",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Next round not published."
+  },
+  {
+    "id": "hastings-creative-communities",
+    "funder": "Hastings District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Project must take place within Hastings district.",
+    "who_can_apply": "Arts projects by groups or individuals that meet the Creative NZ criteria.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year: Round 1 for projects starting after 1 April, Round 2 for projects starting after 1 October. Round 2 2026 ran 1 to 30 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/creative-communities/",
+    "source_quote": "There are two funding rounds per year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round 1 2027 dates not published yet. For more than $8,000 the page suggests talking to Creative New Zealand."
+  },
+  {
+    "id": "hastings-event-support-fund",
+    "funder": "Hastings District Council",
+    "fund": "Event Support Fund",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Events held in Hastings district.",
+    "who_can_apply": "Organisations and not-for-profit community groups hosting events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "When open, applications are taken any time but at least two months before the event.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/events-fund/",
+    "source_quote": "currently closed due to applications received exceeding the available funding",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "No reopening date given."
+  },
+  {
+    "id": "hastings-marae-development-fund",
+    "funder": "Hastings District Council",
+    "fund": "Marae Development Fund",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Marae situated in Hastings district.",
+    "who_can_apply": "Marae registered as a Māori reservation with the Māori Land Court that can fund 50% of the project.",
+    "amounts": "Council funds 50% of project cost",
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/marae-development-fund/",
+    "source_quote": "The Marae Development Fund is currently closed",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "No reopening date given. 8 marae shared $75,964.30 in 2026."
+  },
+  {
+    "id": "hastings-rural-halls-maintenance-fund",
+    "funder": "Hastings District Council",
+    "fund": "Rural Halls Maintenance Fund 2026-2027",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Community halls in the rural and plains areas of Hastings district.",
+    "who_can_apply": "Rural community halls (private and Council-owned).",
+    "amounts": "$2,000 per hall per year (2024/25 recipients list)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-01-29",
+          "time": "midnight (end of day)",
+          "label": "2026-2027 round"
+        }
+      ]
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/RH2627",
+    "source_url": "https://hdc.smartygrants.com.au/",
+    "source_quote": "Submissions close midnight (end of day) 29 January 2027 (NZDT).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Same date on the council page. Enquiries: ruralhalls@hdc.govt.nz."
+  },
+  {
+    "id": "hastings-waste-minimisation-small",
+    "funder": "Hastings District Council",
+    "fund": "Waste Minimisation Fund: small grants",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Hastings district.",
+    "who_can_apply": "Anyone in Hastings district: charities, businesses, mana whenua, schools, community groups, events, individuals.",
+    "amounts": "Under $10,000",
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Considered each month from February to November. Apply at least six weeks before the project starts.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/WMFSmall26",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/waste-minimisation-fund/",
+    "source_quote": "Applications for small grants under $10,000 are considered each month from February to November.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Open on 3 Dec 2026. No monthly cut-off day is stated, so next_closes is left empty."
+  },
+  {
+    "id": "hastings-waste-minimisation-large",
+    "funder": "Hastings District Council",
+    "fund": "Waste Minimisation Fund: large grants",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Hastings district.",
+    "who_can_apply": "Anyone in Hastings district.",
+    "amounts": "Over $10,000 and up to $50,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. Last round ran 21 September to 30 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/waste-minimisation-fund/",
+    "source_quote": "Our large grants are available twice per year",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2027 round dates not published."
+  },
+  {
+    "id": "hastings-school-waste-funds",
+    "funder": "Hastings District Council",
+    "fund": "School Waste Systems Fund and School Recycling Servicing Fund",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Schools in Hastings district.",
+    "who_can_apply": "Schools only.",
+    "amounts": "Waste Systems up to $4,000 per school; Recycling Servicing up to $3,000 per school per year",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year. Last round ran 21 September to 30 October 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/waste-minimisation-fund/",
+    "source_quote": "Both funds listed below are open for two funding rounds per year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2027 round dates not published."
+  },
+  {
+    "id": "hastings-youth-council-grants",
+    "funder": "Hastings District Council (Hastings Youth Council)",
+    "fund": "Youth Grants",
+    "type": "council",
+    "areas": [
+      "Hastings District"
+    ],
+    "area_note": "Hastings district.",
+    "who_can_apply": "Young people as individuals, groups/organisations, or Young Enterprise Scheme business groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual. The 2026 round opened 14 July and closed 28 July.",
+      "next_closes": []
+    },
+    "apply_url": "https://hdc.smartygrants.com.au/",
+    "source_url": "https://www.hastingsdc.govt.nz/hastings/youth-services/youth-council/youth-council-grants/",
+    "source_quote": "2026 Youth Grant applications have closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "2027 dates not published."
+  },
+  {
+    "id": "chb-rural-travel-fund",
+    "funder": "Central Hawke's Bay District Council and Sport NZ",
+    "fund": "Sport NZ Rural Travel Fund 2026",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Rural Central Hawke's Bay.",
+    "who_can_apply": "Rural sports clubs and rural school teams with young people aged 5 to 19, for travel to regular local competition outside school time.",
+    "amounts": "$9,500 pool per year",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year.",
+      "next_closes": [
+        {
+          "date": "2026-12-06",
+          "time": "midnight (end of day)",
+          "label": "2026 round"
+        }
+      ]
+    },
+    "apply_url": "https://chbdc.smartygrants.com.au/RuralTravelFund2026",
+    "source_url": "https://chbdc.smartygrants.com.au/RuralTravelFund2026",
+    "source_quote": "Submissions close at midnight (end of day) 6 December 2026 (NZDT).",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "6 December 2026 is a Sunday. Enquiries: funding@chbdc.govt.nz."
+  },
+  {
+    "id": "chb-cvos",
+    "funder": "Central Hawke's Bay District Council",
+    "fund": "Community Voluntary Organisation Support Fund (CVOS)",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Organisations domiciled in Central Hawke's Bay.",
+    "who_can_apply": "Community-based voluntary non-profit organisations. Category 1 for new initiatives; Category 2 for existing groups serving all of Central Hawke's Bay.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Opens annually in the third week of July for four weeks. The 2026 round ran 13 July to 9 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://chbdc.smartygrants.com.au/",
+    "source_url": "https://www.chbdc.govt.nz/assets/Uploads/Community-Funding-Policy-adopted-111225.pdf",
+    "source_quote": "Applications for CVOS funding open annually on the third week of July",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "2026 dates from the council fund page. Next round expected July 2027 per policy; exact dates not yet published."
+  },
+  {
+    "id": "chb-proud-fund",
+    "funder": "Central Hawke's Bay District Council",
+    "fund": "CHB Proud Fund (Keep Central Hawke's Bay Beautiful)",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Central Hawke's Bay.",
+    "who_can_apply": "Individuals or groups with small community-led clean-up and beautification projects.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year, subject to available funding.",
+      "next_closes": []
+    },
+    "apply_url": "https://napier.wufoo.com/forms/qoti72v0grqqob/",
+    "source_url": "https://www.chbdc.govt.nz/our-district/community-development/grants/chb-proud-fund-keep-central-hawkes-bay-beautiful/",
+    "source_quote": "Fund applications are open throughout the year and are encouraged at any time",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Applications use a council online form (Wufoo), not SmartyGrants."
+  },
+  {
+    "id": "chb-environmental-sustainability-fund",
+    "funder": "Central Hawke's Bay District Council",
+    "fund": "Environmental and Sustainability Fund",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Central Hawke's Bay.",
+    "who_can_apply": "Local waste minimisation projects; see the Community Funding Policy for eligibility.",
+    "amounts": "Pool of up to $20,000 per financial year",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Opens at the start of each financial year and stays open 12 months or until funds run out.",
+      "next_closes": []
+    },
+    "apply_url": "https://chbdc.smartygrants.com.au/EandSfund",
+    "source_url": "https://www.chbdc.govt.nz/our-district/community-development/grants/environmental-and-sustainability-fund/",
+    "source_quote": "open for twelve months or until the funds run out",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Portal showed it open on 3 Dec 2026."
+  },
+  {
+    "id": "chb-community-pride-vibrancy-fund",
+    "funder": "Central Hawke's Bay District Council",
+    "fund": "Community Pride and Vibrancy Fund",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Central Hawke's Bay.",
+    "who_can_apply": "Community projects that build pride, identity and vibrancy.",
+    "amounts": "Pool of $20,000 for 2026/27",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all financial year until funds run out. Under $5,000: apply one month before funds are needed. Over $5,000: contact Council for meeting dates.",
+      "next_closes": []
+    },
+    "apply_url": "https://chbdc.smartygrants.com.au/CommunityPrideandVibrancy",
+    "source_url": "https://www.chbdc.govt.nz/our-district/community-development/grants/community-pride-and-vibrancy-fund/",
+    "source_quote": "open for twelve months or until the fund runs out",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Portal showed it open on 3 Dec 2026."
+  },
+  {
+    "id": "chb-creative-communities",
+    "funder": "Central Hawke's Bay District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Projects in Central Hawke's Bay.",
+    "who_can_apply": "Arts projects by groups or individuals that meet the Creative NZ criteria.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year, in February and August. August 2026 round closed 30 August 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://chbdc.smartygrants.com.au/",
+    "source_url": "https://www.chbdc.govt.nz/assets/Uploads/Community-Funding-Policy-adopted-111225.pdf",
+    "source_quote": "The fund has two funding rounds per year in February and August.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "February 2027 opening and closing dates not published yet; policy says they are advertised by Council. For more than $8,000 talk to Creative New Zealand."
+  },
+  {
+    "id": "chb-community-partnership-activation-fund",
+    "funder": "Central Hawke's Bay District Council",
+    "fund": "Community Partnership Activation Fund",
+    "type": "council",
+    "areas": [
+      "Central Hawke's Bay District"
+    ],
+    "area_note": "Central Hawke's Bay.",
+    "who_can_apply": "Community groups with small, tangible community-led projects.",
+    "amounts": "Up to $20,000 per project",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "First round ran 18 August to 7 November 2025. Policy says rounds will be annual.",
+      "next_closes": []
+    },
+    "apply_url": "https://chbdc.smartygrants.com.au/",
+    "source_url": "https://www.chbdc.govt.nz/assets/Uploads/Community-Funding-Policy-adopted-111225.pdf",
+    "source_quote": "Ongoing funding rounds will be available on an annual basis.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Funded from central government Better Off funding. No 2026/27 round dates published; recipients of the 2026 allocation are listed on the council page."
+  },
+  {
+    "id": "wairoa-creative-communities",
+    "funder": "Wairoa District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Wairoa District"
+    ],
+    "area_note": "Applicants should live in Wairoa district; project must take place there.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups.",
+    "amounts": "Nationally most grants are under $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year: February/March and July/August.",
+      "next_closes": [
+        {
+          "date": "2027-03-05",
+          "time": "4pm",
+          "label": "opens 9am 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.wairoadc.govt.nz/assets/Document-Library/Forms/Creative-Communities/Creative-Communities-Scheme-Application-July-2026-Fillable-pdf.pdf",
+    "source_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/creative-communities-nz/",
+    "source_quote": "opens 9am Monday 1 February 2027 and closes 4pm Friday 5 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Paper or fillable PDF application made directly to the council."
+  },
+  {
+    "id": "wairoa-mayoral-grants",
+    "funder": "Wairoa District Council",
+    "fund": "Mayoral Grants Scheme",
+    "type": "council",
+    "areas": [
+      "Wairoa District"
+    ],
+    "area_note": "Organisations based in, or individuals living in, Wairoa district.",
+    "who_can_apply": "Individuals and community organisations. Not for private gain or things another council scheme funds.",
+    "amounts": "Generally up to $200",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "No dates published. Apply by letter to the Mayor.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/mayoral-grants/",
+    "source_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/mayoral-grants/",
+    "source_quote": "Generally the maximum amount that will be allocated per sponsorship will be $200.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Quote is about amount; the page gives no dates. Newest recipients listed are from 2015/16, so check the scheme is still active before listing it."
+  },
+  {
+    "id": "wairoa-rural-travel-fund",
+    "funder": "Wairoa District Council and Sport NZ",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Wairoa District"
+    ],
+    "area_note": "Wairoa district.",
+    "who_can_apply": "School club teams and sports club teams of young people aged 5 to 18 in regular local competition. Not for regional or national events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year. The 2026 round ran 7 April to 4 May 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/sport-nz-rural-travel-fund/",
+    "source_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/sport-nz-rural-travel-fund/",
+    "source_quote": "The next funding round opens Tuesday 7th April 2026 and closes Monday 4th May 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Page still calls the April 2026 round the next round; 2027 dates not published. Age range 5 to 18 is from the page; the Sport NZ guidelines PDF was not read."
+  },
+  {
+    "id": "gisborne-creative-communities",
+    "funder": "Gisborne District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Projects must take place within Tairāwhiti.",
+    "who_can_apply": "Community arts projects. School curriculum projects and marae facility restoration are excluded.",
+    "amounts": "$42,000 a year in total; most grants under $2,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Closes on the last Friday of February and August.",
+      "next_closes": [
+        {
+          "date": "2027-02-26",
+          "time": null,
+          "label": "February 2027 round"
+        }
+      ]
+    },
+    "apply_url": "https://www.gdc.govt.nz/council/funding/creative-communities-funding",
+    "source_url": "https://www.gdc.govt.nz/council/funding/creative-communities-funding",
+    "source_quote": "Funding applications close on the last Friday of February and August.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date computed from the stated pattern; 26 February 2027 is the last Friday of February. No closing time stated."
+  },
+  {
+    "id": "gisborne-rural-travel-fund",
+    "funder": "Gisborne District Council and Sport NZ",
+    "fund": "Sport NZ Rural Travel Fund",
+    "type": "council",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Rural areas only; Gisborne city is excluded.",
+    "who_can_apply": "Rural junior school and club sports teams aged 5 to 19 in regular local competition. Not for regional or national events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Winter codes close 5pm on the last Friday in April; summer codes close 5pm on the 2nd Friday in November.",
+      "next_closes": [
+        {
+          "date": "2027-04-30",
+          "time": "5pm",
+          "label": "winter codes"
+        },
+        {
+          "date": "2027-11-12",
+          "time": "5pm",
+          "label": "summer codes"
+        }
+      ]
+    },
+    "apply_url": "https://www.gdc.govt.nz/council/funding/sport-nz-rural-travel-fund",
+    "source_url": "https://www.gdc.govt.nz/council/funding/sport-nz-rural-travel-fund",
+    "source_quote": "Winter codes - applications close 5pm on the last Friday in April.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Dates computed from the stated pattern. Late or incomplete applications are not considered."
+  },
+  {
+    "id": "gisborne-waste-minimisation-fund",
+    "funder": "Gisborne District Council",
+    "fund": "Waste Minimisation Fund",
+    "type": "council",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Tairāwhiti.",
+    "who_can_apply": "Initiatives that reduce waste in the region.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Normally one round a year. 2026 round postponed during a fund review.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.gdc.govt.nz/council/funding/waste-management-and-minimisation",
+    "source_url": "https://www.gdc.govt.nz/council/funding/waste-management-and-minimisation",
+    "source_quote": "the 2026 funding round has been postponed while improvements to the fund are finalised",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Council says new criteria and application dates will be published in early 2027."
+  },
+  {
+    "id": "gisborne-natural-heritage-fund",
+    "funder": "Gisborne District Council",
+    "fund": "Natural Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Privately owned land anywhere in Gisborne district.",
+    "who_can_apply": "Private landowners protecting indigenous biodiversity. At least 50% of cost must come from elsewhere. Not a general community group fund.",
+    "amounts": "Up to $100,000 per round, across one or more projects",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Applications close 31 August (year not stated on page).",
+      "next_closes": []
+    },
+    "apply_url": "https://www.gdc.govt.nz/council/funding/natural-heritage-fund",
+    "source_url": "https://www.gdc.govt.nz/council/funding/natural-heritage-fund",
+    "source_quote": "Applications close 31 August.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page does not say which year or that the date repeats yearly, so no next date is listed. Apply by email to service@gdc.govt.nz."
+  },
+  {
+    "id": "trust-tairawhiti-community-fund",
+    "funder": "Trust Tairāwhiti",
+    "fund": "Community Fund",
+    "type": "community-trust",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Projects must benefit the people of Tairāwhiti.",
+    "who_can_apply": "Community projects and initiatives with community support and co-funding secured or being sought.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open year-round. Under $100,000 assessed monthly; over $100,000 assessed quarterly.",
+      "next_closes": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "label": "applications over $100,000"
+        },
+        {
+          "date": "2027-02-05",
+          "time": null,
+          "label": "applications under $100,000"
+        }
+      ]
+    },
+    "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/application",
+    "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/community",
+    "source_quote": "Friday, 4 December 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closing dates come from the table on the fund page. No closing date is listed for the under $100,000 track between 6 November 2026 and 5 February 2027. Decision for the 5 February 2027 close is 24 March 2027."
+  },
+  {
+    "id": "trust-tairawhiti-regional-events-fund",
+    "funder": "Trust Tairāwhiti",
+    "fund": "Regional Events Fund",
+    "type": "community-trust",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Events must take place in Tairāwhiti and attract visitors from outside the region.",
+    "who_can_apply": "Event organisers who can show visitor attraction and regional economic benefit.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Open year-round, with set closing dates.",
+      "next_closes": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "label": "applications over $100,000"
+        },
+        {
+          "date": "2027-02-05",
+          "time": null,
+          "label": "applications under $100,000"
+        }
+      ]
+    },
+    "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/application",
+    "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/events",
+    "source_quote": "Friday, 5 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closing dates come from the table on the fund page. No closing date is listed for the under $100,000 track between 6 November 2026 and 5 February 2027."
+  },
+  {
+    "id": "trust-tairawhiti-feasibility-fund",
+    "funder": "Trust Tairāwhiti",
+    "fund": "Feasibility Fund",
+    "type": "community-trust",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Projects that could benefit the Tairāwhiti economy and communities.",
+    "who_can_apply": "Applicants who contribute financially to a feasibility study, business case or research, with a quote for the work.",
+    "amounts": "Up to $25,000",
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Open year-round, assessed monthly against set closing dates.",
+      "next_closes": [
+        {
+          "date": "2027-02-05",
+          "time": null,
+          "label": null
+        }
+      ]
+    },
+    "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/application",
+    "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/feasibility",
+    "source_quote": "Friday, 5 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closing dates come from the table on the fund page. No closing date is listed for the under $100,000 track between 6 November 2026 and 5 February 2027."
+  },
+  {
+    "id": "trust-tairawhiti-rangatahi-focus-fund",
+    "funder": "Trust Tairāwhiti",
+    "fund": "Rangatahi Focus Fund",
+    "type": "community-trust",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Tairāwhiti.",
+    "who_can_apply": "Projects designed with and for rangatahi aged 15 to 24 in Tairāwhiti, with partners and at least 30% co-funding.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Expressions of interest opened 20 April 2026 and closed 5 June 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/rangatahi",
+    "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/rangatahi",
+    "source_quote": "Expressions of Interest close: 5 June 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "No 2027 dates published."
+  },
+  {
+    "id": "trust-tairawhiti-taiao-focus-fund",
+    "funder": "Trust Tairāwhiti",
+    "fund": "Taiao Focus Fund",
+    "type": "community-trust",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Tairāwhiti.",
+    "who_can_apply": "Projects that restore, protect or enhance the Tairāwhiti environment, with partners and at least 30% co-funding.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Expressions of interest opened 20 April 2026 and closed 5 June 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/taiao",
+    "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/taiao",
+    "source_quote": "Expressions of Interest close: 5 June 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "No 2027 dates published."
+  },
+  {
+    "id": "sunrise-foundation-annual-round",
+    "funder": "Sunrise Foundation",
+    "fund": "Annual Funding Round (includes The Tindall Foundation grants)",
+    "type": "foundation",
+    "areas": [
+      "Gisborne District"
+    ],
+    "area_note": "Charitable purpose in Tairāwhiti-Gisborne, the area covered by Gisborne District Council.",
+    "who_can_apply": "Charities and community organisations. Individuals excluded.",
+    "amounts": "Capital items no more than $7,500",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One round a year. The 2026 round opened 2 June and closed at noon on 2 July.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.sunrisefoundation.org.nz/grants/annual-funding-round",
+    "source_url": "https://www.sunrisefoundation.org.nz/grants/annual-funding-round",
+    "source_quote": "The 2026 application process opens 2 June and closes at noon, 2 July.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "2027 dates not published. Sunrise also distributes Tindall Foundation grants through this round."
+  },
+  {
+    "id": "tombleson-charitable-trust",
+    "funder": "The Esme and Tom Tombleson Charitable Trust (through Sunrise Foundation)",
+    "fund": "2027 Granting Round",
+    "type": "foundation",
+    "areas": [
+      "Gisborne District",
+      "Wairoa District"
+    ],
+    "area_note": "Gisborne, East Coast and Wairoa areas.",
+    "who_can_apply": "People with physical or mental disability (individuals can apply), and organisations doing disability support, research or public education.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-15",
+          "time": null,
+          "label": "opens 15 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.sunrisefoundation.org.nz/grants/the-esme-and-tom-tombleson-charitable-trust",
+    "source_url": "https://www.sunrisefoundation.org.nz/grants/the-esme-and-tom-tombleson-charitable-trust",
+    "source_quote": "will open on Monday 15 February 2027 and will close Monday 15 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The apply button is added to the page on 15 February 2027. Decisions before 28 April 2027."
+  },
+  {
+    "id": "hawkes-bay-foundation-annual-round",
+    "funder": "Hawke's Bay Foundation",
+    "fund": "Annual Funding Round (includes The Tindall Foundation)",
+    "type": "foundation",
+    "areas": [
+      "Napier City",
+      "Hastings District",
+      "Central Hawke's Bay District",
+      "Wairoa District"
+    ],
+    "area_note": "Hawke's Bay Regional Council area: Hastings, Napier, Wairoa and Central Hawke's Bay.",
+    "who_can_apply": "Registered charities or groups with a charitable purpose. Excluded: individuals, schools, general marae operations, animal welfare, groups serving very few people.",
+    "amounts": "Up to $15,000 unless Trustees approve more",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "One round a year, opening early May and closing early June.",
+      "next_closes": []
+    },
+    "apply_url": "https://hawkesbayfoundation.org.nz/grant/how-to-apply-for-funding/",
+    "source_url": "https://hawkesbayfoundation.org.nz/grant/how-to-apply-for-funding/",
+    "source_quote": "Applications open early May and close early June each year.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2026 round closed. Exact 2027 dates not published; the infoodle application form was not active on 3 Dec 2026. Decisions in early September."
+  },
+  {
+    "id": "joan-fernie-charitable-trust",
+    "funder": "Joan Fernie Charitable Trust",
+    "fund": "Annual Community Funding Round",
+    "type": "foundation",
+    "areas": [
+      "Napier City",
+      "Hastings District",
+      "Central Hawke's Bay District",
+      "Wairoa District"
+    ],
+    "area_note": "Hawke's Bay; priority for communities close to the Trust's farms (farm locations not stated on the funding page).",
+    "who_can_apply": "Registered charities, not-for-profits and educational institutions operating in or benefiting Hawke's Bay. Priority for rural, farming, education and health projects.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual round. The 2026-27 round opened 1 October and closed 4pm 30 November 2026.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.joanfernietrust.org.nz/apply/",
+    "source_url": "https://www.joanfernietrust.org.nz/apply/",
+    "source_quote": "will open on 1 October 2026 and close at 4pm on 30 November 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Closed three days before this check. Next round dates not published."
+  },
+  {
+    "id": "biodiversity-hb-environmental-enhancement-fund",
+    "funder": "Biodiversity Hawke's Bay (with Hawke's Bay Regional Council and Eastern and Central Community Trust)",
+    "fund": "Environmental Enhancement Contestable Fund",
+    "type": "other",
+    "areas": [
+      "Napier City",
+      "Hastings District",
+      "Central Hawke's Bay District",
+      "Wairoa District"
+    ],
+    "area_note": "Hawke's Bay.",
+    "who_can_apply": "Individuals and organisations with biodiversity restoration or community engagement projects.",
+    "amounts": "$1,000 to $3,000 for smaller projects; $3,001 to $15,000 for larger projects",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Next round due to open March 2027. Closing date not published.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.biodiversityhb.org/projects-funding-and-resources/environmental-enhancement-fund/",
+    "source_url": "https://www.biodiversityhb.org/projects-funding-and-resources/environmental-enhancement-fund/",
+    "source_quote": "Applications for our next funding round are due to open in March 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "This is the main Hawke's Bay Regional Council community fund. HBRC's own LEAF fund is marked no longer available. An October/November 2026 round funded 17 projects."
+  },
+  {
+    "id": "hawkes-bay-nature-fund",
+    "funder": "Department of Conservation (managed by Eastern and Central Community Trust)",
+    "fund": "Hawke's Bay Nature Fund",
+    "type": "government",
+    "areas": [
+      "Napier City",
+      "Hastings District",
+      "Central Hawke's Bay District",
+      "Wairoa District"
+    ],
+    "area_note": "Within the DOC Hawke's Bay District boundary; 2025 to 2028 priority is the Northern Grant Area on the fund's map.",
+    "who_can_apply": "Community groups, private landowners, iwi and agencies doing predator control and revegetation.",
+    "amounts": "Projects of $25,000 and over; about $500,000 a year in total",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Annual. 2026 portal opened 8 June and closed 5pm 20 July.",
+      "next_closes": []
+    },
+    "apply_url": "https://www.ecct.org.nz/funding/hawkes-bay-nature-fund",
+    "source_url": "https://www.ecct.org.nz/funding/hawkes-bay-nature-fund",
+    "source_quote": "Applications have now closed for 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "District list is approximate: the fund uses DOC's own boundary and a priority map, not council districts. Check the map before listing for a district."
+  },
+  {
+    "id": "unison-sponsorship",
+    "funder": "Unison Networks",
+    "fund": "Community sponsorship",
+    "type": "other",
+    "areas": [
+      "Napier City",
+      "Hastings District",
+      "Central Hawke's Bay District",
+      "Wairoa District",
+      "Taupō District",
+      "Rotorua Lakes District"
+    ],
+    "area_note": "Unison's network regions: Hawke's Bay, Taupō and Rotorua. Areas listed are a literal reading of Hawke's Bay; Unison's network may not reach every Hawke's Bay district.",
+    "who_can_apply": "Organisations and events in community development, sport or culture. Excludes individuals, whānau and sporting teams or clubs.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Four rounds each financial year (April to March). Ongoing or large requests must apply by 30 September.",
+      "next_closes": [
+        {
+          "date": "2026-12-31",
+          "time": null,
+          "label": "funding from 31 January 2027"
+        },
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": "funding from 30 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.unison.co.nz/tell-me-about/community/applying-for-funding/",
+    "source_url": "https://www.unison.co.nz/tell-me-about/community/applying-for-funding/",
+    "source_quote": "Apply by 31 December 2026 - for funding available from 31 January 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "This is commercial sponsorship, not a grant. Hawke's Bay Power Consumers' Trust (Unison's owner) has no public grant round."
+  },
+  {
+    "id": "napier-port-sponsorship",
+    "funder": "Napier Port",
+    "fund": "Community sponsorship",
+    "type": "other",
+    "areas": [
+      "Napier City",
+      "Hastings District",
+      "Central Hawke's Bay District",
+      "Wairoa District"
+    ],
+    "area_note": "Catchment stretches from Wairoa in the north to Manawatū in the south and Whanganui in the west.",
+    "who_can_apply": "Organisations in education, water safety and recreation, regional economic growth, and industry awards. Not conference attendance, memberships or construction.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.napierport.co.nz/community/sponsorship/",
+    "source_url": "https://www.napierport.co.nz/community/sponsorship/",
+    "source_quote": "we have now closed our sponsorship application process for 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "No 2027 opening date given. Commercial sponsorship, not a grant. Catchment also reaches beyond Hawke's Bay."
+  }
+]

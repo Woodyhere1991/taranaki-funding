@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "wcc-creative-communities",
+    "funder": "Wellington City Council",
+    "fund": "Creative Communities Scheme (round 2, 2026/27)",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Project must take place in the Wellington city rate-paying area (includes Tawa, not the Hutt or Porirua).",
+    "who_can_apply": "Arts projects meeting the participation, diversity or young people criteria. Projects already funded by Creative New Zealand are not eligible. The page does not say whether individuals can apply; check the application guide.",
+    "amounts": "$144,780 a year across two rounds (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-25",
+          "time": "5pm",
+          "label": "opens 16 December 2026"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/creative-communities",
+    "source_quote": "Closes: Thursday 25 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Opens Wednesday 16 December 2026. Decision 8 April 2027. The funding calendar says online applications close at 5pm on the closing date. Apply through the council Funding Portal."
+  },
+  {
+    "id": "wcc-community-outcomes-under-5000",
+    "funder": "Wellington City Council",
+    "fund": "Tahua Whaihua Hapori Community Outcomes Fund ($4,999 and under)",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Based in or delivering within Wellington City Council boundaries.",
+    "who_can_apply": "Legal entities or groups under one (incorporated society, charitable trust, Māori entity). Schools, ECEs, individual costs and scholarships are excluded.",
+    "amounts": "$500 to $4,999",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-04-01",
+          "time": "5pm",
+          "label": "window 27 January to 1 April 2027"
+        },
+        {
+          "date": "2027-05-31",
+          "time": "5pm",
+          "label": "window 1 April to 31 May 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
+    "source_quote": "Opens: 27 January 2027 Closes: 1 April 2027 Decision: 3 May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Dates come from the council funding calendar. The fund's own page does not yet show 2027 small-grant dates, and its 2026 dates (8 September to 22 October) differ from the calendar's (9 July to 4 September), so confirm with the council before publishing. Funding team: funding@wcc.govt.nz."
+  },
+  {
+    "id": "wcc-community-outcomes-over-5000",
+    "funder": "Wellington City Council",
+    "fund": "Tahua Whaihua Hapori Community Outcomes Fund ($5,000 and over)",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Based in or delivering within Wellington City Council boundaries.",
+    "who_can_apply": "Legal entities or groups under one. Must fit Priority 1 (safety and wellbeing) or Priority 2 (community resilience and connection). Schools and individual costs excluded.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
+    "source_quote": "Tahua Whaihua Hapori - over $5000 Opens: 27 January 2027 Closes: 27 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "CONFLICTING DATES on official pages. The funding calendar says opens 27 January, closes 27 February 2027 (a Saturday). The fund's own page says opens 15 February 2027, apply by 5pm 11 March 2027, decision May 2027 to be confirmed. Do not publish a date until the council confirms which is right. Pool as of 20 May 2026: $64,564 (Priority 1) and $174,307 (Priority 2)."
+  },
+  {
+    "id": "wcc-community-outcomes-multi-year",
+    "funder": "Wellington City Council",
+    "fund": "Tahua Whaihua Hapori Community Outcomes Fund Multi-Year Funding",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Must primarily benefit Wellington City residents.",
+    "who_can_apply": "Established organisations delivering ongoing community services; must be a legal entity or apply with a fundholder. Schools and individual costs excluded.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-02-26",
+          "time": "5pm",
+          "label": "opens 27 January 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/tahua-whaihua-hapori-multi-year-funding",
+    "source_quote": "Closes: Friday 26 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fully contestable: current multi-year partners must reapply too. Decision 19 May 2027. Date matches the funding calendar."
+  },
+  {
+    "id": "wcc-sports-event-partnership",
+    "funder": "Wellington City Council",
+    "fund": "Sports Event Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Event must be held within Wellington City Council boundaries.",
+    "who_can_apply": "Mid-tier sport and recreation events. Organiser must be a registered company, incorporated society or charitable trust, aligned with or supported by the relevant sporting body.",
+    "amounts": "Generally a maximum of $10,000 per event",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-03-01",
+          "time": "5pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/sports-event-partnership-fund",
+    "source_quote": "Closes: Monday 01 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Decision 5 April 2027. Enquiries: sportseventfund@wcc.govt.nz."
+  },
+  {
+    "id": "wcc-arts-culture-project",
+    "funder": "Wellington City Council",
+    "fund": "Arts and Culture Project Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington-based arts and culture projects.",
+    "who_can_apply": "Legal entities, or individual artists and informal groups through a signed fundholder agreement. Routine operations of commercial arts businesses are excluded.",
+    "amounts": "Suited to applications of $1,000 to $10,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Two rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-03-11",
+          "time": "5pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
+    "source_quote": "Arts and Culture Project Opens: 1 February 2027 Closes: 11 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date from the council funding calendar; the fund page itself still shows the round that closed 1 October 2026. Decision 19 May 2027. Project must be finished within 12 months."
+  },
+  {
+    "id": "wcc-arts-culture-living-wage",
+    "funder": "Wellington City Council",
+    "fund": "Arts and Culture Living Wage Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington-based arts and culture projects.",
+    "who_can_apply": "Applicants must also be applying for an Arts and Culture Project grant and meet one of four living wage priorities.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Runs alongside the Arts and Culture Project Fund",
+      "next_closes": [
+        {
+          "date": "2027-03-11",
+          "time": "5pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
+    "source_quote": "Arts and Culture Living Wage Opens: 1 February 2027 Closes: 11 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date from the funding calendar; the fund page says it follows the same deadlines as the Project Fund. Decision 19 May 2027."
+  },
+  {
+    "id": "wcc-tawa-community-grants",
+    "funder": "Wellington City Council",
+    "fund": "Tawa Community Grants (Tawa Community Board)",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Projects in the Tawa Community Board area, including Takapu Valley and Grenada North.",
+    "who_can_apply": "Legally constituted community groups or organisations whose project benefits Tawa residents. Groups with excess unallocated reserves are not eligible.",
+    "amounts": "$15,000 a year to allocate (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year",
+      "next_closes": [
+        {
+          "date": "2027-03-11",
+          "time": "5pm",
+          "label": "opens 1 February 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
+    "source_quote": "Tawa Community Board Opens: 1 February 2027 Closes: 11 March 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Date from the funding calendar; the fund page still shows the 2026 round. Decision 17 May 2027. Will not usually fund subscriptions, rent or debt."
+  },
+  {
+    "id": "wcc-betty-campbell-accommodation",
+    "funder": "Wellington City Council",
+    "fund": "Betty Campbell Accommodation Assistance Grants",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Priority to organisations serving the Wellington rate-paying area.",
+    "who_can_apply": "Organisations providing social wellbeing services (or supporting other groups) that need help with office rent.",
+    "amounts": "Up to $15,000 a year for one organisation; up to $20,000 for a cluster sharing space",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year",
+      "next_closes": [
+        {
+          "date": "2027-05-20",
+          "time": "5pm",
+          "label": "opens 19 April 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/betty-campbell-accommodation-assistance-grants",
+    "source_quote": "Closes: Thursday 20 May 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Decision 9 July 2027. Matches the funding calendar."
+  },
+  {
+    "id": "wcc-arts-culture-annual-stability",
+    "funder": "Wellington City Council",
+    "fund": "Arts and Culture Annual Stability Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Arts organisations working in Pōneke.",
+    "who_can_apply": "By invitation only, to arts organisations with a strong track record.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year, by invitation",
+      "next_closes": [
+        {
+          "date": "2027-06-25",
+          "time": "5pm",
+          "label": "opens 1 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/arts-and-culture-annual-stability-fund",
+    "source_quote": "Closes: Friday 25 June 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Invitation only, so not open to most groups. Decision about mid September 2027 (page and calendar differ by one day)."
+  },
+  {
+    "id": "wcc-ch-izard-bequest",
+    "funder": "Wellington City Council",
+    "fund": "C H Izard Bequest",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Within the Wellington city rate-paying area.",
+    "who_can_apply": "Groups or organisations only, for educational purposes or to support needy or disadvantaged groups. Individuals are not eligible.",
+    "amounts": "About $20,000 a year to allocate (total pool)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year",
+      "next_closes": [
+        {
+          "date": "2027-08-13",
+          "time": "5pm",
+          "label": "opens 12 July 2027"
+        }
+      ]
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/ch-izard-bequest",
+    "source_quote": "Closes: 13 August 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Administered by the council for the trustee. Decision 20 September 2027."
+  },
+  {
+    "id": "wcc-wellington-venues-subsidy",
+    "funder": "Wellington City Council",
+    "fund": "Wellington Venues Subsidy",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington-based community groups using certain Venues Wellington venues.",
+    "who_can_apply": "Community groups and organisations holding free or low-cost events with wide community benefit at the Michael Fowler Centre, Shed 6, St James, Town Hall (from February 2027), Opera House or TSB Arena.",
+    "amounts": "$243,000 a year in subsidies (total pool)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Considered at the end of each month; reply by the second week of the next month",
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/wellington-venues-subsidy",
+    "source_quote": "Applications accepted all throughout the year and are considered each month",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Get a quote from Venues Wellington first."
+  },
+  {
+    "id": "wcc-community-events-sponsorship",
+    "funder": "Wellington City Council",
+    "fund": "Community Events Sponsorship",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Community events in Wellington city.",
+    "who_can_apply": "Organisers of community events and cultural festivals. Talk to the City Events team (events@wcc.govt.nz) about eligibility.",
+    "amounts": "Most sponsorship is $1,000 to $10,000",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Approach the council at least 2 to 3 months before the event",
+      "next_closes": []
+    },
+    "apply_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/community-events-sponsorship",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/community-events-sponsorship",
+    "source_quote": "We request that organisers approach us at least 2-3 months prior to the event.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Short-notice requests are unlikely to be accepted."
+  },
+  {
+    "id": "wcc-natural-environment-fund",
+    "funder": "Wellington City Council",
+    "fund": "Natural Environment Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington city.",
+    "who_can_apply": "Community environmental projects that protect biodiversity, restore ecosystems or connect people to nature. The page has no separate eligibility list.",
+    "amounts": "$83,417 a year to allocate (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; last round 1 September to 9 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/natural-environment-fund",
+    "source_quote": "Opened: 1 September Closed: 9 October Decision: 9 December",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The next round's dates are not published. Contact the council before applying; some planting and pest work is done by council teams instead."
+  },
+  {
+    "id": "wcc-climate-sustainability-fund",
+    "funder": "Wellington City Council",
+    "fund": "Climate and Sustainability Fund (Te Pūtea Āhuarangi me te Toitūtanga)",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Based in or delivering within Wellington City Council boundaries.",
+    "who_can_apply": "Legal entities or groups operating under one, with a track record of similar projects.",
+    "amounts": "$250,000 for the 2026/27 round (total pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Last round 1 to 28 September 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/climate-and-sustainability-fund",
+    "source_quote": "Closed: 28 September 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round dates not published. Enquiries: climateaction@wcc.govt.nz."
+  },
+  {
+    "id": "wcc-waste-minimisation-fund",
+    "funder": "Wellington City Council",
+    "fund": "Waste Minimisation Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Delivering within Wellington City Council boundaries.",
+    "who_can_apply": "Under $5,000: individuals, community groups, businesses and organisations. Over $5,000: legal entities (including schools, ECEs, iwi and Māori organisations, businesses).",
+    "amounts": "Up to $5,000 (small grants, $50,000 pool); over $5,000 ($200,000 pool)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Last round 17 September to 15 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/waste-minimisation-fund",
+    "source_quote": "closed Thursday 15 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round dates not published."
+  },
+  {
+    "id": "wcc-stone-soup-fund",
+    "funder": "Wellington City Council",
+    "fund": "Stone Soup Fund (community gardens)",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Established community gardens in Wellington.",
+    "who_can_apply": "Active community gardens open to the community, with land-use permission.",
+    "amounts": "$15,000 a year shared out (total pool)",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "Wellington Community Garden Network meets in April and October; applications due 14 days before the hui",
+      "next_closes": []
+    },
+    "apply_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/stone-soup-fund",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/stone-soup-fund",
+    "source_quote": "your application is due 14 days before the scheduled Stone Soup hui",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Exact hui dates are not published; application forms come from the council's sustainability team."
+  },
+  {
+    "id": "wcc-community-facility-partnership",
+    "funder": "Wellington City Council",
+    "fund": "Community Facility Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington City Council area.",
+    "who_can_apply": "Legal entities (or under a fundholder) with multi-purpose community facility projects. Council pays no more than 50% of costs.",
+    "amounts": "Up to $55,000 a year (fund total)",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/community-facility-partnership-fund",
+    "source_quote": "Opens: To be confirmed",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Opening, closing and decision dates all to be confirmed."
+  },
+  {
+    "id": "wcc-sports-facility-partnership",
+    "funder": "Wellington City Council",
+    "fund": "Sports Facility Partnership Fund",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington city.",
+    "who_can_apply": "Legally constituted not-for-profit organisations (incorporated society, charitable trust) with sport and recreation facility projects; co-funding usually 50%.",
+    "amounts": "Up to $540,000 a year (fund total)",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "Expected to open May 2027 (to be confirmed)",
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/sports-facility-partnership-fund",
+    "source_quote": "Opens: May 2027 (TBC)",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Fully allocated for 2026/27. Early talks with council officers encouraged."
+  },
+  {
+    "id": "wcc-arts-culture-multi-year",
+    "funder": "Wellington City Council",
+    "fund": "Arts and Culture Multi-Year Funding",
+    "type": "council",
+    "areas": [
+      "Wellington City"
+    ],
+    "area_note": "Wellington city.",
+    "who_can_apply": "Usually by invitation, for established arts organisations.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Next round expected 2028",
+      "next_closes": []
+    },
+    "apply_url": "https://fundingwellington.fluxx.io/",
+    "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/arts-and-culture-multi-year-funding",
+    "source_quote": "Opens: 2028",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Three-year funding cycles."
+  },
+  {
+    "id": "hcc-creative-communities",
+    "funder": "Hutt City Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Projects based in Lower Hutt that mainly benefit Lower Hutt people.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups. Projects already funded by Creative New Zealand are not eligible.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-02-21",
+          "time": "11.59pm",
+          "label": "opens 22 January 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/creative-communications-scheme-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/creative-communications-scheme-fund",
+    "source_quote": "Funding Round Open 22 January - 21 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "21 February 2027 is a Sunday; the funding calendar says the portal deadline is 11.59pm on the closing date. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years."
+  },
+  {
+    "id": "hcc-community-arts-culture",
+    "funder": "Hutt City Council",
+    "fund": "Community Arts and Culture Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Organisations based in Lower Hutt.",
+    "who_can_apply": "Charitable trusts or incorporated societies. Not individuals, and not schools or kindergartens that get significant government funding. Groups that applied in the prior year cannot apply.",
+    "amounts": "$500 to $10,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-02-21",
+          "time": "11.59pm",
+          "label": "opens 22 January 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-arts-and-culture-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-arts-and-culture-fund",
+    "source_quote": "Funding Round Open 22 January - 21 February 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "For operating and admin costs of ongoing programmes. 21 February 2027 is a Sunday. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years."
+  },
+  {
+    "id": "hcc-community-climate-action",
+    "funder": "Hutt City Council",
+    "fund": "Community Climate Action Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Groups from or based in Lower Hutt.",
+    "who_can_apply": "Community groups; requests over $10,000 need a registered charity or legal entity. No general operating costs.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-04-18",
+          "time": "11.59pm",
+          "label": "opens 19 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-climate-action-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-climate-action-fund",
+    "source_quote": "Fund Open 19 March - 18 April 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funds carbon reduction and waste minimisation projects. 18 April 2027 is a Sunday. Decision by 1 June 2027. Replaces the old Community Engagement Fund. The council's November 2026 note says 2027 round dates may change from previous years."
+  },
+  {
+    "id": "hcc-low-carbon-acceleration",
+    "funder": "Hutt City Council",
+    "fund": "Low Carbon Acceleration Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Projects based in Lower Hutt.",
+    "who_can_apply": "Legal entities including businesses, clubs and trusts, with a project giving a permanent emissions cut. Must co-fund at least 50%.",
+    "amounts": "Up to $40,000 (50% co-funding)",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": null,
+      "next_closes": [
+        {
+          "date": "2027-04-18",
+          "time": "11.59pm",
+          "label": "opens 19 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/low-carbon-acceleration-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/low-carbon-acceleration-fund",
+    "source_quote": "Fund Open 19 March - 18 April 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page still has an old line about opening 1 May 2026; the 2027 dates match the funding calendar. Enquiries: LCAfund@huttcity.govt.nz."
+  },
+  {
+    "id": "hcc-mouri-ora",
+    "funder": "Hutt City Council",
+    "fund": "Mouri Ora Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Groups based in Hutt City with an activity in Hutt City.",
+    "who_can_apply": "Groups with charitable or legal status for over $10,000; groups without legal status can ask for up to $10,000 with proof of healthy finances.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year in July",
+      "next_closes": [
+        {
+          "date": "2027-07-31",
+          "time": "11.59pm",
+          "label": "opens 1 July 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mouri-ora-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mouri-ora-fund",
+    "source_quote": "Funding Round Open 01-31 July 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Combines the old Mahia Atu Community and Partnership funds. 31 July 2027 is a Saturday. Decision by 30 September 2027."
+  },
+  {
+    "id": "hcc-kakano-fund",
+    "funder": "Hutt City Council",
+    "fund": "Kākano Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Projects in Hutt City.",
+    "who_can_apply": "Well-managed organisations with a new initiative never done before by that organisation.",
+    "amounts": "$70,000 a year (total pool)",
+    "schedule": {
+      "kind": "monthly",
+      "pattern": "Closes on the 20th of each month, open all year until fully allocated",
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/kakano-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/kakano-fund",
+    "source_quote": "The fund closes on the 20th of each month.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Talk to the Funding Advisor first (funding@huttcity.govt.nz). Decisions within 10 days of the monthly close. Quotes and a meeting with a funding officer are required."
+  },
+  {
+    "id": "hcc-community-events-support",
+    "funder": "Hutt City Council",
+    "fund": "Community Events Support Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Organisation based in Lower Hutt; event held in a Lower Hutt venue or public space.",
+    "who_can_apply": "Community organisations running public events. Apply at least four weeks before the event.",
+    "amounts": "Up to $2,000",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least four weeks before the event",
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/events-support-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/events-support-fund",
+    "source_quote": "The fund is open year-round (subject to available funding)",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Does not fund food, drink, prizes, equipment, uniforms or travel."
+  },
+  {
+    "id": "hcc-marae-emergency-resilience",
+    "funder": "Hutt City Council",
+    "fund": "Marae Emergency and Resilience Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Marae based in Lower Hutt.",
+    "who_can_apply": "Marae only.",
+    "amounts": "$30,000 a year (total budget)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Last round 1 May to 1 June 2026; calendar shows a 2027 round with no dates",
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/resilient-communities-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/resilient-communities-fund",
+    "source_quote": "Funding Round Open 01-May to 01 June 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The funding calendar lists 2027 for open, close and decision, with no exact dates yet."
+  },
+  {
+    "id": "hcc-christmas-event-support",
+    "funder": "Hutt City Council",
+    "fund": "Christmas Event Support Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Organisation based in Lower Hutt; event in a Lower Hutt venue or public space.",
+    "who_can_apply": "Community organisations running festive public events in December.",
+    "amounts": "Up to $3,000 plus GST",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/christmas-event-support-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/christmas-event-support-fund",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page shows no open or closing dates. Grant must be used in December. Check with funding@huttcity.govt.nz before listing."
+  },
+  {
+    "id": "hcc-matariki-fund",
+    "funder": "Hutt City Council",
+    "fund": "Matariki Puanga Event Support Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Organisation based in Lower Hutt; event in Lower Hutt during Matariki Puanga.",
+    "who_can_apply": "Community organisations running accessible, free or low-cost Matariki events.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year before Matariki",
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/matariki-fund",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/matariki-fund",
+    "source_quote": "Applications have now closed for 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "2027 dates not published."
+  },
+  {
+    "id": "hcc-heritage-grant-fund",
+    "funder": "Hutt City Council",
+    "fund": "Heritage Grant Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Heritage buildings, structures and sites in Lower Hutt.",
+    "who_can_apply": "Owners of heritage buildings and structures; see the Heritage Grant Fund Guidelines.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "2026/27 round ran 1 May to 30 June 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/arts-and-culture/heritage/heritage-fund",
+    "source_url": "https://www.huttcity.govt.nz/arts-and-culture/heritage/heritage-fund",
+    "source_quote": "Applications close: 30 June 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round dates not published."
+  },
+  {
+    "id": "hcc-mayoral-grants",
+    "funder": "Hutt City Council",
+    "fund": "Mayoral grants and donations",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City"
+    ],
+    "area_note": "Hutt City residents, groups based in Hutt City, or events hosted in Hutt City.",
+    "who_can_apply": "Charity events or projects, and residents representing the city or NZ at national or international competitions. Individuals can apply.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mayoral-grants-and-donations",
+    "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mayoral-grants-and-donations",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Small budget. The page gives no dates or amounts."
+  },
+  {
+    "id": "uhcc-community-grants",
+    "funder": "Upper Hutt City Council",
+    "fund": "Community Grants",
+    "type": "council",
+    "areas": [
+      "Upper Hutt City"
+    ],
+    "area_note": "Local and regional organisations delivering services in Upper Hutt, with Upper Hutt-wide benefit.",
+    "who_can_apply": "Organisations delivering services in Upper Hutt. The page does not say whether individuals or schools can apply.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 panel met September 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Community-Grants",
+    "source_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Community-Grants",
+    "source_quote": "Our application dates for 2027 have not been set yet.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Enquiries: funding@uhcc.govt.nz."
+  },
+  {
+    "id": "uhcc-creative-communities",
+    "funder": "Upper Hutt City Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Upper Hutt City"
+    ],
+    "area_note": "Projects must take place within Upper Hutt City boundaries.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups. Projects already funded by Creative New Zealand are not eligible.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year; round 1 2026/27 closed 2 November 2026, round 2 dates to be confirmed",
+      "next_closes": []
+    },
+    "apply_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Creative-Communities",
+    "source_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/Creative-Communities",
+    "source_quote": "applications closed on 2 November 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Enquiries: funding@uhcc.govt.nz."
+  },
+  {
+    "id": "uhcc-waste-minimisation-grant",
+    "funder": "Upper Hutt City Council",
+    "fund": "Waste Minimisation Grant",
+    "type": "council",
+    "areas": [
+      "Upper Hutt City"
+    ],
+    "area_note": "Projects in Upper Hutt.",
+    "who_can_apply": "Type A ($7,000 and under): individuals, community groups, businesses and organisations. Type B (over $7,000): legal entities or groups under one.",
+    "amounts": "Type A up to $7,000; Type B over $7,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Type A assessed every three months, Type B every six months, when a round is open",
+      "next_closes": []
+    },
+    "apply_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/waste-minimisation-grant",
+    "source_url": "https://www.upperhutt.govt.nz/community/Grants-and-funding/waste-minimisation-grant",
+    "source_quote": "Applications for funding are now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The Upper Hutt council site refused plain fetches (HTTP 403); the page was read through a web-fetch tool, so the quoted wording should be rechecked in a browser. Next round dates not published. Enquiries: sustainability@uhcc.govt.nz."
+  },
+  {
+    "id": "pcc-creative-communities",
+    "funder": "Porirua City Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Porirua City"
+    ],
+    "area_note": "Project must take place in Porirua.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) and groups.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://poriruacity.govt.nz/services/community-support/creative-communities-scheme/",
+    "source_url": "https://poriruacity.govt.nz/services/community-support/creative-communities-scheme/",
+    "source_quote": null,
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "The page's 'Closing dates' section lists no dates. Paper or PDF application form. Enquiries: creativecommunities@poriruacity.govt.nz."
+  },
+  {
+    "id": "pcc-event-investment-programme",
+    "funder": "Porirua City Council",
+    "fund": "Event Investment Programme",
+    "type": "council",
+    "areas": [
+      "Porirua City"
+    ],
+    "area_note": "Events in Porirua.",
+    "who_can_apply": "Organisers of arts, recreation, heritage, festival and sporting events that benefit Porirua.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year",
+      "next_closes": []
+    },
+    "apply_url": "https://poriruacity.govt.nz/services/community-support/event-funding-and-sponsorship/",
+    "source_url": "https://poriruacity.govt.nz/services/community-support/event-funding-and-sponsorship/",
+    "source_quote": "Applications close 4.30pm Sunday 7 June 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "That round covered events held before 30 June 2027. Next round not published."
+  },
+  {
+    "id": "pcc-young-peoples-fund-tier-2",
+    "funder": "Porirua City Council",
+    "fund": "Young People's Fund (Tier 2)",
+    "type": "council",
+    "areas": [
+      "Porirua City"
+    ],
+    "area_note": "Projects with impact for children and young people living in Porirua.",
+    "who_can_apply": "Groups and organisations; groups of young people need a legal organisation (for example a school or local not-for-profit) to support them.",
+    "amounts": "Six grants of $6,000 a year",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 17 August to 18 September 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
+    "source_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
+    "source_quote": "Tier 2 applications are open from 17 August - 18 September 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Enquiries: grants@poriruacity.govt.nz."
+  },
+  {
+    "id": "pcc-young-peoples-fund-tier-1",
+    "funder": "Porirua City Council",
+    "fund": "Young People's Fund (Tier 1)",
+    "type": "council",
+    "areas": [
+      "Porirua City"
+    ],
+    "area_note": "Projects for children and young people living in Porirua.",
+    "who_can_apply": "Organisations running larger long-term youth projects.",
+    "amounts": "Two grants of $50,000 a year for three years, offered every three years",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Expected in 2027; dates not published",
+      "next_closes": []
+    },
+    "apply_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
+    "source_url": "https://poriruacity.govt.nz/services/community-support/children-young-people-funding/",
+    "source_quote": "Tier 1 - for larger long-term projects (available in 2027)",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Enquiries: grants@poriruacity.govt.nz."
+  },
+  {
+    "id": "pcc-waste-minimisation-tier-1",
+    "funder": "Porirua City Council",
+    "fund": "Waste Minimisation Fund (Tier 1)",
+    "type": "council",
+    "areas": [
+      "Porirua City"
+    ],
+    "area_note": "Projects in Porirua.",
+    "who_can_apply": "Businesses, community groups, not-for-profits, educational institutions, iwi and trusts. Not individuals.",
+    "amounts": "Up to $50,000 (2026 guidelines)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 1 to 31 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
+    "source_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
+    "source_quote": "Tier 1 funding round open 1-31 October 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Amount from the council's Waste Minimisation Fund Guidelines 2026 PDF. Enquiries: reducewaste@poriruacity.govt.nz."
+  },
+  {
+    "id": "pcc-waste-minimisation-tier-2",
+    "funder": "Porirua City Council",
+    "fund": "Waste Minimisation Fund (Tier 2)",
+    "type": "council",
+    "areas": [
+      "Porirua City"
+    ],
+    "area_note": "Projects in Porirua.",
+    "who_can_apply": "Individuals, community groups, businesses, not-for-profits, educational institutions, iwi and trusts.",
+    "amounts": "Up to $5,000 (2026 guidelines)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Opened 1 October 2026; assessed through the year, paused December to January",
+      "next_closes": []
+    },
+    "apply_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
+    "source_url": "https://poriruacity.govt.nz/services/community-support/reduce-waste/",
+    "source_quote": "Applications will be assessed throughout the year, pausing for the summer period",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Not assessed over December and January. One Tier 1 or Tier 2 grant per financial year. Amount from the 2026 guidelines PDF."
+  },
+  {
+    "id": "kcdc-community-grants",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Community Grants",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Local not-for-profit groups providing a service in the Kāpiti Coast District.",
+    "who_can_apply": "Local not-for-profit organisations or community groups. Sports, fitness, leisure and arts activities are not funded.",
+    "amounts": "Up to $2,000 ($40,000 pool for 2026/27)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026/27 round 24 February to 24 March 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-grants/",
+    "source_quote": "5pm, Tuesday 24 March 2026 - Closing of applications",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round dates not published."
+  },
+  {
+    "id": "kcdc-creative-communities",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Creative Communities Scheme",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Kāpiti arts projects.",
+    "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups.",
+    "amounts": "Up to $2,000 per project (about $23,000 available)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Opens early February and June, closes four weeks later",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/creative-communities-scheme/",
+    "source_quote": "The fund opens twice a year (early February and June), and closes four weeks later.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Round 1 2026/27 closed 5pm Monday 27 July 2026. Exact 2027 dates are not published; the stated pattern points to a round opening early February 2027."
+  },
+  {
+    "id": "kcdc-major-events-fund",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Major Events Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Events in the Kāpiti Coast District between 1 July 2026 and 30 June 2027.",
+    "who_can_apply": "Recognised legal entities such as a business or charity; not individuals. Must show at least 30% of costs from other sources for the main fund.",
+    "amounts": "$180,000 for 2026/27 in two categories; up to $50,000 in the Strategic Growth Fund for events under 2,000 people",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Once a year",
+      "next_closes": [
+        {
+          "date": "2027-03-31",
+          "time": "11.59pm",
+          "label": "opens 1 March 2027"
+        }
+      ]
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/MajorEventsFund2026",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/kapiti-major-events-fund/",
+    "source_quote": "11.59pm, Wednesday 31 March 2027 - application close",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page timeline has a typo saying 'Monday 1 March 2026' for opening; elsewhere it says 1 March 2027 (a Monday). Recipients notified 25 June 2027."
+  },
+  {
+    "id": "kcdc-heritage-fund",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Heritage Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Heritage features in the Kāpiti Coast District.",
+    "who_can_apply": "Landowners protecting heritage buildings, ecological or geological sites, notable trees or wāhi tapu.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2027/28 round to open June 2027 (date to be confirmed)",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/HeritageFundRound2",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/heritage-fund/",
+    "source_quote": "Opening of 2027/28 applications will be in June 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "2026 round closed Monday 20 July 2026. Recent grants were up to $5,000."
+  },
+  {
+    "id": "kcdc-arts-sustainability-fund",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Arts Sustainability Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Artists and arts groups in Kāpiti.",
+    "who_can_apply": "Artists living or working in Kāpiti, arts and cultural groups, not-for-profits supporting arts, and iwi groups for Ngā Toi Māori. Education providers only for activities outside the curriculum.",
+    "amounts": "Usually $8,000 to $10,000 a year, for up to three years",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Next round expected 2027",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/arts-sustainability-fund/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/arts-sustainability-fund/",
+    "source_quote": "We expect the next funding round to open in 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Fully allocated for 2025/26 and 2026/27."
+  },
+  {
+    "id": "kcdc-less-waste-small-projects",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Funding for Less Waste: Small Community Projects",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Projects in the Kāpiti Coast District.",
+    "who_can_apply": "Community groups, businesses, iwi and Māori organisations, educational institutions, neighbourhood groups (five or more households) and other community organisations.",
+    "amounts": "Up to $2,000 per project ($20,000 annual pool)",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Open all year round",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/2026_Small_Community_Projects",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/lesswastegrants/",
+    "source_quote": "Small community projects fund - Open all year round",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funded by the waste levy, not rates."
+  },
+  {
+    "id": "kcdc-less-waste-community-projects",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Funding for Less Waste: Community Project Grants",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Projects in the Kāpiti Coast District.",
+    "who_can_apply": "Community groups, businesses, iwi and Māori organisations, educational institutions, neighbourhood groups and other community organisations.",
+    "amounts": "$2,001 to $50,000 ($50,000 pool for 2026/27)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; last round closed 22 June 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/lesswastegrants/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/lesswastegrants/",
+    "source_quote": "Community project grants - Closed 22 June",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round dates not published."
+  },
+  {
+    "id": "kcdc-facility-hire-remission",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Districtwide Facility Hire Remission Grants",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Applicants living in the Kāpiti Coast District; events that benefit the whole district.",
+    "who_can_apply": "Groups or individuals using council halls or aquatic facilities for community events.",
+    "amounts": "Up to $1,000",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 19 June to 3 August 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/districtwide-facility-hire-remission-grants/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/districtwide-facility-hire-remission-grants/",
+    "source_quote": "Applications for this grant closed Monday 3 August 2026.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Must apply before the event."
+  },
+  {
+    "id": "kcdc-museum-heritage-development",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Museum and Heritage Development Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Kāpiti museums and heritage sites.",
+    "who_can_apply": "Locally run museums, heritage organisations, and iwi or other groups developing Māori heritage sites.",
+    "amounts": "Usually $4,000 or more a year (about $27,000 allocated annually)",
+    "schedule": {
+      "kind": "closed",
+      "pattern": null,
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/museum-and-heritage-development/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/museum-and-heritage-development/",
+    "source_quote": "Applications are closed for this round.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round not published; ideas can be discussed with the council's Arts and Heritage Advisor at any time."
+  },
+  {
+    "id": "kcdc-social-investment",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Social Investment Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Kāpiti Coast District.",
+    "who_can_apply": "Community and voluntary sector organisations delivering connected communities, safe communities or a capable sector.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Multi-year contestable fund",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/social-investment/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/social-investment/",
+    "source_quote": "This fund is currently closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round not published."
+  },
+  {
+    "id": "kcdc-maori-economic-development",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Māori Economic Development Grants Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Kāpiti.",
+    "who_can_apply": "Whānau, hapū, iwi, mātāwaka and Māori businesses in Kāpiti.",
+    "amounts": "$80,000 total pool",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 9 February to 22 March 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/maori-economic-development-grants-fund/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/maori-economic-development-grants-fund/",
+    "source_quote": "5pm, Sunday 22 March 2026 - Closing of applications",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Next round not published."
+  },
+  {
+    "id": "kcdc-climate-action-grants",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Climate Action Grants",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Kāpiti Coast District.",
+    "who_can_apply": "Not open.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Ended after the 2024 round",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/climate-action-grants/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/climate-action-grants/",
+    "source_quote": "The Climate Action Grants have ended.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "The page says any future round will be published there."
+  },
+  {
+    "id": "kcdc-housing-seed-fund",
+    "funder": "Kāpiti Coast District Council",
+    "fund": "Community and Affordable Housing Seed Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Kāpiti Coast District.",
+    "who_can_apply": "Not open.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Ended after the 2026 round",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-and-affordable-housing-seed-fund/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-and-affordable-housing-seed-fund/",
+    "source_quote": "was available in 2024 and 2026 and has now ended",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Funded from the government's Better Off Funding, which has run out."
+  },
+  {
+    "id": "kcdc-otaki-cb-discretionary",
+    "funder": "Kāpiti Coast District Council (Ōtaki Community Board)",
+    "fund": "Ōtaki Community Board Discretionary Grants Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Ōtaki community board area.",
+    "who_can_apply": "Individuals or non-profit groups living in the Ōtaki Ward. Churches and schools only in special circumstances. No school curriculum costs.",
+    "amounts": "Up to $750; one grant per 12 months",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/ocb-grants",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/otaki-community-board-grants/",
+    "source_quote": "Submit your application at least eight working days before the Ōtaki Community Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website."
+  },
+  {
+    "id": "kcdc-paekakariki-cb-grant",
+    "funder": "Kāpiti Coast District Council (Paekākāriki Community Board)",
+    "fund": "Paekākāriki Community Board Grant",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Paekākāriki community board area.",
+    "who_can_apply": "Non-profit organisations or individuals in the Paekākāriki area. No school curriculum costs. Applicant must attend the meeting.",
+    "amounts": "Up to $500",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/pcb2024",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paekakariki-community-board-grants/",
+    "source_quote": "Submit your application at least eight working days before the Paekākāriki Community Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website."
+  },
+  {
+    "id": "kcdc-campe-estate-grant",
+    "funder": "Kāpiti Coast District Council (Paekākāriki Community Board)",
+    "fund": "Campe Estate Community Grant",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Paekākāriki community board area.",
+    "who_can_apply": "Organisations and people who help the Paekākāriki community, especially young people. The board refers applications to the Campe Estate Committee.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paekakariki-community-board-grants/",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paekakariki-community-board-grants/",
+    "source_quote": "Organisations and people who help the Paekākāriki community, especially young people, can apply",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website. Ask the council's governance team how to apply."
+  },
+  {
+    "id": "kcdc-paraparaumu-cb-discretionary",
+    "funder": "Kāpiti Coast District Council (Paraparaumu Community Board)",
+    "fund": "Paraparaumu Community Board Discretionary Grants Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Paraparaumu community board area.",
+    "who_can_apply": "Non-profit organisations or individuals active in the Paraparaumu area. No school curriculum costs.",
+    "amounts": "Up to $750",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/parcb",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/paraparaumu-community-board-grants/",
+    "source_quote": "Submit your applications at least eight working days before the Paraparaumu Community Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website."
+  },
+  {
+    "id": "kcdc-raumati-cb-discretionary",
+    "funder": "Kāpiti Coast District Council (Raumati Community Board)",
+    "fund": "Raumati Community Board Discretionary Grants Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Raumati community board area.",
+    "who_can_apply": "Non-profit organisations or individuals active in the Raumati area. No school curriculum costs.",
+    "amounts": "Up to $750",
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/rcb2425",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/raumati-community-board-grants/",
+    "source_quote": "Discretionary Grants Fund applications are open.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website."
+  },
+  {
+    "id": "kcdc-vision-raumati",
+    "funder": "Kāpiti Coast District Council (Raumati Community Board)",
+    "fund": "Vision Raumati Grants Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Raumati community board area.",
+    "who_can_apply": "Raumati-based individuals or organisations with a project that develops a vision for Raumati. One grant per 24 months.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/rcbvisiongrants",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/raumati-community-board-grants/",
+    "source_quote": "Vision Raumati Grants Fund application are open.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website."
+  },
+  {
+    "id": "kcdc-waikanae-promotion-fund",
+    "funder": "Kāpiti Coast District Council (Waikanae Community Board)",
+    "fund": "Waikanae Promotion Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Waikanae community board area.",
+    "who_can_apply": "Groups or individuals promoting the Waikanae Ward through events or activities.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/waikanaepromotionfund",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/waikanae-community-board-grants/",
+    "source_quote": "Submit your application at least eight working days before the Waikanae Community Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website. Needs at least 3 quotes for items bought."
+  },
+  {
+    "id": "kcdc-waikanae-cb-discretionary",
+    "funder": "Kāpiti Coast District Council (Waikanae Community Board)",
+    "fund": "Waikanae Community Board Discretionary Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Waikanae community board area.",
+    "who_can_apply": "Non-profit groups or individuals living in the Waikanae Ward; community, cultural or sports purposes including travel. No capital costs or school curriculum costs.",
+    "amounts": null,
+    "schedule": {
+      "kind": "open-all-year",
+      "pattern": "Apply at least eight working days before a community board meeting",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/waikanaediscretionaryfund",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/waikanae-community-board-grants/",
+    "source_quote": "Submit your application at least eight working days before the Waikanae Community Board meeting",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Board meeting dates are on the council website."
+  },
+  {
+    "id": "kcdc-waikanae-capital-improvement",
+    "funder": "Kāpiti Coast District Council (Waikanae Community Board)",
+    "fund": "Waikanae Capital Improvement Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Waikanae Ward.",
+    "who_can_apply": "See the fund criteria when it reopens.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Reopens in 2027 (date not published)",
+      "next_closes": []
+    },
+    "apply_url": "https://kapiticoast.smartygrants.com.au/CIF202526",
+    "source_url": "https://www.kapiticoast.govt.nz/services/grants-and-funding/community-board-grants/waikanae-community-board-grants/",
+    "source_quote": "The Waikanae Capital Improvement Fund is closed for applications until 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": null
+  },
+  {
+    "id": "gwrc-kapiti-cef",
+    "funder": "Greater Wellington Regional Council",
+    "fund": "Kāpiti Community Environment Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District"
+    ],
+    "area_note": "Projects within the Kāpiti Coast District Council area.",
+    "who_can_apply": "Volunteer community groups and rōpū kaitiaki.",
+    "amounts": "Up to $10,000 a year for up to two years",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 1 September to 11 October 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://mygw.gw.govt.nz/",
+    "source_url": "https://www.gw.govt.nz/your-region/funding-and-awards/kapiti-community-environment-fund/",
+    "source_quote": "Applications close - 5pm Sunday 11 October 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. 2027 dates not published."
+  },
+  {
+    "id": "gwrc-porirua-cef",
+    "funder": "Greater Wellington Regional Council",
+    "fund": "Te Awarua o Porirua Community Environment Fund",
+    "type": "council",
+    "areas": [
+      "Porirua City",
+      "Wellington City"
+    ],
+    "area_note": "Te Awarua o Porirua Harbour catchment and nearby, from Johnsonville to Pukerua Bay and inland from Pāuatahanui.",
+    "who_can_apply": "Volunteer community groups, schools and rōpū kaitiaki.",
+    "amounts": "Up to $10,000 a year for up to two years",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 1 August to 13 September 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://mygw.gw.govt.nz/",
+    "source_url": "https://www.gw.govt.nz/your-region/funding-and-awards/te-awarua-o-porirua-community-environment-fund/",
+    "source_quote": "Applications close - Sunday 13 September 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. Run with the Porirua Harbour Accord partners. 2027 dates not published."
+  },
+  {
+    "id": "gwrc-hutt-valley-cef",
+    "funder": "Greater Wellington Regional Council",
+    "fund": "Te Awa Kairangi/Hutt Valley Community Environment Fund",
+    "type": "council",
+    "areas": [
+      "Lower Hutt City",
+      "Upper Hutt City"
+    ],
+    "area_note": "Projects within the Hutt City and Upper Hutt City council areas.",
+    "who_can_apply": "Volunteer community groups and rōpū kaitiaki.",
+    "amounts": "Up to $10,000 a year for up to two years",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Once a year; 2026 round 1 July to 16 August 2026",
+      "next_closes": []
+    },
+    "apply_url": "https://mygw.gw.govt.nz/",
+    "source_url": "https://www.gw.govt.nz/your-region/funding-and-awards/te-awa-kairangihutt-valley-community-environment-fund/",
+    "source_quote": "Applications close - 5pm Sunday 16 August 2026",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "Volunteer groups; projects on public land or communally owned Māori land. Covers plants, tools, pest control and working-bee food, not wages. Apply on the MyGW portal. Enquiries: Community.Environment.Fund@gw.govt.nz. 2027 dates not published."
+  },
+  {
+    "id": "gwrc-student-action-project-fund",
+    "funder": "Greater Wellington Regional Council",
+    "fund": "Student Action Project Fund",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District",
+      "Wellington City",
+      "Porirua City",
+      "Lower Hutt City",
+      "Upper Hutt City",
+      "Masterton District",
+      "Carterton District",
+      "South Wairarapa District"
+    ],
+    "area_note": "Schools and early childhood centres in the Greater Wellington region.",
+    "who_can_apply": "Schools and ECE centres whose students have been learning about native wildlife.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "Non-competitive grant; no dates published",
+      "next_closes": []
+    },
+    "apply_url": "https://transact.gw.govt.nz/student-action-project-fund/details",
+    "source_url": "https://www.gw.govt.nz/your-region/education/",
+    "source_quote": "If you would like to apply for this non-competitive grant, please fill out the application",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Covers materials such as native plants and traps, and approved contractors. Amount not stated. Region-wide, so it may also belong in the regional file. Enquiries: biodiversity@gw.govt.nz. Merged from two researchers on 2026-12-03; areas combined."
+  },
+  {
+    "id": "gwrc-student-transport-grant",
+    "funder": "Greater Wellington Regional Council",
+    "fund": "Student Transport Grant",
+    "type": "council",
+    "areas": [
+      "Kāpiti Coast District",
+      "Wellington City",
+      "Porirua City",
+      "Lower Hutt City",
+      "Upper Hutt City",
+      "Masterton District",
+      "Carterton District",
+      "South Wairarapa District"
+    ],
+    "area_note": "Schools in the Greater Wellington region.",
+    "who_can_apply": "Schools taking students on environmental field trips (for example Mountains to Sea Wellington programmes).",
+    "amounts": "Up to $500 a year for up to 90 students",
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "Non-competitive grant; no dates published",
+      "next_closes": []
+    },
+    "apply_url": "https://transact.gw.govt.nz/student-transport-fund/details",
+    "source_url": "https://www.gw.govt.nz/your-region/education/",
+    "source_quote": "There is a maximum of $500 per year available for up to 90 students",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Region-wide, so it may also belong in the regional file. Enquiries: biodiversity@gw.govt.nz. Merged from two researchers on 2026-12-03; areas combined."
+  },
+  {
+    "id": "hutt-mana-charitable-trust-grants",
+    "funder": "Hutt Mana Charitable Trust",
+    "fund": "Community Grants",
+    "type": "community-trust",
+    "areas": [
+      "Lower Hutt City",
+      "Upper Hutt City",
+      "Porirua City",
+      "Wellington City"
+    ],
+    "area_note": "Hutt Valley, Porirua City and Wellington North (Johnsonville, Newlands, Broadmeadows and Tawa) only.",
+    "who_can_apply": "Non-profit organisations active in the trust's district. One application per round; groups funded in the previous round cannot apply.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "Two rounds a year, March and September",
+      "next_closes": []
+    },
+    "apply_url": "https://hmct.org.nz/grants",
+    "source_url": "https://hmct.org.nz/",
+    "source_quote": "There are two grant rounds each year. March and September.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Grants page says community grants are now closed. Exact 2027 dates are not published, and the site banner still shows an old 2022 date. Phone 04 569 6113 for forms."
+  },
+  {
+    "id": "nikau-foundation-grants-round",
+    "funder": "Nikau Foundation",
+    "fund": "Annual Grants Round",
+    "type": "foundation",
+    "areas": [
+      "Wellington City",
+      "Porirua City",
+      "Lower Hutt City",
+      "Upper Hutt City",
+      "Kāpiti Coast District",
+      "Masterton District",
+      "Carterton District",
+      "South Wairarapa District"
+    ],
+    "area_note": "Organisations based in, or delivering a large part of their services in, the Greater Wellington region.",
+    "who_can_apply": "Organisations with a charitable purpose. Not individuals. Few funds for schools, sport, arts, music or scouts.",
+    "amounts": "Usually $3,000 to $7,500; up to $30,000 for work in Porirua",
+    "schedule": {
+      "kind": "closed",
+      "pattern": "One grants round a year",
+      "next_closes": []
+    },
+    "apply_url": "https://www.nikaufoundation.nz/funding-hub",
+    "source_url": "https://www.nikaufoundation.nz/funding-hub",
+    "source_quote": "Applications for our 2026 Grants Round are now closed.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "2027 round dates not published. One application per organisation (branches may each apply). Region-wide, so it may also appear in the regional file. Enquiries: grants@nikaufoundation.nz."
+  },
+  {
+    "id": "tg-macarthy-general-grants",
+    "funder": "TG Macarthy Trust (administered by Public Trust)",
+    "fund": "General Grants (contestable)",
+    "type": "community-trust",
+    "areas": [
+      "Wellington City",
+      "Porirua City",
+      "Lower Hutt City",
+      "Upper Hutt City",
+      "Kāpiti Coast District"
+    ],
+    "area_note": "The old Wellington provincial district: south of Tūrangi, excluding Taranaki and Hawke's Bay. Areas here list only the districts this file covers; the trust also funds other districts in that area.",
+    "who_can_apply": "Registered charities, incorporated societies, schools or registered marae working with the trust's priority communities. Not individuals or service clubs. Sports and arts groups only if they focus on equity for priority communities.",
+    "amounts": "Group 1: $5,000 to $15,000. Group 2: $15,001 to $50,000",
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Three general rounds a year",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "round 1 to 28 February 2027"
+        },
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "round 1 to 30 June 2027"
+        }
+      ]
+    },
+    "apply_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
+    "source_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
+    "source_quote": "Upcoming general grant round dates 1-31 October 2026 1-28 February 2027 1-30 June 2027",
+    "checked_on": "2026-12-03",
+    "confidence": "verified",
+    "notes": "One application per calendar year. Apply through SmartyGrants; the link appears on the page while a round is open. Outcomes 6 to 8 weeks after close. Time of day not stated. 28 February 2027 is a Sunday. Schools and ECEs mostly get regular grants instead. Covers a wider area, so it should probably sit in the regional file too."
+  },
+  {
+    "id": "tg-macarthy-investment-funding",
+    "funder": "TG Macarthy Trust (administered by Public Trust)",
+    "fund": "Investment Funding round",
+    "type": "community-trust",
+    "areas": [
+      "Wellington City",
+      "Porirua City",
+      "Lower Hutt City",
+      "Upper Hutt City",
+      "Kāpiti Coast District"
+    ],
+    "area_note": "The old Wellington provincial district: south of Tūrangi, excluding Taranaki and Hawke's Bay.",
+    "who_can_apply": "Larger capital and non-capital projects serving priority communities. Talk to the trustee before applying.",
+    "amounts": null,
+    "schedule": {
+      "kind": "unknown",
+      "pattern": "Opens annually in March, starting 2027; closing date not published",
+      "next_closes": []
+    },
+    "apply_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
+    "source_url": "https://www.publictrust.co.nz/grants/t-g-macarthy-trust-contestable-grant-round",
+    "source_quote": "The round will open annually in March, starting in 2027.",
+    "checked_on": "2026-12-03",
+    "confidence": "partly",
+    "notes": "Enquiries: TGM-Trust@publictrust.co.nz."
+  }
+]
