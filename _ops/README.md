@@ -67,7 +67,10 @@ To add a region: give it a send day in `districts.json`; in `regions.json` give 
 2. Build: checks the register, writes a draft for every region, and publishes the sample email for each register-built region, dated its next send day. Only verified funds checked in the last 7 days go in.
 3. Pages: proves the made pages still match the templates.
 4. Emails: turns each sample page into the email body in `_campaign-build/`.
-5. Summary: `_ops/register/_build/weekly-summary.md`.
+5. Live site: `node _ops/check-live.mjs` reads the real website. Every region's pages load, each sign-up form posts to the right place, the private `_ops` folder is not public, and the sign-up helper is healthy and still has its key.
+6. Summary: `_ops/register/_build/weekly-summary.md`, plus every region's draft Facebook post in one file, `facebook-posts.md`, beside it (drafts only).
+
+The build also writes `<region>.deadlines.json` for each region: every verified, freshly checked closing date with the districts it suits. Invite emails quote their deadlines from that file, so an invite never cites a gaming trust with no venue in the group's district.
 
 Run it once a week, before the first send day. Then run `node _ops/check-browser.cjs`, and only after the owner's yes: publish the changed pages and load the emails into Brevo. A region the build calls too thin keeps last week's sample until a person looks at it.
 

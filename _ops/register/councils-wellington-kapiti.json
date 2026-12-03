@@ -778,17 +778,16 @@
     "who_can_apply": "Community organisations running festive public events in December.",
     "amounts": "Up to $3,000 plus GST",
     "schedule": {
-      "kind": "unknown",
-      "pattern": null,
+      "kind": "closed",
+      "pattern": "Opens in September for December events. The 2026 round was open 1 to 29 September and is now closed.",
       "next_closes": []
     },
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/christmas-event-support-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/christmas-event-support-fund",
-    "source_quote": null,
-    "checked_on": "2026-12-03",
-    "confidence": "partly",
-    "notes": "The page shows no open or closing dates. Grant must be used in December. Check with funding@huttcity.govt.nz before listing.",
-    "dispute": "Second read on 2026-12-04 disagrees: Register says status unknown, but page states fund closed after 2026-09-29."
+    "source_quote": "Christmas Event Fund is now closed",
+    "checked_on": "2026-12-04",
+    "confidence": "verified",
+    "notes": "The page says the fund was open from 1 to 29 September 2026 and is now closed. Grant must be used in December. No 2027 dates published yet. Help: funding@huttcity.govt.nz."
   },
   {
     "id": "hcc-matariki-fund",

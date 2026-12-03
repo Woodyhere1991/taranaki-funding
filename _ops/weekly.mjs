@@ -12,7 +12,9 @@
 //                 for each region whose issue is "register" (verified funds checked in the last 7 days only)
 //   3. Pages      prove every sign-up page, the front page, the sitemap and the share page match the templates
 //   4. Emails     turn each region's sample page into the email body (_campaign-build/, not in git)
-//   5. Summary    _ops/register/_build/weekly-summary.md: what changed, what was held back, what needs a person
+//   5. Live site  read the real website: every region's pages load, each sign-up form posts to the right place,
+//                 and the sign-up helper is healthy (this looks at what is live now, before this week's changes)
+//   6. Summary    _ops/register/_build/weekly-summary.md: what changed, what was held back, what needs a person
 //
 // It never sends an email, posts anything, or pushes to GitHub. A person reads the summary and says yes first.
 
@@ -61,6 +63,19 @@ function finish(headline) {
     '- Open _ops/register/_build/recheck.md for the funds held back and why.',
     '- Nothing has been sent, posted or pushed. That needs a yes from the owner first.', '');
   writeFileSync(join(out, 'weekly-summary.md'), lines.join('\n'));
+  // Every region's draft Facebook post in one file, in send-day order, so nobody has to open 23 files. Drafts only: nothing is posted.
+  try {
+    const { regions } = JSON.parse(readFileSync(join(ops, 'regions.json'), 'utf8'));
+    const { editions } = JSON.parse(readFileSync(join(ops, 'register', 'districts.json'), 'utf8'));
+    const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+    const posts = Object.keys(regions).filter((slug) => regions[slug].live && editions[slug])
+      .sort((a, b) => days.indexOf(editions[a].day) - days.indexOf(editions[b].day))
+      .map((slug) => ({ slug, text: read(`${slug}.facebook.txt`).trim() })).filter((p) => p.text)
+      .map((p) => `## ${editions[p.slug].name} (${editions[p.slug].day})\n\n${p.text}\n`);
+    writeFileSync(join(out, 'facebook-posts.md'), [`# Draft Facebook posts, week of ${today}`, '', 'Drafts only. Nothing is posted without the owner\'s yes. Check each date on the funder\'s page on the day you post.', '', ...posts].join('\n'));
+  } catch (err) {
+    console.log('Could not gather the Facebook drafts: ' + err.message);
+  }
   console.log(`\n${headline}\nSummary: ${join(out, 'weekly-summary.md')}`);
 }
 
@@ -85,6 +100,7 @@ if (!args.includes('--no-recheck')) step('1. Re-check every fund against its off
 const built = step('2. Check the register and build this week\'s issues', 'register/build.mjs', ['--publish'], { mustPass: false });
 step('3. Sign-up pages match the templates', 'make-region.mjs', ['--check']);
 step('4. Email bodies', 'prepare-campaigns.mjs', []);
+step('5. The live website and sign-up helper are healthy', 'check-live.mjs', [], { mustPass: false });
 const allOk = results.every((r) => r.ok);
-finish(allOk ? 'All four steps passed. Ready for a person to read and say yes.' : built ? 'Finished, but one step needs a look.' : 'Finished, but some regions were too thin to publish. They keep last week\'s sample.');
+finish(allOk ? 'Every step passed. Ready for a person to read and say yes.' : built ? 'Finished, but one step needs a look.' : 'Finished, but some regions were too thin to publish. They keep last week\'s sample.');
 process.exitCode = allOk ? 0 : 1;
