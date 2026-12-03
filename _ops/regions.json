@@ -1,0 +1,26 @@
+{
+  "note": "Page facts for each region. Name, send day and districts are in register/districts.json. A region is made with: node _ops/make-region.mjs <slug>. formAction is that region's own Brevo form address and must never be shared between regions.",
+  "regions": {
+    "taranaki": {
+      "live": true,
+      "covers": "Covers New Plymouth, Stratford and South Taranaki.",
+      "leadFunder": "Toi Foundation",
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFALwI_pPdn1WddEG3NJnWKRweuoFw8CKyEJa_nLUt8NEmSdcH5R1fzK9FbFDb0qs4ZirYqyLpXsdO6Z_XHaae0s2Kej_NtYx_C9m8QuANPvJXYi21KFXmNF0QQzKkw8wxSu52H1N3KQZwb2BdyAkd-HsPmiFD39Ukz73qNnd3bwWa-Ak0uxqBWkVzznsRq-YESeHldSFiFf1lZQ=="
+    },
+    "whanganui": {
+      "live": true,
+      "covers": "Covers the Whanganui District.",
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAFKdkDxG_tApCsWRIx7QDihZPGE8TvXFzP7hDhgB_2dLO9g-pZ-MDbR0-eiNiAt_CCf1XoyhbDA-RGmSYz765YBP8tk98v6Kcg7CMoBK5ojnnxJw0sIklb1lVX7xc3ntR4cYVdskJU0XK2zv6f1wxekVHHINiumK47zvwhv_OcklrQ8tjPNwSbT82lHGlgvXf9eHtpPB9JQCLQ=="
+    },
+    "manawatu": {
+      "live": true,
+      "covers": "Covers Palmerston North City and the Manawatū District.",
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAJozxVKVN8pA7Z7nv5KaCGUrGYLYnguFPYaW7QUdHIxwKZhPws_QY4bBsUKJJ2DuDniTYAJwij61xO7Z4XrmsZO424zd6TuWrnniiIXJcd-aUW-gHQKksJDVMmRs6hKlbmWRC8IASAr9L_ksvt8bFt2kWF2k5uUcQXINkLkDITHASmIbNV8RVc5QHotXxdOs6Mhk6zel3voalQ=="
+    },
+    "horowhenua": {
+      "live": true,
+      "covers": "Covers the whole Horowhenua District: Levin, Foxton, Foxton Beach, Shannon, Tokomaru, Waitārere Beach, Ōhau, Manakau and the smaller settlements.",
+      "formAction": "https://37afba3a.sibforms.com/serve/MUIFAJGUuBeCPPRC2jFibZCfEb0AIAgFfYETxWkIgZFsqpEAilnNme5keiu8gyde4s4X9z8G1_RP7F2icEnVs4YREHuiGdWC2GYBGy9chQZtp6rgRy4C2dn06tWtjMoY6e7Ux_l4LE_19zzCbJcjQvV9MHA1MMX3MpPkL0LrUmBouICtjT22k0TQJQ6hWIV3P82ZiGwYEKts2f16aQ=="
+    }
+  }
+}

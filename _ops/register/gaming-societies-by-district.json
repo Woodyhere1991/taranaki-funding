@@ -1,0 +1,4152 @@
+{
+ "source_file": "sources/quarterly-list-of-venues-and-gms-september-2026.xlsx",
+ "source_url": "https://catalogue.data.govt.nz/dataset/4696194d-ec55-4be9-9077-20b897bb0a9c/resource/b8ebeff3-d93f-4d39-885c-0897e0687a18/download/quarterly-list-of-venues-and-gms-september-2026.xlsx",
+ "catalogue_url": "https://catalogue.data.govt.nz/dataset/class-4-gambling-venue-and-gaming-machine-numbers-quarterly-lists",
+ "quarter": "September 2026",
+ "checked_on": "2026-12-03",
+ "notes": "Club flag comes from the DIA 'Club Type' column (anything other than Non-Club). Auckland Council local board areas are merged into Auckland. DIA names mapped: Christchurch City Including Banks Peninsula Ward = Christchurch City; Kaikoura District = Kaikōura District; Kapiti Coast District = Kāpiti Coast District; Manawatu District = Manawatū District; Opotiki District = Ōpōtiki District; Otorohanga District = Ōtorohanga District; Rangitikei District = Rangitīkei District; Rotorua District = Rotorua Lakes District; Taupo District = Taupō District; Tauranga District = Tauranga City; Waipa District = Waipā District; Wanganui District = Whanganui District; Western Bay Of Plenty District = Western Bay of Plenty District; Whakatane District = Whakatāne District; Whangarei District = Whangārei District. Unmapped DIA names: none.",
+ "unmapped_dia_districts": [],
+ "total_venues": 944,
+ "districts": {
+  "Ashburton District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 5,
+    "venue_names": [
+     "DEVON TAVERN",
+     "Hotel Ashburton",
+     "Railway Rakaia Tavern",
+     "The Phat Duck Brew Bar and Kitchen",
+     "TINWALD TAVERN"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 2,
+    "venue_names": [
+     "The Blue Pub",
+     "THE BROWN PUB"
+    ]
+   },
+   {
+    "society": "Ashburton Club & Mutual School of Arts Inc",
+    "venues": 1,
+    "venue_names": [
+     "Ashburton Club & Mutual School of Arts"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "ASHBURTON RETURNED SERVICES ASSN INC",
+    "venues": 1,
+    "venue_names": [
+     "Ashburton RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "HINDS TAVERN"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "SOUTH RAKAIA HOTEL"
+    ]
+   }
+  ],
+  "Auckland": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 17,
+    "venue_names": [
+     "1 UP SPORTS BAR",
+     "Albion Hotel",
+     "Barrel Inn",
+     "Dudleys Sports Bar",
+     "Grill House Buffet",
+     "Le Tausala Club",
+     "Melt Soul Food",
+     "Pins Lincoln",
+     "Red Beach Tavern",
+     "Right Track Sports Cafe",
+     "Roweyz",
+     "Stables Sports Bar",
+     "The Crown Orewa Beach",
+     "The Crown Sports Bar",
+     "The Hub Milford",
+     "The Naval",
+     "The Salty Dog Inn"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 15,
+    "venue_names": [
+     "Aces Sports Bar",
+     "Crates n Cues Manurewa",
+     "GEMINI BAR",
+     "Glenfield Sports Bar",
+     "Habiitat Bar & Eatery",
+     "JACKS",
+     "MANGERE BRIDGE TAVERN",
+     "Metro Bar & Restaurant",
+     "Midtown Bar",
+     "OUTSIDE OBIE",
+     "THE CROWS NEST",
+     "The Longkeeper",
+     "The Lucky Hoof",
+     "The Mates Bar",
+     "The Pied Piper"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 14,
+    "venue_names": [
+     "ARTHURS BAR & GRILL",
+     "Bar Kiwi",
+     "Chilli Bar & Cafe",
+     "Club Royalz",
+     "CREOLE'S BAR & EATERY",
+     "Eight Degree",
+     "Hanumi Eatery",
+     "Kilala Bar & Kitchen",
+     "Mr Wang's Bar",
+     "NITEFUN 98",
+     "Okay Bar",
+     "The Bailey",
+     "Wapiti Sports Bar",
+     "Westie Bistro"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 13,
+    "venue_names": [
+     "FAMILY",
+     "Fire Station Eatery & Bar",
+     "Love Punjab Restaurant and Bar",
+     "Malt N Steel",
+     "Murphy's Law Irish Bar",
+     "REWA BAR",
+     "SHOOTERS SNOOKER AND POOL",
+     "SPORTS BAR 185",
+     "TACTICS SPORTS BAR",
+     "The Blacksmith",
+     "The Landing Seafood Restaurant & Bar",
+     "The Village Bar",
+     "THE WAYPOINT"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 13,
+    "venue_names": [
+     "Bar Savannah",
+     "Brasa Cucina",
+     "Club Rio",
+     "Inn Field",
+     "NORTHCOTE TAVERN",
+     "QF TAVERN",
+     "Queens Tavern",
+     "Takapuna Bar",
+     "The Good Home Birkenhead",
+     "The Kentish Hotel",
+     "The Malt",
+     "THE PROSPECT OF HOWICK",
+     "Wairau Sports Bar"
+    ]
+   },
+   {
+    "society": "Trillian Trust Limited",
+    "venues": 13,
+    "venue_names": [
+     "Belmont Bar",
+     "Botany Commons",
+     "Doolan Brothers",
+     "F Bar & Gaming Lounge Manurewa",
+     "FLORRIE MCGREALS IRISH PUB",
+     "GREY LYNN TAVERN",
+     "Harlequin Bar and Restaurant",
+     "Our Local",
+     "Paradise Bar & Pokies",
+     "THE BAR",
+     "The Cav",
+     "THE FOX",
+     "Woodside Bar, Kitchen & Functions"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 12,
+    "venue_names": [
+     "BRIDGEHOUSE LODGE",
+     "BROWNZY'S SPORTS BAR",
+     "Devonport Public House",
+     "Happy Days",
+     "HUAPAI TAVERN",
+     "HUNTERS INN",
+     "Munster Inn",
+     "Northland Gateway",
+     "Shakespeare Hotel",
+     "STAR HOTEL",
+     "The Albany Restaurant & Bar",
+     "Warkworth Inn"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 12,
+    "venue_names": [
+     "TAB Albany",
+     "TAB Birkenhead",
+     "TAB FLAT BUSH",
+     "TAB GLEN INNES",
+     "TAB HIGHLAND PARK",
+     "TAB Hunters Corner",
+     "TAB Lincoln Road",
+     "TAB Mangere",
+     "TAB Mayfield Sports House",
+     "TAB New Lynn",
+     "TAB PAPAKURA",
+     "TAB Pukekohe"
+    ]
+   },
+   {
+    "society": "The North and South Trust Limited",
+    "venues": 9,
+    "venue_names": [
+     "Aroha Restaurant",
+     "Muldoon's Irish Bar & Restaurant",
+     "Papakura Tavern",
+     "PATS GARAGE",
+     "Platform 5",
+     "Postmans Leg",
+     "The Brass Boxer Sports Bar",
+     "The Zookeeper's Son",
+     "WAIRAU PARK TENPIN"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 6,
+    "venue_names": [
+     "123 KARAOKE BAR",
+     "123 Palm Bar",
+     "Applejack Bar & Eatery",
+     "Backyard Bar",
+     "THE RUDDER",
+     "The WeighBridge"
+    ]
+   },
+   {
+    "society": "Dragon Community Trust Limited",
+    "venues": 5,
+    "venue_names": [
+     "EAST TAMAKI TAVERN",
+     "FAT BOYS TAVERN",
+     "Snooker World",
+     "The Corner Bar",
+     "Thoroughbred Sports Bar & Restaurant"
+    ]
+   },
+   {
+    "society": "Milestone Foundation Limited",
+    "venues": 5,
+    "venue_names": [
+     "F BAR",
+     "Mad Dogs & Englishmen",
+     "Mt Albert Sports Bar",
+     "Mt Richmond Hotel",
+     "THE DARK HORSE"
+    ]
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 5,
+    "venue_names": [
+     "Gengis Khan Henderson",
+     "Good Home Lincoln Road",
+     "Greenfields Bar",
+     "Taphouse Avondale",
+     "Workshop"
+    ]
+   },
+   {
+    "society": "Masse Incorporated",
+    "venues": 4,
+    "venue_names": [
+     "Masse New Lynn",
+     "MASSE PUKEKOHE",
+     "Massē Glen Eden",
+     "The Local"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 4,
+    "venue_names": [
+     "KAIPARA TAVERN",
+     "Manukau Super Strike",
+     "Otahuhu Sports Bar & Grill",
+     "Westgate Bowling"
+    ]
+   },
+   {
+    "society": "Manukau Counties Community Facilities Charitable Trust",
+    "venues": 3,
+    "venue_names": [
+     "Coyote Bar",
+     "fBar Papakura",
+     "Forge2"
+    ]
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 3,
+    "venue_names": [
+     "GORDY'S",
+     "STAMPEDE BAR AND GRILL",
+     "THE RACE PLACE"
+    ]
+   },
+   {
+    "society": "Rano Community Trust Limited",
+    "venues": 3,
+    "venue_names": [
+     "CLENDON INN",
+     "Pacific Bar & Restaurant",
+     "Richardsons Restaurant & Bar"
+    ]
+   },
+   {
+    "society": "The Akarana Community Trust Limited",
+    "venues": 3,
+    "venue_names": [
+     "Dishy's Bar",
+     "The Huddle",
+     "WHANGAPARAOA TEN PIN 2004"
+    ]
+   },
+   {
+    "society": "Constellation Communities Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "HAWAIIAN SIZZLER",
+     "THE COURTYARD BAR"
+    ]
+   },
+   {
+    "society": "New Horizon Community Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "COUNTIES INN",
+     "TUI CLUBROOMS"
+    ]
+   },
+   {
+    "society": "PUKEKOHE COSMOPOLITAN CLUB INC",
+    "venues": 2,
+    "venue_names": [
+     "BOWLS PUKEKOHE COSMOPOLITAN INCORPORATED",
+     "PUKEKOHE COSMOPOLITAN CLUB INC"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "Nirvana Milford",
+     "THE WADE HOTEL"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Toucan Bar & Bistro"
+    ]
+   },
+   {
+    "society": "Bays Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Bays Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Club Onehunga 2020 Inc",
+    "venues": 1,
+    "venue_names": [
+     "Club Onehunga 2020"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Franklin Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Franklin Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Glen Eden Bowling Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Glen Eden Bowling Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Glen Eden Returned Services Association Inc",
+    "venues": 1,
+    "venue_names": [
+     "Glen Eden RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "GREY LYNN RETURNED SERVICES SOCIAL CLUB INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "GREY LYNN RETURNED SERVICES SOCIAL CLUB INCORPORATED"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "HENDERSON RETURNED AND SERVICES ASSOCIATION INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "HENDERSON RETURNED SERVICES ASSOCIATION INC"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Hobsonville Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Hobsonville RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Howick Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Howick Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Phoenix Tavern"
+    ]
+   },
+   {
+    "society": "Mangere Cosmopolitan Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Mangere Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Manurewa Cosmopolitan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Manurewa Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "NEW LYNN MEMORIAL RSA INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "NEW LYNN MEMORIAL RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Onehunga and Districts Bowling Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Onehunga and Districts Bowling Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Oxford Sports Trust Inc",
+    "venues": 1,
+    "venue_names": [
+     "WELLSFORD INN"
+    ]
+   },
+   {
+    "society": "Papatoetoe & District Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Papatoetoe & Districts RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Papatoetoe Cosmopolitan Club (Inc)",
+    "venues": 1,
+    "venue_names": [
+     "Papatoetoe Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 1,
+    "venue_names": [
+     "Valentines Restaurant"
+    ]
+   },
+   {
+    "society": "Remuera Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Remuera Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "SWANSON MEMORIAL R S A (INC)",
+    "venues": 1,
+    "venue_names": [
+     "SWANSON MEMORIAL RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Auckland Trotting Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "The Auckland Trotting Club"
+    ],
+    "club": true,
+    "club_type": "Club - Racing"
+   },
+   {
+    "society": "The Birkenhead Bowling Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "The Birkenhead Bowling Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "The Birkenhead Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "The Birkenhead Returned Services Association"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Hibiscus Coast Community Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Hibiscus Coast Community Returned Services Association"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Papakura Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Papakura Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "THE TE ATATU MEMORIAL RSA INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "THE TE ATATU MEMORIAL RSA INCORPORATED"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Titirangi Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Titirangi RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Waiheke Bowling Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Waiheke Bowling Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Waiheke Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Waiheke RSA Club"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Waiuku Cosmopolitan Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Waiuku Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Warkworth & Districts Returned Services Association Inc",
+    "venues": 1,
+    "venue_names": [
+     "Warkworth & Districts RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Weymouth Cosmopolitan & Sports Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Weymouth Cosmopolitan & Sports Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Buller District": [
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Black and White Hotel",
+     "Cosmopolitan Hotel"
+    ]
+   },
+   {
+    "society": "Club Buller Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Club Buller"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Reefton Autolodge"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 1,
+    "venue_names": [
+     "CRITERION HOTEL (WESTPORT)"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Hotel Reefton"
+    ]
+   }
+  ],
+  "Carterton District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Ev's Bar"
+    ]
+   },
+   {
+    "society": "Trillian Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "ROYAL OAK HOTEL"
+    ]
+   }
+  ],
+  "Central Hawke's Bay District": [
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 1,
+    "venue_names": [
+     "Leopard Hotel"
+    ]
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "PJ'S BAR"
+    ]
+   }
+  ],
+  "Central Otago District": [
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 3,
+    "venue_names": [
+     "RANFURLY HOTEL",
+     "The Stadium Tavern",
+     "Victoria Arms Hotel"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "Grand Tavern",
+     "The Gate"
+    ]
+   },
+   {
+    "society": "Alexandra District Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Alexandra District Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Cromwell Town & Country Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Cromwell Town & Country Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "CRITERION CLUB HOTEL"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Cromwell Brew House"
+    ]
+   }
+  ],
+  "Christchurch City": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 15,
+    "venue_names": [
+     "Armadillo's Beckenham",
+     "Armadillos Belfast",
+     "Armadillos Halswell",
+     "Bar 185",
+     "COASTERS TAVERN",
+     "Glenbyre Tavern",
+     "Lyttelton Tavern",
+     "Opawa Bowl & Jack Bar",
+     "Queenspark Tavern",
+     "Schnitz & Co",
+     "STOCK X CHANGE SHIRLEY",
+     "THE GRAND HOTEL (AKAROA)",
+     "The Riccs",
+     "The Swamp Tavern",
+     "Woolston Sports Bar"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 12,
+    "venue_names": [
+     "Bill's Bar & Bistro",
+     "Churchills Tavern",
+     "Gav’s Endeavour Bar & Eatery",
+     "GOLDEN MILE TAVERN",
+     "Mayor of Ale",
+     "MILLER BAR & CAFE",
+     "Tavern Harewood Bar and Grill",
+     "The Celtic Arms Inn",
+     "The Craic",
+     "The Elmwood Trading Co.",
+     "The Embankment",
+     "THE OAK N FERRY"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 11,
+    "venue_names": [
+     "BICKERTONS BAR",
+     "Black Horse",
+     "Cranford Alehouse",
+     "Fitz 2 Sports Bar",
+     "Nuggets",
+     "O'SHEA'S PUBLIC HOUSE",
+     "Rendezvous On Barrington",
+     "ROSE AND THISTLE TAVERN",
+     "SIDELINE SPORTS BAR",
+     "The Bower",
+     "Wilsons Sports Bar"
+    ]
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 7,
+    "venue_names": [
+     "Bridie’s Bar & Bistro",
+     "Redwood Hotel",
+     "Sandridge Hotel",
+     "Schroeder's Tavern",
+     "TEMP'S BAR",
+     "The Halswell",
+     "The Rockpool"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 6,
+    "venue_names": [
+     "BAILIES BAR & RESTAURANT",
+     "Chats",
+     "Madeira Hotel",
+     "Racecourse Hotel",
+     "THE BRICKWORKS",
+     "THE VALLEY INN"
+    ]
+   },
+   {
+    "society": "Mainland Foundation Limited",
+    "venues": 6,
+    "venue_names": [
+     "Avonhead Tavern",
+     "BUSH INN TAVERN",
+     "Robbies Riccarton",
+     "The  Herald",
+     "THE LITTLE BROWN JUG",
+     "The Turf"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 3,
+    "venue_names": [
+     "Belfast Tavern",
+     "Merrin Street Brewery Bar",
+     "YALDHURST HOTEL"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 2,
+    "venue_names": [
+     "Bishop Brothers Public House",
+     "Valentines Buffet Christchurch"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "Horse & Jockey",
+     "WAIMAKARIRI RESTAURANT TAVERN"
+    ]
+   },
+   {
+    "society": "Cashmere Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Cashmere Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Addington Bar"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "MacKenzies Hotel"
+    ]
+   },
+   {
+    "society": "HORNBY WORKING MENS CLUB & MUTUAL SCHOOL OF ART INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "HORNBY WORKINGMEN'S CLUB & MSA"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "New Brighton Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "New Brighton Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Papanui Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Papanui Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "RICHMOND WORKINGMEN'S CLUB & MSA",
+    "venues": 1,
+    "venue_names": [
+     "RICHMOND WMC & MSA"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Shirley"
+    ]
+   }
+  ],
+  "Clutha District": [
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 6,
+    "venue_names": [
+     "Catlins Inn",
+     "COACHES & HORSES INN",
+     "Forest Lodge Hotel",
+     "Rosebank Lodge",
+     "The Crescent Bar & Grill",
+     "WHITE HORSE INN"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Lake Waihola Tavern"
+    ]
+   },
+   {
+    "society": "South Otago Town & Country Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "South Otago Town & Country Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Dunedin City": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 8,
+    "venue_names": [
+     "Barrel Brothers At Crofters",
+     "Barrel Brothers at Valley",
+     "Black Dog Kitchen & Bar",
+     "CONCORD INN",
+     "Forbury Sports Bar & Function Centre",
+     "GOLDEN FLEECE HOTEL/MOTEL",
+     "Nellies Hotel",
+     "The Kensington"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 6,
+    "venue_names": [
+     "LAW COURTS HOTEL",
+     "Mackies Hotel",
+     "Mosgiel Tavern",
+     "OCEAN BEACH HOTEL",
+     "The Baaa Sports Bar & Grill",
+     "WATERLOO HOTEL"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 4,
+    "venue_names": [
+     "Diggers Tavern Mosgiel",
+     "HEFF'S HOTEL",
+     "St Kilda Tavern",
+     "TIPPLERS BAR AND CAFE"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Cableways Bar & Bistro",
+     "Mornington Taphouse",
+     "The Bog Irish Bar"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "Rope and Twine",
+     "Takeichi New Zealand"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB South Dunedin"
+    ]
+   }
+  ],
+  "Far North District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 5,
+    "venue_names": [
+     "Hunter Star Hotel",
+     "Klondikes Seafood Cafe and Tavern",
+     "Nauti Penguin",
+     "Opononi Hotel",
+     "The Homestead Sports Bar & Bistro"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 4,
+    "venue_names": [
+     "Collards Sports Bar",
+     "Mussel Rock",
+     "Paihia Sports Bar",
+     "Waipapakauri Hotel"
+    ]
+   },
+   {
+    "society": "Oxford Sports Trust Inc",
+    "venues": 3,
+    "venue_names": [
+     "MANGONUI HOTEL",
+     "Rock Salt Bar and Restaurant",
+     "The Bank Bar"
+    ]
+   },
+   {
+    "society": "Milestone Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Kauri Arms Tavern",
+     "Klondike Ale House"
+    ]
+   },
+   {
+    "society": "Far North (Kaitaia) Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Far North (Kaitaia) RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Roadrunner Tavern"
+    ]
+   },
+   {
+    "society": "Trillian Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Taipa Tavern"
+    ]
+   }
+  ],
+  "Gisborne District": [
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 4,
+    "venue_names": [
+     "Bollywood Star",
+     "Mo's Sports Bar",
+     "Shipwreck",
+     "The Rivers"
+    ]
+   },
+   {
+    "society": "Cosmopolitan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Gisborne Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Gisborne Returned and Services Association Inc",
+    "venues": 1,
+    "venue_names": [
+     "Gisborne RSA Club"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Gisborne Tatapouri Sports Fishing Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Gisborne Tatapouri Sports Fishing Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Sugar"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Bar 59"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Gisborne"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Ruatoria Hotel"
+    ]
+   }
+  ],
+  "Gore District": [
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 3,
+    "venue_names": [
+     "Croydon Lodge",
+     "Falls Hotel",
+     "TRAFFERS INN"
+    ]
+   },
+   {
+    "society": "Gore District Memorial R S A Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Gore District Memorial RSA Inc"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Gore Town & Country Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Gore Town & Country Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "The Mataura RSA Inc",
+    "venues": 1,
+    "venue_names": [
+     "The Mataura RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Grey District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Australasian Bar & Grill",
+     "PAROA HOTEL MOTEL",
+     "The Recreation Hotel"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "Ashley Hotel Greymouth",
+     "Union Hotel (Greymouth)"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "DUNOLLIE HOTEL",
+     "RAILWAY GREYMOUTH"
+    ]
+   }
+  ],
+  "Hamilton City": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 12,
+    "venue_names": [
+     "5 CROSSROADS SPORTS BAR AND CAFE",
+     "Hillcrest Haven",
+     "HILLCREST TAVERN",
+     "Lucky Finns",
+     "SIDELINE SPORTS BAR",
+     "Smith & McKenzie Steak House",
+     "Still Working",
+     "The Cook",
+     "The Dinsdale Office",
+     "The Junction",
+     "THE RIV",
+     "YARDHOUSE"
+    ]
+   },
+   {
+    "society": "Masse Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "HAMILTON COSMOPOLITAN CLUB",
+     "Masse Hamilton"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "Dinsdale Tavern",
+     "Te Rapa Tavern"
+    ]
+   },
+   {
+    "society": "Trillian Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "Aleways Hotel",
+     "THE COCK AND BULL (HAMILTON)"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Local"
+    ]
+   },
+   {
+    "society": "Glenview Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Glenview Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Hamilton Workingmen's Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Hamilton Workingmen's Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Rano Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Social Bar & Eatery"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Te Rapa"
+    ]
+   }
+  ],
+  "Hastings District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Cru Bar",
+     "The Elbowroom Sports Bar",
+     "Turk's Sports Bar and TAB"
+    ]
+   },
+   {
+    "society": "Clubs Hastings Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "Club Hastings",
+     "Level 1"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "Bollywood Stars",
+     "Clive Hotel"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "HORSE AND HOUND HASTINGS",
+     "Stortford Lodge Social Club"
+    ]
+   },
+   {
+    "society": "First Light Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "ZABEELS SPORTS BAR"
+    ]
+   },
+   {
+    "society": "Napier Returned & Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Loading Ramp"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "National Service Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "National Service Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Stortford Lodge"
+    ]
+   },
+   {
+    "society": "Trust House Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Flaxmere Bar & Eatery"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "King Street Sports Bar"
+    ]
+   }
+  ],
+  "Hauraki District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 3,
+    "venue_names": [
+     "PAEROA HOTEL",
+     "Rob Roy Hotel",
+     "Sterling Tavern"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Bayview Hotel"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Ngatea Hotel"
+    ]
+   },
+   {
+    "society": "OHINEMURI CLUB INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "OHINEMURI CLUB INCORPORATED"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "COMMERCIAL HOTEL (WAIHI)"
+    ]
+   },
+   {
+    "society": "The Akarana Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "One3one Bar & Kitchen"
+    ]
+   },
+   {
+    "society": "Waihi Memorial R.S.A. Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Waihi Memorial R.S.A."
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Horowhenua District": [
+   {
+    "society": "One Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "LEVIN SPORTS BAR",
+     "Tonys Place"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 2,
+    "venue_names": [
+     "FATBOYZ BAR COBB AND CO",
+     "Manawatu Hotel"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "New Oxford Hotel"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "O'Malley's Bar"
+    ]
+   },
+   {
+    "society": "Levin Cosmopolitan Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "LEVIN COSMOPOLITAN CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Hurunui District": [
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 3,
+    "venue_names": [
+     "CHEVIOT HOTEL",
+     "CULVERDEN HOTEL",
+     "RAILWAY TAVERN"
+    ]
+   },
+   {
+    "society": "Mainland Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Alpine Village Inn",
+     "MONTEITHS BREWERY BAR"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Old Leithfield Hotel"
+    ]
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Greta Valley Tavern"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "AMBERLEY HOTEL"
+    ]
+   }
+  ],
+  "Invercargill City": [
+   {
+    "society": "ILT Foundation",
+    "venues": 9,
+    "venue_names": [
+     "Ascot Park Motor Hotel",
+     "Glengarry Tavern aka Eastern Suburbs Tavern",
+     "Homestead",
+     "Kelvin Hotel",
+     "Newfield Tavern",
+     "Northern Tavern",
+     "Southland Tavern",
+     "WAIKIWI TAVERN",
+     "Waxy O'Shea's"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "GLASINE CAFE"
+    ]
+   },
+   {
+    "society": "Club Southland Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Club Southland"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Invercargill Workingmen's Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Invercargill Workingmen's Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB South Invercargill"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "The Eagle"
+    ]
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Golden Age Tavern"
+    ]
+   }
+  ],
+  "Kaikōura District": [
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Suntrap Lobster Inn Tavern"
+    ]
+   }
+  ],
+  "Kaipara District": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "Northern Wairoa Hotel",
+     "Three Furlongs Bar & Grill"
+    ]
+   },
+   {
+    "society": "Mangawhai Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Mangawhai Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Oxford Sports Trust Inc",
+    "venues": 1,
+    "venue_names": [
+     "Dargaville Central Hotel"
+    ]
+   }
+  ],
+  "Kawerau District": [
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Kawerau Hotel"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Cayman Sports Bar"
+    ]
+   }
+  ],
+  "Kāpiti Coast District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Boundary Tap & Kitchen",
+     "The Jolly Pub & Kitchen",
+     "The Pinetree Arms"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 2,
+    "venue_names": [
+     "Black Stag Pub",
+     "Finns Hotel 2021"
+    ]
+   },
+   {
+    "society": "Kapiti Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Club Vista"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Family Hotel"
+    ]
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "PUNTERS CORNER SPORTS BAR AND TAB"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "THE RAILWAY HOTEL"
+    ]
+   },
+   {
+    "society": "Waikanae Chartered Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Waikanae Chartered Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Ōtaki & District Memorial RSA Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Ōtaki & District Memorial RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Lower Hutt City": [
+   {
+    "society": "One Foundation Limited",
+    "venues": 6,
+    "venue_names": [
+     "Bellevue Gardens Hotel",
+     "Eddy's Bar & Cafe",
+     "Olympic Hotel",
+     "Palliser Hotel",
+     "Petone Sports Bar",
+     "The Big Chill"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 3,
+    "venue_names": [
+     "Roadhouse Bar and Grill",
+     "Sin Bin",
+     "The Hardware Bar and Restaurant"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Angus Inn Hotel",
+     "BJ's",
+     "The Empire Est. 1950"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 3,
+    "venue_names": [
+     "TAB Lower Hutt",
+     "TAB Naenae",
+     "TAB Wainuiomata"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 2,
+    "venue_names": [
+     "Bedrocks Bar & Brasserie",
+     "Naenae Hotel"
+    ]
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 2,
+    "venue_names": [
+     "Cutlers Entertainment",
+     "Horse & Hound Bar Petone"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Hutt Park Hotel"
+    ]
+   },
+   {
+    "society": "Naenae Bowling Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Naenae Bowling Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 1,
+    "venue_names": [
+     "STRIKE LOWER HUTT"
+    ]
+   },
+   {
+    "society": "Petone Working Men's Club and Literary Institute",
+    "venues": 1,
+    "venue_names": [
+     "Petone Workingmens Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Te Aroha Hutt Valley Association Inc",
+    "venues": 1,
+    "venue_names": [
+     "Te Aroha Hutt Valley Association Pavilion"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Victoria Tavern"
+    ]
+   }
+  ],
+  "Mackenzie District": [
+   {
+    "society": "Trust Aoraki Limited",
+    "venues": 2,
+    "venue_names": [
+     "Fairlie Hotel",
+     "Top Hut"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "RAZZA BAR & CAFE"
+    ]
+   },
+   {
+    "society": "Combined Services Club Twizel Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Combined Services Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Manawatū District": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 3,
+    "venue_names": [
+     "FEILDING HOTEL",
+     "The Empire Hotel",
+     "The Farmers Son"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Rongotea Tavern"
+    ]
+   },
+   {
+    "society": "Trillian Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Stockyard Bar and Restaurant"
+    ]
+   }
+  ],
+  "Marlborough District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 5,
+    "venue_names": [
+     "Fairweathers Bar & Restaurant",
+     "HAVELOCK HOTEL",
+     "PELORUS TAVERN",
+     "Springlands Tavern",
+     "The Thirsty Pig"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 3,
+    "venue_names": [
+     "Grove Tavern",
+     "THE WAITOHI",
+     "Waterfront Bar & Grill"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "The Crow Tavern",
+     "WOODBOURNE TAVERN"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Biddy Kates"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Barn Bar & Grill"
+    ]
+   },
+   {
+    "society": "Redwood Trust Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Redwood Tavern"
+    ]
+   }
+  ],
+  "Masterton District": [
+   {
+    "society": "Trust House Foundation",
+    "venues": 3,
+    "venue_names": [
+     "Jackson Street Bar",
+     "Kuripuni Sports Bar",
+     "The Farriers Bar & Eatery"
+    ]
+   },
+   {
+    "society": "Wairarapa Services & Citizens Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Wairarapa Services & Citizens Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Matamata-Piako District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 4,
+    "venue_names": [
+     "HORSE & JOCKEY INN",
+     "Nottingham Castle Hotel",
+     "TAHUNA TAVERN",
+     "Waihou Tavern"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "Palace Hotel",
+     "The Top Pub & Eatery"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "TRAC SPORTS BAR"
+    ]
+   },
+   {
+    "society": "MATAMATA CLUB INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "MATAMATA CLUB INCORPORATED"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "The Akarana Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Grand Tavern"
+    ]
+   },
+   {
+    "society": "THE TE AROHA MEMORIAL RSA INC",
+    "venues": 1,
+    "venue_names": [
+     "TE AROHA MEMORIAL RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Napier City": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 4,
+    "venue_names": [
+     "Sideline Bar",
+     "The Bay View",
+     "THE DUKE OF GLOUCESTER",
+     "The Station"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 3,
+    "venue_names": [
+     "Meeanee Hotel",
+     "Union Hotel (Napier)",
+     "Westshore Beach Inn"
+    ]
+   },
+   {
+    "society": "Napier Returned & Services Association Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "Clubs Napier",
+     "Tony's Place Hawke's Bay"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "The Horse and Harvest Tavern",
+     "The Pavilion Sports Bar and Eatery"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 2,
+    "venue_names": [
+     "Kork n Barrel",
+     "Tony's Place Napier"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Bollywood Stars Napier"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Bev Ridges On York"
+    ]
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "The Water Bar"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Napier"
+    ]
+   },
+   {
+    "society": "Taradale and District Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Taradale and District Returned Services Association"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Taradale Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Taradale Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   }
+  ],
+  "Nelson City": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 4,
+    "venue_names": [
+     "Frances Nelson",
+     "O'Shedigans Irish Bar",
+     "Post Boy Hotel",
+     "The New Street Steakhouse"
+    ]
+   },
+   {
+    "society": "Mainland Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "OCEAN LODGE HOTEL",
+     "Turf Hotel"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Hardys Bar"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Sands Brewery Bar & Kitchen"
+    ]
+   }
+  ],
+  "New Plymouth District": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 8,
+    "venue_names": [
+     "Ate 41",
+     "BUTLERS REEF",
+     "COBB & CO NEW PLYMOUTH",
+     "Crowded House Bar & Cafe",
+     "Nag 'n' Noggin",
+     "PEGGY GORDONS",
+     "THE FITZ",
+     "Treehouse Bar & Bistro"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "SHIFTY'S SPORTS BAR & TAB",
+     "The Salty Dog Cafe & Bar",
+     "The Urenui"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "THE HAIRY DOG"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Bridge Cafe & Bar"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Icon's Stadium Bar"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 1,
+    "venue_names": [
+     "Stumble Inn & Cafe"
+    ]
+   },
+   {
+    "society": "New Plymouth Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "New Plymouth Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 1,
+    "venue_names": [
+     "Sporty's Cafe/Bar"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB FITZROY"
+    ]
+   },
+   {
+    "society": "The Akarana Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Masonic Hotel"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Cinema Express"
+    ]
+   },
+   {
+    "society": "Waitara District Services and Citizens Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Waitara District Services and Citizens Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Palmerston North City": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 4,
+    "venue_names": [
+     "ALBERT SPORTS BAR",
+     "Bunnythorpe Tavern",
+     "Roosters Bar & Eatery",
+     "The Royal Hotel"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Cloverlea Neighbourhood Tavern",
+     "Masonic Hotel (Palmerston North)",
+     "Willow Park Tavern"
+    ]
+   },
+   {
+    "society": "Mainland Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "THE COBB",
+     "Trader McKendrys"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 2,
+    "venue_names": [
+     "TAB Palmerston North",
+     "TAB Terrace End"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "ROSIE O'GRADYS PALMERSTON NORTH",
+     "The Pendulum Bar and Eatery"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Sportsman's Bar"
+    ]
+   },
+   {
+    "society": "Ashhurst Memorial RSA Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Ashhurst Memorial RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 1,
+    "venue_names": [
+     "Castle 789"
+    ]
+   },
+   {
+    "society": "Manawatu Darts Association Inc",
+    "venues": 1,
+    "venue_names": [
+     "Manawatu Darts Association Hall"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Palmerston North Cosmopolitan Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Palmerston North Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Railway Hotel and Legends Bar"
+    ]
+   }
+  ],
+  "Porirua City": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 3,
+    "venue_names": [
+     "Legends Sports Bar",
+     "SANDBAR PUB",
+     "THE MARINER"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Metro Bar"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Whitby Co-Op"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 1,
+    "venue_names": [
+     "Blend N Brew Bar"
+    ]
+   },
+   {
+    "society": "Porirua Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Porirua Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Porirua Returned Services Association Inc",
+    "venues": 1,
+    "venue_names": [
+     "Porirua Returned Services Association"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Porirua"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "North City Tenpin"
+    ]
+   }
+  ],
+  "Queenstown-Lakes District": [
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 2,
+    "venue_names": [
+     "Frankton Arm Tavern",
+     "The Ballarat"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Water Bar"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Wanaka Bullock Bar"
+    ]
+   }
+  ],
+  "Rangitīkei District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Captain Cooks Bar & Cafe",
+     "Gretna Hotel",
+     "Rangitikei Tavern"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Club Hotel Marton"
+    ]
+   }
+  ],
+  "Rotorua Lakes District": [
+   {
+    "society": "One Foundation Limited",
+    "venues": 4,
+    "venue_names": [
+     "Four Winds Tavern",
+     "Hennessy's Irish Bar & Willies Bar",
+     "RUCK N MAUL",
+     "WOOLSHED TAVERN"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "Malfroy's Bar",
+     "VILLAGE SPORTS BAR/CAFE",
+     "Westend Tavern"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 2,
+    "venue_names": [
+     "Brookland Glassy Junction",
+     "Selwyn Tavern"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Crates n Cues Bar",
+     "The Phoenix"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "Mitchell Downs Tavern",
+     "The Lincoln"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "Lucky's Hangout",
+     "MO'S BAR"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Vault Bar"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Westbrook Tavern Gaming & Sports"
+    ]
+   },
+   {
+    "society": "Rotorua Citizens Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "ROTORUA CITIZENS CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Rotorua Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Rotorua Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Rotorua Commercial Travellers Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Rotorua Commercial Travelers Association"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Rotorua"
+    ]
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Super Casual Bar & Eatery"
+    ]
+   }
+  ],
+  "Ruapehu District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 2,
+    "venue_names": [
+     "Ohakune Bar & Eatery",
+     "Rusty Nail Tavern"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Oasis Hotel (Waiouru)"
+    ]
+   },
+   {
+    "society": "Raetihi Cosmopolitan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Raetihi Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Taumarunui and District Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "TAUMARUNUI RSA CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Selwyn District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 4,
+    "venue_names": [
+     "DUNSANDEL BAR and CAFE",
+     "Rolly Inn",
+     "SOUTHBRIDGE HOTEL",
+     "The Rock"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 3,
+    "venue_names": [
+     "Springston Hotel",
+     "The Flaming Rabbit",
+     "Two Fat Possums"
+    ]
+   },
+   {
+    "society": "Mainland Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Crate & Barrel",
+     "The Famous Grouse Hotel"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "COALGATE TAVERN",
+     "WEST MELTON TAVERN"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Prebbleton Hotel"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "DARFIELD HOTEL"
+    ]
+   }
+  ],
+  "South Taranaki District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 5,
+    "venue_names": [
+     "Clarendon Hotel",
+     "CLUB HOTEL",
+     "CORONATION HOTEL",
+     "KAPONGA HOTEL",
+     "WAIMATE HOTEL MANAIA"
+    ]
+   },
+   {
+    "society": "Masse Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Masse Hawera"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Surf Inn"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 1,
+    "venue_names": [
+     "The Hawera Local"
+    ]
+   },
+   {
+    "society": "South Taranaki Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "South Taranaki Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "White Hart Hotel (Hawera)"
+    ]
+   }
+  ],
+  "South Waikato District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 2,
+    "venue_names": [
+     "CROWN & ANCHOR",
+     "Scotty's Sports Bar"
+    ]
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "H2O Tokoroa",
+     "HOG AND HOUNDS SPORTS BAR"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Troff Gaming Sports Bar"
+    ]
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Focal Point Sports Bar"
+    ]
+   },
+   {
+    "society": "Tokoroa Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Tokoroa Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Tokoroa Cosmopolitan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Tokoroa Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Nexus Restaurant & Bar"
+    ]
+   }
+  ],
+  "South Wairarapa District": [
+   {
+    "society": "Trust House Foundation",
+    "venues": 2,
+    "venue_names": [
+     "GREYTOWN HOTEL",
+     "Pukemanu Bar & Eatery"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "EMPIRE HOTEL"
+    ]
+   },
+   {
+    "society": "South Wairarapa Working Men's Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "South Wairarapa Working Men's Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Southland District": [
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 6,
+    "venue_names": [
+     "Carriers Arms Hotel",
+     "OTAUTAU HOTEL",
+     "Ranch Cafe and Bar",
+     "Riversdale Hotel",
+     "WALLACETOWN TAVERN",
+     "Winton Commercial Hotel"
+    ]
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 3,
+    "venue_names": [
+     "PIONEER TAVERN",
+     "THREE RIVERS HOTEL",
+     "Tokanui Tavern"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Middle Pub"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Moose Tavern"
+    ]
+   },
+   {
+    "society": "Te Anau Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Te Anau Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "WAIAU TOWN & COUNTRY CLUB INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "WAIAU TOWN & COUNTRY CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Stratford District": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "EMPIRE HOTEL"
+    ]
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Midhirst Tavern"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "NEW COMMERCIAL HOTEL"
+    ]
+   }
+  ],
+  "Tararua District": [
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 2,
+    "venue_names": [
+     "CLUB HOTEL",
+     "Dannevirke Sports Bar"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 2,
+    "venue_names": [
+     "Mangatera Hotel",
+     "Merrylees Hotel"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "New Central Motor Inn & Hotel"
+    ]
+   },
+   {
+    "society": "Trust House Foundation",
+    "venues": 1,
+    "venue_names": [
+     "The Post Office Hotel (Pahiatua)"
+    ]
+   }
+  ],
+  "Tasman District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 5,
+    "venue_names": [
+     "Armadillos Richmond",
+     "COLLINGWOOD TAVERN",
+     "Post Office Hotel (Motueka)",
+     "The Star Tavern",
+     "Wakefield Hotel"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "TELEGRAPH HOTEL",
+     "THE STABLES"
+    ]
+   },
+   {
+    "society": "Club Waimea Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Club Waimea"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "HOTEL MOTUEKA"
+    ]
+   }
+  ],
+  "Taupō District": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "Fox and Hounds",
+     "MULLIGAN'S PUBLIC HOUSE"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "Crafty Trout Brewery",
+     "LUCKY LIZARD"
+    ]
+   },
+   {
+    "society": "First Light Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Pitch Sports Bar"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 1,
+    "venue_names": [
+     "Turangi Tavern"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Finn's Bistro Bar"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Taupō"
+    ]
+   },
+   {
+    "society": "Taupō Cosmopolitan Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Taupō Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "dbar"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "PUB 'N' GRUB"
+    ]
+   }
+  ],
+  "Tauranga City": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 5,
+    "venue_names": [
+     "City Sports Bar and Gaming Lounge",
+     "TENPIN TAURANGA",
+     "The Flying Mullet Ale House",
+     "The Raft",
+     "Welcome Bay Sports Bar"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 5,
+    "venue_names": [
+     "Captain Jacks Bar",
+     "Jack Dusty’s Ale House",
+     "McSwiggans Irish Pub",
+     "The Taps in Maungatapu",
+     "Worlds End Restaurant & Bar"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 3,
+    "venue_names": [
+     "TAB Cameron Road",
+     "TAB Greerton",
+     "TAB Papamoa"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "CHEERS TAVERN",
+     "Rusty Bar & Restaurant"
+    ]
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "CRUZAZ BAR CAFE",
+     "Marble Bar and Gaming"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 2,
+    "venue_names": [
+     "RENNERS BAR",
+     "The Mount Tavern"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "H2O Bar Tauranga"
+    ]
+   },
+   {
+    "society": "Club Mount Maunganui Inc",
+    "venues": 1,
+    "venue_names": [
+     "Club Mount Maunganui"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "MOUNT MELLICK"
+    ]
+   },
+   {
+    "society": "Mount Maunganui Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Mount Maunganui Returned Services Association"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Rano Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Marty's Pool Bar"
+    ]
+   },
+   {
+    "society": "TAURANGA CITIZENS CLUB INC",
+    "venues": 1,
+    "venue_names": [
+     "TAURANGA CITIZENS CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Lakes Sports Bar"
+    ]
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "The Clover Irish Bar and Eatery"
+    ]
+   }
+  ],
+  "Thames-Coromandel District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 4,
+    "venue_names": [
+     "Admirals Arms Coromandel",
+     "Smitty's Sports Bar & Grill",
+     "The Coroglen Tavern",
+     "WHANGAMATA SPORTS BAR"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 2,
+    "venue_names": [
+     "COROMANDEL HOTEL",
+     "Whitianga Hotel"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 2,
+    "venue_names": [
+     "ROYAL OAK HOTEL",
+     "STAR & GARTER HOTEL"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "Smoky Pallet",
+     "The Junction Bar"
+    ]
+   },
+   {
+    "society": "Trillian Trust Limited",
+    "venues": 2,
+    "venue_names": [
+     "PUNTERS BAR AND GRILL",
+     "The Rocker Box"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Kopu Station Hotel"
+    ]
+   },
+   {
+    "society": "Mercury Bay Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Mercury Bay Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Pauanui Sports & Recreation Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Pauanui Sports & Recreation Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Thames Coast Bowling Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Thames Coast Bowling Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Thames Workingmen's Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Thames Workingmen's Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "PUNTERS SPORTS BAR"
+    ]
+   },
+   {
+    "society": "Whangamata Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Whangamata Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Whangamata Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "WHANGAMATA RETURNED SERVICES ASSOCIATION INCORPORATED"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Timaru District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 5,
+    "venue_names": [
+     "Crown Hotel & Pub",
+     "District Bar & Kitchen",
+     "EMPIRE HOTEL",
+     "GROSVENOR HOTEL",
+     "RICHARD PEARSE TAVERN"
+    ]
+   },
+   {
+    "society": "Trust Aoraki Limited",
+    "venues": 5,
+    "venue_names": [
+     "Crown Hotel",
+     "OLD BANK CAFE AND BAR",
+     "Pleasant Point Hotel",
+     "Temuka Hotel",
+     "The Bunker Pub"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "VILLAGE INN"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Ascot Sportshouse and Eatery"
+    ]
+   },
+   {
+    "society": "Timaru Town & Country Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Timaru Town & Country Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Upper Hutt City": [
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Quinn's Post Tavern"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Charlton's Silverstream"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "The 7 Bar & Eatery"
+    ]
+   },
+   {
+    "society": "Rano Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Glasshouse Bar & Cafe"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB UPPER HUTT"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Tote Pub & Pizza Furnace"
+    ]
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Blend Bar & Bistro"
+    ]
+   },
+   {
+    "society": "Trust House Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Rimutaka Tavern"
+    ]
+   },
+   {
+    "society": "Upper Hutt Cosmopolitan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Upper Hutt Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Waikato District": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 5,
+    "venue_names": [
+     "DELTA HOTEL",
+     "Elsie's Restaurant & Bar",
+     "Muddy Waters Irish Pub",
+     "Taupiri Tavern",
+     "The Bull Rider"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 4,
+    "venue_names": [
+     "ESSEX ARMS",
+     "Harbour View Hotel",
+     "McGinty's Huntly",
+     "RANGIRIRI HOTEL"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Backyard Gastro Pub"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Red Fox Tavern"
+    ]
+   },
+   {
+    "society": "Huntly Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Huntly RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Mercer Landing"
+    ]
+   },
+   {
+    "society": "Raglan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Raglan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "The Ngaruawahia R.S.A Memorial Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "NGARUAWAHIA RSA MEMORIAL CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "TE KAUWHATA TRUST TAVERN"
+    ]
+   },
+   {
+    "society": "Tuakau Cosmopolitan Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Tuakau Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Waimakariri District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 4,
+    "venue_names": [
+     "Craft Bar and Kitchen Kaiapoi",
+     "Mainstreet Sports Bar",
+     "PINEACRES RESTAURANT & BAR",
+     "Woodend Tavern"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 2,
+    "venue_names": [
+     "Plough Hotel",
+     "The Brook Bar and Eatery"
+    ]
+   },
+   {
+    "society": "Kaiapoi Workingmens Club & M S A Inc",
+    "venues": 1,
+    "venue_names": [
+     "Kaiapoi WMC and MSA"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Kaikanui Tavern"
+    ]
+   },
+   {
+    "society": "Oxford Workingmens Club & MSA Inc",
+    "venues": 1,
+    "venue_names": [
+     "Oxford Workingmens Club & MSA"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Rangiora Returned Services Association Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Rangiora RSA Club"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "MANDEVILLE TAVERN"
+    ]
+   }
+  ],
+  "Waimate District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "The Royal Tavern"
+    ]
+   },
+   {
+    "society": "Waimate Town & Country Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Waimate Town & Country Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Waipā District": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 8,
+    "venue_names": [
+     "5 Stags Leamington",
+     "Joy's Place",
+     "Oval Sports Bar",
+     "Stallions",
+     "Stallions Bar & Grill Cambridge",
+     "Star Tavern (Te Awamutu)",
+     "The Clubhouse Cafe & Sports Bar",
+     "The Firkin Sports Bar"
+    ]
+   },
+   {
+    "society": "CAMBRIDGE COSMOPOLITAN CLUB INCORPORATED",
+    "venues": 1,
+    "venue_names": [
+     "CAMBRIDGE COSMOPOLITAN CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Milestone Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Peach and Porker"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Group One Turf Bar"
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Cambridge"
+    ]
+   },
+   {
+    "society": "Te Awamutu & District Memorial R.S.A. Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Te Awamutu & District Memorial RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Waipa Workingmens Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Waipa Workingmens Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Wairoa District": [
+   {
+    "society": "First Light Community Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Clyde Sports Bar",
+     "Sunset Point Tavern"
+    ]
+   },
+   {
+    "society": "WAIROA CLUB (INCORPORATED)",
+    "venues": 1,
+    "venue_names": [
+     "WAIROA CLUB"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Waitaki District": [
+   {
+    "society": "Pub Charity Limited",
+    "venues": 2,
+    "venue_names": [
+     "Otematata Eatery, Bar & Lodging",
+     "Waitaki Hotel"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "NORTHSTAR MOTELS RESTAURANT AND BAR",
+     "SPORTS CENTRAL BREWHOUSE"
+    ]
+   },
+   {
+    "society": "Trust Aoraki Limited",
+    "venues": 2,
+    "venue_names": [
+     "Boots & Jandals Hotel",
+     "Kurow Hotel"
+    ]
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "Waihemo Lodge Hotel"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "THE LAST POST"
+    ]
+   },
+   {
+    "society": "Oamaru Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Oamaru Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "The Otematata District Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Otematata District Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "The Phoenix Complex"
+    ]
+   }
+  ],
+  "Waitomo District": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Muster Bar"
+    ]
+   },
+   {
+    "society": "Piopio Cosmopolitan Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Piopio Cosmopolitan Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Quota Club Te Kuiti Inc",
+    "venues": 1,
+    "venue_names": [
+     "Quota Club Te Kuiti"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Waitomo Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Waitomo Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   }
+  ],
+  "Wellington City": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 9,
+    "venue_names": [
+     "Backbencher Pub & Cafe",
+     "Bay 66 Local Bar & Cafe",
+     "Featherston Bar & Grill",
+     "JJ Murphys",
+     "The Bond Sports Bar",
+     "The Corner Bar",
+     "The Cutting Sports Cafe",
+     "The Pickle Jar",
+     "Turbo Bar"
+    ]
+   },
+   {
+    "society": "One Foundation Limited",
+    "venues": 5,
+    "venue_names": [
+     "Duke of Wellington",
+     "Fringe Bar",
+     "LOCAL BAR",
+     "The Huddle",
+     "The Office Café & Bar"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "1841 Bar & Restaurant",
+     "1852 Pub & Kitchen",
+     "Lynott's Irish Pub."
+    ]
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 3,
+    "venue_names": [
+     "TAB Courtenay Place",
+     "TAB Johnsonville",
+     "TAB Trax"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 3,
+    "venue_names": [
+     "CAMBRIDGE HOTEL",
+     "FOUR KINGS",
+     "The Realm Bar & Grill"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 2,
+    "venue_names": [
+     "Karori Tap House",
+     "The Mermaid"
+    ]
+   },
+   {
+    "society": "Pelorus Trust",
+    "venues": 2,
+    "venue_names": [
+     "888 Sports Bar & Restaurant",
+     "The Island Bay Bar"
+    ]
+   },
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Newlands Arms"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "HOTEL BRISTOL"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 1,
+    "venue_names": [
+     "Barrel Brothers at Newtown"
+    ]
+   },
+   {
+    "society": "Johnsonville Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Johnsonville Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Kiwi Gaming Foundation",
+    "venues": 1,
+    "venue_names": [
+     "The Residence"
+    ]
+   },
+   {
+    "society": "The Trusts Community Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "THE INNKEEPER OF JOHNSONVILLE"
+    ]
+   }
+  ],
+  "Western Bay of Plenty District": [
+   {
+    "society": "We Care Community Trust Limited",
+    "venues": 3,
+    "venue_names": [
+     "Stadium Sports Bar",
+     "TE PUNA SPORTS BAR",
+     "THE BOOHAI"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Talisman Hotel"
+    ]
+   },
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 1,
+    "venue_names": [
+     "Forta Leza Restaurant"
+    ]
+   },
+   {
+    "society": "Te Puke Citizens Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Te Puke Citizens Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Te Puke Hotel"
+    ]
+   },
+   {
+    "society": "Waihi Beach RSA Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Waihi Beach RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Westland District": [
+   {
+    "society": "Air Rescue Services Limited",
+    "venues": 1,
+    "venue_names": [
+     "Railway Hotel (Hokitika)"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "PIONEER HOTEL"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Stumpers Bar & Café"
+    ]
+   }
+  ],
+  "Whakatāne District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 4,
+    "venue_names": [
+     "Aribar",
+     "Murupara Hotel",
+     "Plains Hotel",
+     "The Quart House Bar"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 2,
+    "venue_names": [
+     "Kope Turf Bar",
+     "Ohope Beach Tavern"
+    ]
+   },
+   {
+    "society": "Bluesky Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "WHAKATANE HOTEL"
+    ]
+   },
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "COBB & CO WHAKATANE"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Matatā Hotel"
+    ]
+   },
+   {
+    "society": "Whakatane Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Whakatane RSA Club"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   },
+   {
+    "society": "Whakatane Sportfishing Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Whakatane Sportfishing Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   }
+  ],
+  "Whanganui District": [
+   {
+    "society": "New Zealand Community Trust",
+    "venues": 4,
+    "venue_names": [
+     "Caroline's Boatshed",
+     "Castlecliff Hotel",
+     "Shotz",
+     "Stellar Bar"
+    ]
+   },
+   {
+    "society": "Castlecliff Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Castlecliff Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Grassroots Trust Central Limited",
+    "venues": 1,
+    "venue_names": [
+     "Barracks Sports Bar"
+    ]
+   },
+   {
+    "society": "Mainland Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "Speedway Garage"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "THE GRAND HOTEL"
+    ]
+   },
+   {
+    "society": "St John's Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "St John's Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "TAB New Zealand",
+    "venues": 1,
+    "venue_names": [
+     "TAB Whanganui"
+    ]
+   },
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 1,
+    "venue_names": [
+     "Sportz Bar"
+    ]
+   },
+   {
+    "society": "Wanganui East Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "Wanganui East Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Youthtown Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Great Kitchen"
+    ]
+   }
+  ],
+  "Whangārei District": [
+   {
+    "society": "Grassroots Trust Limited",
+    "venues": 4,
+    "venue_names": [
+     "Coalies Sports Bar And Grill",
+     "Ruakaka Tavern",
+     "Triple Crown",
+     "Waipu Hotel"
+    ]
+   },
+   {
+    "society": "Oxford Sports Trust Inc",
+    "venues": 4,
+    "venue_names": [
+     "Judge - House of Ale",
+     "KENSINGTON TAVERN",
+     "Pure Bar & Grill",
+     "Tote & Poke"
+    ]
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 3,
+    "venue_names": [
+     "ONERAHI TAVERN",
+     "POROTI TAVERN",
+     "THE GRAND HOTEL (WHANGAREI)"
+    ]
+   },
+   {
+    "society": "Four Winds Foundation Limited",
+    "venues": 1,
+    "venue_names": [
+     "The Bunker Bar & Restaurant"
+    ]
+   },
+   {
+    "society": "Kamo Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Kamo Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Kensington Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Kensington Club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Ngunguru Sports & Recreation Society Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Ngunguru Sports and Recreation club"
+    ],
+    "club": true,
+    "club_type": "Club -Sports"
+   },
+   {
+    "society": "Northland Club Inc",
+    "venues": 1,
+    "venue_names": [
+     "NORTHLAND CLUB INC"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Rano Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Hikurangi Hotel"
+    ]
+   },
+   {
+    "society": "The Akarana Community Trust Limited",
+    "venues": 1,
+    "venue_names": [
+     "Kamo Hotel"
+    ]
+   }
+  ],
+  "Ōpōtiki District": [
+   {
+    "society": "The Lion Foundation 2008",
+    "venues": 2,
+    "venue_names": [
+     "Slim's Bar",
+     "Ōpotiki Hotel"
+    ]
+   },
+   {
+    "society": "Aotearoa Gaming Trust",
+    "venues": 1,
+    "venue_names": [
+     "Masonic Hotel (Opotiki)"
+    ]
+   },
+   {
+    "society": "Ōpōtiki County Returned Services Association Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Ōpōtiki County RSA"
+    ],
+    "club": true,
+    "club_type": "Club - RSA"
+   }
+  ],
+  "Ōtorohanga District": [
+   {
+    "society": "Otorohanga Club Incorporated",
+    "venues": 1,
+    "venue_names": [
+     "Otorohanga Club"
+    ],
+    "club": true,
+    "club_type": "Club - Chartered"
+   },
+   {
+    "society": "Pub Charity Limited",
+    "venues": 1,
+    "venue_names": [
+     "Kawhia Hotel"
+    ]
+   }
+  ]
+ }
+}

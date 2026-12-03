@@ -1,0 +1,62 @@
+# National funder register
+
+One record per fund, for every part of New Zealand. Each regional email is built from the records whose `areas` include that region's districts, so a fund is researched and re-checked once, not once per newsletter.
+
+This folder is in a public repository. It holds facts about public funds only. No subscriber details, no staff names or personal emails, no business plans.
+
+## Files
+
+- `gaming-societies.json` and `gaming-societies-by-district.json`: the gaming trusts, and which ones have venues in each district (from the Department of Internal Affairs venue list).
+- `national-and-regional.json`: Lottery, COGS, community trusts, energy trusts, regional sports trusts and other funders that cover more than one district.
+- `councils-<cluster>.json`: council funds and local trusts, grouped by cluster of districts.
+
+## Record shape
+
+```json
+{
+  "id": "short-unique-kebab-case",
+  "funder": "Who gives the money",
+  "fund": "Name of the fund or round",
+  "type": "gaming-trust | council | community-trust | government | energy-trust | sports-trust | foundation | other",
+  "areas": ["Territorial authority names exactly as in districts.json, or NZ for the whole country"],
+  "area_note": "Plain words on where a group must be, for example near one of its venues",
+  "who_can_apply": "Plain words. Say if individuals or schools are excluded",
+  "amounts": "Typical or maximum grant if the page states it, else null",
+  "schedule": {
+    "kind": "fixed-dates | monthly | open-all-year | closed | unknown",
+    "pattern": "For example: closes on the 20th of each month. Else null",
+    "next_closes": [{ "date": "YYYY-MM-DD", "time": "5pm or null", "label": "round 3 or null" }]
+  },
+  "apply_url": "The most direct official page for applying",
+  "source_url": "The official page where the date or pattern is stated",
+  "source_quote": "Up to 15 words copied from that page that state the date or pattern",
+  "checked_on": "YYYY-MM-DD",
+  "confidence": "verified | partly | unverified",
+  "notes": "Anything a volunteer should know, or why something could not be verified",
+  "dispute": "Optional. Set to a short reason when two checks disagree. The fund is held out of every draft until this is removed"
+}
+```
+
+## Rules
+
+1. Official sources only: the funder's own website, its application portal, or a government page. Never a news story, a blog or another directory.
+2. Never guess. If a date, amount or area is not stated on an official page you read yourself, leave it null and say so in `notes`. A missing fact is fine. A wrong one is not.
+3. `confidence` is `verified` only when you loaded the official page and read the date or pattern on it. `partly` when the fund is real but the date could not be read. `unverified` when the page would not load.
+4. Dates are New Zealand dates. Check the weekday if the page gives one.
+5. No named staff and no personal email addresses. A generic address such as grants@ is fine in `notes` only if the page publishes it.
+6. No en or em dashes in any text. Māori place names carry their macrons (Whangārei, Ōpōtiki, Taupō, Kāpiti, Manawatū).
+7. A record is only used in a draft if `checked_on` is within 7 days of the build date. Older records are held back, so re-reading the page and updating `checked_on` is the weekly job.
+8. Closed funds still get a record (`kind: closed`) with when they are expected to reopen if the page says.
+
+## Building the drafts
+
+```
+node _ops/register/build.mjs --check              check every record against the rules above
+node _ops/register/build.mjs --date 2026-12-07    build drafts for that send date
+```
+
+The build writes to `_ops/register/_build/` (not kept in git): a draft issue, three taste cards and a draft Facebook post for each edition, plus `coverage.md` (which editions have enough checked funds) and `problems.md`.
+
+Always build for the send date, not the day you run it, so nothing that closes before the email goes out is listed.
+
+Drafts are drafts. Nothing here sends an email or posts anywhere. An editor reads each draft, writes the tip, and the owner says yes before anything goes out.

@@ -3,3 +3,5 @@ _qa-output/
 .env
 .env.*
 node_modules/
+
+_ops/register/_build/
