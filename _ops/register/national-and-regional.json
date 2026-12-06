@@ -1697,6 +1697,9 @@
       "Waikato District"
     ],
     "area_note": "Auckland and Northland. Southern boundary runs from Port Waikato Head along the Waikato and Whangamarino Rivers and Mangatangi Stream to Miranda, so the northern tip of Waikato District (for example Tuakau and Pōkeno) is inside. Groups outside can apply only if the work directly benefits Auckland or Northland.",
+    "edge_only": {
+      "Waikato District": "groups in the northern tip of Waikato District (for example Tuakau and Pōkeno), or work that directly benefits Auckland or Northland"
+    },
     "who_can_apply": "Not-for-profit groups and impact-led organisations doing charitable work. Unregistered groups can apply under a registered umbrella organisation. Individuals cannot apply.",
     "amounts": "Up to $25,000",
     "schedule": {
@@ -1725,6 +1728,9 @@
       "Waikato District"
     ],
     "area_note": "Auckland and Northland. Southern boundary runs from Port Waikato Head along the Waikato and Whangamarino Rivers and Mangatangi Stream to Miranda, so the northern tip of Waikato District (for example Tuakau and Pōkeno) is inside. Groups outside can apply only if the work directly benefits Auckland or Northland.",
+    "edge_only": {
+      "Waikato District": "groups in the northern tip of Waikato District (for example Tuakau and Pōkeno), or work that directly benefits Auckland or Northland"
+    },
     "who_can_apply": "Not-for-profit groups and impact-led organisations doing charitable work. Individuals cannot apply.",
     "amounts": "More than $25,000",
     "schedule": {
@@ -1753,6 +1759,9 @@
       "Waikato District"
     ],
     "area_note": "Auckland and Northland. Southern boundary runs from Port Waikato Head along the Waikato and Whangamarino Rivers and Mangatangi Stream to Miranda, so the northern tip of Waikato District (for example Tuakau and Pōkeno) is inside. Groups outside can apply only if the work directly benefits Auckland or Northland.",
+    "edge_only": {
+      "Waikato District": "groups in the northern tip of Waikato District (for example Tuakau and Pōkeno), or work that directly benefits Auckland or Northland"
+    },
     "who_can_apply": "Not-for-profit community organisations with well-advanced building projects (feasibility study, consents, designs, fundraising plan). Full applications by invitation after the EOI stage.",
     "amounts": "Requests over $100,000 for new community buildings or major renovations",
     "schedule": {
@@ -2325,6 +2334,10 @@
       "Whanganui District"
     ],
     "area_note": "Taranaki. The legislated boundary runs from Mōkau in the north to Tahora in the east and Nukumaru in the south, so it reaches the Mōkau end of Waitomo District and the Waitotara and Nukumaru area of Whanganui District. Groups in the rest of Waitomo and Whanganui districts are outside; check with Toi Foundation if near the edge.",
+    "edge_only": {
+      "Waitomo District": "groups at the Mōkau end of Waitomo District",
+      "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
+    },
     "who_can_apply": "Charities, incorporated societies, schools and kura, and non-constituted groups with a formal structure. Schools have lower caps and exclusions (for example carparks, staff areas).",
     "amounts": "Annual grants from $600. Capital grants up to $30,000 (ECE, primary), $60,000 (secondary, community impact), over $60,000 for significant regional impact. Programme and Event grants up to $30,000 (ECE, primary), $40,000 (secondary), $60,000 (community impact).",
     "schedule": {
@@ -2359,6 +2372,10 @@
       "Whanganui District"
     ],
     "area_note": "Taranaki. The legislated boundary runs from Mōkau in the north to Tahora in the east and Nukumaru in the south, so it reaches the Mōkau end of Waitomo District and the Waitotara and Nukumaru area of Whanganui District. Groups in the rest of Waitomo and Whanganui districts are outside; check with Toi Foundation if near the edge.",
+    "edge_only": {
+      "Waitomo District": "groups at the Mōkau end of Waitomo District",
+      "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
+    },
     "who_can_apply": "Individuals living in the region (or studying elsewhere with parents in the region) selected to represent New Zealand, a national development squad, or iwi or tribal waka of Taranaki. Not for managers, coaches or chaperones.",
     "amounts": "Small set maximums by event type (see the fund policy table)",
     "schedule": {
@@ -2393,6 +2410,10 @@
       "Whanganui District"
     ],
     "area_note": "Taranaki. The legislated boundary runs from Mōkau in the north to Tahora in the east and Nukumaru in the south, so it reaches the Mōkau end of Waitomo District and the Waitotara and Nukumaru area of Whanganui District. Groups in the rest of Waitomo and Whanganui districts are outside; check with Toi Foundation if near the edge.",
+    "edge_only": {
+      "Waitomo District": "groups at the Mōkau end of Waitomo District",
+      "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
+    },
     "who_can_apply": "Not-for-profit organisations seeking to seed or scale a new initiative aligned to Toi's focus areas. Must meet the Foundation first.",
     "amounts": "Indicative amounts up to and over $60,000 (per fund policy)",
     "schedule": {
@@ -2420,6 +2441,10 @@
       "Whanganui District"
     ],
     "area_note": "Taranaki. The legislated boundary runs from Mōkau in the north to Tahora in the east and Nukumaru in the south, so it reaches the Mōkau end of Waitomo District and the Waitotara and Nukumaru area of Whanganui District. Groups in the rest of Waitomo and Whanganui districts are outside; check with Toi Foundation if near the edge.",
+    "edge_only": {
+      "Waitomo District": "groups at the Mōkau end of Waitomo District",
+      "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
+    },
     "who_can_apply": "Not-for-profit organisations invited to apply, for large-scale multi-year partnerships with regional or sector-wide impact. Not for general community projects.",
     "amounts": null,
     "schedule": {
@@ -2447,6 +2472,10 @@
       "Whanganui District"
     ],
     "area_note": "Taranaki. The legislated boundary runs from Mōkau in the north to Tahora in the east and Nukumaru in the south, so it reaches the Mōkau end of Waitomo District and the Waitotara and Nukumaru area of Whanganui District. Groups in the rest of Waitomo and Whanganui districts are outside; check with Toi Foundation if near the edge.",
+    "edge_only": {
+      "Waitomo District": "groups at the Mōkau end of Waitomo District",
+      "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
+    },
     "who_can_apply": "Grassroots and under-represented community leaders; see the Te Aho Poutiaki Fund Policy.",
     "amounts": null,
     "schedule": {
@@ -2475,6 +2504,10 @@
       "Whanganui District"
     ],
     "area_note": "Taranaki. The legislated boundary runs from Mōkau in the north to Tahora in the east and Nukumaru in the south, so it reaches the Mōkau end of Waitomo District and the Waitotara and Nukumaru area of Whanganui District. Groups in the rest of Waitomo and Whanganui districts are outside; check with Toi Foundation if near the edge.",
+    "edge_only": {
+      "Waitomo District": "groups at the Mōkau end of Waitomo District",
+      "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
+    },
     "who_can_apply": "Organisations seeking impact investment (loans) linked to housing, education, employment or environment.",
     "amounts": null,
     "schedule": {

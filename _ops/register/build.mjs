@@ -87,6 +87,13 @@ for (const rec of records) {
   if (rec.confidence && !CONF.has(rec.confidence)) note('error', rec, `Unknown confidence "${rec.confidence}"`);
   if (!Array.isArray(rec.areas) || !rec.areas.length) note('error', rec, 'areas is empty');
   else for (const area of rec.areas) if (area !== 'NZ' && !knownDistricts.has(area)) note('error', rec, `Area "${area}" is not a district name from districts.json`);
+  if (rec.edge_only != null) {
+    if (typeof rec.edge_only !== 'object' || Array.isArray(rec.edge_only)) note('error', rec, 'edge_only must pair district names with plain words');
+    else for (const [district, words] of Object.entries(rec.edge_only)) {
+      if (!Array.isArray(rec.areas) || !rec.areas.includes(district)) note('error', rec, `edge_only names "${district}", which is not in areas`);
+      if (typeof words !== 'string' || !words.trim()) note('error', rec, `edge_only for "${district}" needs plain words on who is inside`);
+    }
+  }
   const sched = rec.schedule;
   if (!sched || !KINDS.has(sched.kind)) note('error', rec, 'schedule.kind is missing or unknown');
   else {
@@ -212,7 +219,10 @@ for (const [slug, edition] of Object.entries(editions)) {
     const next = dates[0];
     // How long since the funder's page was last read, counted from the real day, not the issue's date.
     const age = isDate(rec.checked_on || '') ? Math.round((toMs(baseDate) - toMs(rec.checked_on)) / DAY) : 999;
-    const item = { rec, next, after: dates[1], venues: venuesFor(rec, districts), age, hold: age > STALE_DAYS || Boolean(rec.dispute) };
+    // A fund that reaches only a corner of this edition (every district of ours it names is in edge_only) is listed with those words, and never as a teaser.
+    const named = rec.areas.includes('NZ') ? [] : districts.filter((d) => rec.areas.includes(d));
+    const edge = rec.edge_only && named.length && named.every((d) => rec.edge_only[d]) ? listWords(named.map((d) => rec.edge_only[d])) : '';
+    const item = { rec, next, after: dates[1], venues: venuesFor(rec, districts), age, edge, hold: age > STALE_DAYS || Boolean(rec.dispute) };
     if (next && daysFromToday(next.date) <= 6) thisWeek.push(item);
     else if (next && daysFromToday(next.date) <= SOON_DAYS) soon.push(item);
     else if (next) later.push(item);
@@ -239,6 +249,7 @@ for (const [slug, edition] of Object.entries(editions)) {
       const total = item.venues.reduce((n, v) => n + v.venues, 0);
       return `For groups near its gaming venues (${districts.length > 1 ? listWords(parts) : total + ' in ' + shortArea(districts[0])}). `;
     }
+    if (item.edge) return sentence('Only for ' + item.edge) + ' ';
     return item.rec.area_note ? sentence(item.rec.area_note) + ' ' : '';
   };
   const closeLine = (close) => `${shortDate(close.date)}${close.time ? ', ' + close.time : ''}`;
@@ -252,7 +263,7 @@ for (const [slug, edition] of Object.entries(editions)) {
     const flag = (rec.dispute ? warn('in dispute, leave out until settled') : '') + (item.age > STALE_DAYS ? warn(`last checked ${rec.checked_on}, re-read the funder page before sending`) : '') + (rec.confidence === 'partly' ? warn('only partly verified, check before sending') : '');
     return `<div class="g"><b>${esc(title(rec))}</b>${dateHtml}${flag}<p>${esc(sayOnce(bits.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim()))} <a href="${esc(link(rec))}">Details</a></p></div>`;
   };
-  const oneLine = (item) => `<div class="g"><p>${esc(title(item.rec))} closes ${esc(daysFromToday(item.next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(item.next))}. <a href="${esc(link(item.rec))}">Details</a></p></div>`;
+  const oneLine = (item) => `<div class="g"><p>${esc(title(item.rec))} closes ${esc(daysFromToday(item.next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(item.next))}.${item.edge ? ' ' + esc(sentence('Only for ' + item.edge)) : ''} <a href="${esc(link(item.rec))}">Details</a></p></div>`;
   const section = (heading, body) => body.length ? `<div class="s"><h2>${heading}</h2>\n${body.join('\n')}\n</div>\n` : '';
   const day = edition.day || 'Monday';
   const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(edition.name)} Funding (draft)</title>
@@ -270,10 +281,10 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
 </div></body></html>
 `;
 
-  const taste = [...thisWeek, ...soon, ...later].filter((i) => daysFromToday(i.next.date) >= 1 && i.rec.confidence === 'verified' && !i.hold && String(link(i.rec) || '').startsWith('https://')).slice(0, 3)
+  const taste = [...thisWeek, ...soon, ...later].filter((i) => daysFromToday(i.next.date) >= 1 && i.rec.confidence === 'verified' && !i.hold && !i.edge && String(link(i.rec) || '').startsWith('https://')).slice(0, 3)
     .map((i) => ({ title: title(i.rec), closes: shortDate(i.next.date), url: link(i.rec), closes_iso: i.next.date }));
 
-  const fbItems = [...thisWeek, ...soon].filter((i) => i.rec.confidence === 'verified' && !i.hold).slice(0, 5);
+  const fbItems = [...thisWeek, ...soon].filter((i) => i.rec.confidence === 'verified' && !i.hold && !i.edge).slice(0, 5);
   const facebook = fbItems.length ? [
     `Grant deadlines coming up for ${edition.name} clubs and community groups:`,
     '',
@@ -288,12 +299,13 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
 
   // Closing dates that are safe to quote to a group, with the districts each one suits.
   // A gaming trust suits only the districts where it has venues; anything else suits the districts it names (or all of them if national).
+  // A district the fund only reaches a corner of (edge_only) is left out, so nobody is told about a fund they cannot use.
   const deadlines = [...thisWeek, ...soon, ...later]
-    .filter((i) => i.rec.confidence === 'verified' && !i.hold && String(link(i.rec) || '').startsWith('https://'))
+    .filter((i) => i.rec.confidence === 'verified' && !i.hold && !i.edge && String(link(i.rec) || '').startsWith('https://'))
     .map((i) => ({
       id: i.rec.id, title: title(i.rec), type: i.rec.type, closes_iso: i.next.date, closes: closeLine(i.next), url: link(i.rec),
       fund: i.rec.fund, who: i.rec.who_can_apply || '', national: i.rec.areas.includes('NZ'),
-      districts: i.rec.type === 'gaming-trust' ? i.venues.map((v) => v.district) : districts.filter((d) => i.rec.areas.includes('NZ') || i.rec.areas.includes(d)),
+      districts: i.rec.type === 'gaming-trust' ? i.venues.map((v) => v.district) : districts.filter((d) => i.rec.areas.includes('NZ') || (i.rec.areas.includes(d) && !(i.rec.edge_only && i.rec.edge_only[d]))),
     }));
 
   outputs.push({ slug, html, taste, facebook, deadlines });

@@ -20,6 +20,7 @@ This folder is in a public repository. It holds facts about public funds only. N
   "type": "gaming-trust | council | community-trust | government | energy-trust | sports-trust | foundation | other",
   "areas": ["Territorial authority names exactly as in districts.json, or NZ for the whole country"],
   "area_note": "Plain words on where a group must be, for example near one of its venues",
+  "edge_only": { "Optional. A district from areas that the fund only reaches a corner of": "Plain words on who is inside, for example: groups at the Mōkau end of Waitomo District" },
   "who_can_apply": "Plain words. Say if individuals or schools are excluded",
   "amounts": "Typical or maximum grant if the page states it, else null",
   "schedule": {
