@@ -22,6 +22,7 @@ This folder is in a public repository. It holds facts about public funds only. N
   "area_note": "Plain words on where a group must be, for example near one of its venues",
   "edge_only": { "Optional. A district from areas that the fund only reaches a corner of": "Plain words on who is inside, for example: groups at the Mōkau end of Waitomo District" },
   "who_can_apply": "Plain words. Say if individuals or schools are excluded",
+  "leave_out": "Optional. A short reason this fund never goes in an email, for example: by invitation only, or: a loan, not a grant. The record is still kept and re-checked",
   "amounts": "Typical or maximum grant if the page states it, else null",
   "schedule": {
     "kind": "fixed-dates | monthly | open-all-year | closed | unknown",
@@ -48,6 +49,8 @@ This folder is in a public repository. It holds facts about public funds only. N
 6. No en or em dashes in any text. Māori place names carry their macrons (Whangārei, Ōpōtiki, Taupō, Kāpiti, Manawatū).
 7. A record is only used in a draft if `checked_on` is within 7 days of the build date. Older records are held back, so re-reading the page and updating `checked_on` is the weekly job.
 8. Closed funds still get a record (`kind: closed`) with when they are expected to reopen if the page says.
+9. A closing time (`time`) is printed only when `source_quote` states it, because those quoted words are what the weekly re-check re-reads. If the page gives a time, quote the words that say so. If it gives none, leave `time` null.
+10. Gaming trusts are described by the districts where they have venues, with "check its venue list". Venue counts are not printed.
 
 ## Building the drafts
 
