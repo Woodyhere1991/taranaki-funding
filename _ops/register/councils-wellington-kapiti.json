@@ -278,6 +278,7 @@
     ],
     "area_note": "Arts organisations working in Pōneke.",
     "who_can_apply": "By invitation only, to arts organisations with a strong track record.",
+    "leave_out": "by invitation only",
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",

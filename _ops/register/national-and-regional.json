@@ -1935,6 +1935,7 @@
     ],
     "area_note": "Trust Waikato's 1964 legislated boundary covering Thames-Coromandel, Hauraki, Matamata-Piako, Waipā, Waikato, South Waikato, Waitomo, Ōtorohanga and Ruapehu districts and Hamilton City. The far north of Waikato District (Tuakau and Pōkeno area) is in Foundation North's area instead; check the boundary map on the Trust Waikato site for edge areas. Groups based outside can apply if they deliver services inside the boundary.",
     "who_can_apply": "By invitation. Large-scale, often collaborative projects aiming for transformational change where need is greatest. Contact the Grants Team first.",
+    "leave_out": "by invitation only",
     "amounts": null,
     "schedule": {
       "kind": "open-all-year",
@@ -2446,6 +2447,7 @@
       "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
     },
     "who_can_apply": "Not-for-profit organisations invited to apply, for large-scale multi-year partnerships with regional or sector-wide impact. Not for general community projects.",
+    "leave_out": "by invitation only",
     "amounts": null,
     "schedule": {
       "kind": "open-all-year",
@@ -2509,6 +2511,7 @@
       "Whanganui District": "groups in the Waitotara and Nukumaru area of Whanganui District"
     },
     "who_can_apply": "Organisations seeking impact investment (loans) linked to housing, education, employment or environment.",
+    "leave_out": "a loan, not a grant",
     "amounts": null,
     "schedule": {
       "kind": "open-all-year",
@@ -2693,6 +2696,7 @@
     ],
     "area_note": "Formally constituted groups serving one or more of Rātā's four funding regions.",
     "who_can_apply": "Formally constituted groups able to borrow and service a secured loan. A loan, not a grant; must be repaid.",
+    "leave_out": "a loan, not a grant",
     "amounts": "Loans typically up to $1 million, generally up to five years",
     "schedule": {
       "kind": "open-all-year",
@@ -2877,6 +2881,7 @@
     ],
     "area_note": "Mid and South Canterbury.",
     "who_can_apply": "By invitation only.",
+    "leave_out": "by invitation only",
     "amounts": null,
     "schedule": {
       "kind": "closed",
@@ -3049,6 +3054,7 @@
     ],
     "area_note": "Otago.",
     "who_can_apply": "Social service agencies, by invitation only.",
+    "leave_out": "by invitation only",
     "amounts": null,
     "schedule": {
       "kind": "closed",
@@ -3225,6 +3231,7 @@
     ],
     "area_note": "Otago region.",
     "who_can_apply": "Well-established organisations, by invitation only.",
+    "leave_out": "by invitation only",
     "amounts": null,
     "schedule": {
       "kind": "closed",
@@ -3503,6 +3510,7 @@
     ],
     "area_note": "Southland, Wakatipu (Queenstown-Lakes) and West Otago (Clutha) only.",
     "who_can_apply": "Non-profit legal entities. Individuals excluded.",
+    "leave_out": "a loan, not a grant",
     "amounts": null,
     "schedule": {
       "kind": "closed",

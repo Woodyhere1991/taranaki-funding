@@ -17,6 +17,7 @@
 //   <edition>.taste.json     the three cards for the sign-up page
 //   <edition>.facebook.txt   draft Facebook post
 //   <edition>.deadlines.json  every verified, freshly checked closing date, with the districts it suits (used for invite emails)
+//   <edition>.deadlines.md    a plain research sheet of every usable fund, for writing or checking an issue by hand
 //
 // Drafts are drafts. An editor reads them before anything is sent or posted.
 
@@ -67,6 +68,13 @@ for (const file of readdirSync(here).filter((f) => f.endsWith('.json') && !SKIP.
 
 // ---------- check ----------
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + 'T00:00:00Z')) && new Date(s + 'T00:00:00Z').toISOString().slice(0, 10) === s;
+// A closing time is printed only when the funder's own quoted words state it ("5pm", "5.00 pm" and "5 p.m." all count as the same time).
+// The weekly re-check re-reads those words on the funder's page, so a quoted time stays true. A time nobody can point to is left out.
+const flatTime = (s) => String(s || '').toLowerCase().replace(/([ap])\.m\.?/g, '$1m').replace(/\s+/g, '').replace(/\./g, ':').replace(/:00(?=[ap]m)/g, '');
+const timeOnPage = (rec, time) => {
+  const t = flatTime(time).replace(/[^a-z0-9:]/g, '');
+  return Boolean(t) && new RegExp('(^|[^0-9:])' + t).test(flatTime(rec.source_quote));
+};
 const strings = (value, out = []) => {
   if (typeof value === 'string') out.push(value);
   else if (Array.isArray(value)) value.forEach((v) => strings(v, out));
@@ -87,6 +95,7 @@ for (const rec of records) {
   if (rec.confidence && !CONF.has(rec.confidence)) note('error', rec, `Unknown confidence "${rec.confidence}"`);
   if (!Array.isArray(rec.areas) || !rec.areas.length) note('error', rec, 'areas is empty');
   else for (const area of rec.areas) if (area !== 'NZ' && !knownDistricts.has(area)) note('error', rec, `Area "${area}" is not a district name from districts.json`);
+  if (rec.leave_out != null && (typeof rec.leave_out !== 'string' || !rec.leave_out.trim())) note('error', rec, 'leave_out must be a short reason in plain words');
   if (rec.edge_only != null) {
     if (typeof rec.edge_only !== 'object' || Array.isArray(rec.edge_only)) note('error', rec, 'edge_only must pair district names with plain words');
     else for (const [district, words] of Object.entries(rec.edge_only)) {
@@ -100,6 +109,7 @@ for (const rec of records) {
     if (sched.next_closes != null && !Array.isArray(sched.next_closes)) note('error', rec, 'schedule.next_closes must be a list');
     for (const close of sched.next_closes || []) {
       if (!close || !isDate(close.date || '')) note('error', rec, `Bad closing date "${close && close.date}"`);
+      else if (close.time && close.date >= today && !timeOnPage(rec, close.time)) note('warn', rec, `Closing time "${close.time}" is not in source_quote, so issues leave the time out. Quote the words that state it to bring it back`);
     }
     if (sched.kind === 'fixed-dates' && !(sched.next_closes || []).some((c) => c.date >= today)) note('warn', rec, 'fixed-dates but no closing date from today on');
   }
@@ -211,11 +221,13 @@ for (const [slug, edition] of Object.entries(editions)) {
   const publishThis = publish && page.live && page.issue === 'register' && (!only || only.includes(slug));
   today = publishThis ? nextSendDay(edition.day) : baseDate;
   const mine = records.filter((r) => Array.isArray(r.areas) && r.areas.some((a) => a === 'NZ' || districts.includes(a)));
-  const usable = mine.filter((r) => r.confidence !== 'unverified' && r.schedule && KINDS.has(r.schedule.kind));
+  // leave_out: a fund readers cannot simply apply to (by invitation only, or a loan) is kept in the register but never listed.
+  const usable = mine.filter((r) => r.confidence !== 'unverified' && !r.leave_out && r.schedule && KINDS.has(r.schedule.kind));
   const thisWeek = [], soon = [], later = [], open = [], left = [];
 
   for (const rec of usable) {
-    const dates = (rec.schedule.next_closes || []).filter((c) => c && isDate(c.date || '') && c.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+    const dates = (rec.schedule.next_closes || []).filter((c) => c && isDate(c.date || '') && c.date >= today).sort((a, b) => a.date.localeCompare(b.date))
+      .map((c) => (c.time && !timeOnPage(rec, c.time) ? { ...c, time: null } : c));
     const next = dates[0];
     // How long since the funder's page was last read, counted from the real day, not the issue's date.
     const age = isDate(rec.checked_on || '') ? Math.round((toMs(baseDate) - toMs(rec.checked_on)) / DAY) : 999;
@@ -244,11 +256,8 @@ for (const [slug, edition] of Object.entries(editions)) {
 
   // ----- draft issue -----
   const where = (item) => {
-    if (item.venues.length) {
-      const parts = item.venues.map((v) => `${v.venues} in ${shortArea(v.district)}`);
-      const total = item.venues.reduce((n, v) => n + v.venues, 0);
-      return `For groups near its gaming venues (${districts.length > 1 ? listWords(parts) : total + ' in ' + shortArea(districts[0])}). `;
-    }
+    // No venue counts: they change, and nobody can re-check them each week. The districts come from the DIA venue list.
+    if (item.venues.length) return `For groups near its gaming venues in ${listWords(item.venues.map((v) => shortArea(v.district)))}; check its venue list. `;
     if (item.edge) return sentence('Only for ' + item.edge) + ' ';
     return item.rec.area_note ? sentence(item.rec.area_note) + ' ' : '';
   };
@@ -308,13 +317,24 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
       districts: i.rec.type === 'gaming-trust' ? i.venues.map((v) => v.district) : districts.filter((d) => i.rec.areas.includes('NZ') || (i.rec.areas.includes(d) && !(i.rec.edge_only && i.rec.edge_only[d]))),
     }));
 
-  outputs.push({ slug, html, taste, facebook, deadlines });
+  // A plain research sheet for whoever writes or checks this edition by hand: every usable fund, its dates,
+  // the funder's own quoted words and the day they were last read.
+  const sheetLine = (i) => `- ${title(i.rec)} | ${i.next ? `closes ${closeLine(i.next)}${i.after ? ', then ' + closeLine(i.after) : ''}` : (i.rec.schedule.pattern || i.rec.schedule.kind)} | ${i.rec.confidence}${i.hold ? ', HELD BACK' : ''}, read ${i.rec.checked_on}${i.edge ? ` | only for ${i.edge}` : ''} | "${i.rec.source_quote || 'no quote'}" | ${link(i.rec)}`;
+  const sheetPart = (heading, items) => items.length ? [`## ${heading}`, '', ...items.map(sheetLine), ''] : [];
+  const sheet = [`# ${edition.name}: deadlines from the register`, '',
+    `Built for ${longDate(today)}. Each line: fund | next closing dates | how sure, and the day the funder's page was last read | the funder's own words | the page. A closing time is shown only when the quoted words state it. HELD BACK means it was not re-read this week or is in dispute, so do not use it.`, '',
+    ...sheetPart('Closing this week', thisWeek), ...sheetPart('Closing soon', soon), ...sheetPart('Coming up', later), ...sheetPart('Open now', open)].join('\n');
+
+  outputs.push({ slug, html, taste, facebook, deadlines, sheet });
 
   // ----- published issue: the public sample page, which is also the email -----
   if (publishThis) {
     // A fund goes in only when it is verified, freshly checked, and its link is a secure (https) one that will work from an inbox.
     const good = (i) => !i.hold && i.rec.confidence === 'verified' && String(link(i.rec) || '').startsWith('https://');
     const closing = [...thisWeek, ...soon].filter(good);
+    const closingWeek = thisWeek.filter(good);
+    const closingLocal = closing.filter((i) => reach(i) < 2);
+    const closingNational = closing.filter((i) => reach(i) === 2);
     const openLocal = open.filter((i) => good(i) && reach(i) < 2);
     const openNational = open.filter((i) => good(i) && reach(i) === 2);
     const coming = later.filter(good).slice(0, 12);
@@ -341,7 +361,8 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
 <!--sample-only--><div class="sp"><b>This is a sample of the weekly email.</b> Some dates in it may have passed. <a href="./">Get this week's list free</a></div><!--/sample-only-->
 <div class="h"><h1>${esc(brand)}</h1><p>${esc(longDate(today))} &middot; Free weekly email for ${esc(edition.name)} clubs, schools, marae and community groups<br>${esc(page.covers)}</p></div>
 <div class="s"><p style="margin:0;font-size:15px;line-height:1.5">Kia ora! Here are the funding rounds closing soon and open now for ${esc(edition.name)} groups. Each entry links to the funder, so you can check the details and apply.</p></div>
-${section('Closing soon', closing.map((i) => entry(i, true)))}${section('Open now', openLocal.map((i) => entry(i, false)))}${section('Open all year, anywhere in New Zealand', openNational.map(compact))}${section('Coming up', coming.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">${esc(tip)}</div></div>
+${section('Closing this week', closingWeek.map(oneLine))}${section('Closing soon', closingLocal.map((i) => entry(i, true)))}${section('Closing soon, anywhere in New Zealand', closingNational.map((i) => entry(i, true)))}${section('Open now', openLocal.map((i) => entry(i, false)))}${section('Open all year, anywhere in New Zealand', openNational.map(compact))}${section('Coming up', coming.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">${esc(tip)}</div></div>
+<!--email-only <div class="s" style="text-align:center;font-size:15px">Know a fund we missed, or spotted something wrong? Just hit reply and tell us. Thank you!</div> -->
 <div class="s" style="text-align:center;font-size:15px"><b>Know a club treasurer or secretary?</b> Forward this to them, or share the signup link: <a href="${pageUrl}">${pageUrl}</a></div>
 <!--sample-only--><div class="cta"><a href="./">Sign up for the free ${edition.day} email</a></div><!--/sample-only-->
 <div class="f"><p><b>Please check with the funder.</b> Dates and criteria can change without notice. Always confirm on the funder's own website before you apply. This email is a free guide only and isn't linked to any funder.</p>
@@ -374,6 +395,7 @@ if (!checkOnly) {
     writeFileSync(join(out, `${o.slug}.taste.json`), JSON.stringify(o.taste, null, 2) + '\n');
     writeFileSync(join(out, `${o.slug}.facebook.txt`), o.facebook);
     writeFileSync(join(out, `${o.slug}.deadlines.json`), JSON.stringify(o.deadlines, null, 2) + '\n');
+    writeFileSync(join(out, `${o.slug}.deadlines.md`), o.sheet);
   }
   writeFileSync(join(out, 'coverage.md'), [
     `# Register coverage, built for ${today}`, '',
