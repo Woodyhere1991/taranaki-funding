@@ -444,22 +444,16 @@
     "amounts": "Remaining 2026/27 funds per board: Eltham-Kaponga $13,244, Pātea $22,045, Taranaki Coastal $21,126, Te Hāwera $14,302",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Several closing dates a year set by the boards",
-      "next_closes": [
-        {
-          "date": "2026-12-26",
-          "time": null,
-          "label": "ward boards"
-        }
-      ]
+      "pattern": "Up to eight rounds a year. Applications are accepted throughout the year.",
+      "next_closes": []
     },
     "apply_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
     "source_quote": "Friday 26 December 2026",
     "checked_on": "2026-12-06",
     "confidence": "partly",
-    "notes": "WEEKDAY MISMATCH: the page says \"Friday 26 December 2026\" but 26 December 2026 is a Saturday. Confirm with the council (funding@stdc.govt.nz) before listing. All 2026 district-wide closing dates (last 6 November 2026) have passed; 2027 dates not yet published. Application forms are Word or PDF files on the page.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Read on 6 December 2026. The council page still lists Friday 26 December 2026 as a ward-board closing date, but 26 December 2026 is a Saturday, so that date is not recorded as a close. The other 2026 ward-board dates on the page were Fridays and have passed. The district-wide list includes Friday 24 August 2026, which is a Monday, and Friday 6 November 2026, which has passed. 2027 dates are not published. The page also says applications are accepted throughout the year and closing dates for each round are listed on the application forms. Confirm the next close with the council (funding@stdc.govt.nz) or the forms before listing a date.",
+    "checked_how": "manual read of the official council page on 2026-12-06. The Friday 26 December 2026 line is still on the page. 26 December 2026 is a Saturday, so that date is not listed as a close."
   },
   {
     "id": "stdc-creative-communities",

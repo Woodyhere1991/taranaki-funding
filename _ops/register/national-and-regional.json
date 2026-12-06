@@ -5217,32 +5217,32 @@
   {
     "id": "companion-animals-trust-awards",
     "funder": "Companion Animals Trust (Perpetual Guardian is custodian)",
-    "fund": "Community discretionary, microchipping, desexing and research awards",
+    "fund": "Desexing Project Award",
     "type": "other",
     "areas": [
       "NZ"
     ],
     "area_note": null,
-    "who_can_apply": "Projects that benefit the community and companion animal welfare or urban animal management.",
-    "amounts": null,
+    "who_can_apply": "A registered charity, incorporated society, or both, for a community desexing project in New Zealand.",
+    "amounts": "Up to $10,000 for a community desexing project, not including microchips and registrations",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Two rounds a year, closing 1 February and 1 July.",
+      "pattern": "Two rounds a year, closing 1 February and 1 July. No July 2026 round.",
       "next_closes": [
         {
           "date": "2027-02-01",
           "time": null,
-          "label": "February 2027 round"
+          "label": "Desexing award"
         }
       ]
     },
-    "apply_url": "https://www.nzcat.org.nz/",
+    "apply_url": "https://www.nzcat.org.nz/awards/desexing-project-award/",
     "source_url": "https://www.nzcat.org.nz/",
     "source_quote": "The award closing dates each year are 1 February & 1 July.",
     "checked_on": "2026-12-06",
     "confidence": "verified",
-    "notes": "On 3 December 2026 the site showed the desexing award open and the community discretionary, microchipping and research awards closed, so check which award types are open for the February round. Also listed on Perpetual Guardian's open grants page.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Read on 6 December 2026. The home page says Desexing award NOW OPEN, and the application form heading is Desexing Project Award - NOW OPEN. The community discretionary, microchipping and research awards are currently closed. The awards page says, due to funding constraints, we will not be offering a funding round in July 2026, and it labels the desexing award CLOSED JULY 2026. Closing dates on the home page are 1 February and 1 July each year, with no year printed, so the next 1 February is 1 February 2027. July 2027 is not listed. Also listed on Perpetual Guardian's open grants page.",
+    "checked_how": "manual read of the official home, awards and desexing award pages on 2026-12-06"
   },
   {
     "id": "perpetual-guardian-funding-hub",
