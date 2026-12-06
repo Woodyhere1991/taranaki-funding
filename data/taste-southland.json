@@ -1,11 +1,5 @@
 [
   {
-    "title": "Tū Manawa Active Aotearoa Project Fund",
-    "closes": "Fri 11 Dec",
-    "url": "https://www.activesouthland.co.nz/Funding-2/T-Manawa-Active-Aotearoa",
-    "closes_iso": "2026-12-11"
-  },
-  {
     "title": "The Trusts Community Foundation",
     "closes": "Fri 1 Jan 2027",
     "url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
@@ -16,5 +10,11 @@
     "closes": "Tue 5 Jan 2027",
     "url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
     "closes_iso": "2027-01-05"
+  },
+  {
+    "title": "ILT Foundation",
+    "closes": "Wed 13 Jan 2027",
+    "url": "https://www.iltfoundation.org.nz/funding/",
+    "closes_iso": "2027-01-13"
   }
 ]
