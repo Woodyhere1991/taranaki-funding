@@ -4,6 +4,17 @@
 //   second read something moved, or the page could not prove it -> a different AI model reads the page text
 //   page failed the page would not load                       -> left alone; it goes stale and is held out of drafts
 //
+// Three ways of reading a source, tried in this order:
+//   1. a plain fetch (and curl, for sites that turn Node away)
+//   2. a real browser (headless Chrome through Playwright), only for pages that come back almost empty
+//      because they fill themselves in with JavaScript
+//   3. for a PDF, the words are pulled out with pdftotext (it comes with Git for Windows)
+// A site that answers with a "prove you are human" check, a CAPTCHA or a firewall block is never pushed past.
+// Those funds stay as "page failed". What the re-check does instead is go slowly enough not to set the check off:
+// many councils share one web host, and that host starts asking "are you human?" when it gets a burst of requests.
+// So sites on the same host are read one page at a time with a pause between pages, and if a site still asks,
+// the re-check waits, tries that page once more, and then leaves the site alone.
+//
 // Nothing here guesses. A fund is only renewed when the words on the official page still back it up.
 // Anything unsure is left to go stale, and build.mjs keeps stale funds out of every draft.
 //
@@ -11,11 +22,18 @@
 //   node _ops/register/recheck.mjs --write            also renew checked_on for confirmed funds
 //   node _ops/register/recheck.mjs --write --gemini   also send the unsure ones to Gemini (Antigravity) for a second read
 //   node _ops/register/recheck.mjs --only wellington  only records whose file name or id contains this text
+//   node _ops/register/recheck.mjs --ids a,b,c        only the funds with exactly these ids
+//   node _ops/register/recheck.mjs --failed-last-run  only the funds whose page would not load in the last full run
+//   node _ops/register/recheck.mjs --no-browser       do not open a browser     --no-pdf   do not read PDFs
 //
 // Report: _ops/register/_build/recheck.md   Page copies: _ops/register/_snapshots/ (not in git)
+// A run on a chosen set of funds (--only, --ids, --failed-last-run) writes recheck-partial.md instead,
+// so it never wipes the report of the last full run.
 
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync, mkdtempSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { resolveCname } from 'node:dns/promises';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
@@ -28,17 +46,38 @@ const value = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : nu
 const WRITE = flag('--write');
 const GEMINI = flag('--gemini');
 const only = value('--only');
+const NO_BROWSER = flag('--no-browser');
+const NO_PDF = flag('--no-pdf');
 const today = value('--date') || new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
 const AGY = process.env.AGY_PATH || 'C:\\Users\\nakiw\\agy\\bin\\agy.exe';
 const NEAR_DAYS = 70; // every closing date this close must be found on the page
 
 const SKIP = new Set(['districts.json', 'gaming-societies-by-district.json', 'tips.json']);
 const files = readdirSync(here).filter((f) => f.endsWith('.json') && !SKIP.has(f)).sort();
+// A chosen set of funds: --ids a,b,c, or --failed-last-run (the funds the last full run could not load).
+let chosen = null;
+if (value('--ids')) chosen = new Set(value('--ids').split(',').map((s) => s.trim()).filter(Boolean));
+if (flag('--failed-last-run')) {
+  const last = join(here, '_build', 'recheck.json');
+  if (!existsSync(last)) { console.log(`Stopped: there is no last run to read (${last}). Run the full re-check first.`); process.exit(1); }
+  const failed = JSON.parse(readFileSync(last, 'utf8')).filter((r) => r.verdict === 'page failed').map((r) => r.id);
+  chosen = new Set([...(chosen || []), ...failed]);
+  console.log(`The last full run could not load the page for ${failed.length} funds. Trying those again.`);
+}
+const PARTIAL = Boolean(only || chosen);
 const data = {};
 const records = [];
 for (const file of files) {
   data[file] = JSON.parse(readFileSync(join(here, file), 'utf8').replace(/^\uFEFF/, ''));
-  for (const rec of data[file]) if (!only || file.includes(only) || String(rec.id).includes(only)) records.push({ rec, file });
+  for (const rec of data[file]) {
+    if (chosen && !chosen.has(String(rec.id))) continue;
+    if (!only || file.includes(only) || String(rec.id).includes(only)) records.push({ rec, file });
+  }
+}
+if (chosen) {
+  const known = new Set(records.map((r) => String(r.rec.id)));
+  const missing = [...chosen].filter((id) => !known.has(id));
+  if (missing.length && !only) console.log(`Not in the register, so skipped: ${missing.join(', ')}`);
 }
 
 // ---------- reading a page ----------
@@ -64,6 +103,18 @@ const flat = (s) => String(s || '').toLowerCase()
 const loose = (s) => flat(s).replace(/[^a-z0-9\u00c0-\u024f]+/g, ' ').trim();
 
 const BLOCKED = /just a moment|verify(ing)? (that )?you are (a )?human|prove you('|a)?re human|enable javascript and cookies|access denied|attention required|request unsuccessful|are you a robot|captcha/i;
+// Marks left in the code of a page by a firewall's "are you a person" test. Such a page often shows no words at all.
+const CHALLENGE = /_Incapsula_Resource|cf-chl|cf_chl_opt|challenge-platform|awsWafCookieDomainList|gokuProps|captcha-delivery|px-captcha|sucuri_cloudproxy|bm-verify|__imp_apg/i;
+const WHY_EMPTY = 'the page came back almost empty (it may need a real browser)';
+const WHY_HUMAN = 'the site asked for a human check';
+const WHY_PDF = 'it is a PDF or document, not a web page';
+// One rule for every way of reading a page. A human check is named first, so it is never mistaken for an empty page and retried in a browser.
+function readHtml(html) {
+  const text = pageText(html);
+  if (text.length < 4000 && BLOCKED.test(text.slice(0, 1500))) return { ok: false, why: WHY_HUMAN };
+  if (text.length < 300) return { ok: false, why: CHALLENGE.test(html) ? WHY_HUMAN : WHY_EMPTY };
+  return { ok: true, text };
+}
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 
 // Some council and government sites turn away Node's built-in fetch but answer curl, which ships with Windows.
@@ -76,11 +127,46 @@ function curlPage(url) {
         if (cut < 0) return resolve({ ok: false, why: 'the site could not be reached' });
         const [status, ...type] = stdout.slice(cut + 10).trim().split(' ');
         if (status !== '200') return resolve({ ok: false, why: `the site answered ${status}` });
-        if (/pdf|octet-stream|msword|officedocument/i.test(type.join(' '))) return resolve({ ok: false, why: 'it is a PDF or document, not a web page' });
-        const text = pageText(stdout.slice(0, cut));
-        if (text.length < 300) return resolve({ ok: false, why: 'the page came back almost empty (it may need a real browser)' });
-        if (BLOCKED.test(text.slice(0, 1500)) && text.length < 4000) return resolve({ ok: false, why: 'the site asked for a human check' });
-        resolve({ ok: true, text });
+        if (/pdf|octet-stream|msword|officedocument/i.test(type.join(' '))) return resolve({ ok: false, why: WHY_PDF, document: true });
+        resolve(readHtml(stdout.slice(0, cut)));
+      });
+  });
+}
+
+// ---------- reading a PDF ----------
+// pdftotext pulls the words out of a PDF. It comes with Git for Windows. Set PDFTOTEXT to point somewhere else.
+const PDFTOTEXT = [process.env.PDFTOTEXT, 'C:\\Program Files\\Git\\mingw64\\bin\\pdftotext.exe', 'C:\\Program Files (x86)\\Git\\mingw64\\bin\\pdftotext.exe'].find((p) => p && existsSync(p))
+  || (spawnSync('pdftotext', ['-v'], { windowsHide: true }).error ? null : 'pdftotext');
+const PDF_MAX = 30 * 1024 * 1024;
+let pdfDir = null; // a new, empty folder for downloaded PDFs, removed at the end
+function pdfFile(url) {
+  if (!pdfDir) pdfDir = mkdtempSync(join(tmpdir(), 'nzgrants-pdf-'));
+  return join(pdfDir, createHash('sha256').update(url).digest('hex').slice(0, 20) + '.pdf');
+}
+function pdfWords(file) {
+  if (!PDFTOTEXT) return { ok: false, why: 'it is a PDF, and the PDF reader (pdftotext) was not found on this computer' };
+  if (readFileSync(file).subarray(0, 1024).indexOf('%PDF-') < 0) return { ok: false, why: 'it is a document that is not a PDF, so it could not be read' };
+  const words = (mode) => {
+    const run = spawnSync(PDFTOTEXT, [...mode, '-enc', 'UTF-8', '-q', file, '-'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 60000, windowsHide: true });
+    if (run.error || run.status !== 0) return null;
+    // NFKC turns joined letters (the single "fi" character PDFs use) back into plain ones, so quotes still match.
+    return run.stdout.normalize('NFKC').replace(/\f/g, '\n').replace(/[ \t\r\v\u00a0]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
+  };
+  const text = words([]);
+  if (text === null) return { ok: false, why: 'the PDF could not be opened' };
+  if (text.length < 300) return { ok: false, why: 'the PDF has almost no words in it (it may be a scan)' };
+  // The same PDF read a second time row by row, so a line of a table (round, opens, closes) stays together as it is printed.
+  const rows = words(['-table']);
+  return { ok: true, text: rows ? `${text}\n\n${rows}` : text, how: 'pdf' };
+}
+// Used when Node's own fetch was turned away but curl got through to a PDF.
+function curlPdf(url) {
+  return new Promise((resolve) => {
+    const file = pdfFile(url);
+    execFile('curl', ['-s', '-L', '--compressed', '--max-time', '60', '--max-filesize', String(PDF_MAX), '-A', UA, '-o', file, '-w', '%{http_code}', url],
+      { encoding: 'utf8', windowsHide: true }, (err, stdout) => {
+        if (err || String(stdout).trim() !== '200' || !existsSync(file)) return resolve({ ok: false, why: 'the PDF could not be downloaded' });
+        resolve(pdfWords(file));
       });
   });
 }
@@ -92,11 +178,16 @@ async function fetchPage(url) {
     const res = await fetch(url, { redirect: 'follow', signal: ctrl.signal, headers: { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.5', 'Accept-Language': 'en-NZ,en;q=0.8' } });
     const type = res.headers.get('content-type') || '';
     if (!res.ok) return { ok: false, why: `the site answered ${res.status}` };
-    if (/pdf|octet-stream|msword|officedocument/i.test(type)) return { ok: false, why: 'it is a PDF or document, not a web page' };
-    const text = pageText(await res.text());
-    if (text.length < 300) return { ok: false, why: 'the page came back almost empty (it may need a real browser)' };
-    if (BLOCKED.test(text.slice(0, 1500)) && text.length < 4000) return { ok: false, why: 'the site asked for a human check' };
-    return { ok: true, text };
+    if (/pdf|octet-stream|msword|officedocument/i.test(type)) {
+      if (NO_PDF) return { ok: false, why: WHY_PDF };
+      if (Number(res.headers.get('content-length') || 0) > PDF_MAX) return { ok: false, why: 'the PDF is too big to read' };
+      const bytes = Buffer.from(await res.arrayBuffer());
+      if (bytes.length > PDF_MAX) return { ok: false, why: 'the PDF is too big to read' };
+      const file = pdfFile(url);
+      writeFileSync(file, bytes);
+      return pdfWords(file);
+    }
+    return readHtml(await res.text());
   } catch (err) {
     return { ok: false, why: err.name === 'AbortError' ? 'the site took too long' : 'the site could not be reached' };
   } finally {
@@ -132,41 +223,90 @@ const urls = [...new Set(records.map((r) => r.rec.source_url).filter(Boolean))];
 const pages = new Map();
 console.log(`Re-check for ${today}: ${records.length} funds, ${urls.length} official pages to read.`);
 
-const byHost = new Map();
+// Many sites share one web host (eighteen councils sit behind the same Datacom front door, for example), and the host
+// counts all of them together. So pages are grouped by the company that serves them, found from the site's DNS alias,
+// and each group is read one page at a time.
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function hostGroup(host) {
+  let name = host;
+  for (let i = 0; i < 6; i++) {
+    try { const alias = await resolveCname(name); if (!alias.length) break; name = alias[0]; } catch (err) { break; }
+  }
+  if (name === host) return host;
+  const parts = name.toLowerCase().split('.');
+  // datascape.cloud, fastly.net ... but three parts for names like something.govt.nz or something.com.au
+  return parts.slice(parts.length > 2 && parts.at(-1).length === 2 && parts.at(-2).length <= 4 ? -3 : -2).join('.');
+}
+const hostsSeen = new Map();
 for (const url of urls) {
   let host = 'bad';
   try { host = new URL(url).host; } catch (err) { /* handled below */ }
-  if (!byHost.has(host)) byHost.set(host, []);
-  byHost.get(host).push(url);
+  if (!hostsSeen.has(host)) hostsSeen.set(host, []);
+  hostsSeen.get(host).push(url);
 }
-const queues = [...byHost.values()];
+const byGroup = new Map();
+await Promise.all([...hostsSeen].map(async ([host, list]) => {
+  const group = host === 'bad' ? host : await hostGroup(host);
+  if (!byGroup.has(group)) byGroup.set(group, []);
+  byGroup.get(group).push(...list);
+}));
+const SLOW_GAP = 12000; // between pages of a web host we read more than 20 pages from
+const GAP = 3000;       // between pages of any other site
+const HUMAN_WAIT = 90000; // how long to stand back when a site asks for a human check
+const gapFor = (queue) => (queue.length > 20 ? SLOW_GAP : GAP);
+const queues = [...byGroup.values()].sort((x, y) => y.length - x.length); // the long ones first, so they are not left to the end
+const slowest = Math.max(0, ...queues.map((q) => (q.length - 1) * gapFor(q)));
+if (slowest > 120000) console.log(`  Going slowly on the busiest web hosts. This takes about ${Math.ceil(slowest / 60000) + 2} minutes.`);
+const stillAsking = new Map(); // site -> pages that asked for a human check even after a wait
 let done = 0;
+async function readOne(url) {
+  let page = await fetchPage(url);
+  if (!page.ok && /too long|could not be reached|answered [45]/.test(page.why)) {
+    await pause(1500);
+    const second = await curlPage(url);
+    if (second.ok) page = second;
+    else if (second.document) page = NO_PDF ? second : await curlPdf(url);
+    else if (second.why === WHY_HUMAN) page = second;
+  }
+  return page;
+}
 async function worker() {
   for (;;) {
     const queue = queues.shift();
     if (!queue) return;
-    for (const url of queue) { // one site at a time, politely
+    const gap = gapFor(queue);
+    for (const url of queue) { // one page at a time, politely
       let page;
+      let host = '';
+      try { host = new URL(url).host; } catch (err) { /* not a web address */ }
       if (!/^https?:\/\//.test(url)) page = { ok: false, why: 'the link is not a web address' };
+      else if ((stillAsking.get(host) || 0) >= 2) page = { ok: false, why: WHY_HUMAN }; // this site keeps asking: leave it alone
       else {
-        page = await fetchPage(url);
-        if (!page.ok && /too long|could not be reached|answered [45]|almost empty|human check/.test(page.why)) { await new Promise((r) => setTimeout(r, 1500)); const second = await curlPage(url); if (second.ok || /PDF/.test(second.why)) page = second; }
+        page = await readOne(url);
+        if (!page.ok && page.why === WHY_HUMAN) {
+          // Never answer the check. Stand back, then ask for the page once more in the ordinary way.
+          await pause(HUMAN_WAIT);
+          page = await readOne(url);
+          if (!page.ok && page.why === WHY_HUMAN) stillAsking.set(host, (stillAsking.get(host) || 0) + 1);
+        }
       }
       pages.set(url, page);
       done++;
       if (done % 40 === 0) console.log(`  ${done} of ${urls.length} pages read`);
-      await new Promise((r) => setTimeout(r, 400));
+      await pause(gap);
     }
   }
 }
 await Promise.all(Array.from({ length: 8 }, worker));
 
-// ---------- third way in: a real browser, for sites that only fill the page in with JavaScript ----------
-// Needs Playwright (set NODE_PATH to a folder that has it) and Chrome. Without them this step is skipped.
-const needBrowser = [...pages].filter(([, p]) => !p.ok && /almost empty|human check|answered 403/.test(p.why)).map(([url]) => url);
-if (needBrowser.length && !flag('--no-browser')) {
+// ---------- a real browser, for pages that only fill themselves in with JavaScript ----------
+// Needs Playwright (set NODE_PATH to a folder that has it) and Chrome. Without them this step is skipped and the report says so.
+// Only pages that came back almost empty are opened. A page that answered with a human check or a firewall block is left alone.
+const needBrowser = [...pages].filter(([, p]) => !p.ok && p.why === WHY_EMPTY).map(([url]) => url);
+let browserNote = '';
+if (needBrowser.length && !NO_BROWSER) {
   let chromium = null;
-  try { chromium = createRequire(import.meta.url)('playwright').chromium; } catch (err) { console.log(`  ${needBrowser.length} pages need a real browser, but Playwright was not found (set NODE_PATH). Skipped.`); }
+  try { chromium = createRequire(import.meta.url)('playwright').chromium; } catch (err) { browserNote = `${needBrowser.length} pages need a real browser, but Playwright was not found (set NODE_PATH), so they were not tried.`; }
   if (chromium) {
     console.log(`  Opening ${needBrowser.length} pages in a real browser`);
     const chrome = process.env.PLAYWRIGHT_CHROME || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
@@ -174,23 +314,51 @@ if (needBrowser.length && !flag('--no-browser')) {
     try {
       browser = await chromium.launch({ headless: true, ...(existsSync(chrome) ? { executablePath: chrome } : {}) });
       const context = await browser.newContext({ userAgent: UA, locale: 'en-NZ' });
-      for (const url of needBrowser) {
-        const tab = await context.newPage();
-        try {
-          await tab.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
-          await tab.waitForTimeout(3500);
-          const text = pageText(await tab.content());
-          if (text.length >= 300 && !(BLOCKED.test(text.slice(0, 1500)) && text.length < 4000)) pages.set(url, { ok: true, text });
-        } catch (err) { /* keep the earlier failure */ }
-        await tab.close();
-      }
+      // Only the words are wanted, so pictures, fonts and video are not downloaded.
+      await context.route('**/*', (route) => (['image', 'media', 'font'].includes(route.request().resourceType()) ? route.abort() : route.continue()));
+      const hostQueues = [...byGroup.values()].map((list) => list.filter((url) => needBrowser.includes(url))).filter((list) => list.length);
+      let opened = 0, filled = 0;
+      const browse = async () => {
+        for (;;) {
+          const queue = hostQueues.shift();
+          if (!queue) return;
+          for (const url of queue) { // one page of a site at a time
+            const tab = await context.newPage();
+            try {
+              const answer = await tab.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+              await tab.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {});
+              // Wait until the page has words on it and has stopped growing, for up to about 12 more seconds.
+              let html = '', size = -1;
+              for (let i = 0; i < 8; i++) {
+                html = await tab.content();
+                const now = pageText(html).length;
+                if (now >= 300 && now === size) break;
+                size = now;
+                await tab.waitForTimeout(1500);
+              }
+              const read = readHtml(html);
+              if (answer && answer.status() >= 400) { /* an error page: keep the earlier failure */ }
+              else if (read.ok) { pages.set(url, { ok: true, text: read.text, how: 'browser' }); filled++; }
+              else if (read.why === WHY_HUMAN) pages.set(url, read); // a human check: say so, and go no further
+            } catch (err) { /* keep the earlier failure */ }
+            await tab.close().catch(() => {});
+            opened++;
+            if (opened % 10 === 0) console.log(`  ${opened} of ${needBrowser.length} opened`);
+            await pause(GAP);
+          }
+        }
+      };
+      await Promise.all([browse(), browse()]); // two sites at a time at most
+      console.log(`  The browser filled in ${filled} of ${needBrowser.length} pages`);
     } catch (err) {
-      console.log('  The browser would not start. Skipped.');
+      browserNote = 'The browser would not start, so the pages that need one were not tried.';
     } finally {
-      if (browser) await browser.close();
+      if (browser) await browser.close().catch(() => {});
     }
   }
+  if (browserNote) console.log('  ' + browserNote);
 }
+if (pdfDir) rmSync(pdfDir, { recursive: true, force: true });
 
 // ---------- judge every fund ----------
 const results = [];
@@ -225,7 +393,7 @@ for (const { rec, file } of records) {
   if (alarmNew && rec.schedule.kind !== 'closed') worries.push(`the page now says "${alarmNow}"`);
   if (expectsDates) worries.push('the register has no upcoming date for this fund, so the page may have new ones');
 
-  results.push({ ...out, verdict: worries.length ? 'second read' : 'confirmed', why: worries.join('; '), dates, key, unchanged: page.unchanged });
+  results.push({ ...out, verdict: worries.length ? 'second read' : 'confirmed', why: worries.join('; '), dates, key, unchanged: page.unchanged, how: page.how || 'page' });
 }
 
 // ---------- save page copies for next week ----------
@@ -348,13 +516,15 @@ if (WRITE) {
 // ---------- report ----------
 const count = (v) => results.filter((r) => r.verdict === v).length;
 const lines = [
-  `# Weekly re-check, ${today}`, '',
+  PARTIAL ? `# Re-check of a chosen set of funds, ${today}` : `# Weekly re-check, ${today}`, '',
   `${records.length} funds, ${urls.length} official pages.`, '',
   `- Confirmed by the page itself: ${count('confirmed')}`,
   `- Confirmed by a second read (Gemini): ${count('confirmed by second read')}`,
   `- Second read disagrees (now marked in dispute, held out of drafts): ${count('disagrees')}`,
   `- Still unsure (left alone; held out of drafts once a week old): ${count('second read')}`,
   `- Page would not load (left alone; held out of drafts once a week old): ${count('page failed')}`,
+  `- Read with a real browser because the plain page was empty: ${results.filter((r) => r.how === 'browser').length} funds. Read from a PDF: ${results.filter((r) => r.how === 'pdf').length} funds.`,
+  ...(browserNote ? [`- ${browserNote}`] : []),
   WRITE ? `- Records renewed in the register: ${renewed}. Marked in dispute: ${disputed}.` : '- Look-only run: nothing in the register was changed.', '',
 ];
 const section = (title, verdict, row) => {
@@ -368,7 +538,8 @@ section('Second read disagrees', 'disagrees', (r) => `${r.second.reason || ''} P
 section('Still unsure, needs a person or a research agent', 'second read', (r) => `${r.why}.${r.second ? ' Gemini: ' + (r.second.reason || r.second.verdict) + '.' : ''}`);
 section('Page would not load', 'page failed', (r) => `${r.why}.`);
 mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, 'recheck.md'), lines.join('\n'));
-writeFileSync(join(outDir, 'recheck.json'), JSON.stringify(results.map(({ second, ...r }) => ({ ...r, second: second || null })), null, 2) + '\n');
-console.log(lines.slice(4, 11).join('\n'));
-console.log(`Report: ${join(outDir, 'recheck.md')}`);
+const reportName = PARTIAL ? 'recheck-partial' : 'recheck';
+writeFileSync(join(outDir, reportName + '.md'), lines.join('\n'));
+writeFileSync(join(outDir, reportName + '.json'), JSON.stringify(results.map(({ second, ...r }) => ({ ...r, second: second || null })), null, 2) + '\n');
+console.log(lines.slice(4, lines.indexOf('', 4)).join('\n'));
+console.log(`Report: ${join(outDir, reportName + '.md')}`);

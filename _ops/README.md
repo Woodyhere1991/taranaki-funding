@@ -70,6 +70,18 @@ To add a region: give it a send day in `districts.json`; in `regions.json` give 
 5. Live site: `node _ops/check-live.mjs` reads the real website. Every region's pages load, each sign-up form posts to the right place, the private `_ops` folder is not public, and the sign-up helper is healthy and still has its key.
 6. Summary: `_ops/register/_build/weekly-summary.md`, plus every region's draft Facebook post in one file, `facebook-posts.md`, beside it (drafts only).
 
+How the re-check reads a source (`_ops/register/recheck.mjs`):
+
+- An ordinary web page is fetched the plain way.
+- A page that comes back almost empty, because it fills itself in with JavaScript, is opened in a real browser (headless Chrome through Playwright, the same pair `check-browser.cjs` uses). `weekly.mjs` sets `NODE_PATH` and `PLAYWRIGHT_CHROME` for it. If you run `recheck.mjs` by itself, set `NODE_PATH` to a folder that has Playwright, or the report will say those pages were not tried.
+- A PDF has its words pulled out with `pdftotext`, which comes with Git for Windows (set `PDFTOTEXT` if it lives somewhere else). No new package was added for this.
+- A site that asks "are you human?" (a CAPTCHA or a firewall check) is never pushed past. Those funds stay under "Page would not load" for a person to look at.
+- Many councils share one web host, and that host starts asking "are you human?" when it gets a burst of requests. That is what emptied 51 council pages on 6 December 2026. So sites on the same host are now read one page at a time with a pause between pages (12 seconds for a host with more than 20 pages, 3 seconds otherwise). If a site still asks, the re-check waits 90 seconds, tries that page once more, and after two such pages leaves that site alone for the week.
+
+The rule for renewing a fund has not changed: the words that were read, from a page or a PDF, must still contain the fund's quoted words and its near closing dates.
+
+To try a few funds again without redoing everything: `node _ops/register/recheck.mjs --failed-last-run` (the funds whose page would not load in the last full run) or `--ids id1,id2`. Add `--write` to renew the ones that are confirmed. A run on a chosen set writes `recheck-partial.md`, so the full week's `recheck.md` is kept.
+
 The build also writes `<region>.deadlines.json` for each region: every verified, freshly checked closing date with the districts it suits. Invite emails quote their deadlines from that file, so an invite never cites a gaming trust with no venue in the group's district.
 
 Run it once a week, before the first send day. Then run `node _ops/check-browser.cjs`, and only after the owner's yes: publish the changed pages and load the emails into Brevo. A region the build calls too thin keeps last week's sample until a person looks at it.
