@@ -1,6 +1,6 @@
 // The weekly run, start to finish, in one command. It prepares everything and sends nothing.
 //
-//   node _ops/weekly.mjs                 the full run (about 15 minutes: it re-reads every funder's page)
+//   node _ops/weekly.mjs                 the full run (about 25 minutes: it re-reads every funder's page, slowly, so no site is flooded)
 //   node _ops/weekly.mjs --fresh         first move to a new branch (weekly-YYYY-MM-DD) level with the live site
 //   node _ops/weekly.mjs --no-recheck    skip step 1 (only when it already ran today)
 //   node _ops/weekly.mjs --no-gemini     step 1 without the second read
