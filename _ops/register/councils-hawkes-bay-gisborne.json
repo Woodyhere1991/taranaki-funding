@@ -18,7 +18,7 @@
     "apply_url": "https://napier.smartygrants.com.au/",
     "source_url": "https://www.napier.govt.nz/napier/grants/creative-communities/",
     "source_quote": "There are two funding rounds per annum that open in January",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "On 3 Dec 2026 the page still said the next round opens August 2026, and the SmartyGrants portal showed no open rounds. The January 2027 round's closing date is not published yet; recheck in January. Applications through SmartyGrants only; no late applications.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -45,7 +45,8 @@
     "checked_on": "2026-12-06",
     "confidence": "partly",
     "notes": "Page text looks out of date: on 3 Dec 2026 it still said the next round opens August 2026, and the portal showed no open rounds. The 2026 portal round was named for February. Next opening and closing dates not published.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "auto: the quoted words and near dates are still on the official page",
+    "dispute": "Second read on 2026-12-20 disagrees: Register lists no upcoming dates, but page publishes 2027 round opening 26 February and closing 4 April."
   },
   {
     "id": "napier-waste-minimisation-small",
@@ -127,7 +128,7 @@
     "apply_url": "https://napier.smartygrants.com.au/",
     "source_url": "https://www.napier.govt.nz/napier/grants/waste-minimisation-fund/",
     "source_quote": "1 Feb 2027 - 14 Mar 2027 and 1 August 2027 - 19 September 2027",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Quote copied from the Key dates in 2027 section; the page uses an en dash in the first range, shown here as a hyphen. Both closing dates fall on a Sunday.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -151,7 +152,7 @@
     "apply_url": "https://www.napier.govt.nz/napier/grants/three-year-community-partnership-agreements/",
     "source_url": "https://www.napier.govt.nz/napier/grants/three-year-community-partnership-agreements/",
     "source_quote": "Successful Recipients for 2025-2028",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "The page lists 2025-2028 recipients and says applications are called again after three years. No date for the next call is published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -175,7 +176,7 @@
     "apply_url": "https://www.napier.govt.nz/napier/community-development/get-invoved/youth-services/youth-events-fund/",
     "source_url": "https://www.napier.govt.nz/napier/grants/",
     "source_quote": "The fund is now fully allocated and applications are closed.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Council says it will update the page if more funding becomes available.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -199,7 +200,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/city-centre-vibrancy-fund/",
     "source_quote": "There are two funding rounds per year",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Next round dates not published. Enquiries: communitygrants@hdc.govt.nz.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -223,7 +224,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/community-grants-fund/",
     "source_quote": "The next round opens March 2027.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Closing date for the March 2027 round not published; recheck in March.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -247,7 +248,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/community-grants-fund/",
     "source_quote": "Applications are now closed",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Next round not published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -271,7 +272,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/creative-communities/",
     "source_quote": "There are two funding rounds per year",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Round 1 2027 dates not published yet. For more than $8,000 the page suggests talking to Creative New Zealand.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -295,7 +296,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/events-fund/",
     "source_quote": "currently closed due to applications received exceeding the available funding",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "No reopening date given.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -348,7 +349,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/RH2627",
     "source_url": "https://hdc.smartygrants.com.au/",
     "source_quote": "Submissions close midnight (end of day) 29 January 2027 (NZDT).",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Same date on the council page. Enquiries: ruralhalls@hdc.govt.nz.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -372,7 +373,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/WMFSmall26",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/waste-minimisation-fund/",
     "source_quote": "Applications for small grants under $10,000 are considered each month from February to November.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Open on 3 Dec 2026. No monthly cut-off day is stated, so next_closes is left empty.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -396,7 +397,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/waste-minimisation-fund/",
     "source_quote": "Our large grants are available twice per year",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "2027 round dates not published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -420,7 +421,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/grants/waste-minimisation-fund/",
     "source_quote": "Both funds listed below are open for two funding rounds per year.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "2027 round dates not published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -444,7 +445,7 @@
     "apply_url": "https://hdc.smartygrants.com.au/",
     "source_url": "https://www.hastingsdc.govt.nz/hastings/youth-services/youth-council/youth-council-grants/",
     "source_quote": "2026 Youth Grant applications have closed.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "2027 dates not published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -474,10 +475,10 @@
     "apply_url": "https://chbdc.smartygrants.com.au/RuralTravelFund2026",
     "source_url": "https://chbdc.smartygrants.com.au/RuralTravelFund2026",
     "source_quote": "Submissions close at midnight (end of day) 6 December 2026 (NZDT).",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "6 December 2026 is a Sunday. Enquiries: funding@chbdc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "chb-cvos",
@@ -498,9 +499,10 @@
     "apply_url": "https://chbdc.smartygrants.com.au/",
     "source_url": "https://www.chbdc.govt.nz/assets/Uploads/Community-Funding-Policy-adopted-111225.pdf",
     "source_quote": "Applications for CVOS funding open annually on the third week of July",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
-    "notes": "2026 dates from the council fund page. Next round expected July 2027 per policy; exact dates not yet published."
+    "notes": "2026 dates from the council fund page. Next round expected July 2027 per policy; exact dates not yet published.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "chb-proud-fund",
@@ -521,7 +523,7 @@
     "apply_url": "https://napier.wufoo.com/forms/qoti72v0grqqob/",
     "source_url": "https://www.chbdc.govt.nz/our-district/community-development/grants/chb-proud-fund-keep-central-hawkes-bay-beautiful/",
     "source_quote": "Fund applications are open throughout the year and are encouraged at any time",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Applications use a council online form (Wufoo), not SmartyGrants.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -545,7 +547,7 @@
     "apply_url": "https://chbdc.smartygrants.com.au/EandSfund",
     "source_url": "https://www.chbdc.govt.nz/our-district/community-development/grants/environmental-and-sustainability-fund/",
     "source_quote": "open for twelve months or until the funds run out",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Portal showed it open on 3 Dec 2026.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -569,7 +571,7 @@
     "apply_url": "https://chbdc.smartygrants.com.au/CommunityPrideandVibrancy",
     "source_url": "https://www.chbdc.govt.nz/our-district/community-development/grants/community-pride-and-vibrancy-fund/",
     "source_quote": "open for twelve months or until the fund runs out",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Portal showed it open on 3 Dec 2026.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -593,9 +595,10 @@
     "apply_url": "https://chbdc.smartygrants.com.au/",
     "source_url": "https://www.chbdc.govt.nz/assets/Uploads/Community-Funding-Policy-adopted-111225.pdf",
     "source_quote": "The fund has two funding rounds per year in February and August.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
-    "notes": "February 2027 opening and closing dates not published yet; policy says they are advertised by Council. For more than $8,000 talk to Creative New Zealand."
+    "notes": "February 2027 opening and closing dates not published yet; policy says they are advertised by Council. For more than $8,000 talk to Creative New Zealand.",
+    "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
     "id": "chb-community-partnership-activation-fund",
@@ -616,9 +619,10 @@
     "apply_url": "https://chbdc.smartygrants.com.au/",
     "source_url": "https://www.chbdc.govt.nz/assets/Uploads/Community-Funding-Policy-adopted-111225.pdf",
     "source_quote": "Ongoing funding rounds will be available on an annual basis.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
-    "notes": "Funded from central government Better Off funding. No 2026/27 round dates published; recipients of the 2026 allocation are listed on the council page."
+    "notes": "Funded from central government Better Off funding. No 2026/27 round dates published; recipients of the 2026 allocation are listed on the council page.",
+    "checked_how": "second read by Gemini of the official page text"
   },
   {
     "id": "wairoa-creative-communities",
@@ -645,7 +649,7 @@
     "apply_url": "https://www.wairoadc.govt.nz/assets/Document-Library/Forms/Creative-Communities/Creative-Communities-Scheme-Application-July-2026-Fillable-pdf.pdf",
     "source_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/creative-communities-nz/",
     "source_quote": "opens 9am Monday 1 February 2027 and closes 4pm Friday 5 March 2027",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Paper or fillable PDF application made directly to the council.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -669,7 +673,7 @@
     "apply_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/mayoral-grants/",
     "source_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/mayoral-grants/",
     "source_quote": "Generally the maximum amount that will be allocated per sponsorship will be $200.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Quote is about amount; the page gives no dates. Newest recipients listed are from 2015/16, so check the scheme is still active before listing it.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -693,7 +697,7 @@
     "apply_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/sport-nz-rural-travel-fund/",
     "source_url": "https://www.wairoadc.govt.nz/our-district/grants-funding/sport-nz-rural-travel-fund/",
     "source_quote": "The next funding round opens Tuesday 7th April 2026 and closes Monday 4th May 2026.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Page still calls the April 2026 round the next round; 2027 dates not published. Age range 5 to 18 is from the page; the Sport NZ guidelines PDF was not read.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -758,7 +762,7 @@
     "apply_url": "https://www.gdc.govt.nz/council/funding/sport-nz-rural-travel-fund",
     "source_url": "https://www.gdc.govt.nz/council/funding/sport-nz-rural-travel-fund",
     "source_quote": "Winter codes - applications close 5pm on the last Friday in April.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Dates computed from the stated pattern. Late or incomplete applications are not considered.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -782,7 +786,7 @@
     "apply_url": "https://www.gdc.govt.nz/council/funding/waste-management-and-minimisation",
     "source_url": "https://www.gdc.govt.nz/council/funding/waste-management-and-minimisation",
     "source_quote": "the 2026 funding round has been postponed while improvements to the fund are finalised",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Council says new criteria and application dates will be published in early 2027.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -806,7 +810,7 @@
     "apply_url": "https://www.gdc.govt.nz/council/funding/natural-heritage-fund",
     "source_url": "https://www.gdc.govt.nz/council/funding/natural-heritage-fund",
     "source_quote": "Applications close 31 August.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "The page does not say which year or that the date repeats yearly, so no next date is listed. Apply by email to service@gdc.govt.nz.",
     "checked_how": "second read by Gemini of the official page text"
@@ -841,7 +845,7 @@
     "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/application",
     "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/community",
     "source_quote": "Friday, 4 December 2026",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Closing dates come from the table on the fund page. No closing date is listed for the under $100,000 track between 6 November 2026 and 5 February 2027. Decision for the 5 February 2027 close is 24 March 2027.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -876,7 +880,7 @@
     "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/application",
     "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/events",
     "source_quote": "Friday, 5 February 2027",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Closing dates come from the table on the fund page. No closing date is listed for the under $100,000 track between 6 November 2026 and 5 February 2027.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -906,7 +910,7 @@
     "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/application",
     "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/feasibility",
     "source_quote": "Friday, 5 February 2027",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Closing dates come from the table on the fund page. No closing date is listed for the under $100,000 track between 6 November 2026 and 5 February 2027.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -930,7 +934,7 @@
     "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/rangatahi",
     "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/rangatahi",
     "source_quote": "Expressions of Interest close: 5 June 2026",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "No 2027 dates published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -954,7 +958,7 @@
     "apply_url": "https://www.trusttairawhiti.nz/apply-for-funding/taiao",
     "source_url": "https://www.trusttairawhiti.nz/apply-for-funding/taiao",
     "source_quote": "Expressions of Interest close: 5 June 2026",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "No 2027 dates published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -978,7 +982,7 @@
     "apply_url": "https://www.sunrisefoundation.org.nz/grants/annual-funding-round",
     "source_url": "https://www.sunrisefoundation.org.nz/grants/annual-funding-round",
     "source_quote": "The 2026 application process opens 2 June and closes at noon, 2 July.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "2027 dates not published. Sunrise also distributes Tindall Foundation grants through this round.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -1009,7 +1013,7 @@
     "apply_url": "https://www.sunrisefoundation.org.nz/grants/the-esme-and-tom-tombleson-charitable-trust",
     "source_url": "https://www.sunrisefoundation.org.nz/grants/the-esme-and-tom-tombleson-charitable-trust",
     "source_quote": "will open on Monday 15 February 2027 and will close Monday 15 March 2027",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "The apply button is added to the page on 15 February 2027. Decisions before 28 April 2027.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -1036,7 +1040,7 @@
     "apply_url": "https://www.joanfernietrust.org.nz/apply/",
     "source_url": "https://www.joanfernietrust.org.nz/apply/",
     "source_quote": "will open on 1 October 2026 and close at 4pm on 30 November 2026",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "Closed three days before this check. Next round dates not published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -1063,7 +1067,7 @@
     "apply_url": "https://www.biodiversityhb.org/projects-funding-and-resources/environmental-enhancement-fund/",
     "source_url": "https://www.biodiversityhb.org/projects-funding-and-resources/environmental-enhancement-fund/",
     "source_quote": "Applications for our next funding round are due to open in March 2027.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "This is the main Hawke's Bay Regional Council community fund. HBRC's own LEAF fund is marked no longer available. An October/November 2026 round funded 17 projects.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -1090,7 +1094,7 @@
     "apply_url": "https://www.ecct.org.nz/funding/hawkes-bay-nature-fund",
     "source_url": "https://www.ecct.org.nz/funding/hawkes-bay-nature-fund",
     "source_quote": "Applications have now closed for 2026.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-20",
     "confidence": "verified",
     "notes": "District list is approximate: the fund uses DOC's own boundary and a priority map, not council districts. Check the map before listing for a district.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
@@ -1160,6 +1164,7 @@
     "checked_on": "2026-12-06",
     "confidence": "verified",
     "notes": "No 2027 opening date given. Commercial sponsorship, not a grant. Catchment also reaches beyond Hawke's Bay.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "auto: the quoted words and near dates are still on the official page",
+    "dispute": "Second read on 2026-12-20 disagrees: Still closed until 30 September 2027, but page now announces new twice-yearly rounds from 1 October 2027 closing 31 October and 30 April."
   }
 ]

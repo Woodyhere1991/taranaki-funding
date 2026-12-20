@@ -1,11 +1,5 @@
 [
   {
-    "title": "Grassroots Trust",
-    "closes": "Thu 31 Dec",
-    "url": "https://www.grassrootstrust.co.nz/apply-for-a-grant/",
-    "closes_iso": "2026-12-31"
-  },
-  {
     "title": "The Trusts Community Foundation",
     "closes": "Fri 1 Jan 2027",
     "url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
@@ -16,5 +10,11 @@
     "closes": "Tue 5 Jan 2027",
     "url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
     "closes_iso": "2027-01-05"
+  },
+  {
+    "title": "Central Lakes Trust: Project, Programme, Capability and Operational Grants",
+    "closes": "Mon 11 Jan 2027",
+    "url": "https://www.clt.net.nz/funding/applyforfunding",
+    "closes_iso": "2027-01-11"
   }
 ]
