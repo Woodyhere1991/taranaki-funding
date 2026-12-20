@@ -6,15 +6,15 @@
     "closes_iso": "2027-01-05"
   },
   {
-    "title": "Pelorus Trust",
-    "closes": "Thu 7 Jan 2027",
-    "url": "https://www.pelorustrust.net.nz/process-for-funding/application-process",
-    "closes_iso": "2027-01-07"
-  },
-  {
     "title": "One Foundation",
     "closes": "Fri 15 Jan 2027",
     "url": "https://onefoundation.nz/",
     "closes_iso": "2027-01-15"
+  },
+  {
+    "title": "Companion Animals Trust: Desexing Project Award",
+    "closes": "Mon 1 Feb 2027",
+    "url": "https://www.nzcat.org.nz/",
+    "closes_iso": "2027-02-01"
   }
 ]

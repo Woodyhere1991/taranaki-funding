@@ -1,20 +1,20 @@
 [
   {
-    "title": "Sport Waikato: Tū Manawa Active Aotearoa",
-    "closes": "Thu 10 Dec",
-    "url": "https://www.sportwaikato.org.nz/about/tu-manawa-active-aotearoa-fund",
-    "closes_iso": "2026-12-10"
-  },
-  {
-    "title": "DV Bryant Trust: Expression of Interest for new and innovative initiatives (2026)",
+    "title": "Grassroots Trust Central",
     "closes": "Thu 31 Dec",
-    "url": "https://bryanttrust.smartygrants.com.au/",
+    "url": "https://www.grassrootstrustcentral.co.nz/apply-for-a-grant/",
     "closes_iso": "2026-12-31"
   },
   {
-    "title": "Grassroots Trust",
-    "closes": "Thu 31 Dec",
-    "url": "https://www.grassrootstrust.co.nz/apply-for-a-grant/",
-    "closes_iso": "2026-12-31"
+    "title": "Pub Charity",
+    "closes": "Tue 5 Jan 2027",
+    "url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
+    "closes_iso": "2027-01-05"
+  },
+  {
+    "title": "TAB New Zealand",
+    "closes": "Fri 15 Jan 2027",
+    "url": "https://www.bobby.org.nz/funding-hub",
+    "closes_iso": "2027-01-15"
   }
 ]

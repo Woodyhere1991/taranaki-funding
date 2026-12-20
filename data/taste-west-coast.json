@@ -1,11 +1,5 @@
 [
   {
-    "title": "Westland District Council: Sport NZ Rural Travel Fund",
-    "closes": "Sun 13 Dec",
-    "url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
-    "closes_iso": "2026-12-13"
-  },
-  {
     "title": "The Trusts Community Foundation",
     "closes": "Fri 1 Jan 2027",
     "url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
@@ -16,5 +10,11 @@
     "closes": "Tue 5 Jan 2027",
     "url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
     "closes_iso": "2027-01-05"
+  },
+  {
+    "title": "Youthtown Trust",
+    "closes": "Sun 31 Jan 2027",
+    "url": "https://youthtowntrust.org.nz/webpages/grant-meeting-dates/",
+    "closes_iso": "2027-01-31"
   }
 ]
