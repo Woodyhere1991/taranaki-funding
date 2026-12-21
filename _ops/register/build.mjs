@@ -21,6 +21,7 @@
 //
 // Drafts are drafts. An editor reads them before anything is sent or posted.
 
+import { formatIssue } from '../issue-layout.mjs';
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -351,13 +352,8 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
     const tip = tipIndex === 0 ? (venueTip || tips[week % tips.length]) : tips[tipIndex - 1];
     const brand = `${edition.name} Funding`;
     const pageUrl = `https://nzgrants.org/${slug}/`;
-    const issue = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>${esc(brand)}</title>
-<style>body{margin:0;background:#eef2f0;font-family:Arial,Helvetica,sans-serif;color:#222}
-.w{max-width:600px;margin:0 auto;background:#fff}.h{background:#1f5f4a;color:#fff;padding:22px 24px}.h h1{margin:0;font-size:24px}.h p{margin:6px 0 0;font-size:14px;opacity:.9}
-.s{padding:18px 24px;border-bottom:1px solid #e3e3e3}h2{font-size:18px;margin:0 0 10px;color:#1f5f4a}
-.g{margin:0 0 14px}.g b{font-size:15px}.g .d{color:#b23a1d;font-weight:bold;font-size:14px}.g p{margin:3px 0;font-size:14px;line-height:1.4;overflow-wrap:anywhere}a{color:#1f5f4a}
-.sp{background:#fff7d6;border-bottom:1px solid #e3d38b;padding:12px 16px;text-align:center;font-size:15px;line-height:1.45}.sp a{font-weight:bold}.cta{padding:20px 24px;text-align:center;border-bottom:1px solid #e3e3e3}.cta a{display:inline-block;padding:14px 22px;background:#b34a17;color:#fff;border-radius:6px;font-weight:bold;font-size:17px;text-decoration:none}a:focus-visible{outline:3px solid #10382b;outline-offset:2px}.tip{background:#eaf5ef;padding:12px;border-radius:6px;font-size:14px;line-height:1.45}
-.f{padding:18px 24px;font-size:12px;color:#666;line-height:1.5}</style></head><body><div class="w">
+    const issue = formatIssue(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><title>${esc(brand)}</title>
+</head><body><div class="w">
 <!--sample-only--><div class="sp"><b>This is a sample of the weekly email.</b> Some dates in it may have passed. <a href="./">Get this week's list free</a></div><!--/sample-only-->
 <div class="h"><h1>${esc(brand)}</h1><p>${esc(longDate(today))} &middot; Free weekly email for ${esc(edition.name)} clubs, schools, marae and community groups<br>${esc(page.covers)}</p></div>
 <div class="s"><p style="margin:0;font-size:15px;line-height:1.5">Kia ora! Here are the funding rounds closing soon and open now for ${esc(edition.name)} groups. Each entry links to the funder, so you can check the details and apply.</p></div>
@@ -368,7 +364,7 @@ ${section('Closing this week', closingWeek.map(oneLine))}${section('Closing soon
 <div class="f"><p><b>Please check with the funder.</b> Dates and criteria can change without notice. Always confirm on the funder's own website before you apply. This email is a free guide only and isn't linked to any funder.</p>
 <p>You're getting this because you signed up for ${esc(brand)} at <a href="${pageUrl}">${pageUrl}</a>.<br>Sent by ${esc(brand)} &middot; <a href="mailto:nzfundinglist@gmail.com">nzfundinglist@gmail.com</a><br>This is a public sample. To stop receiving emails, <a data-unsubscribe-request href="mailto:nzfundinglist@gmail.com?subject=UNSUBSCRIBE&amp;body=${esc(encodeURIComponent(`Please unsubscribe this email address from ${brand}.`))}">email an unsubscribe request</a> from your subscribed address, or reply UNSUBSCRIBE to a newsletter. Requests are handled by us. Your email address is stored with our email provider, Brevo, only to send this newsletter.</p></div>
 </div></body></html>
-`;
+`) + "\n";
     const count = closing.length + openLocal.length + openNational.length + coming.length;
     const goodTaste = taste.length > 0;
     if (count < 8 || !closing.length || !goodTaste || /\[EDITOR|[–—]/.test(issue)) notPublished.push(`${slug}: ${count} funds, ${closing.length} closing soon, ${taste.length} taste cards`);
