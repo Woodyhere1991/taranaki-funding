@@ -8,10 +8,15 @@
   var emailInput = form.querySelector('input[name="EMAIL"]');
   var consent = form.querySelector('input[type="checkbox"]');
   var readyLabel = button.textContent;
-  var pending = false;
+  var trap = form.querySelector('[name="email_address_check"]');
+  var help = document.getElementById('signup-help');
+  var organisation = document.getElementById('organisation');
+  var active = null;
+  var attempt = 0;
+  if (trap) trap.readOnly = true;
   var consentText = 'Please tick the box to agree before signing up.';
   var failText = 'Your signup was not accepted. Please try again, or email nzfundinglist@gmail.com for help.';
-  var transportText = "Sorry, your signup didn't go through. Please try again, or open nzgrants.org in Safari or Chrome. If it still fails, email nzfundinglist@gmail.com.";
+  var transportText = "We couldn't confirm your signup. Check your inbox and spam folder first. If no email arrives, try again.";
 
   function brevoMessage(data) {
     var errors = data && data.errors;
@@ -30,51 +35,89 @@
     return parts.join(' ');
   }
 
-  function showError(message) {
-    pending = false;
+  function reset() {
+    var previous = active;
+    active = null;
+    if (previous) {
+      window.clearTimeout(previous.timer);
+      if (previous.controller) previous.controller.abort();
+      if (previous.frame) previous.frame.remove();
+    }
+    emailInput.readOnly = false;
+    if (organisation) organisation.readOnly = false;
+    consent.disabled = false;
     button.disabled = false;
     button.textContent = readyLabel;
     form.removeAttribute('aria-busy');
+  }
+
+  function showError(message) {
+    reset();
     errorEl.textContent = message;
+    if (help) help.hidden = false;
+    button.textContent = 'Try again';
+    button.focus();
   }
 
-  // Blank organisation is not a named control, so the POST body stays EMAIL, the honeypot and locale.
-  function prepareOrganisation() {
-    var org = document.getElementById('organisation');
-    if (!org) return;
-    var value = org.value.trim();
-    org.value = value;
-    if (value === '') org.removeAttribute('name');
-    else org.setAttribute('name', 'ORGANISATION');
+  // A phone or extension may fill the off-screen field despite autocomplete="off".
+  // Never send that as a successful signup. Keep the server-side spam check intact.
+  function checkTrap() {
+    if (!trap || !trap.value) return true;
+    trap.value = '';
+    showError("We couldn't submit the form. Check your email address above and tap Try again.");
+    return false;
   }
 
-  // HTMLFormElement.submit() does not fire submit, so the fetch handler cannot run again.
-  function nativeSubmit() {
-    if (form.getAttribute('data-native-submit') === '1') return;
-    if (!form.action || String(form.method).toLowerCase() !== 'post') {
+  // Keep a blocked native POST from replacing the page or stranding the button.
+  // Only a redirect to this edition's own thank-you page counts as success.
+  function nativeSubmit(run) {
+    if (active !== run || run.frame) return;
+    window.clearTimeout(run.timer);
+    if (run.controller) run.controller.abort();
+    if (!checkTrap()) return;
+    if (!form.action || form.method.toLowerCase() !== 'post') return showError(transportText);
+    button.textContent = 'Still trying...';
+    var frame = run.frame = document.createElement('iframe');
+    frame.name = 'signup_result_' + (++attempt);
+    frame.hidden = true;
+    frame.title = 'Signup response';
+    frame.setAttribute('sandbox', 'allow-same-origin');
+    frame.onload = function () {
+      if (active !== run) return;
+      try {
+        var result = frame.contentWindow.location;
+        if (result.href === 'about:blank') return;
+        if (result.origin === window.location.origin &&
+            result.pathname === new URL('thank-you.html', window.location.href).pathname &&
+            frame.contentDocument.querySelector('a.share')) {
+          complete(run);
+          return;
+        }
+      } catch (err) { /* A cross-origin error page is not confirmation. */ }
       showError(transportText);
-      return;
-    }
-    prepareOrganisation();
-    form.setAttribute('data-native-submit', '1');
-    button.disabled = true;
-    form.setAttribute('aria-busy', 'true');
+    };
+    run.timer = window.setTimeout(function () {
+      if (active === run) showError(transportText);
+    }, 8000);
     try {
+      document.body.appendChild(frame);
+      form.target = frame.name;
       form.submit();
     } catch (err) {
-      form.removeAttribute('data-native-submit');
       showError(transportText);
+    } finally {
+      form.removeAttribute('target');
     }
   }
 
-  // Coming back with the browser's Back button can restore the page mid-signup. Put the form back to ready.
+  function complete(run) {
+    if (active !== run) return;
+    window.clearTimeout(run.timer);
+    window.location.assign('thank-you.html');
+  }
+
   window.addEventListener('pageshow', function (event) {
-    if (!event.persisted) return;
-    pending = false;
-    button.disabled = false;
-    button.textContent = readyLabel;
-    form.removeAttribute('aria-busy');
-    form.removeAttribute('data-native-submit');
+    if (event.persisted) reset();
   });
 
   consent.addEventListener('change', function () {
@@ -90,9 +133,9 @@
   });
 
   form.addEventListener('submit', function (event) {
-    if (form.getAttribute('data-native-submit') === '1') return;
     event.preventDefault();
-    if (pending) return;
+    if (active) return;
+    if (help) help.hidden = true;
     errorEl.textContent = '';
     if (!consent.checked) {
       errorEl.textContent = consentText;
@@ -104,28 +147,23 @@
       return;
     }
 
-    pending = true;
+    if (!checkTrap()) return;
+    var run = active = { frame: null, controller: null, timer: null };
     button.disabled = true;
     button.textContent = 'Signing you up...';
     form.setAttribute('aria-busy', 'true');
-    var settled = false;
-    // Some iOS in-app browsers abort or stall a cross-origin fetch, especially with AbortSignal.
-    var controller = typeof AbortController === 'function' ? new AbortController() : null;
-    var timer;
-
-    function fallback() {
-      if (settled) return;
-      settled = true;
-      window.clearTimeout(timer);
-      if (controller) {
-        try { controller.abort(); } catch (ignore) {}
-      }
-      nativeSubmit();
+    emailInput.readOnly = true;
+    if (organisation) {
+      organisation.value = organisation.value.trim();
+      if (organisation.value) organisation.name = 'ORGANISATION';
+      else organisation.removeAttribute('name');
+      organisation.readOnly = true;
     }
-
-    timer = window.setTimeout(fallback, 15000);
-
-    prepareOrganisation();
+    consent.disabled = true;
+    function fallback() { nativeSubmit(run); }
+    run.timer = window.setTimeout(fallback, 8000);
+    if (!window.fetch || !window.URLSearchParams) return fallback();
+    if (typeof AbortController === 'function') run.controller = new AbortController();
     var params = new URLSearchParams();
     Array.prototype.forEach.call(form.elements, function (el) {
       if (!el.name || el.type === 'checkbox' || el.type === 'submit' || el.type === 'button') return;
@@ -142,37 +180,21 @@
       headers: { 'Accept': 'application/json' },
       body: params
     };
-    if (controller) fetchOptions.signal = controller.signal;
+    if (run.controller) fetchOptions.signal = run.controller.signal;
 
-    fetch(endpoint, fetchOptions).then(function (response) {
-      if (settled) return;
-      return response.text().then(function (text) {
-        if (settled) return;
-        var data;
-        try {
-          data = JSON.parse(text);
-        } catch (err) {
+    try {
+      fetch(endpoint, fetchOptions).then(function (response) {
+        if (active !== run || run.frame) return;
+        return response.json().then(function (data) {
+          if (active !== run || run.frame) return;
+          if (response.ok && data && data.success === true) return complete(run);
+          if (data && data.success === false) return showError(brevoMessage(data) || failText);
           fallback();
-          return;
-        }
-        if (settled) return;
-        if (response.ok && data && data.success === true) {
-          settled = true;
-          window.clearTimeout(timer);
-          window.location.assign('thank-you.html');
-          return;
-        }
-        if (data && data.success === false) {
-          settled = true;
-          window.clearTimeout(timer);
-          showError(brevoMessage(data) || failText);
-          return;
-        }
-        fallback();
-      });
-    }).catch(function () {
+        });
+      }).catch(fallback);
+    } catch (err) {
       fallback();
-    });
+    }
   });
 })();
 

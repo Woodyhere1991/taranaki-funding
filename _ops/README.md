@@ -1,12 +1,12 @@
 # NZ Grants operations
 
 Canonical website: https://github.com/Woodyhere1991/taranaki-funding, branch `main`.
-GitHub Pages publishes `main:/` to https://nzgrants.org. Old Cursor branches are historical, not the deployment source. The local checkout is `C:\Users\nakiw\OneDrive\Desktop\Money Machine\nzgrants`.
+GitHub Pages publishes `main:/` to https://nzgrants.org. Old Cursor branches are historical, not the deployment source. The local checkout is `C:\Users\nakiw\OneDrive\Desktop\Funding Newsletter`.
 
 ## What lives where
 
 - Regional `index.html`: signup content and the existing public Brevo form endpoint. Preserve the endpoint-to-region mapping.
-- `signup.js`: shared submission handling for all four regions (Taranaki, Whanganui, Manawatū on Mondays; Horowhenua on Tuesdays). Accept only HTTP success with JSON `success: true`. If the background request times out (15 seconds), is blocked or comes back unreadable, the form is posted once the ordinary way so in-app browsers still work; the browser tests pin this behaviour. A clear `success: false` from Brevo shows its message and does not resubmit. The join count is hidden below 20.
+- `signup.js` handles all 23 regions. It guards against an autofilled spam trap, then accepts only HTTP success with JSON `success: true`. A clear rejection is shown without resubmitting. On a transport failure, unreadable response or timeout, it sends at most one native POST in a sandboxed frame and checks for the regional thank-you page. Each leg has an eight-second limit. On failure the form stays editable with retry and email help. Without JavaScript it remains a regular POST.
 - Regional `sample.html`: canonical published issue content. Keep these updated rather than creating separate editable website/email copies. The website-only banner and sign-up button sit between `<!--sample-only-->` and `<!--/sample-only-->` markers; `prepare-campaigns.mjs` strips both and stops if it does not find exactly two, so keep the markers when you update a sample.
 - `data/taste-<region>.json`: each item can carry `closes_iso` (YYYY-MM-DD). The signup page stops showing an item the day after that date, so a passed deadline can never keep showing.
 - `_ops/grant-register.json`: source, date and eligibility verification record. Recheck before each issue. A verified date does not mean every applicant is eligible.
@@ -39,7 +39,7 @@ Still pending: actual delivery/bounce results after sending, and verification of
 
 ## Verification and publishing
 
-With Node.js and Playwright available, run `node _ops/check-browser.cjs`. If Playwright is bundled outside the checkout, set `NODE_PATH` to its `node_modules` directory. Tests start a loopback-only server, block external traffic and use mocked Brevo responses. They cover all regions, success/error contracts, duplicate submits, timeout/late responses, retry context, consent validation, redirects, sharing and narrow screen overflow. These are browser tests, not a physical-phone or delivered-email certification.
+With Node.js and Playwright available, run `node _ops/check-browser.cjs` and `node _ops/check-recovery.cjs`. The recovery suite checks district search and mobile retries on every edition with both Chromium and WebKit. If Playwright is bundled outside the checkout, set `NODE_PATH` to its `node_modules` directory. Tests start a loopback-only server, block external traffic and use mocked Brevo responses. They cover all regions, success/error contracts, duplicate submits, timeout/late responses, retry context, consent validation, redirects, sharing and narrow screen overflow. These are browser tests, not a physical-phone or delivered-email certification.
 
 Before pushing, run `node --check signup.js` and `git diff --check`. Review and commit only intended files. Check the remote branch has not advanced before a normal, non-force push. Then verify the Pages build commit and the live changed files. `_ops`, `_campaign-build` and `_qa-output` are excluded from the Pages site; generated files are git-ignored. No secrets or subscriber data belong in any of these public source files.
 

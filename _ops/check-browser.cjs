@@ -30,6 +30,19 @@ const root = path.resolve(__dirname, '..');
   });
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const base = `http://127.0.0.1:${server.address().port}`;
+  // WebKit cannot mock 303 responses with route.fulfill. Use a real loopback
+  // redirect on a second origin so the native form and frame are exercised.
+  const redirector = http.createServer((req, res) => {
+    const slug = req.url.slice(1);
+    if (!regions.includes(slug) || req.method !== 'POST') {
+      res.writeHead(400).end();
+      return;
+    }
+    req.resume();
+    res.writeHead(303, { location: base + '/' + slug + '/thank-you.html' }).end();
+  });
+  await new Promise(resolve => redirector.listen(0, '127.0.0.1', resolve));
+  const mock = 'http://127.0.0.1:' + redirector.address().port;
   let browser;
   let checks = 0;
   // Every live region, straight from the files the pages are made from.
@@ -120,18 +133,16 @@ const root = path.resolve(__dirname, '..');
             return;
           }
           // Every other external request is intercepted. Never create a production signup.
-          assert.ok(isSignupPost(req.url(), region), 'unexpected outside request: ' + req.url());
+          assert.ok(req.url().split('?')[0] === mock + '/' + region, 'unexpected outside request: ' + req.url());
           assert.equal(req.method(), 'POST');
           const entry = describeRequest(req);
           assertPayload(entry);
           requests.push(entry);
           if (!entry.isAjax) {
             assertNative(entry);
-            if (engineName === 'webkit') {
-              await route.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><title>intercepted</title><p>native post intercepted</p>' });
-            } else {
-              await route.fulfill({ status: 302, headers: { location: `${base}/${region}/thank-you.html` } });
-            }
+            assert.equal(req.headers().origin, base);
+            assert.equal(req.url(), mock + '/' + region);
+            await route.continue();
             return;
           }
           await handler(route, requests.length);
@@ -159,7 +170,7 @@ const root = path.resolve(__dirname, '..');
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
         assert.equal(await page.locator('#join-count').getAttribute('data-label'), regionLabels[region]);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261204a$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261221a$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
@@ -168,15 +179,14 @@ const root = path.resolve(__dirname, '..');
         assert.equal(await page.locator('#email').getAttribute('name'), 'EMAIL');
         assert.equal(await page.locator('input[name="email_address_check"]').count(), 1);
         assert.equal(await page.locator('#signup input[type="checkbox"]').getAttribute('name'), null);
+        assert.equal(await page.locator('.hp input').evaluate(el => el.readOnly), true);
+        await page.locator('#signup').evaluate((form, url) => { form.action = url; }, mock + '/' + region);
         await page.locator('#email').fill('test@example.invalid');
         await page.locator('input[type=checkbox]').check();
         return { context, page, requests, jsErrors };
       }
       function waitForNativePost(page, region) {
-        return page.waitForURL(url => {
-          const value = url.toString();
-          return value === `${base}/${region}/thank-you.html` || isSignupPost(value, region);
-        });
+        return page.waitForURL(base + '/' + region + '/thank-you.html', { timeout: 11000 });
       }
       async function errorVisible(page) {
         await page.waitForFunction(() => document.getElementById('form-error').textContent.length > 0);
@@ -280,7 +290,7 @@ const root = path.resolve(__dirname, '..');
             await page.locator('#signup').evaluate(form => { form.dispatchEvent(new Event('submit', { cancelable: true })); });
             await page.waitForTimeout(50);
             assert.equal(requests.length, 1, 'duplicate submit must not send another request');
-            await page.clock.runFor(15001);
+            await page.clock.runFor(8001);
             await waitForNativePost(page, region);
             assert.equal(requests.filter(item => item.isAjax).length, 1);
             assert.equal(requests.filter(item => !item.isAjax).length, 1, 'timeout must fall back once, not replay the ajax POST');
@@ -492,6 +502,7 @@ const root = path.resolve(__dirname, '..');
     console.log(`PASS: ${checks} browser scenarios; external requests intercepted, no live signup or email.`);
   } finally {
     if (browser) await browser.close();
+    await new Promise(resolve => redirector.close(resolve));
     await new Promise(resolve => server.close(resolve));
   }
 })().catch(err => { console.error(err); process.exitCode = 1; });

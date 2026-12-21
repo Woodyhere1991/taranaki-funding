@@ -29,6 +29,7 @@ const NUMBER = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', '
 const live = Object.keys(editions).filter((slug) => pages[slug] && pages[slug].live);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fill = (template, facts) => read(join(ops, 'templates', template)).replace(/\{\{(\w+)\}\}/g, (whole, key) => {
+  if (key === 'masthead') return read(join(ops, 'templates', 'masthead.html')).trim();
   if (!(key in facts)) throw new Error(`Template ${template} asks for {{${key}}}, which is not a known fact`);
   return facts[key];
 });
@@ -79,7 +80,7 @@ function home(liveList) {
   const order = regionsFile.homeOrder || {};
   const listed = [...(order.north || []), ...(order.south || [])];
   for (const slug of liveList) if (!listed.includes(slug)) throw new Error(`"${slug}" is live but is not in homeOrder in _ops/regions.json`);
-  const item = (slug) => `<li><a href="/${slug}/"><b>${esc(editions[slug].name)}</b><span>${esc(pages[slug].covers.replace(/^Covers /, '').replace(/^./, (c) => c.toUpperCase()))}</span></a></li>`;
+  const item = (slug) => `<li data-districts="${esc(editions[slug].districts.join(' '))}"><a href="/${slug}/"><b>${esc(editions[slug].name)}</b><span>${esc(pages[slug].covers.replace(/^Covers /, '').replace(/^./, (c) => c.toUpperCase()))}</span></a></li>`;
   const list = (slugs) => (slugs || []).filter((s) => liveList.includes(s)).map(item).join('\n');
   const count = NUMBER[liveList.length];
   return fill('home.html', { northList: list(order.north), southList: list(order.south), editionCount: count, editionCountCap: count.charAt(0).toUpperCase() + count.slice(1) });
