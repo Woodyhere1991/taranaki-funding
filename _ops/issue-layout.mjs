@@ -63,5 +63,6 @@ ${footer.replace('</body>', '<!--[if mso]></td></tr></table><![endif]--></body>'
 export function inboxLayout(html) {
   return html.replace(/<style>[\s\S]*?<\/style>/g, '').replace(/<link [^>]*>/g, '')
     .replace(/ class="[^"]+"/g, '').replace('<!--nz-grants-layout-->', '')
+    .replace(/<a href="(https:\/\/nzgrants\.org\/[a-z-]+\/)">\1<\/a>/g, '<a href="$1">NZ Grants</a>')
     .replace(/<a href="([^"]+)">/g, '<a href="$1" style="' + link + '">').trim();
 }

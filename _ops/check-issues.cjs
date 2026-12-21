@@ -19,6 +19,7 @@ const issues = slugs.map(slug => {
   const url = 'https://nzgrants.org/' + slug + '/';
   assert.deepEqual(grantLinks(email), grantLinks(sample), slug);
   assert.ok(grantLinks(email).length > 0);
+  assert.doesNotMatch(email.replace(/<[^>]*>/g, ''), /https?:\/\//, slug + ' shows a raw URL');
   assert.equal(email.split('{{ unsubscribe }}').length, 2);
   assert.ok(email.includes('reply UNSUBSCRIBE') && email.includes('Just hit reply'));
   assert.ok(email.includes('Sent by ' + brand + ' &middot; <a href="mailto:news@nzgrants.org"'));
