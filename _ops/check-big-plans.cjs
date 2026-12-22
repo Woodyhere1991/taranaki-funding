@@ -11,7 +11,7 @@ const local = url => path.join(root, url.endsWith('/') ? url + 'index.html' : ur
 async function verify(p, file) {
   const bytes = fs.readFileSync(local(file));
   if (live) {
-    const resp = await p.request.get(site + file + '?check=bigplans2');
+    const resp = await p.request.get(site + file + '?check=book28');
     assert(resp.ok(), file);
     const got = await resp.body();
     if (/\.(webp|png|mp4)$/.test(file)) assert(got.equals(bytes), file);
@@ -66,9 +66,9 @@ async function verify(p, file) {
       await p.locator('.watch').click();
       await p.waitForFunction(() => document.querySelector('#cinema[open] video')?.currentTime > .12);
       const duration = await p.locator('video').evaluate(v => v.duration);
-      assert(Math.abs(duration - 16) < .1);
+      assert(Math.abs(duration - 28) < .1);
       if (width === 375) {
-        await p.locator('video').evaluate(v => { v.currentTime = 15.4; });
+        await p.locator('video').evaluate(v => { v.currentTime = 27.4; });
         await p.waitForFunction(() => document.querySelector('video').ended);
       }
       if (width === 320) await p.keyboard.press('Escape');
