@@ -5,13 +5,14 @@ const path = require('node:path');
 const assert = require('node:assert/strict');
 const root = path.join(__dirname, '..');
 const slugs = Object.entries(require('./regions.json').regions).filter(([,r]) => r.live).map(([s]) => s);
+const cacheKey = Date.now();
 const live = process.argv.includes('--live');
 const site = 'https://nzgrants.org';
 const local = url => path.join(root, url.endsWith('/') ? url + 'index.html' : url);
 async function verify(p, file) {
   const bytes = fs.readFileSync(local(file));
   if (live) {
-    const resp = await p.request.get(site + file + '?check=envelope30');
+    const resp = await p.request.get(site + file + '?check=' + cacheKey);
     assert(resp.ok(), file);
     const got = await resp.body();
     if (/\.(webp|png|jpg|mp4)$/.test(file)) assert(got.equals(bytes), file);
@@ -46,16 +47,21 @@ async function verify(p, file) {
       return r.fulfill({ path:file });
     });
     for (const file of ['/regions.js','/grants.css','/community.webp','/big-plans.mp4','/a-little-help.vtt']) await verify(p,file);
-    for (const name of ['landscape.webp','mail-scene.jpg','share.png']) {
+    for (const name of ['place.webp','landscape.webp','mail-scene.jpg','share.png']) {
       const images = slugs.map(slug=>fs.readFileSync(local('/'+slug+'/'+name)).toString('base64'));
       assert.equal(new Set(images).size,slugs.length,name+' must be unique to each region');
+    }
+    const home = fs.readFileSync(local('/'),'utf8');
+    for (const slug of slugs) {
+      assert(home.includes('src="/'+slug+'/place.webp"'),slug+' missing small region image');
+      assert(fs.statSync(local('/'+slug+'/place.webp')).size < 49152,slug+' region picker image exceeds 48 KiB');
     }
     for (const slug of ['',...slugs]) {
       const file = slug ? '/' + slug + '/' : '/';
       const preview = slug ? file + 'share.png' : '/big-plans.png';
       assert(fs.readFileSync(local(file),'utf8').includes('property="og:image" content="' + site + preview + '"'));
       await Promise.all([verify(p,file),verify(p,preview)]);
-      if (slug) await Promise.all(['landscape.webp','mail-scene.jpg'].map(name=>verify(p,file+name)));
+      if (slug) await Promise.all(['place.webp','landscape.webp','mail-scene.jpg'].map(name=>verify(p,file+name)));
       const buf = fs.readFileSync(local(preview));
       assert.equal(buf.readUInt32BE(16),1200);
       assert.equal(buf.readUInt32BE(20),630);
@@ -78,7 +84,14 @@ async function verify(p, file) {
         await p.locator('video').evaluate(v => { v.currentTime = 29.4; });
         await p.waitForFunction(() => document.querySelector('video').ended);
       }
-      if (width === 320) await p.keyboard.press('Escape');
+      assert(await p.locator('#cinema .film-region').evaluate(el => el.offsetHeight < 48), 'film signup fits one line');
+      assert(await p.locator('#cinema').evaluate(el => el.scrollWidth <= el.clientWidth), 'player overflow');
+      if (width === 375 || width === 1280) {
+        await p.locator('#cinema .film-region').click();
+        await p.waitForURL('**/#regions');
+        await p.waitForFunction(() => document.activeElement.id === 'regions');
+      }
+      else if (width === 320) await p.keyboard.press('Escape');
       else await p.locator('#cinema button').click();
       await p.waitForFunction(() => !document.querySelector('video').hasAttribute('src'));
       await p.locator('.go').click();

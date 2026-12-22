@@ -39,6 +39,11 @@
     movie.src = watch.href;
     movie.play().catch(function () { /* Native controls allow manual play. */ });
   });
+  var choose = cinema.querySelector('.film-region');
+  if (choose) choose.addEventListener('click', function () {
+    cinema.close();
+    document.getElementById('regions').focus({ preventScroll: true });
+  });
   cinema.addEventListener('close', function () {
     movie.pause();
     movie.removeAttribute('src');

@@ -36,7 +36,7 @@ em { color:#26765b }
 .pick b { font-size:21px; line-height:1.22 }
 .pick span,.small,.area,.hint,.tally,.ns { color:#465f54; font-size:15px; line-height:1.5 }
 .pick span { display:block; margin-top:5px }
-.pick a:after { content:"\2192"; position:absolute; right:4px; top:16px; font-size:26px; line-height:32px }
+.pick a:after { content:"";position:absolute;line-height:1 }
 .pick a:hover { background:#f3f5e9 }
 footer.wrap { border-top:1px solid var(--line); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding:25px 0 36px }
 .grid,.details { display:grid; grid-template-columns:minmax(0,1fr) minmax(380px,44%); gap:6% }
@@ -137,10 +137,23 @@ details p { max-width:760px; margin-top:12px }
 .actions a:focus-visible,#cinema :focus-visible { outline-color:white }
 #cinema { border:0; border-radius:18px; padding:0; background:#07362e; color:white; width:min(94vw,43vh,490px); max-height:96vh; max-height:96dvh }
 #cinema::backdrop { background:#001b18e6 }
-#cinema form { display:flex; justify-content:flex-end }
-#cinema button { width:auto; background:transparent; padding:10px 20px; font-size:16px; outline-offset:-4px }
+#cinema form { display:flex; align-items:center; justify-content:space-between; gap:4px; padding:6px 4px 6px 10px }
+#cinema .film-region { display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:9px 13px; min-height:42px; background:#ffcd69; color:#07362e; font-size:15px; font-weight:700; line-height:1.15; border-radius:50px; text-decoration:none }
+#cinema .film-region:hover { background:#ffdf9d }
+#cinema .film-region span { font-size:18px }
+#cinema .film-region:focus-visible { outline-offset:2px }
+#cinema button { width:auto; min-height:44px; white-space:nowrap; background:transparent; padding:10px 11px; font-size:16px; outline-offset:-4px }
 #cinema video { display:block; width:100%; height:auto }
 #cinema details { padding:10px 18px; font-size:15px }
+@media (max-height:625px) {
+ #cinema .film-region { font-size:14px; padding:8px 10px }
+ #cinema button { font-size:14px; padding:8px }
+}
+@media (orientation:landscape) and (max-height:600px) and (min-width:480px) {
+ #cinema[open] { display:grid; grid-template-columns:52vh minmax(0,1fr); grid-template-rows:auto 1fr; width:min(94vw,calc(52vh + 300px)) }
+ #cinema video { grid-area:1 / 1 / span 2; align-self:center }
+ #cinema details { overflow:auto; min-height:0; max-height:calc(92vh - 60px) }
+}
 @media(max-width:850px) {
  .edition .town { display:none }
  .launch { grid-template-columns:56% 44%; padding:32px 0 }
@@ -177,9 +190,9 @@ details p { max-width:760px; margin-top:12px }
 .island h3 {color:#135643;border-bottom:1px solid #9ebba8}
 .pick {gap:0 4%}
 .pick a {display:flex;align-items:center;gap:18px;padding:20px 43px 20px 0;color:var(--ink)}
-.pick a img {object-fit:cover;object-position:61% 47%;width:92px;height:76px;border-radius:12px;box-shadow:0 2px 5px #163c3117;flex:none}
-.pick a:after {display:grid;place-items:center;top:50%;transform:translateY(-50%);right:0;width:32px;height:32px;border-radius:50%;font-size:19px;background:#ebf3e7;color:var(--ink)}
-.pick a:hover:after,.pick a:focus-visible:after {background:#ffcf65}
+.pick a img {object-fit:cover;object-position:center;width:92px;height:76px;border-radius:12px;box-shadow:0 2px 5px #163c3117;flex:none}
+.pick a:after {top:50%;transform:translateY(-50%);right:0;width:32px;height:32px;border-radius:50%;background:#ebf3e7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h14m-6-6 6 6-6 6' fill='none' stroke='%230d4639' stroke-width='1.85' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/58% no-repeat}
+.pick a:hover:after,.pick a:focus-visible:after {background-color:#ffcf65}
 .pick span {line-height:1.38;font-size:14px}
 .pick b {font:700 21px/1.15 Georgia,serif;letter-spacing:-.025em}
 .edition .scene {background:radial-gradient(ellipse at 18% 74%,#226849,transparent 58%),linear-gradient(125deg,#042f2a,#0a4739)}

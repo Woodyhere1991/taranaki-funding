@@ -80,7 +80,7 @@ function home(liveList) {
   const order = regionsFile.homeOrder || {};
   const listed = [...(order.north || []), ...(order.south || [])];
   for (const slug of liveList) if (!listed.includes(slug)) throw new Error(`"${slug}" is live but is not in homeOrder in _ops/regions.json`);
-  const item = (slug) => `<li data-districts="${esc(editions[slug].districts.join(' '))}"><a href="/${slug}/"><img src="/${slug}/landscape.webp" width="88" height="68" loading="lazy" alt=""><div><b>${esc(editions[slug].name)}</b><span>${esc(pages[slug].covers.replace(/^Covers /, '').replace(/^./, (c) => c.toUpperCase()))}</span></div></a></li>`;
+  const item = (slug) => `<li data-districts="${esc(editions[slug].districts.join(' '))}"><a href="/${slug}/"><img src="/${slug}/place.webp" width="288" height="270" loading="lazy" decoding="async" alt=""><div><b>${esc(editions[slug].name)}</b><span>${esc(pages[slug].covers.replace(/^Covers /, '').replace(/^./, (c) => c.toUpperCase()))}</span></div></a></li>`;
   const list = (slugs) => (slugs || []).filter((s) => liveList.includes(s)).map(item).join('\n');
   const count = NUMBER[liveList.length];
   return fill('home.html', { regionCount:String(liveList.length), northList: list(order.north), southList: list(order.south), editionCount: count, editionCountCap: count.charAt(0).toUpperCase() + count.slice(1) });
