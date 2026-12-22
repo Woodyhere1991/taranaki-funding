@@ -25,4 +25,23 @@
   search.addEventListener('input', filter);
   window.addEventListener('pageshow', filter);
   filter();
+
+  // Keep the ordinary MP4 link usable without JavaScript or dialog support.
+  var cinema = document.getElementById('cinema');
+  if (!cinema || !cinema.showModal) return;
+  var watch = document.querySelector('.watch');
+  var movie = cinema.querySelector('video');
+  if (!movie.canPlayType('video/mp4; codecs="avc1.64001f"')) return;
+  watch.addEventListener('click', function (event) {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    cinema.showModal();
+    movie.src = watch.href;
+    movie.play().catch(function () { /* Native controls allow manual play. */ });
+  });
+  cinema.addEventListener('close', function () {
+    movie.pause();
+    movie.removeAttribute('src');
+    movie.load();
+  });
 })();

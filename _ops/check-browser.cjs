@@ -16,6 +16,11 @@ const root = path.resolve(__dirname, '..');
       const body = await fs.readFile(file);
       let type = 'application/octet-stream';
       if (file.endsWith('.js')) type = 'text/javascript';
+      else if (file.endsWith('.css')) type = 'text/css; charset=utf-8';
+      else if (file.endsWith('.webp')) type = 'image/webp';
+      else if (file.endsWith('.svg')) type = 'image/svg+xml';
+      else if (file.endsWith('.mp4')) type = 'video/mp4';
+      else if (file.endsWith('.png')) type = 'image/png';
       else if (file.endsWith('.html')) type = 'text/html; charset=utf-8';
       else if (file.endsWith('.json')) type = 'application/json; charset=utf-8';
       if (tasteOverride && name.indexOf('/data/taste-') === 0 && name.endsWith('.json')) {
