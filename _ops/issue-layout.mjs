@@ -1,3 +1,4 @@
+import { searchable } from './issue-finder.mjs';
 // One layout for the website sample and the inlined email. Keep all funding
 // copy and links from the editor or register. No scripts, remote fonts or trackers.
 const button = 'display:inline-block;background:#fff;color:#176247;font:bold 14px/20px Arial,sans-serif;text-decoration:none;padding:9px 16px;border:2px solid #1a7353;border-radius:7px;margin-top:9px';
@@ -10,7 +11,7 @@ const image = 'https://nzgrants.org/grant-hills.png';
 const feedback = '<!--email-only <div style="' + band + ';' + rule + '">Know a fund we missed, or spotted something wrong? Just hit reply and tell us. Thank you!</div> -->';
 
 export function formatIssue(raw) {
-  if (raw.includes('<!--nz-grants-layout-->')) return raw;
+  if (raw.includes('<!--nz-grants-layout-->')) return searchable(raw);
   const mast = raw.match(/<div class="h"><h1>(.*?)<\/h1><p>(.*?) &middot; (.*?)<\/p><\/div>/);
   if (!mast) throw Error('Missing regional title or issue date');
   const [, name, date, description] = mast;
@@ -57,7 +58,7 @@ ${feedback}
 ${footer.replace('</body>', '<!--[if mso]></td></tr></table><![endif]--></body>')}`;
   const grants = s => [...s.matchAll(/href="(https:\/\/(?!nzgrants\.org)[^"]+)"/g)].map(m => m[1]);
   if (JSON.stringify(grants(html)) !== JSON.stringify(grants(raw))) throw Error(name + ' grant links changed');
-  return html;
+  return searchable(html);
 }
 
 export function inboxLayout(html) {

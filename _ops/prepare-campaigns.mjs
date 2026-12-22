@@ -1,3 +1,4 @@
+import { forInbox, issueFile, datedCopy } from './issue-finder.mjs';
 // Offline preparation only: no account access, sending or scheduling.
 // Optional first argument: a different output folder (handy for a dry run that leaves _campaign-build alone).
 import { formatIssue, inboxLayout } from './issue-layout.mjs';
@@ -17,7 +18,9 @@ for (const region of Object.keys(pages).filter((slug) => pages[slug].live && (!o
   // The website sample has a "this is a sample" banner and a sign-up button. Subscribers must never get those.
   const sampleOnly = /<!--sample-only-->[\s\S]*?<!--\/sample-only-->\r?\n?/g;
   if ([...sample.matchAll(sampleOnly)].length !== 2) throw new Error(`${region}: expected two sample-only blocks (banner and sign-up button)`);
-  const prepared = sample.replace(sampleOnly, '').replace(request, '<a href="{{ unsubscribe }}">Unsubscribe</a> at any time, or reply UNSUBSCRIBE to this newsletter.')
+  const online = await readFile(resolve(root, region, issueFile(sample)), 'utf8');
+  if (online.replaceAll('\r','') !== datedCopy(sample).replaceAll('\r','')) throw Error(region + ': dated online copy is out of sync');
+  const prepared = forInbox(sample, region).replace(sampleOnly, '').replace(request, '<a href="{{ unsubscribe }}">Unsubscribe</a> at any time, or reply UNSUBSCRIBE to this newsletter.')
     // A line that only makes sense in an inbox ("just hit reply") waits inside a comment on the website sample.
     .replace(/<!--email-only ([\s\S]*?) -->/g, '$1')
     // The email is sent from news@nzgrants.org, so that is the address it shows.

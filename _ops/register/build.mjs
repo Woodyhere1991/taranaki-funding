@@ -1,3 +1,4 @@
+import { issueFile, datedCopy } from '../issue-finder.mjs';
 // Checks the national funder register and builds a draft for every edition.
 //
 //   node _ops/register/build.mjs                 check + build for today's NZ date
@@ -421,6 +422,7 @@ if (publish) {
     for (const p of published) {
       mkdirSync(join(site, p.slug), { recursive: true });
       writeFileSync(join(site, p.slug, 'sample.html'), p.issue);
+      writeFileSync(join(site, p.slug, issueFile(p.issue)), datedCopy(p.issue));
       writeFileSync(join(site, 'data', `taste-${p.slug}.json`), JSON.stringify(p.taste, null, 2) + '\n');
     }
     console.log(`\nPublished ${published.length} sample issues: ` + published.map((p) => `${p.slug} (${p.date}, ${p.count} funds)`).join(', '));

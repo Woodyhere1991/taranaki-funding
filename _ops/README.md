@@ -13,6 +13,12 @@ GitHub Pages publishes `main:/` to https://nzgrants.org. Old Cursor branches are
 - `_ops/grant-register.json`: source, date and eligibility verification record. Recheck before each issue. A verified date does not mean every applicant is eligible.
 - Brevo: subscriber consent/confirmation, regional lists, suppression, campaign drafts, sender authentication, sending and reporting. None of that is established by a GitHub Pages deployment.
 
+## Searchable issues
+
+The public sample includes local search, section filters and an expandable short list. No search term leaves the page. With JavaScript off, readers can still jump to sections. The inbox HTML uses absolute web links and contains no search script or form.
+
+When publishing, include both sample.html and the matching issue-YYYY-MM-DD.html for each edition. Keep previously linked dates in place. The register build writes the pair together. The email preparation step checks they match. For a reviewed editor-written web version use formatIssue() in issue-layout.mjs and datedCopy() with issueFile() in issue-finder.mjs. Never link a new email to an older sample. Verify the dated URL and section anchors on the live site before scheduling. Run node _ops/check-search.cjs after preparing into _qa-output and add --live after publication.
+
 ## Weekly process
 
 1. Work from current `main`; recheck the funders in the register once per issue, recording changes and contradictions. Ask the funder when dates conflict; do not invent a resolution.
