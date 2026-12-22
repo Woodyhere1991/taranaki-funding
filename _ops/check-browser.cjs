@@ -410,7 +410,7 @@ const root = path.resolve(__dirname, '..');
         assert.ok(href === '/' || regions.includes(href.replace(/\//g, '')), region + ' links to a region that is not live: ' + href);
       }
       assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
-      assert.equal(await page.locator('a[href="sample.html"]').innerText(), 'See a sample email');
+      assert.equal(await page.locator('a[href="sample.html"]').innerText(), 'Search a sample email');
       assert.equal(await page.locator('#taste').getAttribute('hidden'), null);
       assert.equal(await page.locator('#taste').isVisible(), true);
       assert.equal(await page.locator('#taste-list p').count(), taste.length);

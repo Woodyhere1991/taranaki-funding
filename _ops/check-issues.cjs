@@ -9,12 +9,14 @@ const { editions } = require('./register/districts.json');
 const root = path.resolve(__dirname, '..');
 const output = process.argv[2] ? path.resolve(process.argv[2]) : path.join(root, '_campaign-build');
 const slugs = Object.keys(regions).filter(k => regions[k].live);
-const banner = 'https://nzgrants.org/grant-hills.png';
+const bannerFor = slug => 'https://nzgrants.org/'+slug+'/mail-scene.jpg';
 const read = file => fs.readFileSync(file, 'utf8');
 const grantLinks = html => [...html.matchAll(/href="(https:\/\/(?!nzgrants\.org\/)[^"]+)"/g)].map(m => m[1]);
 const issues = slugs.map(slug => {
   const sample = read(path.join(root, slug, 'sample.html'));
   const email = read(path.join(output, slug + '.html'));
+  const banner = bannerFor(slug);
+  assert.ok(sample.includes('src="'+banner+'"'),slug);
   const brand = editions[slug].name + ' Funding';
   const url = 'https://nzgrants.org/' + slug + '/';
   assert.deepEqual(grantLinks(email), grantLinks(sample), slug);
@@ -37,12 +39,13 @@ async function check(engine) {
     const page = await browser.newPage({ viewport: { width: 320, height: 720 }, isMobile: true, hasTouch: true });
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
-    let images;
+    let images, banner, artwork;
     await page.route('**/*', route => {
-      if (route.request().url() === banner && images) return route.fulfill({ path: path.join(root, 'grant-hills.png') });
+      if (route.request().url() === banner && images) return route.fulfill({ path: artwork });
       return route.abort();
     });
     for (const { slug, brand, email, sample } of issues) {
+      banner=bannerFor(slug); artwork=path.join(root,slug,'mail-scene.jpg');
       for (const type of ['sample', 'email', 'no-image']) {
         images = type !== 'no-image';
         const html = type === 'sample' ? sample : email;

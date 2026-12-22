@@ -13,7 +13,7 @@
     const key = heading.id.split('-anywhere')[0].replace('open-all-year','open-now');
     const rows = Array.from(section.querySelectorAll('.g')).map(el => {
       const text = simplify(el.textContent.replace(/Grant details\s*→/g, ''));
-      return { el, text };
+      return { el, text, sectionKey:key };
     });
     return {section,heading,key,rows};
   }).filter(Boolean);
@@ -54,6 +54,192 @@
   });
   print.addEventListener('click', () => window.print());
   meta.after(help);
+  // An event marks the reader's check-in, never an inferred closing time.
+  const dayMs = 86400000;
+  const nz = new Intl.DateTimeFormat('en-GB',{timeZone:'Pacific/Auckland',year:'numeric',
+    month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  const pad = n => String(n).padStart(2,'0');
+  const stamp = ms => new Date(ms).toISOString().slice(0,10);
+  const dayName = ms => new Date(ms).toLocaleDateString('en-NZ',
+    {timeZone:'UTC',weekday:'short',day:'numeric',month:'short',year:'numeric'});
+  function localTime(ms) {
+    const fields = Object.fromEntries(nz.formatToParts(ms).map(p => [p.type,p.value]));
+    return fields.year+'-'+fields.month+'-'+fields.day+'T'+fields.hour+':'+fields.minute;
+  }
+  function toUTC(iso,hour) {
+    const wall = iso+'T'+pad(hour)+':00';
+    for (const offset of [12,13]) {
+      const ms = Date.parse(wall+'Z')-offset*3600000;
+      if (Number.isFinite(ms) && localTime(ms) === wall) return ms;
+    }
+    return NaN;
+  }
+  function deadline(row) {
+    const badge = row.el.querySelector('.d')?.textContent.trim();
+    const line = row.el.querySelector('p')?.textContent || '';
+    // Never use the next round, a meeting, or a narrative date as a deadline.
+    if (!badge && (row.sectionKey !== 'coming-up' || (line.match(/\bcloses\b/gi)||[]).length !== 1)) return null;
+    const text = badge || line.slice(line.search(/\bcloses\b/i));
+    const match = text.match(/^closes\s+(?:TODAY,\s*)?(?:(?:midnight|midday|\d{1,2}(?:[.:]\d\d)?[ap]m)\s+)?(?:(Sun|Mon|Tue|Wed|Thu|Fri|Sat)\s+)?(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?:\s+(\d{4}))?(?=[., (]|$)/i);
+    if (!match || (!match[1] && !match[4]) || /\b(?:TBC|tentative|unconfirmed|provisional|estimated|or|approximate)\b/i.test(text.split('.')[0])) return null;
+    const year = Number(match[4] || edition.slice(-4));
+    const month = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ').indexOf(match[3].toLowerCase());
+    const d = new Date(Date.UTC(year,month,Number(match[2])));
+    if (d.getUTCMonth() !== month || year < 2000 || year > 2100) return null;
+    if (match[1] && d.getUTCDay() !== 'sun mon tue wed thu fri sat'.split(' ').indexOf(match[1].toLowerCase())) return null;
+    return d.getTime();
+  }
+  const calStamp = ms => new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  const escapeCal = s => s.replace(/\\/g,'\\\\').replace(/\r\n?|\n/g,'\\n').replace(/[;,]/g,'\\$&');
+  function foldLine(s) {
+    let bytes = 0, out = '';
+    for (const c of s) {
+      const size = c.length === 2 ? 4 : c.charCodeAt(0) > 2047 ? 3 : c.charCodeAt(0) > 127 ? 2 : 1;
+      if (bytes+size > 75) { out += '\r\n '; bytes = 1; }
+      out += c;
+      bytes += size;
+    }
+    return out;
+  }
+  function calendar(items) {
+    const now = calStamp(Date.now());
+    const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NZ Grants//Saved grants//EN','CALSCALE:GREGORIAN'];
+    for (const {row,ms,closing} of items) {
+      const info = closing ? 'Closing date in this issue is '+dayName(row.due)+'.' : 'Personal follow-up. Check the current round.';
+      const title = 'Check '+row.title;
+      const body = [info,'Confirm the deadline, time and eligibility with the funder.',row.url,
+        document.querySelector('h1').textContent+' · '+edition].join('\n');
+      const uid = encodeURIComponent([row.title,row.url,ms].join('|'))+'@nzgrants.org';
+      lines.push('BEGIN:VEVENT','UID:'+uid,'DTSTAMP:'+now,'DTSTART:'+calStamp(ms),'DTEND:'+calStamp(ms+900000),
+        'SUMMARY:'+escapeCal(title),'DESCRIPTION:'+escapeCal(body),'URL:'+row.url,'TRANSP:TRANSPARENT',
+        'BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT0S','DESCRIPTION:'+escapeCal(title),'END:VALARM','END:VEVENT');
+    }
+    lines.push('END:VCALENDAR');
+    return lines.map(foldLine).join('\r\n')+'\r\n';
+  }
+  function rememberState(key,value) {
+    try { localStorage.setItem('nzgrants:reminder:'+key,value); } catch { /* Optional preferences */ }
+  }
+  function preference(key,fallback) {
+    try { return localStorage.getItem('nzgrants:reminder:'+key) || fallback; } catch { return fallback; }
+  }
+  const bulk = button('remind-all','Set reminders',help);
+  const panel = document.createElement('div');
+  panel.className = 'calendar-panel';
+  panel.hidden = true;
+  panel.id = 'grant-calendar';
+  panel.innerHTML = '<strong id="calendar-title"></strong><p id="calendar-why"></p>'+
+    '<div class="calendar-fields"><label id="lead-label">Remind me<select id="calendar-lead"></select></label>'+
+    '<label id="day-label">Check-in date<input id="calendar-day" type="date"></label>'+
+    '<label>NZ time<select id="calendar-hour"><option value="9">9 am</option><option value="12">Noon</option><option value="18">6 pm</option></select></label></div>'+
+    '<p id="calendar-preview" role="status"></p><ul hidden></ul><div class="calendar-actions"><button type="button" id="calendar-download">Add to calendar</button>'+
+    '<button type="button" id="calendar-cancel">Close</button></div>'+
+    '<p id="calendar-instructions">Open the .ics file in your calendar, save the event and check alerts are on. Calendar entries won’t update if a deadline changes or you unsave a grant.</p>';
+  help.after(panel);
+  const lead = get('calendar-lead'), custom = get('calendar-day'), hour = get('calendar-hour');
+  const action = get('calendar-download'), preview = get('calendar-preview');
+  let opener = null, target = null;
+  function hidePanel() {
+    panel.hidden = true;
+    if (opener) opener.setAttribute('aria-expanded','false');
+    opener = target = null;
+  }
+  function closePanel() {
+    const focus = opener;
+    hidePanel();
+    focus?.focus();
+  }
+  get('calendar-cancel').addEventListener('click',closePanel);
+  panel.addEventListener('keydown',e => { if (e.key === 'Escape') closePanel(); });
+  function plan() {
+    const manual = lead.value === 'custom';
+    get('day-label').hidden = !manual;
+    const rows = target ? [target] : allRows.filter(row=>picks.has(row.id) && !row.el.hidden);
+    const items = new Map();
+    const now = Date.now();
+    const todayNZ = localTime(now).slice(0,10);
+    custom.min = todayNZ;
+    const validDue = target?.due && stamp(target.due)>todayNZ;
+    if (validDue) custom.max = stamp(target.due-dayMs);
+    else custom.removeAttribute('max');
+    for (const row of rows) {
+      if (!manual && !row.due) continue;
+      const iso = manual ? custom.value : stamp(row.due-Number(lead.value)*dayMs);
+      if (!iso || (validDue && iso > custom.max)) continue;
+      const ms = toUTC(iso,Number(hour.value));
+      if (!(ms>now)) continue;
+      items.set(row.title+'|'+row.url+'|'+ms,{row,ms,closing:row.due && ms<toUTC(stamp(row.due),0)});
+    }
+    const result = [...items.values()].sort((a,b)=>a.ms-b.ms);
+    action.disabled = !result.length;
+    const first = result[0];
+    const skip = rows.length-result.length;
+    const when = first ? dayName(Date.parse(localTime(first.ms).slice(0,10)+'T00:00Z')) : '';
+    preview.textContent = target ? first ? when+' at '+hour.selectedOptions[0].textContent+' NZ time' :
+      'Choose a future time'+(validDue?' before the closing date.':'.') :
+      result.length+' reminders'+(first?' from '+when:'')+'.'+(skip?' '+skip+' skipped (no clear date, too soon or duplicate).':'');
+    const list = panel.querySelector('ul');
+    list.replaceChildren();
+    list.hidden = !!target || !first;
+    if (!target) for (const {ms,row} of result) {
+      const item = document.createElement('li');
+      item.textContent = localTime(ms).slice(0,10)+' · '+row.title;
+      list.appendChild(item);
+    }
+    return result;
+  }
+  function showPanel(trigger,row) {
+    const same = trigger === opener;
+    hidePanel();
+    if (same) return;
+    target = row;
+    opener = trigger;
+    opener.setAttribute('aria-expanded','true');
+    const now = Date.now();
+    const clear = row?.due && stamp(row.due)>localTime(now).slice(0,10);
+    get('calendar-title').textContent = row ? clear ? 'Deadline reminder' : 'Personal follow-up' : 'Reminders for visible saved grants';
+    get('calendar-why').textContent = row ? clear ? 'Closes '+dayName(row.due)+'. Check the time with the funder.' :
+      'No single upcoming deadline here. Choose when to check with the funder.' :
+      'One event per upcoming deadline. For other grants, use Remind me beside the listing.';
+    hour.value = preference('hour','9');
+    if (!hour.value) hour.value = '9';
+    lead.replaceChildren();
+    custom.value = '';
+    if (!row || clear) for (const n of [1,3,7,14,30]) {
+      if (!row || toUTC(stamp(row.due-n*dayMs),18)>now) lead.add(new Option(n+(n===1?' day':' days')+' before',String(n)));
+    }
+    if (row) lead.add(new Option('Pick a date','custom'));
+    const pref = preference('days','7');
+    const options = Array.from(lead.options,o=>o.value);
+    lead.value = options.includes(pref) ? pref : options.filter(v=>Number(v)<=7).pop() || options[0];
+    if (row && clear && lead.value !== 'custom' && toUTC(stamp(row.due-Number(lead.value)*dayMs),Number(hour.value))<=now) hour.value = '18';
+    get('lead-label').hidden = options.length === 1;
+    if (row) row.el.appendChild(panel);
+    else help.after(panel);
+    panel.hidden = false;
+    plan();
+    (lead.value === 'custom' ? custom : lead).focus({preventScroll:true});
+    panel.scrollIntoView({block:'nearest'});
+  }
+  for (const input of [lead,hour,custom]) input.addEventListener('change',plan);
+  custom.addEventListener('input',plan);
+  bulk.addEventListener('click',()=>showPanel(bulk,null));
+  action.addEventListener('click',()=>{
+    const items = plan();
+    if (!items.length) return;
+    if (lead.value !== 'custom') rememberState('days',lead.value);
+    rememberState('hour',hour.value);
+    const file = URL.createObjectURL(new Blob([calendar(items)],{type:'text/calendar;charset=utf-8'}));
+    const link = document.createElement('a');
+    link.href = file;
+    link.download = 'NZ-Grants-'+localTime(items[0].ms).slice(0,10)+'-'+items.length+'.ics';
+    panel.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(()=>URL.revokeObjectURL(file),60000);
+    preview.textContent = 'Next, open the calendar file and save '+(items.length===1?'the event.':items.length+' events.')+' Import only once to avoid duplicates.';
+  });
+
   const keyName = 'nzgrants:picks:'+location.pathname.split('/')[1]+':'+date;
   function readPicks() {
     try {
@@ -69,10 +255,22 @@
     if (!link) continue;
     const name = row.el.querySelector('b')?.textContent.trim() || row.el.textContent.split('Grant details')[0].trim();
     row.id = [link.href, name, row.el.querySelector('.d')?.textContent || ''].join('|');
+    row.url = link.href;
+    row.title = name.split(/\s+(?:opens|closes)\s+/i)[0].replace(/ and$/,'').slice(0,155);
+    row.due = deadline(row);
+    row.remind = button(null,'Remind me',row.el);
+    row.remind.className = 'remind-grant';
+    row.remind.setAttribute('aria-controls',panel.id);
+    row.remind.setAttribute('aria-expanded','false');
+    row.remind.setAttribute('aria-label','Remind me about '+row.title);
+    row.remind.addEventListener('click',()=>showPanel(row.remind,row));
     row.save = button(null,'Save',row.el);
     row.save.className = 'save-grant';
     row.save.setAttribute('aria-label','Save '+name);
-    row.el.prepend(row.save,' ');
+    const actions = document.createElement('div');
+    actions.className = 'grant-actions';
+    actions.append(row.save,row.remind);
+    row.el.prepend(actions,' ');
     row.save.addEventListener('click', () => {
       if (!temporary) picks = readPicks() || picks;
       if (picks.has(row.id)) picks.delete(row.id);
@@ -100,6 +298,7 @@
   const groups = new Map([['all','All'],['closing-this-week','This week'],['closing-soon','Closing soon'],['open-now','Open now'],['coming-up','Coming up']]);
   let selected = 'all';
   function apply() {
+    if (opener) hidePanel();
     const terms = simplify(query.value).split(' ').filter(Boolean);
     let total = 0, marked = 0;
     const filtering = terms.length || selected !== 'all';
@@ -108,6 +307,7 @@
       for (const row of rows) {
         const chosen = picks.has(row.id);
         if (row.save) {
+          row.remind.hidden = !chosen;
           marked += Number(chosen);
           row.save.setAttribute('aria-pressed',String(chosen));
           row.save.textContent = chosen ? '✓ Saved' : '☆ Save';
@@ -126,6 +326,7 @@
     saved.setAttribute('aria-label','Show saved entries in this issue ('+marked+')');
     saved.setAttribute('aria-pressed',String(showing));
     help.hidden = !showing && !(marked && temporary);
+    bulk.hidden = !showing || total < 2;
     print.hidden = !showing || !total;
     if (showing && !marked) count.textContent = 'None saved';
     explanation.textContent = !marked ? 'Tap Save beside a grant to keep it here. Tap All to browse.' :

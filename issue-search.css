@@ -28,7 +28,7 @@
 
 .h{padding-top:16px!important}
 .h h1 + p{margin:6px 0!important}
-.h + img{max-height:98px;object-fit:cover;object-position:50% 75%}
+.h + img{max-height:208px;object-fit:cover;object-position:50% 48%}
 #about-issue{border:0;background:transparent;color:#185942;font:bold 14px/1.4 Arial,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:8px 14px}
 .old-edition{background:#fff0d4;color:#75310d;padding:10px 5%;font:bold 14px/1.45 Arial,sans-serif}
 #find-grants{padding-top:12px;padding-bottom:8px}
@@ -49,7 +49,7 @@
  .finder-meta{gap:2px}
  #find-grants #saved-only,#compact{font-size:13px;padding:10px 4px!important}
  .sp{padding:8px 3%!important;font-size:13px!important}
- .h + img{max-height:71px}
+ .h + img{max-height:158px}
 }
 @media print{
  #about-issue,.save-grant,.cta,.f,.sp a,.h + img,.short-list summary,.w>.s~div:not(.s):not(.old-edition){display:none!important}
@@ -59,3 +59,26 @@
  .g a{max-width:100%;box-sizing:border-box}
  .g details:not([open]) > p{display:block!important}
 }
+#saved-help{flex-wrap:wrap}
+#saved-help span{flex:1 0 100%}
+#find-grants #remind-all,.remind-grant,.calendar-panel button,#find-grants .calendar-panel button{background:#12533e;color:white;border:0;cursor:pointer;font:bold 14px/20px Arial,sans-serif;border-radius:8px;padding:11px 14px}
+.remind-grant{display:block;clear:both;margin:8px 0 2px;color:#124836;background:#ffdc86}
+.calendar-panel{clear:both;margin:10px 0 16px;background:#f2f7ef;border:1px solid #a8c3aa;border-radius:14px;padding:15px;color:#103f35;text-align:left}
+.calendar-panel strong{font:bold 20px Georgia,serif}
+.calendar-panel p{font:14px/1.45 Arial,sans-serif;margin:8px 0}
+.calendar-fields,.calendar-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.calendar-fields label{display:grid;gap:5px;font:bold 14px Arial,sans-serif;flex:auto;min-width:0}
+.calendar-fields input,.calendar-fields select{font:16px Arial,sans-serif;color:#103f35;background:white;padding:9px 5px;border:1px solid #719885;border-radius:7px;min-width:0;max-width:100%;box-sizing:border-box;min-height:44px}
+#calendar-preview{font-weight:bold;margin:12px 0}
+#calendar-instructions{font-size:13px;margin:12px 0 0}
+#calendar-cancel,#find-grants #calendar-cancel{background:transparent;color:#13533f;text-decoration:underline}
+.calendar-panel button:disabled,#find-grants .calendar-panel button:disabled{background:#62766b;cursor:default}
+.remind-grant:focus-visible,.calendar-panel :focus-visible{outline:3px solid #a04e13;outline-offset:2px}
+@media print{.remind-grant,.calendar-panel{display:none!important}}
+
+.grant-actions{float:right;display:grid;gap:5px;margin:0 0 6px 8px}
+.grant-actions button{margin:0;padding-inline:8px}
+.calendar-panel ul{max-height:140px;overflow:auto;margin:8px 0 12px;padding:0 0 0 16px;font:14px/1.5 Arial,sans-serif}
+.calendar-panel li+li{margin-top:6px}
+.calendar-panel{scroll-margin-bottom:78px}
+@media print{.grant-actions{display:none!important}}

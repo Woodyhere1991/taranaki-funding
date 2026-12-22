@@ -11,10 +11,10 @@ const local = url => path.join(root, url.endsWith('/') ? url + 'index.html' : ur
 async function verify(p, file) {
   const bytes = fs.readFileSync(local(file));
   if (live) {
-    const resp = await p.request.get(site + file + '?check=book28');
+    const resp = await p.request.get(site + file + '?check=envelope30');
     assert(resp.ok(), file);
     const got = await resp.body();
-    if (/\.(webp|png|mp4)$/.test(file)) assert(got.equals(bytes), file);
+    if (/\.(webp|png|jpg|mp4)$/.test(file)) assert(got.equals(bytes), file);
     else assert.equal(got.toString().replaceAll('\r','') === bytes.toString().replaceAll('\r',''),true,file);
   }
 }
@@ -45,12 +45,17 @@ async function verify(p, file) {
       }
       return r.fulfill({ path:file });
     });
-    for (const file of ['/regions.js','/grants.css','/community.webp','/big-plans.mp4']) await verify(p,file);
+    for (const file of ['/regions.js','/grants.css','/community.webp','/big-plans.mp4','/a-little-help.vtt']) await verify(p,file);
+    for (const name of ['landscape.webp','mail-scene.jpg','share.png']) {
+      const images = slugs.map(slug=>fs.readFileSync(local('/'+slug+'/'+name)).toString('base64'));
+      assert.equal(new Set(images).size,slugs.length,name+' must be unique to each region');
+    }
     for (const slug of ['',...slugs]) {
       const file = slug ? '/' + slug + '/' : '/';
       const preview = slug ? file + 'share.png' : '/big-plans.png';
       assert(fs.readFileSync(local(file),'utf8').includes('property="og:image" content="' + site + preview + '"'));
       await Promise.all([verify(p,file),verify(p,preview)]);
+      if (slug) await Promise.all(['landscape.webp','mail-scene.jpg'].map(name=>verify(p,file+name)));
       const buf = fs.readFileSync(local(preview));
       assert.equal(buf.readUInt32BE(16),1200);
       assert.equal(buf.readUInt32BE(20),630);
@@ -66,9 +71,11 @@ async function verify(p, file) {
       await p.locator('.watch').click();
       await p.waitForFunction(() => document.querySelector('#cinema[open] video')?.currentTime > .12);
       const duration = await p.locator('video').evaluate(v => v.duration);
-      assert(Math.abs(duration - 28) < .1);
+      assert(Math.abs(duration - 30) < .1);
       if (width === 375) {
-        await p.locator('video').evaluate(v => { v.currentTime = 27.4; });
+        await p.locator('video').evaluate(v=>{v.textTracks[0].mode='showing';});
+        await p.waitForFunction(()=>document.querySelector('video').textTracks[0].cues?.length===8);
+        await p.locator('video').evaluate(v => { v.currentTime = 29.4; });
         await p.waitForFunction(() => document.querySelector('video').ended);
       }
       if (width === 320) await p.keyboard.press('Escape');

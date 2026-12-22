@@ -163,3 +163,76 @@ details p { max-width:760px; margin-top:12px }
  .actions a { gap:5px }
  .watch span { width:26px; line-height:24px }
 }
+
+/* A collection of illustrated regional editions. */
+.scene {overflow:clip}
+.vignette {position:relative;isolation:isolate}
+.vignette:before {position:absolute;content:"";inset:3% -8%;z-index:-1;background:radial-gradient(ellipse closest-side,#ffcf5542,#9acf7140 48%,transparent 100%)}
+.shine {display:block;width:11px;height:18px;background:#ffdf87;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);position:absolute;top:12%;left:29%}
+.vignette:after {content:"";position:absolute;top:39%;right:1%;width:7px;height:7px;background:#ffe997;transform:rotate(45deg)}
+.home .scene,.edition .scene {border-bottom:5px solid #ffd276}
+.home .scene:before {opacity:.88}
+.fine {font-size:16px;line-height:1.45;color:#486656;margin-top:10px;max-width:490px}
+.choose {align-items:end}
+.island h3 {color:#135643;border-bottom:1px solid #9ebba8}
+.pick {gap:0 4%}
+.pick a {display:flex;align-items:center;gap:18px;padding:20px 43px 20px 0;color:var(--ink)}
+.pick a img {object-fit:cover;object-position:61% 47%;width:92px;height:76px;border-radius:12px;box-shadow:0 2px 5px #163c3117;flex:none}
+.pick a:after {display:grid;place-items:center;top:50%;transform:translateY(-50%);right:0;width:32px;height:32px;border-radius:50%;font-size:19px;background:#ebf3e7;color:var(--ink)}
+.pick a:hover:after,.pick a:focus-visible:after {background:#ffcf65}
+.pick span {line-height:1.38;font-size:14px}
+.pick b {font:700 21px/1.15 Georgia,serif;letter-spacing:-.025em}
+.edition .scene {background:radial-gradient(ellipse at 18% 74%,#226849,transparent 58%),linear-gradient(125deg,#042f2a,#0a4739)}
+.edition h1 em {color:#ffd173}
+.postcard {margin-top:26px;width:100%;background:#fff8e3;padding:7px;border-radius:17px;box-shadow:0 16px 32px #03251f4f}
+.postcard img,.receipt-art {width:100%;height:auto;aspect-ratio:1.98;object-fit:cover;object-position:center 48%;border-radius:11px;display:block}
+.edition .paper {box-shadow:0 15px 45px #03251f42}
+.edition .paper h2 {font-size:clamp(26px,2.4vw,32px)}
+.edition .paper h2:after {display:block;content:"";width:47px;height:4px;margin-top:13px;background:#ffc457;border-radius:2px}
+.edition .paper button[type=submit] {background:#12573f;border-radius:12px}
+.edition .paper button[type=submit]:hover {background:#0c4235}
+.edition .paper .more {font-weight:650}
+.benefits li {padding:9px 0 9px 35px}
+.benefits li:before {display:grid;place-items:center;background:#e4f0df;width:23px;height:23px;border-radius:50%;font-size:14px}
+.receipt-art {margin-bottom:24px;aspect-ratio:8/3}
+.receipt main {padding-block:36px 88px}
+.receipt .paper {padding:24px}
+@media(prefers-reduced-motion:no-preference){
+ .shine {animation:twinkle 4s ease-in-out infinite}
+ @keyframes twinkle {0%,100%{opacity:.42;transform:scale(.8)}50%{opacity:1;transform:scale(1.19)}}
+ .actions .go,.pick a img,.watch span {transition:transform .22s}
+ .actions .go:hover,.pick a:hover img,.watch:hover span {transform:translateY(-2px)}
+}
+@media(max-width:980px){
+ .pick a {gap:12px;padding-right:32px}
+ .pick a img {width:67px;height:67px}
+ .pick a:after {width:25px;height:25px}
+}
+@media(max-width:850px){
+ .choose {align-items:stretch}
+ #find {width:100%}
+ .postcard {padding:4px;margin:16px 0 0;border-radius:12px}
+ .postcard img {height:auto;aspect-ratio:8/3;border-radius:8px;object-position:50% 50%}
+ .edition .paper h2:after {display:none}
+ .edition .paper h2 {font-size:26px}
+ .edition .grid {gap:17px}
+}
+@media(max-width:700px){
+ .home .kicker {font-size:10px;letter-spacing:.105em}
+ .fine {font-size:15px}
+ .actions {gap:11px}
+ .actions a {font-size:14px}
+ .actions .go {padding:0 14px}
+ .vignette {max-width:100%}
+ .pick a {padding-block:14px}
+ .pick b {font-size:19px}
+ .pick a img {width:64px;height:64px}
+ .receipt .paper {padding:16px 16px 24px}
+ .receipt-art {aspect-ratio:8/3;margin-bottom:20px}
+}
+@media(max-width:370px){
+ .actions .go {padding:0 10px}
+ .actions a {font-size:13px;gap:6px}
+ .pick a {gap:9px;padding-right:28px}
+ .pick a img {width:54px;height:60px}
+}
