@@ -1,9 +1,15 @@
 [
   {
-    "title": "Tū Manawa Active Aotearoa Fast Fund (Sport Whanganui)",
-    "closes": "Sun 31 Jan 2027",
+    "title": "Grassroots Trust Central (Whanganui District)",
+    "closes": "11:59pm Thu 31 Dec",
+    "url": "https://www.grassrootstrustcentral.co.nz/apply-for-a-grant/",
+    "closes_iso": "2026-12-31"
+  },
+  {
+    "title": "Sport Whanganui Tū Manawa Fast Fund (closes 31 Jan)",
+    "closes": "Request form by Sun 24 Jan 2027",
     "url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/",
-    "closes_iso": "2027-01-31"
+    "closes_iso": "2027-01-24"
   },
   {
     "title": "WDC Welcoming Activities Grant",

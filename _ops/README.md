@@ -8,9 +8,9 @@ GitHub Pages publishes `main:/` to https://nzgrants.org. Old Cursor branches are
 - Regional `index.html`: signup content and the existing public Brevo form endpoint. Preserve the endpoint-to-region mapping.
 - `signup.js` handles all 23 regions. It guards against an autofilled spam trap, then accepts only HTTP success with JSON `success: true`. A clear rejection is shown without resubmitting. On a transport failure, unreadable response or timeout, it sends at most one native POST in a sandboxed frame and checks for the regional thank-you page. Each leg has an eight-second limit. On failure the form stays editable with retry and email help. Without JavaScript it remains a regular POST.
 - Regional `sample.html` files are dated public examples. The 19 register editions also use them as input for the weekly email. The four editor-written editions (Taranaki, Whanganui, Manawatū and Horowhenua) use Funder's separately reviewed Markdown issues and renderer. Their website samples can be older than their latest emails.
-- `_ops/issue-layout.mjs` styles the register output and prepares inline email HTML. The landscape is a single decorative PNG at `/grant-hills.png`, derived from `aotearoa.svg`. Titles, dates and grant details are live text. Keep two marked sample-only sections on the website. The email version removes both, restores the feedback line and uses the Brevo unsubscribe placeholder.
-- `data/taste-<region>.json`: each item can carry `closes_iso` (YYYY-MM-DD). The signup page stops showing an item the day after that date, so a passed deadline can never keep showing.
-- `_ops/grant-register.json`: source, date and eligibility verification record. Recheck before each issue. A verified date does not mean every applicant is eligible.
+- `_ops/issue-layout.mjs` styles the register output and prepares inline email HTML. The inbox and web versions use each region’s decorative `mail-scene.jpg`. Titles, dates and grant details are live text. Keep two marked sample-only sections on the website. The email version removes both, restores the feedback line and uses the Brevo unsubscribe placeholder.
+- `data/taste-<region>.json`: each item can carry `closes_iso` (YYYY-MM-DD). The signup page retires a card when its known NZ time passes, or at the end of its NZ date. Where an earlier action is required, use that date for expiry and label the action.
+- `_ops/register/*.json` contains current regional and national funding records. `_ops/grant-register.json` preserves the October 2026 review. Recheck the current records before each issue.
 - Brevo: subscriber consent/confirmation, regional lists, suppression, campaign drafts, sender authentication, sending and reporting. None of that is established by a GitHub Pages deployment.
 
 ## Searchable issues
@@ -43,6 +43,12 @@ The original Manawatu issue was referenced in Grok's remote workspace but its te
 The owner explicitly approved Monday-morning scheduling on 17 October. Final saved content, regional senders, recipient totals and unsubscribe placeholders were checked. Brevo now confirms all three campaigns as **Scheduled for Monday 19 October 2026 at 09:00 Pacific/Auckland (NZDT, UTC+13)**, equivalent to 18 October at 20:00 UTC: Taranaki #8 (7 recipients), Whanganui #9 (3), Manawatu #10 (1). These are one-off issue schedules, not recurring weekly campaigns. Do not create duplicates or edit a scheduled campaign without a new reason.
 
 Still pending: actual delivery/bounce results after sending, and verification of the unsubscribe URL in a received email. The documented placeholder is present in every saved campaign; no test email was sent and no real contact was unsubscribed to exercise it. No test-signup, contact modification, confirmation-email trigger, authentication change or Grok routine restart was performed. Website tests mock every signup request. Aggregate local scheduling evidence is retained in the ignored `_qa-output` folder; subscriber details and account receipts stay out of the public site.
+
+## Saved grants and issue corrections
+
+Keep the dated issue for every published example. The Saved view links to other dated issues in that region if this browser has saved entries. Search, saves and calendar downloads stay on the device. A correction in the same edition keeps the saved choice if the name and link match exactly one entry. An imported calendar event must be replaced manually.
+
+Run `node _ops/prepare-campaigns.mjs _qa-output`, then `node _ops/check-issues.cjs _qa-output`, `node _ops/check-search.cjs`, `node _ops/check-reminders.cjs` and `node _ops/check-issue-history.cjs`. Keep the four editor-written samples separate from the send workflow. An editor must verify the date, headings, grant links, counts and content against the approved issue before using a dated web copy in an email.
 
 ## Verification and publishing
 

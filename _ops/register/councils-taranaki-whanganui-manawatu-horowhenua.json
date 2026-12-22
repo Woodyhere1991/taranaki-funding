@@ -731,20 +731,15 @@
     "schedule": {
       "kind": "monthly",
       "pattern": "Under $100,000: closes on the 20th of each month. $100,000 and over: once a year on 20 August.",
-      "next_closes": [
-        {
-          "date": "2026-12-20",
-          "time": null,
-          "label": "monthly close, under $100,000"
-        }
-      ]
+      "next_closes": []
     },
     "apply_url": "https://tet.fluxx.io/",
     "source_url": "https://www.taranakielectricitytrust.co.nz/grants/",
     "source_quote": "Applications for under $100,000 close on the 20th of each month.",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "20 December 2026 is a Sunday; no time of day is published. Apply through the TET Fluxx portal. Large ($100,000+) applications closed 20 August 2026. Strategic Project Grants open all year. Tertiary scholarships and mobility scooter grants are for individuals."
+    "notes": "The official page gives the monthly rule for grants under $100,000. Use its address map and apply through the TET portal. No closing time is stated.",
+    "checked_how": "Read the monthly rule on the official grants page."
   },
   {
     "id": "trc-landowner-funding-assistance",

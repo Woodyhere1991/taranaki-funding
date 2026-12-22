@@ -383,12 +383,13 @@
     "apply_url": "https://www.fourwindsfoundation.co.nz/grants/apply-here/",
     "source_url": "https://www.fourwindsfoundation.co.nz/grants/who-can-apply/",
     "source_quote": "Applications close on the 25th of each month for consideration at our next Committee Meeting.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "turnaround": "Applications in by the 25th go to the meeting at the end of the next month; successful grants are funded from the start of the month after that.",
     "funds_policy": "Prefers to distribute funds in and around the areas where its venues are; national organisations can also apply.",
-    "notes": "Marked partly because the official site contradicts itself: the Who Can Apply page and most of the Apply Here page say the 25th of each month, but the Apply Here page also says applications close on the last working day of the month. The 25th looks current but confirm before publishing a date. No specific dated closings with years are listed, so none are given here. Limits: 4 applications per financial year (from 1 April) and 1 per month.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The eligibility page says the 25th and the application table gives 25 December for February to April funding. The same application page also says the last working day. See https://www.fourwindsfoundation.co.nz/grants/apply-here/",
+    "checked_how": "Compared the two official pages. Their instructions still differ.",
+    "dispute": "The application page mentions both the last working day and the 25th. Confirm with Four Winds before listing a deadline."
   },
   {
     "id": "aotearoa-gaming-trust-grants",
@@ -545,7 +546,12 @@
           "time": "5pm",
           "label": "for funds needed June 2027, meeting by 18 May 2027"
         }
-      ]
+      ],
+      "early_action": {
+        "kind": "submit",
+        "days": 7,
+        "quote": "Applications must be completed, correct and submitted 1 week prior to the closing date"
+      }
     },
     "apply_url": "https://www.grantportal.onefoundation.nz/",
     "source_url": "https://onefoundation.nz/",
@@ -554,7 +560,7 @@
     "confidence": "verified",
     "turnaround": "Outcome by the end of the month after the cut-off (FAQ); apply at least eight weeks before funds are needed. No meeting in July.",
     "funds_policy": "Applications from anywhere are accepted, but funding available depends on gaming machine income generated in the applicant's area.",
-    "notes": "The May date appears twice and falls on a weekend. Recheck the table and guidelines before publishing that round.",
+    "notes": "Use the earlier submission date in listings. The time on the FAQ refers to the listed cut-off. Do not infer a time for the earlier date. Check the two May rows before using them.",
     "checked_how": "Checked the official dates and the separate closing time rule.",
     "time_quote": "must be submitted online by 5pm on the day of cut-off",
     "time_source_url": "https://onefoundation.nz/faqs"
@@ -583,13 +589,8 @@
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "About twice a month; applications online by midnight on the closing date.",
+      "pattern": "Use the current timetable. Late or incomplete applications roll over to the next meeting.",
       "next_closes": [
-        {
-          "date": "2026-12-04",
-          "time": "midnight",
-          "label": null
-        },
         {
           "date": "2027-01-07",
           "time": "midnight",
@@ -597,35 +598,36 @@
         },
         {
           "date": "2027-01-29",
-          "time": "midnight",
+          "time": null,
           "label": null
         },
         {
           "date": "2027-02-12",
-          "time": "midnight",
-          "label": null
-        },
-        {
-          "date": "2027-02-26",
-          "time": "midnight",
+          "time": null,
           "label": null
         },
         {
           "date": "2027-03-12",
-          "time": "midnight",
+          "time": null,
+          "label": null
+        },
+        {
+          "date": "2027-03-26",
+          "time": null,
           "label": null
         }
       ]
     },
     "apply_url": "https://pelorus.grants.comssystems.cloud/login",
-    "source_url": "https://www.pelorustrust.net.nz/process-for-funding/application-process",
-    "source_quote": "Our next closing date is Friday 4 December 2026 at midnight",
-    "checked_on": "2026-12-06",
+    "source_url": "https://www.pelorustrust.net.nz/",
+    "source_quote": "Thu 7 Jan 2027",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "Grant meetings are normally held within 15 working days after the closing date. Applications accepted only up to three months before the event.",
     "funds_policy": "Grants made to recipients located in the general geographic area from which the funds were raised.",
-    "notes": "Closing dates list (all weekdays match the page): Fri 4 Dec 2026, Thu 7 Jan, Fri 29 Jan, Fri 12 Feb, Fri 26 Feb, Fri 12 Mar 2027. Strict closing date policy; late or incomplete applications roll to the next meeting. Quotes must be dated within three months. Website is pelorustrust.net.nz (the .org.nz address did not load).",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The current timetable lists 12 February, 12 March and 26 March. An older list included 26 February. The time on the homepage applies to the next closing date only.",
+    "checked_how": "Read the current timetable on the official homepage and cross-checked the application page.",
+    "time_quote": "Thursday 7 January at midnight"
   },
   {
     "id": "mainland-foundation",

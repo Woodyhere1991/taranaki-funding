@@ -391,6 +391,10 @@ for (const { rec, file } of records) {
   const expectsDates = rec.schedule && rec.schedule.kind === 'fixed-dates' && !upcoming.length;
 
   const worries = [];
+  if (rec.schedule?.early_action?.quote && !(' ' + looseText + ' ').includes(' ' + loose(rec.schedule?.early_action?.quote) + ' ')) {
+    results.push({ ...out, verdict: 'disagrees', why: 'The required action before closing no longer matches the official timetable. Review the applicant dates.', dates, key });
+    continue;
+  }
   if (timeChanged) {
     results.push({ ...out, verdict: 'disagrees', why: (timePage?.ok ? 'Closing time quote no longer matches. ' : 'Time source unavailable: ' + (timePage?.why || 'check URL') + '. ') + (rec.time_source_url || url), dates, key });
     continue;

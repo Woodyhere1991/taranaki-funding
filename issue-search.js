@@ -10,7 +10,7 @@
   const sections = Array.from(document.querySelectorAll('.s')).map(section => {
     const heading = section.querySelector('h2');
     if (!heading) return null;
-    const key = heading.id.split('-anywhere')[0].replace('open-all-year','open-now');
+    const key = heading.id.split('-anywhere')[0].replace('open-all-year','open-now').replace('check-this-week','closing-this-week');
     const rows = Array.from(section.querySelectorAll('.g')).map(el => {
       const text = simplify(el.textContent.replace(/Grant details\s*→/g, ''));
       return { el, text, sectionKey:key };
@@ -78,8 +78,11 @@
     const badge = row.el.querySelector('.d')?.textContent.trim();
     const line = row.el.querySelector('p')?.textContent || '';
     // Never use the next round, a meeting, or a narrative date as a deadline.
-    if (!badge && (row.sectionKey !== 'coming-up' || (line.match(/\bcloses\b/gi)||[]).length !== 1)) return null;
-    const text = badge || line.slice(line.search(/\bcloses\b/i));
+    const deadlineWord = /\b(?:closes|submit by|request form by)\b/i;
+    if (!badge && (row.sectionKey !== 'coming-up' || (line.match(/\b(?:closes|submit by|request form by)\b/gi)||[]).length !== 1)) return null;
+    const phrase = badge || line.slice(line.search(deadlineWord));
+    row.action = /^submit by\s/i.test(phrase) ? 'Submit by ' : /^request form by\s/i.test(phrase) ? 'Request form by ' : '';
+    const text = phrase.replace(/^(?:submit by|request form by)\s/i,'Closes ');
     const match = text.match(/^closes\s+(?:TODAY,\s*)?(?:(?:midnight|midday|\d{1,2}(?:[.:]\d\d)?[ap]m)\s+)?(?:(Sun|Mon|Tue|Wed|Thu|Fri|Sat)\s+)?(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?:\s+(\d{4}))?(?=[., (]|$)/i);
     if (!match || (!match[1] && !match[4]) || /\b(?:TBC|tentative|unconfirmed|provisional|estimated|or|approximate)\b/i.test(text.split('.')[0])) return null;
     const year = Number(match[4] || edition.slice(-4));
@@ -105,7 +108,7 @@
     const now = calStamp(Date.now());
     const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NZ Grants//Saved grants//EN','CALSCALE:GREGORIAN'];
     for (const {row,ms,closing} of items) {
-      const info = closing ? 'Closing date in this issue is '+dayName(row.due)+'.' : 'Personal follow-up. Check the current round.';
+      const info = closing ? (row.action || 'Closing date in this issue is ')+dayName(row.due)+'.' : 'Personal follow-up. Check the current round.';
       const title = 'Check '+row.title;
       const body = [info,'Confirm the deadline, time and eligibility with the funder.',row.url,
         document.querySelector('h1').textContent+' · '+edition].join('\n');
@@ -159,7 +162,7 @@
     const now = Date.now();
     const todayNZ = localTime(now).slice(0,10);
     custom.min = todayNZ;
-    const validDue = target?.due && stamp(target.due)>todayNZ;
+    const validDue = target?.due && toUTC(stamp(target.due-dayMs),18)>now;
     if (validDue) custom.max = stamp(target.due-dayMs);
     else custom.removeAttribute('max');
     for (const row of rows) {
@@ -177,13 +180,13 @@
     const when = first ? dayName(Date.parse(localTime(first.ms).slice(0,10)+'T00:00Z')) : '';
     preview.textContent = target ? first ? when+' at '+hour.selectedOptions[0].textContent+' NZ time' :
       'Choose a future time'+(validDue?' before the closing date.':'.') :
-      result.length+' reminders'+(first?' from '+when:'')+'.'+(skip?' '+skip+' skipped (no clear date, too soon or duplicate).':'');
+      result.length+(result.length===1?' reminder':' reminders')+(first?' from '+when:'')+'.'+(skip?' '+skip+' skipped (no clear date, too soon or duplicate).':'');
     const list = panel.querySelector('ul');
     list.replaceChildren();
     list.hidden = !!target || !first;
     if (!target) for (const {ms,row} of result) {
       const item = document.createElement('li');
-      item.textContent = localTime(ms).slice(0,10)+' · '+row.title;
+      item.textContent = dayName(Date.parse(localTime(ms).slice(0,10)+'T00:00Z'))+' · '+row.title;
       list.appendChild(item);
     }
     return result;
@@ -196,9 +199,10 @@
     opener = trigger;
     opener.setAttribute('aria-expanded','true');
     const now = Date.now();
-    const clear = row?.due && stamp(row.due)>localTime(now).slice(0,10);
+    const clear = row?.due && toUTC(stamp(row.due-dayMs),18)>now;
     get('calendar-title').textContent = row ? clear ? 'Deadline reminder' : 'Personal follow-up' : 'Reminders for visible saved grants';
-    get('calendar-why').textContent = row ? clear ? 'Closes '+dayName(row.due)+'. Check the time with the funder.' :
+    get('calendar-why').textContent = row ? clear ? (row.action || 'Closes ')+dayName(row.due)+'. Check the time with the funder.' :
+      row.due ? 'No reminder time left before '+dayName(row.due)+'. Check the current round with the funder.' :
       'No single upcoming deadline here. Choose when to check with the funder.' :
       'One event per upcoming deadline. For other grants, use Remind me beside the listing.';
     hour.value = preference('hour','9');
@@ -212,6 +216,17 @@
     const pref = preference('days','7');
     const options = Array.from(lead.options,o=>o.value);
     lead.value = options.includes(pref) ? pref : options.filter(v=>Number(v)<=7).pop() || options[0];
+    if (!row) {
+      // A seven-day default used to silently skip imminent saved deadlines.
+      // Use the nearest eligible grant to choose a workable initial interval.
+      const nextDue = Math.min(...allRows.filter(r=>picks.has(r.id) && !r.el.hidden &&
+        r.due && toUTC(stamp(r.due-dayMs),18)>now).map(r=>r.due));
+      if (Number.isFinite(nextDue)) {
+        const days = options.filter(v=>Number(v)<=Number(lead.value) && toUTC(stamp(nextDue-Number(v)*dayMs),18)>now);
+        lead.value = days.at(-1) || '1';
+        if (toUTC(stamp(nextDue-Number(lead.value)*dayMs),Number(hour.value))<=now) hour.value = '18';
+      }
+    }
     if (row && clear && lead.value !== 'custom' && toUTC(stamp(row.due-Number(lead.value)*dayMs),Number(hour.value))<=now) hour.value = '18';
     get('lead-label').hidden = options.length === 1;
     if (row) row.el.appendChild(panel);
@@ -240,24 +255,83 @@
     preview.textContent = 'Next, open the calendar file and save '+(items.length===1?'the event.':items.length+' events.')+' Import only once to avoid duplicates.';
   });
 
-  const keyName = 'nzgrants:picks:'+location.pathname.split('/')[1]+':'+date;
+  const keyPrefix = 'nzgrants:picks:'+location.pathname.split('/')[1]+':';
+  const keyName = keyPrefix+date;
+  const historyLinks = document.createElement('nav');
+  historyLinks.id = 'saved-issues';
+  historyLinks.setAttribute('aria-label','Saved grants in other issues');
+  historyLinks.hidden = true;
+  help.after(historyLinks);
+  function savedIssues(showing) {
+    historyLinks.hidden = true;
+    if (!showing || temporary) return;
+    const links = [];
+    try {
+      for (let i=0; i<localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (!k?.startsWith(keyPrefix) || k===keyName) continue;
+        const d = k.slice(keyPrefix.length);
+        if (!/^[A-Za-z]+ \d{1,2} [A-Za-z]+ 20\d\d$/.test(d)) continue;
+        const ms = Date.parse(d.slice(d.indexOf(' ')+1)+' UTC');
+        if (!Number.isFinite(ms) || new Intl.DateTimeFormat('en-GB',{dateStyle:'full',timeZone:'UTC'}).format(ms).replace(/,/g,'')!==d) continue;
+        let entries;
+        try { entries = JSON.parse(localStorage.getItem(k)); } catch { continue; }
+        if (Array.isArray(entries) && entries.some(e=>typeof e==='string')) links.push(ms);
+      }
+    } catch { return; }
+    if (!links.length) return;
+    historyLinks.replaceChildren('Also saved in this region');
+    for (const ms of links.sort((a,b)=>b-a)) {
+      const a = document.createElement('a');
+      a.href = 'issue-'+stamp(ms)+'.html#saved';
+      a.textContent = dayName(ms);
+      historyLinks.appendChild(a);
+    }
+    historyLinks.hidden = false;
+  }
   function readPicks() {
     try {
       const data = JSON.parse(localStorage.getItem(keyName) || '[]');
-      return new Set(Array.isArray(data) ? data : []);
+      const result = new Set(Array.isArray(data) ? data : []);
+      // Retain a saved grant if its date was corrected within this same edition.
+      // A shared link by itself cannot identify an individual grant.
+      for (const id of [...result]) {
+        if (typeof id!=='string' || allRows.some(r=>r.id===id)) continue;
+        const prefix = id.slice(0,id.lastIndexOf('|')+1);
+        if (!prefix || !prefix.startsWith('https://')) continue;
+        const matching = allRows.filter(r=>r.id && r.id.slice(0,r.id.lastIndexOf('|')+1)===prefix);
+        if (matching.length===1) {
+          const row = matching[0];
+          result.delete(id);
+          result.add(row.id);
+          if (!row.changeNote) {
+            row.changeNote = document.createElement('p');
+            row.changeNote.className = 'date-correction';
+            row.changeNote.textContent = 'Date updated. If you imported a reminder, replace the old event in your calendar.';
+            row.el.appendChild(row.changeNote);
+          }
+        }
+      }
+      return result;
     } catch { return null; }
   }
-  let picks = readPicks();
-  let temporary = picks === null;
-  picks ||= new Set();
+  let picks, temporary;
   for (const row of allRows) {
     const link = row.el.querySelector('a[href]');
     if (!link) continue;
     const name = row.el.querySelector('b')?.textContent.trim() || row.el.textContent.split('Grant details')[0].trim();
     row.id = [link.href, name, row.el.querySelector('.d')?.textContent || ''].join('|');
     row.url = link.href;
-    row.title = name.split(/\s+(?:opens|closes)\s+/i)[0].replace(/ and$/,'').slice(0,155);
+    row.title = name.split(/\s+(?:opens|closes|submit by|request form by)\s+/i)[0].replace(/ and$/,'').slice(0,155);
     row.due = deadline(row);
+    if (row.due) {
+      const flag = document.createElement('span');
+      flag.className = 'past-deadline';
+      flag.textContent = 'Date passed';
+      flag.hidden = stamp(row.due)>=localTime(Date.now()).slice(0,10);
+      (row.el.querySelector('.d') || row.el.querySelector('p'))?.after(flag);
+      row.dateFlag = flag;
+    }
     row.remind = button(null,'Remind me',row.el);
     row.remind.className = 'remind-grant';
     row.remind.setAttribute('aria-controls',panel.id);
@@ -285,6 +359,9 @@
       if (row.el.hidden) saved.focus();
     });
   }
+  picks = readPicks();
+  temporary = picks === null;
+  picks ||= new Set();
   saved.addEventListener('click', () => {
     selected = selected === 'saved' ? 'all' : 'saved';
     query.value = '';
@@ -292,9 +369,11 @@
   });
   function refreshPicks() {
     if (!temporary) picks = readPicks() || picks;
+    const todayNZ = localTime(Date.now()).slice(0,10);
+    for (const row of allRows) if (row.dateFlag) row.dateFlag.hidden = stamp(row.due)>=todayNZ;
     apply();
   }
-  window.addEventListener('storage',e => { if (e.key === keyName || !e.key) refreshPicks(); });
+  window.addEventListener('storage',e => { if (!e.key || e.key.startsWith(keyPrefix)) refreshPicks(); });
   const groups = new Map([['all','All'],['closing-this-week','This week'],['closing-soon','Closing soon'],['open-now','Open now'],['coming-up','Coming up']]);
   let selected = 'all';
   function apply() {
@@ -308,6 +387,7 @@
         const chosen = picks.has(row.id);
         if (row.save) {
           row.remind.hidden = !chosen;
+          if (row.changeNote) row.changeNote.hidden = !chosen;
           marked += Number(chosen);
           row.save.setAttribute('aria-pressed',String(chosen));
           row.save.textContent = chosen ? '✓ Saved' : '☆ Save';
@@ -329,6 +409,7 @@
     bulk.hidden = !showing || total < 2;
     print.hidden = !showing || !total;
     if (showing && !marked) count.textContent = 'None saved';
+    savedIssues(showing);
     explanation.textContent = !marked ? 'Tap Save beside a grant to keep it here. Tap All to browse.' :
       temporary ? 'Storage unavailable. Picks last until you leave this page.' : 'Saved for this issue in this browser only.';
     compact.hidden = !total;
@@ -374,6 +455,13 @@
   compact.addEventListener('click', () => { short(compact.getAttribute('aria-pressed') !== 'true'); apply(); });
   reset.addEventListener('click', () => { clear(); query.focus(); });
   function jump() {
+    if (location.hash === '#saved') {
+      selected = 'saved';
+      query.value = '';
+      apply();
+      bar.scrollIntoView();
+      return;
+    }
     const target = sections.find(s => '#'+s.heading.id === location.hash);
     if (target) {
       clear();

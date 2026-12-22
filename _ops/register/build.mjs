@@ -112,6 +112,17 @@ for (const rec of records) {
   if (rec.time_quote != null && (typeof rec.time_quote !== 'string' || !rec.time_quote.trim() || rec.time_quote.trim().split(/\s+/).length > 15)) note('error', rec, 'A time quote must have 1 to 15 words');
   if (rec.awaiting_round && (!['unknown','closed'].includes(rec.schedule?.kind) || rec.schedule?.next_closes?.length || !rec.notes?.trim())) note('error',rec,'Check the unpublished round status before listing a date');
   const sched = rec.schedule;
+  // Keep the official dates for source checks. The reader needs to act earlier
+  // if submitting or obtaining the form is mandatory a week in advance.
+  if (sched?.early_action != null) {
+    const { kind, quote, days } = sched.early_action;
+    const rule = kind === 'submit' ? /submitted (?:1|one) week prior to the closing date/i :
+      kind === 'form' ? /access an application form at least (?:1|one) week before the round closes/i : null;
+    if (sched.kind !== 'fixed-dates' || days !== 7 || typeof quote !== 'string' ||
+        !rule?.test(quote) || quote.trim().split(/\s+/).length > 15) {
+      note('error',rec,'Check the required action and lead time against the official timetable');
+    }
+  }
   if (!sched || !KINDS.has(sched.kind)) note('error', rec, 'schedule.kind is missing or unknown');
   else {
     if (sched.next_closes != null && !Array.isArray(sched.next_closes)) note('error', rec, 'schedule.next_closes must be a list');
@@ -162,6 +173,14 @@ for (const rec of records) {
 const DAY = 86400000;
 const toMs = (iso) => Date.parse(iso + 'T00:00:00Z');
 const daysFromToday = (iso) => Math.round((toMs(iso) - toMs(today)) / DAY);
+function applicantDate(rec, listed) {
+  const days = rec.schedule.early_action?.days;
+  if (!Number.isInteger(days) || days < 1 || days > 365) return listed;
+  // Never copy a clock time from a different day.
+  const date = new Date(toMs(listed.date) - days * DAY).toISOString().slice(0,10);
+  return { ...listed, date, listedDate: listed.date, time: null, action: rec.schedule.early_action.kind };
+}
+const actionLabel = c => c.action === 'form' ? 'Request form by' : c.action === 'submit' ? 'Submit by' : 'Closes';
 const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const FULLWD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -234,7 +253,8 @@ for (const [slug, edition] of Object.entries(editions)) {
   const thisWeek = [], soon = [], later = [], open = [], left = [];
 
   for (const rec of usable) {
-    const dates = (rec.schedule.next_closes || []).filter((c) => c && isDate(c.date || '') && c.date >= today).sort((a, b) => a.date.localeCompare(b.date))
+    const dates = (rec.schedule.next_closes || []).filter(c => c && isDate(c.date || ''))
+      .map(c => applicantDate(rec,c)).filter(c => c.date >= today).sort((a,b) => a.date.localeCompare(b.date))
       .map((c) => (c.time && !timeOnPage(rec, c.time) ? { ...c, time: null } : c));
     const next = dates[0];
     // How long since the funder's page was last read, counted from the real day, not the issue's date.
@@ -282,13 +302,16 @@ for (const [slug, edition] of Object.entries(editions)) {
     const { rec, next, after } = item;
     const bits = [where(item), sentence(rec.who_can_apply), rec.amounts ? sentence(rec.amounts) : '', !next && rec.schedule.pattern ? sentence(rec.schedule.pattern) : ''];
     if (next && next.label) bits.push(sentence(next.label.charAt(0).toUpperCase() + next.label.slice(1)));
-    if (showDate && after) bits.push(`The one after this closes ${closeLine(after)}.`);
-    const dateHtml = showDate && next ? ` <span class="d">Closes ${esc(daysFromToday(next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(next))}</span>` : '';
+    if (showDate && next?.listedDate) bits.unshift(next.action === 'form' ?
+      `Request the form from ${rec.funder} at least a week before applications close on ${shortDate(next.listedDate)}.` :
+      `Submit a complete and correct application one week before the listed cut-off of ${shortDate(next.listedDate)}.`);
+    if (showDate && after) bits.push(after.listedDate ? `For the ${shortDate(after.listedDate)} round, ${actionLabel(after).toLowerCase()} ${closeLine(after)}.` : `The one after this closes ${closeLine(after)}.`);
+    const dateHtml = showDate && next ? ` <span class="d">${actionLabel(next)} ${esc(daysFromToday(next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(next))}</span>` : '';
     const warn = (text) => ` <span style="background:#ffe08a">[EDITOR: ${text}]</span>`;
     const flag = (rec.dispute ? warn('in dispute, leave out until settled') : '') + (item.age > STALE_DAYS ? warn(`last checked ${rec.checked_on}, re-read the funder page before sending`) : '') + (rec.confidence === 'partly' ? warn('only partly verified, check before sending') : '');
     return `<div class="g"><b>${esc(title(rec))}</b>${dateHtml}${flag}<p>${esc(sayOnce(bits.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim()))} <a href="${esc(link(rec))}">Details</a></p></div>`;
   };
-  const oneLine = (item) => `<div class="g"><p>${esc(title(item.rec))} closes ${esc(daysFromToday(item.next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(item.next))}.${item.edge ? ' ' + esc(sentence('Only for ' + item.edge)) : ''} <a href="${esc(link(item.rec))}">Details</a></p></div>`;
+  const oneLine = (item) => item.next?.listedDate ? entry(item, true) : `<div class="g"><p>${esc(title(item.rec))} ${actionLabel(item.next).toLowerCase()} ${esc(daysFromToday(item.next.date) === 0 ? 'TODAY, ' : '')}${esc(closeLine(item.next))}.${item.edge ? ' ' + esc(sentence('Only for ' + item.edge)) : ''} <a href="${esc(link(item.rec))}">Details</a></p></div>`;
   const section = (heading, body) => body.length ? `<div class="s"><h2>${heading}</h2>\n${body.join('\n')}\n</div>\n` : '';
   const day = edition.day || 'Monday';
   const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(edition.name)} Funding (draft)</title>
@@ -301,19 +324,19 @@ for (const [slug, edition] of Object.entries(editions)) {
 <div class="draft"><b>DRAFT built from the register on ${esc(longDate(today))}.</b> ${fresh.length} funds checked in the last week (${stale} held back as stale or in dispute), ${dated} with a closing date in the next 8 weeks. Not checked by an editor yet. Do not send.</div>
 <div class="h"><h1>${esc(edition.name)} Funding</h1><p>${esc(longDate(today))} &middot; Free weekly email for ${esc(edition.name)} clubs, schools, marae and community groups</p></div>
 <div class="s"><p style="margin:0;font-size:15px;line-height:1.5">Kia ora! Here are the funding rounds closing soon and open now for ${esc(edition.name)} groups. Each entry links to the funder, so you can check the details and apply.</p></div>
-${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', [...thisWeek, ...soon].map((i) => entry(i, true)))}${section('Open now', open.map((i) => entry(i, false)))}${section('Coming up', later.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">[EDITOR: write this week's tip]</div></div>
+${section('Closing this week', thisWeek.map((i) => entry(i, true)))}${section('Closing soon', soon.map((i) => entry(i, true)))}${section('Open now', open.map((i) => entry(i, false)))}${section('Coming up', later.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">[EDITOR: write this week's tip]</div></div>
 <div class="f"><p><b>Please check with the funder.</b> Dates and criteria can change without notice. Always confirm on the funder's own website before you apply. This email is a free guide only and isn't linked to any funder.</p></div>
 </div></body></html>
 `;
 
   const taste = [...thisWeek, ...soon, ...later].filter((i) => daysFromToday(i.next.date) >= 1 && i.rec.confidence === 'verified' && !i.hold && !i.edge && String(link(i.rec) || '').startsWith('https://')).slice(0, 3)
-    .map((i) => ({ title: title(i.rec), closes: shortDate(i.next.date), url: link(i.rec), closes_iso: i.next.date }));
+    .map((i) => ({ title: title(i.rec), closes: (i.next.listedDate ? actionLabel(i.next) + ' ' : '') + shortDate(i.next.date), url: link(i.rec), closes_iso: i.next.date }));
 
   const fbItems = [...thisWeek, ...soon].filter((i) => i.rec.confidence === 'verified' && !i.hold && !i.edge).slice(0, 5);
   const facebook = fbItems.length ? [
     `Grant deadlines coming up for ${edition.name} clubs and community groups:`,
     '',
-    ...fbItems.map((i) => `${title(i.rec)}: closes ${daysFromToday(i.next.date) === 0 ? 'today, ' : ''}${closeLine(i.next)}`),
+    ...fbItems.map((i) => `${title(i.rec)}: ${actionLabel(i.next).toLowerCase()} ${daysFromToday(i.next.date) === 0 ? 'today, ' : ''}${closeLine(i.next)}`),
     '',
     page.live
       ? `The full list goes out free every ${day}: https://nzgrants.org/${slug}/`
@@ -329,13 +352,14 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
     .filter((i) => i.rec.confidence === 'verified' && !i.hold && !i.edge && String(link(i.rec) || '').startsWith('https://'))
     .map((i) => ({
       id: i.rec.id, title: title(i.rec), type: i.rec.type, closes_iso: i.next.date, closes: closeLine(i.next), url: link(i.rec),
+      ...(i.next.listedDate ? { listed_close_iso: i.next.listedDate, action: i.next.action } : {}),
       fund: i.rec.fund, who: i.rec.who_can_apply || '', national: i.rec.areas.includes('NZ'),
       districts: i.rec.type === 'gaming-trust' ? i.venues.map((v) => v.district) : districts.filter((d) => i.rec.areas.includes('NZ') || (i.rec.areas.includes(d) && !(i.rec.edge_only && i.rec.edge_only[d]))),
     }));
 
   // A plain research sheet for whoever writes or checks this edition by hand: every usable fund, its dates,
   // the funder's own quoted words and the day they were last read.
-  const sheetLine = (i) => `- ${title(i.rec)} | ${i.next ? `closes ${closeLine(i.next)}${i.after ? ', then ' + closeLine(i.after) : ''}` : (i.rec.schedule.pattern || i.rec.schedule.kind)} | ${i.rec.confidence}${i.hold ? ', HELD BACK' : ''}, read ${i.rec.checked_on}${i.edge ? ` | only for ${i.edge}` : ''} | "${i.rec.source_quote || 'no quote'}" | ${link(i.rec)}` + (i.rec.time_quote ? ' | Time rule "' + i.rec.time_quote + '" ' + (i.rec.time_source_url || link(i.rec)) : '');
+  const sheetLine = (i) => `- ${title(i.rec)} | ${i.next ? `${actionLabel(i.next).toLowerCase()} ${closeLine(i.next)}${i.after ? ', then ' + closeLine(i.after) : ''}` : (i.rec.schedule.pattern || i.rec.schedule.kind)} | ${i.rec.confidence}${i.hold ? ', HELD BACK' : ''}, read ${i.rec.checked_on}${i.edge ? ` | only for ${i.edge}` : ''} | "${i.rec.source_quote || 'no quote'}" | ${link(i.rec)}` + (i.rec.schedule.early_action?.quote ? ' | Required action "' + i.rec.schedule.early_action?.quote + '". Listed cut-off ' + (i.next?.listedDate || 'to check') : '') + (i.rec.time_quote && !i.rec.schedule.early_action?.quote ? ' | Time rule "' + i.rec.time_quote + '" ' + (i.rec.time_source_url || link(i.rec)) : '');
   const sheetPart = (heading, items) => items.length ? [`## ${heading}`, '', ...items.map(sheetLine), ''] : [];
   const sheet = [`# ${edition.name}: deadlines from the register`, '',
     `Built for ${longDate(today)}. Each line: fund | next closing dates | how sure, and the day the funder's page was last read | the funder's own words | the page. A closing time is shown only when the quoted words state it. HELD BACK means it was not re-read this week or is in dispute, so do not use it.`, '',
@@ -348,9 +372,10 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
     // A fund goes in only when it is verified, freshly checked, and its link is a secure (https) one that will work from an inbox.
     const good = (i) => !i.hold && i.rec.confidence === 'verified' && String(link(i.rec) || '').startsWith('https://');
     const closing = [...thisWeek, ...soon].filter(good);
+    // This week's full entries appear once, with the same eligibility and reminder support as later grants.
     const closingWeek = thisWeek.filter(good);
-    const closingLocal = closing.filter((i) => reach(i) < 2);
-    const closingNational = closing.filter((i) => reach(i) === 2);
+    const closingLocal = soon.filter((i) => good(i) && reach(i) < 2);
+    const closingNational = soon.filter((i) => good(i) && reach(i) === 2);
     const openLocal = open.filter((i) => good(i) && reach(i) < 2);
     const openNational = open.filter((i) => good(i) && reach(i) === 2);
     const coming = later.filter(good).slice(0, 12);
@@ -372,7 +397,7 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
 <!--sample-only--><div class="sp"><b>This is a sample of the weekly email.</b> Some dates in it may have passed. <a href="./">Get this week's list free</a></div><!--/sample-only-->
 <div class="h"><h1>${esc(brand)}</h1><p>${esc(longDate(today))} &middot; Free weekly email for ${esc(edition.name)} clubs, schools, marae and community groups<br>${esc(page.covers)}</p></div>
 <div class="s"><p style="margin:0;font-size:15px;line-height:1.5">Kia ora! Here are the funding rounds closing soon and open now for ${esc(edition.name)} groups. Each entry links to the funder, so you can check the details and apply.</p></div>
-${section('Closing this week', closingWeek.map(oneLine))}${section('Closing soon', closingLocal.map((i) => entry(i, true)))}${section('Closing soon, anywhere in New Zealand', closingNational.map((i) => entry(i, true)))}${section('Open now', openLocal.map((i) => entry(i, false)))}${section('Open all year, anywhere in New Zealand', openNational.map(compact))}${section('Coming up', coming.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">${esc(tip)}</div></div>
+${section('Closing this week', closingWeek.map((i) => entry(i, true)))}${section('Closing soon', closingLocal.map((i) => entry(i, true)))}${section('Closing soon, anywhere in New Zealand', closingNational.map((i) => entry(i, true)))}${section('Open now', openLocal.map((i) => entry(i, false)))}${section('Open all year, anywhere in New Zealand', openNational.map(compact))}${section('Coming up', coming.map(oneLine))}<div class="s"><h2>Tip of the week</h2><div class="tip">${esc(tip)}</div></div>
 <!--email-only <div class="s" style="text-align:center;font-size:15px">Know a fund we missed, or spotted something wrong? Just hit reply and tell us. Thank you!</div> -->
 <div class="s" style="text-align:center;font-size:15px"><b>Know a club treasurer or secretary?</b> Forward this to them, or share the signup link: <a href="${pageUrl}">${pageUrl}</a></div>
 <!--sample-only--><div class="cta"><a href="./">Sign up for the free ${edition.day} email</a></div><!--/sample-only-->

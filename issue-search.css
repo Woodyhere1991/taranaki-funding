@@ -81,4 +81,9 @@
 .calendar-panel ul{max-height:140px;overflow:auto;margin:8px 0 12px;padding:0 0 0 16px;font:14px/1.5 Arial,sans-serif}
 .calendar-panel li+li{margin-top:6px}
 .calendar-panel{scroll-margin-bottom:78px}
+#saved-issues{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;font:bold 14px/1.5 Arial,sans-serif;padding:8px 0;border-top:1px solid #cdddc8}
+#saved-issues a{color:#13533f;display:inline-block;padding:10px 0}
+.date-correction{background:#fff0d4;color:#75310d;padding:12px 14px;font:bold 14px/1.45 Arial,sans-serif;border-radius:8px;clear:both}
+.past-deadline{display:inline-block;margin:6px 0 0 5px;background:#e8edeb;color:#294339;padding:4px 8px;font:bold 14px/1.4 Arial,sans-serif;border-radius:5px}
+.g:has(.past-deadline:not([hidden])) .d{background:#eef1ef!important;color:#52635c!important;text-decoration:line-through}
 @media print{.grant-actions{display:none!important}}

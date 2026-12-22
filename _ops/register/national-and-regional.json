@@ -4004,15 +4004,20 @@
           "time": null,
           "label": null
         }
-      ]
+      ],
+      "early_action": {
+        "kind": "form",
+        "days": 7,
+        "quote": "access an application form at least one week before the round closes"
+      }
     },
     "apply_url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/",
     "source_url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/",
     "source_quote": "There are four funding rounds each year.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Tū Manawa Active Aotearoa (Sport NZ) funds programmes that get less active tamariki and rangatahi aged 5 to 18 moving through play, active recreation or sport. Priority groups are usually girls and young women, disabled young people and high-deprivation communities. No capital costs, uniforms, prizes, rep teams or costs already incurred. The closing-date table gives day and month only (no year). All applicants must talk to the Tū Manawa Lead to get an application link at least one week before the round closes; call 06 349 2300. 31 January 2027 is a Sunday. Sport Whanganui's other funds (Toy and Jonas Sport Support Fund, Future Champions Trust) help individual young people, so are not listed.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Read both dates and the requirement to request a form on the official Sport Whanganui page."
   },
   {
     "id": "sport-whanganui-tu-manawa-full-fund",
@@ -4041,15 +4046,20 @@
           "time": null,
           "label": null
         }
-      ]
+      ],
+      "early_action": {
+        "kind": "form",
+        "days": 7,
+        "quote": "access an application form at least one week before the round closes"
+      }
     },
     "apply_url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/",
     "source_url": "https://sportwhanganui.co.nz/funding/tu-manawa-active-aotearoa/",
     "source_quote": "There are two funding rounds each year for the full fund",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Tū Manawa Active Aotearoa (Sport NZ) funds programmes that get less active tamariki and rangatahi aged 5 to 18 moving through play, active recreation or sport. Priority groups are usually girls and young women, disabled young people and high-deprivation communities. No capital costs, uniforms, prizes, rep teams or costs already incurred. Assessed by an external panel. The closing-date table gives day and month only (no year). Contact Sport Whanganui at least one week before the round closes to get an application link. 28 February 2027 is a Sunday.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Read both dates and the requirement to request a form on the official Sport Whanganui page."
   },
   {
     "id": "sport-manawatu-tu-manawa",
@@ -5298,5 +5308,74 @@
     "confidence": "verified",
     "notes": "First time the Foundation has paused its open-application model. No reopening date given.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "leva-pasifika-suicide-prevention-community-fund",
+    "funder": "Le Va",
+    "fund": "Pasifika Suicide Prevention Community Fund",
+    "type": "other",
+    "areas": [
+      "NZ"
+    ],
+    "area_note": "New Zealand",
+    "who_can_apply": "Community-led work to support Pasifika families and communities in Aotearoa. Check eligibility for the next round.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "No confirmed next round.",
+      "next_closes": []
+    },
+    "source_url": "https://www.leva.co.nz/scholarships-funding/pasifika-suicide-prevention-community-fund/",
+    "source_quote": "Applications for the Le Va Pasifika Suicide Prevention Community Fund are closed for 2026.",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "awaiting_round": true,
+    "notes": "The last round closed on 3 March 2026. May 2027 is a delivery date for funded projects. No new application dates confirmed."
+  },
+  {
+    "id": "te-rau-ora-maori-suicide-prevention-community-fund",
+    "funder": "Te Rau Ora",
+    "fund": "Māori Suicide Prevention Community Fund",
+    "type": "other",
+    "areas": [
+      "NZ"
+    ],
+    "area_note": "New Zealand",
+    "who_can_apply": "Māori-led initiatives by whānau, hapū, Māori community groups, iwi and Māori providers across Aotearoa. Check the stream for the next round.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "No confirmed next round.",
+      "next_closes": []
+    },
+    "source_url": "https://terauora.com/funding/",
+    "source_quote": "Māori Suicide Prevention Community Fund",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "awaiting_round": true,
+    "notes": "The 2026/27 round closed on 7 September 2026. Check the fund-specific page linked by Te Rau Ora for new dates. Do not use scholarship or project delivery dates. Last round https://centreofmaorisuicideprevention.com/community-fund-2026/"
+  },
+  {
+    "id": "mhf-top-up-community-grants",
+    "funder": "Mental Health Foundation of New Zealand",
+    "fund": "Top Up Community Grants",
+    "type": "foundation",
+    "areas": [
+      "NZ"
+    ],
+    "area_note": "New Zealand",
+    "who_can_apply": "Community groups and organisations with locally led projects that support wellbeing in Aotearoa. Check the next criteria before applying.",
+    "amounts": null,
+    "schedule": {
+      "kind": "closed",
+      "pattern": "No confirmed next round.",
+      "next_closes": []
+    },
+    "source_url": "https://www.mentalhealth.org.nz/get-involved/apply-for-a-grant/top-up-community-grants/",
+    "source_quote": "Top Up Community Grants 2026/2027 recipients",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "awaiting_round": true,
+    "notes": "The last round closed on 18 October 2026. Check for new application dates on the official page and its eligibility guide. Previous criteria https://www.mentalhealth.org.nz/get-involved/apply-for-a-grant/top-up-community-grants/top-up-community-grants-key-info-and-criteria/"
   }
 ]

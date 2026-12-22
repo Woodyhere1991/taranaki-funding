@@ -52,6 +52,12 @@ This folder is in a public repository. It holds facts about public funds only. N
 9. A closing time needs direct evidence from the funder. Keep the closing date in `source_quote`. Where the timetable and clock are separate, add up to 15 words to `time_quote` and, if on a different official page, set `time_source_url` to that HTTPS URL. Weekly verification checks both. If there is no time evidence, use null.
 10. Gaming trusts are described by the districts where they have venues, with "check its venue list". Venue counts are not printed.
 
+## Required steps before a closing date
+
+Keep `schedule.next_closes` on the funder's listed dates for verification. When a funder explicitly requires a complete submission or a request for the form one week earlier, add `schedule.early_action` with `kind` set to `submit` or `form`, `days` set to 7 and a short `quote` from the same official timetable. The builder checks that the quote supports the required step. A changed rule is held for review. A recommendation to allow extra preparation time does not qualify.
+
+Sort issues, reminders and previews by the date the reader must act. The build exports this as `closes_iso` for existing consumers and also includes `listed_close_iso` and `action` when the dates differ. Show “Submit by” or “Request form by” and leave off the separate cutoff's time. Include the actual closing date in the explanation.
+
 ## Waiting for new dates
 
 A round with no confirmed next date stays out of deadline listings. Use closed for an expired round or unknown where a window is uncertain. Give a reason in notes and set the boolean awaiting_round. The build lists these in _build/awaiting-rounds.md. A change on the official page triggers another review. A conflict stays in dispute until someone confirms a resolution. When a new round is verified, clear awaiting_round, update the schedule, evidence, checked date and confidence, then run the build checks.
