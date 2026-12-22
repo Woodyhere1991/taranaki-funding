@@ -1001,49 +1001,49 @@
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Monthly rounds generally close on the 1st of each month, midnight; no committee meeting in January.",
+      "pattern": "The January to June 2027 rounds close on the first day of each month. Check the funding rounds table for changes.",
       "next_closes": [
         {
           "date": "2027-01-01",
-          "time": "midnight",
+          "time": null,
           "label": "January 2027 round"
         },
         {
           "date": "2027-02-01",
-          "time": "midnight",
+          "time": null,
           "label": "February 2027 round"
         },
         {
           "date": "2027-03-01",
-          "time": "midnight",
+          "time": null,
           "label": "March 2027 round"
         },
         {
           "date": "2027-04-01",
-          "time": "midnight",
+          "time": null,
           "label": "April 2027 round"
         },
         {
           "date": "2027-05-01",
-          "time": "midnight",
+          "time": null,
           "label": "May 2027 round"
         },
         {
           "date": "2027-06-01",
-          "time": "midnight",
+          "time": null,
           "label": "June 2027 round"
         }
       ]
     },
     "apply_url": "https://ttcfltd.org.nz/how-to-apply/application-form/",
     "source_url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
-    "source_quote": "As a general rule monthly funding rounds close on the 1st of each month",
-    "checked_on": "2026-12-20",
+    "source_quote": "January 2 December 2026 1 January 2027 2 February 2027 10 February 2027",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "Apply at least 6 weeks before the event or purchase. Committee meets about a month after closing; notification and payment about 9 days after that (e.g. January 2027 round: meeting 2 Feb, notice 10 Feb).",
     "funds_policy": "Supports groups in regions where it has venues.",
     "notes": "Dates read from the official 2026 and 2027 funding rounds table, which says dates are subject to change. Signed consent and declaration is emailed to the published grants@ttcfltd.org.nz address. Closing dates strictly enforced.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the Closing Date All Regions column for January to June 2027. The table gives dates only."
   },
   {
     "id": "first-light-community-foundation",
@@ -1313,18 +1313,18 @@
     "amounts": null,
     "schedule": {
       "kind": "monthly",
-      "pattern": "Applications close on the 15th of each month; trustees meet monthly.",
+      "pattern": "Apply before the 15th of each month. Use the latest grant application form.",
       "next_closes": []
     },
     "apply_url": "https://www.redwoodtrust.org.nz/grant-application-forms",
     "source_url": "https://www.redwoodtrust.org.nz/",
-    "source_quote": "Grant Applications close on the 15th of each month.",
-    "checked_on": "2026-12-04",
+    "source_quote": "Grant applications are accepted before the 15th of each month.",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": null,
     "funds_policy": "100% of net proceeds from its Marlborough venues are distributed locally in Marlborough.",
-    "notes": "Paper application form: download from the website, collect from the Redwood Tavern gaming room in Blenheim, or write to PO Box 349, Blenheim. Site is a JavaScript app, so the text was read from the site's own script bundle; exact sub-page holding the sentence could not be confirmed, so the home page is given. Turnaround not stated beyond monthly trustee meetings.",
-    "checked_how": "second read by Gemini of the official page text"
+    "notes": "Download the latest form and send the completed application directly to Redwood Trust Inc, PO Box 349, Blenheim. See https://www.redwoodtrust.org.nz/criteria for the submission rules.",
+    "checked_how": "Read the live home page, grant application forms page and criteria."
   },
   {
     "id": "oxford-sports-trust",
