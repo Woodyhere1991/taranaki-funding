@@ -55,6 +55,7 @@
   },
   {
     "id": "tauranga-wbop-community-event-fund",
+    "leave_out": "Duplicate of tauranga-western-bay-community-event-fund. Use the regional record with all four dates.",
     "funder": "Tauranga Western Bay Community Event Fund (Tauranga City Council, Western Bay of Plenty District Council, Acorn Foundation, BayTrust and Manawa Trust)",
     "fund": "Tauranga Western Bay Community Event Fund",
     "type": "council",

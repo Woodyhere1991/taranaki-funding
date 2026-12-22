@@ -250,6 +250,14 @@ for (const [slug, edition] of Object.entries(editions)) {
 
   const fresh = [...thisWeek, ...soon, ...later, ...open].filter((i) => !i.hold);
   const stale = usable.length - left.length - fresh.length;
+  // Catch the same deadline under different record IDs before issuing the newsletter.
+  const seenDeadlines = new Map();
+  for (const { rec, next } of fresh) {
+    if (!next) continue;
+    const key = JSON.stringify([title(rec).trim().toLowerCase(), next.date, link(rec)]);
+    if (seenDeadlines.has(key)) note('error', rec, slug + ': duplicate closing date for the same grant as ' + seenDeadlines.get(key));
+    seenDeadlines.set(key, rec.id);
+  }
   const dated = [...thisWeek, ...soon].filter((i) => !i.hold).length;
   const verified = mine.filter((r) => r.confidence === 'verified').length;
   const ready = fresh.length >= 12 && dated >= 3;
