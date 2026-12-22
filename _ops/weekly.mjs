@@ -60,6 +60,7 @@ function finish(headline) {
   if (coverage) lines.push('## Every region at a glance', '', coverage.split('\n').slice(2).join('\n'), '');
   lines.push('## Before anything is sent', '',
     '- Read the regions marked NOT published above, if any. They keep last week\'s sample until a person fixes them.',
+    '- Check awaiting-rounds.md for unpublished dates and confirm the dated issue links before scheduling.',
     '- Open _ops/register/_build/recheck.md for the funds held back and why.',
     '- Nothing has been sent, posted or pushed. That needs a yes from the owner first.', '');
   writeFileSync(join(out, 'weekly-summary.md'), lines.join('\n'));

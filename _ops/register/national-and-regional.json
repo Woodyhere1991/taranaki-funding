@@ -1911,10 +1911,11 @@
     "apply_url": "https://trustwaikato.co.nz/grants-funding/grantee-portal/",
     "source_url": "https://trustwaikato.co.nz/grants-funding/closing-dates/",
     "source_quote": "Significant Capital Projects Fund - capital projects with total costs of $1 million or more",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Listed under Round 2 (closes Friday 11 June 2027 at 4.30pm). Grants Policy asks groups to discuss a potential significant capital project with the Trust before applying.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Round 2: closes on Friday 11 June 2027 at 4.30pm."
   },
   {
     "id": "trust-waikato-community-impact-grants",
@@ -2182,8 +2183,8 @@
       "Western Bay of Plenty District"
     ],
     "area_note": "Events taking place in Tauranga and the Western Bay of Plenty.",
-    "who_can_apply": "Legal entities or organisations running small to medium community-led events. Events run by individuals are not funded. Informal groups can apply for up to $2,000 per event.",
-    "amounts": "Informal groups up to $2,000 per event; other amounts not stated",
+    "who_can_apply": "Organisations running small to medium community-led events. Individuals cannot apply.",
+    "amounts": "Informal groups can apply for up to $2,000 per event",
     "schedule": {
       "kind": "fixed-dates",
       "pattern": "Four rounds a year, each for events in a later quarter.",
@@ -2213,10 +2214,10 @@
     "apply_url": "https://manawatrust.smartygrants.com.au/TaurangaWesternBayCommunityEventFund202627",
     "source_url": "https://www.communityeventfund.nz/",
     "source_quote": "9 FEB 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Managed by Manawa Trust for the partners. Dates are from the round table on the home page (Round 4 opens 14 Oct 2026, closes 9 Feb 2027, decision by 20 Mar 2027). Event must happen after the round's decision date; events within 3 weeks of the decision are unlikely to be funded. Cannot apply to both this fund and the Kaupapa Māori Event Fund.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Managed by Manawa Trust for the partners. Dates are from the round table on the home page (Round 4 opens 14 Oct 2026, closes 9 Feb 2027, decision by 20 Mar 2027). Event must happen after the round's decision date; events within 3 weeks of the decision are unlikely to be funded. Cannot apply to both this fund and the Kaupapa Māori Event Fund. See https://www.communityeventfund.nz/about-us/ for the informal group limit.",
+    "checked_how": "Compared the official round, geographic coverage and duplicate entries."
   },
   {
     "id": "ecct-community-support-and-events-fund",
@@ -3772,17 +3773,18 @@
     "who_can_apply": "Organisations, including groups of young people (staff will help them apply). Applications start with a face-to-face kōrero with Whiti Ora staff. A group can apply at most twice in 12 months.",
     "amounts": "Up to $20,000 per project (up to $10,000 through a streamlined pathway; $10,001 to $20,000 by formal application)",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Two rounds a year: Round 1 applications open in September (funds released October); Round 2 applications open in March (funds released April).",
       "next_closes": []
     },
     "apply_url": "https://whitiora.org/sports/funding/tu-manawa-active-aotearoa/",
     "source_url": "https://whitiora.org/sports/funding/tu-manawa-active-aotearoa/",
     "source_quote": "From the 2026/27 funding year, Tū Manawa funding will operate through two funding rounds.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Tū Manawa Active Aotearoa (Sport NZ) funds programmes that get less active tamariki and rangatahi aged 5 to 18 moving through play, active recreation or sport. Priority groups are usually girls and young women, disabled young people and high-deprivation communities. No capital costs, uniforms, prizes, rep teams or costs already incurred. Whiti Ora Tairāwhiti was Sport Gisborne Tairāwhiti. The page gives months only, no exact closing dates; next round is expected to open in March 2027. Contact Whiti Ora to book a kōrero.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "sport-taranaki-tu-manawa",
@@ -4794,10 +4796,10 @@
     "apply_url": "https://www.acornfoundation.org.nz/apply-funding/how-to-apply-for-funding",
     "source_url": "https://www.acornfoundation.org.nz/apply-funding/how-to-apply-for-funding",
     "source_quote": "Our main funding round runs from April to August each year",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "2026 round closed; 2027 dates not published. Registering early is allowed; the form only appears once the round opens. Acorn is also a partner in the Tauranga Western Bay Community Event Fund (separate site).",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Compared the official round, geographic coverage and duplicate entries."
   },
   {
     "id": "acorn-foundation-tindall-eastern-bay",
@@ -4844,11 +4846,11 @@
     },
     "apply_url": "https://www.acornfoundation.org.nz/apply-funding/local-impact-funds",
     "source_url": "https://www.acornfoundation.org.nz/apply-funding/local-impact-funds",
-    "source_quote": "2026 Round Now Closed",
-    "checked_on": "2026-12-20",
+    "source_quote": "Next round opens February 2027.",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
-    "notes": "Decided by local volunteer giving committees. Dates and amounts not stated; 2027 round not published. Unusual in that individuals can apply.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The next round opens in February 2027. No closing day is published. Local volunteer committees decide the grants.",
+    "checked_how": "Compared the official round, geographic coverage and duplicate entries."
   },
   {
     "id": "nikau-foundation-annual-grants-round",
@@ -4902,10 +4904,10 @@
     "apply_url": "https://www.northlandcommunityfoundation.org.nz/grants",
     "source_url": "https://www.northlandcommunityfoundation.org.nz/grants",
     "source_quote": "Applications for our annual funding found open early May each year.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "2026 round closed; 2027 close date not published. The quote's typo (found for round) is on the page. The page also has out-of-date text about a 2025 Northland Grassroots round, so recheck before listing.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The 2026 round is closed. Recheck the foundation for its 2027 announcement.",
+    "checked_how": "Compared the official round, geographic coverage and duplicate entries."
   },
   {
     "id": "eastern-bay-community-foundation-annual-funding-round",
@@ -4921,17 +4923,18 @@
     "who_can_apply": "Charitable groups. No political parties, religious activities or retrospective projects. Successful groups must attend a round-table reporting meeting in Ōpōtiki or Whakatāne in February or March.",
     "amounts": "Grants for salaries, operating costs, equipment and programmes are unlikely to exceed $5,000",
     "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "Open 1 to 30 June each year.",
+      "kind": "unknown",
+      "pattern": "The main annual round opens during June. No exact closing day is listed.",
       "next_closes": []
     },
-    "apply_url": "https://www.ebcf.nz/apply-for-funding/",
-    "source_url": "https://www.ebcf.nz/apply-for-funding/",
-    "source_quote": "Grant applications are open From June 1st to June 30th each Year.",
-    "checked_on": "2026-12-06",
-    "confidence": "verified",
-    "notes": "Stated as a yearly pattern; 30 June 2027 is expected but not printed as a 2027 date, so it is left out of next_closes. Urgent or time-critical requests may be taken outside the round. The separate Ōpōtiki Kiwifruit Growers Community Fund (Ōpōtiki only) is open all year and reviewed in May and September.",
-    "checked_how": "second read by Gemini of the official page text"
+    "apply_url": "https://www.ebcf.nz/grants/",
+    "source_url": "https://www.ebcf.nz/grants/",
+    "source_quote": "Annual Funding Round is open for applications during June each year",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "notes": "Check the annual funding round on the new grants page. The year-round Ōpōtiki fund is separate.",
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "geyser-community-foundation-funding-round",
@@ -4953,10 +4956,10 @@
     "apply_url": "https://geysercf.org.nz/2026funding/",
     "source_url": "https://geysercf.org.nz/2026funding/",
     "source_quote": "Our Geyser funding round closed on 30 June 2026.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "2027 round not published. Tertiary scholarships (individuals) are open 1 September 2026 to 31 January 2027. Geyser is also a Tindall Foundation Local Donation Manager.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Compared the official round, geographic coverage and duplicate entries."
   },
   {
     "id": "hawkes-bay-foundation-annual-funding-round",
@@ -5035,7 +5038,7 @@
       "next_closes": [
         {
           "date": "2027-08-27",
-          "time": "5pm",
+          "time": null,
           "label": "2027 round (opens 16 July 2027)"
         }
       ]
@@ -5043,10 +5046,10 @@
     "apply_url": "https://www.networktasmantrustgrants.org.nz/community-grants/organisation-applications",
     "source_url": "https://www.networktasmantrustgrants.org.nz/community-grants",
     "source_quote": "2027 Grants will be open 16 July - 27 August 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "27 August 2027 is a Friday. The 5pm time is from the 2026 round (closed 5pm Friday 28 August 2026); assume it but confirm. Projects need co-funding and should be completed within a year. Decision meeting 15 October 2027.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The new round confirms the closing day only. Do not reuse the prior year’s time. Projects need co-funding.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "trust-horizon-community-development-up-to-10k",
@@ -5186,10 +5189,11 @@
     "apply_url": "https://www.transpower.co.nz/communitycare-fund",
     "source_url": "https://www.transpower.co.nz/communitycare-fund",
     "source_quote": "We will open Expressions of Interest for the Winter Funding Round on 1 April 2027.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Summer round expressions of interest have closed; invited groups have until 31 January 2027 for full applications. Eligibility criteria were tightened due to high demand and are reviewed each round.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Winter funding round - closes 11:59pm on 30 April"
   },
   {
     "id": "mainpower-new-energy-fund",

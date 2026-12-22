@@ -24,10 +24,12 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/creative-communities",
     "source_quote": "Closes: Thursday 25 February 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Opens Wednesday 16 December 2026. Decision 8 April 2027. The funding calendar says online applications close at 5pm on the closing date. Apply through the council Funding Portal.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date.",
+    "time_source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar"
   },
   {
     "id": "wcc-community-outcomes-under-5000",
@@ -58,11 +60,12 @@
     },
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
-    "source_quote": "Opens: 27 January 2027 Closes: 1 April 2027 Decision: 3 May 2027",
-    "checked_on": "2026-12-20",
+    "source_quote": "Opens: 27 January 2027 Closes: 1 April 2027 Decision: 19 May 2027",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
-    "notes": "Dates come from the council funding calendar. The fund's own page does not yet show 2027 small-grant dates, and its 2026 dates (8 September to 22 October) differ from the calendar's (9 July to 4 September), so confirm with the council before publishing. Funding team: funding@wcc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "notes": "Council calendar lists two windows under $5,000. Check the precise threshold and round conditions with the council.",
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date."
   },
   {
     "id": "wcc-community-outcomes-over-5000",
@@ -76,17 +79,19 @@
     "who_can_apply": "Legal entities or groups under one. Must fit Priority 1 (safety and wellbeing) or Priority 2 (community resilience and connection). Schools and individual costs excluded.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": null,
       "next_closes": []
     },
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
-    "source_quote": "Tahua Whaihua Hapori - over $5000 Opens: 27 January 2027 Closes: 27 February 2027",
-    "checked_on": "2026-12-03",
+    "source_quote": "Tahua Whaihua Hapori - over $5000 Opens: 27 January 2027 Closes: 5 March 2027",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
-    "notes": "CONFLICTING DATES on official pages. The funding calendar says opens 27 January, closes 27 February 2027 (a Saturday). The fund's own page says opens 15 February 2027, apply by 5pm 11 March 2027, decision May 2027 to be confirmed. Do not publish a date until the council confirms which is right. Pool as of 20 May 2026: $64,564 (Priority 1) and $174,307 (Priority 2).",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists an upcoming round opening 27 January 2027 and closing 5 March 2027, which the register lacks."
+    "notes": "The calendar now says 5 March. Verify the fund-specific instructions before publishing.",
+    "dispute": "Updated calendar and earlier fund-specific guidance conflict. Await confirmation.",
+    "awaiting_round": true,
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish."
   },
   {
     "id": "wcc-community-outcomes-multi-year",
@@ -100,24 +105,19 @@
     "who_can_apply": "Established organisations delivering ongoing community services; must be a legal entity or apply with a fundholder. Schools and individual costs excluded.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
-      "pattern": null,
-      "next_closes": [
-        {
-          "date": "2027-02-26",
-          "time": "5pm",
-          "label": "opens 27 January 2027"
-        }
-      ]
+      "kind": "unknown",
+      "pattern": "Opening and closing dates are to be confirmed.",
+      "next_closes": []
     },
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/tahua-whaihua-hapori-multi-year-funding",
-    "source_quote": "Closes: Friday 26 February 2027",
-    "checked_on": "2026-12-06",
-    "confidence": "verified",
-    "notes": "Fully contestable: current multi-year partners must reapply too. Decision 19 May 2027. Date matches the funding calendar.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: Page says opening and closing dates are to be confirmed, not opening 27 January and closing 26 February 2027."
+    "source_quote": "Closes: To be confirmed",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "notes": "Recheck the multi-year funding page for a new timetable.",
+    "checked_how": "Checked the official round details and deadline against the published dates.",
+    "dispute": "The funder withdrew the February timetable. Dates are to be confirmed.",
+    "awaiting_round": true
   },
   {
     "id": "wcc-sports-event-partnership",
@@ -144,10 +144,12 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/sports-event-partnership-fund",
     "source_quote": "Closes: Monday 01 March 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Decision 5 April 2027. Enquiries: sportseventfund@wcc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date.",
+    "time_source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar"
   },
   {
     "id": "wcc-arts-culture-project",
@@ -174,10 +176,11 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Arts and Culture Project Opens: 1 February 2027 Closes: 11 March 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Date from the council funding calendar; the fund page itself still shows the round that closed 1 October 2026. Decision 19 May 2027. Project must be finished within 12 months.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date."
   },
   {
     "id": "wcc-arts-culture-living-wage",
@@ -204,10 +207,11 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Arts and Culture Living Wage Opens: 1 February 2027 Closes: 11 March 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Date from the funding calendar; the fund page says it follows the same deadlines as the Project Fund. Decision 19 May 2027.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date."
   },
   {
     "id": "wcc-tawa-community-grants",
@@ -234,10 +238,11 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar",
     "source_quote": "Tawa Community Board Opens: 1 February 2027 Closes: 11 March 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Date from the funding calendar; the fund page still shows the 2026 round. Decision 17 May 2027. Will not usually fund subscriptions, rent or debt.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date."
   },
   {
     "id": "wcc-betty-campbell-accommodation",
@@ -264,10 +269,12 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/betty-campbell-accommodation-assistance-grants",
     "source_quote": "Closes: Thursday 20 May 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Decision 9 July 2027. Matches the funding calendar.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date.",
+    "time_source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar"
   },
   {
     "id": "wcc-arts-culture-annual-stability",
@@ -279,7 +286,7 @@
     ],
     "area_note": "Arts organisations working in Pōneke.",
     "who_can_apply": "By invitation only, to arts organisations with a strong track record.",
-    "leave_out": "by invitation only",
+    "leave_out": "Annual Stability funding is by invitation only.",
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
@@ -295,10 +302,12 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/arts-and-culture-annual-stability-fund",
     "source_quote": "Closes: Friday 25 June 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Invitation only, so not open to most groups. Decision about mid September 2027 (page and calendar differ by one day).",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date.",
+    "time_source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar"
   },
   {
     "id": "wcc-ch-izard-bequest",
@@ -325,10 +334,12 @@
     "apply_url": "https://fundingwellington.fluxx.io/",
     "source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/council-funds/ch-izard-bequest",
     "source_quote": "Closes: 13 August 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Administered by the council for the trustee. Decision 20 September 2027.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "the Wellington Funding website is 5pm of the application closing date.",
+    "time_source_url": "https://wellington.govt.nz/community-support-and-resources/community-support/funding/funding-calendar"
   },
   {
     "id": "wcc-wellington-venues-subsidy",
@@ -572,10 +583,12 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/creative-communications-scheme-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/creative-communications-scheme-fund",
     "source_quote": "Funding Round Open 22 January - 21 February 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "21 February 2027 is a Sunday; the funding calendar says the portal deadline is 11.59pm on the closing date. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "funding portal is 11.59pm of the application closing date.",
+    "time_source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/funding-calendar"
   },
   {
     "id": "hcc-community-arts-culture",
@@ -602,10 +615,12 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-arts-and-culture-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-arts-and-culture-fund",
     "source_quote": "Funding Round Open 22 January - 21 February 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "For operating and admin costs of ongoing programmes. 21 February 2027 is a Sunday. Decision by 1 April 2027. The council's November 2026 note says 2027 round dates may change from previous years.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "funding portal is 11.59pm of the application closing date.",
+    "time_source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/funding-calendar"
   },
   {
     "id": "hcc-community-climate-action",
@@ -632,10 +647,12 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-climate-action-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/community-climate-action-fund",
     "source_quote": "Fund Open 19 March - 18 April 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Funds carbon reduction and waste minimisation projects. 18 April 2027 is a Sunday. Decision by 1 June 2027. Replaces the old Community Engagement Fund. The council's November 2026 note says 2027 round dates may change from previous years.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "funding portal is 11.59pm of the application closing date.",
+    "time_source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/funding-calendar"
   },
   {
     "id": "hcc-low-carbon-acceleration",
@@ -662,10 +679,12 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/low-carbon-acceleration-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/low-carbon-acceleration-fund",
     "source_quote": "Fund Open 19 March - 18 April 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "The page still has an old line about opening 1 May 2026; the 2027 dates match the funding calendar. Enquiries: LCAfund@huttcity.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "funding portal is 11.59pm of the application closing date.",
+    "time_source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/funding-calendar"
   },
   {
     "id": "hcc-mouri-ora",
@@ -692,10 +711,12 @@
     "apply_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mouri-ora-fund",
     "source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/mouri-ora-fund",
     "source_quote": "Funding Round Open 01-31 July 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Combines the old Mahia Atu Community and Partnership funds. 31 July 2027 is a Saturday. Decision by 30 September 2027.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "funding portal is 11.59pm of the application closing date.",
+    "time_source_url": "https://www.huttcity.govt.nz/people-and-communities/community-funding/funding-calendar"
   },
   {
     "id": "hcc-kakano-fund",

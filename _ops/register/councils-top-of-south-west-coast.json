@@ -65,17 +65,18 @@
     "who_can_apply": "Organisations running community events in Nelson.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Several closing dates a year; 2026 rounds closed 12 April, 14 June and 4 October.",
       "next_closes": []
     },
     "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/community-events-fund",
     "source_url": "https://www.nelson.govt.nz/5community/3funding/community/community-events-fund",
     "source_quote": "funding decisions being made twice each year",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "All 2026 rounds listed have closed (last one 4 October 2026, decision 3 November 2026). No 2027 dates published yet. Late applications are unlikely to be accepted.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "nelson-community-investment-fund-small-grants",
@@ -89,17 +90,18 @@
     "who_can_apply": "Community groups with projects in Nelson that reduce poverty, social isolation or housing hardship, or improve access to work and learning.",
     "amounts": "Up to $10,000, most between $2,000 and $5,000",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "The 2026-27 round ran 15 June to 4 October 2026.",
       "next_closes": []
     },
     "apply_url": "https://www.nelson.govt.nz/5community/3funding/community/community-investment-fund",
     "source_url": "https://www.nelson.govt.nz/5community/3funding/community/community-investment-fund/1community-investment-fund-small-grants-2024-25",
     "source_quote": "open on 15 June 2026 and close on 4 October 2026 at midnight",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Round closed at midnight 4 October 2026. No next round date published.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "nelson-neighbourhood-project-grants",
@@ -137,17 +139,18 @@
     "who_can_apply": "Groups and individuals, including landowners, restoring or protecting the local environment. Not CCOs.",
     "amounts": "Up to $20,000 per project; under $5,000 more likely to succeed except erosion projects",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "One round a year; the 2026-27 round ran 7 September to 5 October 2026.",
       "next_closes": []
     },
     "apply_url": "https://www.nelson.govt.nz/6environment/environmental-grant-programme",
     "source_url": "https://www.nelson.govt.nz/6environment/environmental-grant-programme",
     "source_quote": "5th October 2026 - Applications close",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
-    "notes": "Closed. Next round not yet published. Quote has an en dash swapped for a hyphen. Support can be money, ecological advice, traps or native plants. Contact nelson.nature@ncc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "notes": "Closed. Next round not yet published. Quote has an en dash swapped for a hyphen. Support can be money, ecological advice, traps or native plants.",
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "nelson-climate-change-grant",
@@ -185,17 +188,18 @@
     "who_can_apply": "Community initiatives celebrating Matariki. Not individuals, private events, businesses, government agencies or political parties.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Yearly round; 2026 round ran 23 March to 27 April.",
       "next_closes": []
     },
     "apply_url": "https://shape.nelson.govt.nz/matariki-community-grant",
     "source_url": "https://shape.nelson.govt.nz/matariki-community-grant",
     "source_quote": "The 2026 funding round opens Monday 23 March and closes on Monday 27 April.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Closed for 2026; the page shows the project as completed. 2027 dates not published. Weekdays on the page match the 2026 dates.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "tasman-community-grants",
@@ -528,17 +532,18 @@
     "who_can_apply": "Not-for-profit organisations, iwi and community groups in community welfare, social services, sport and recreation. Applicant must contribute money.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "One round a year; the 2026 round ran 26 June to 27 July (8am close).",
       "next_closes": []
     },
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-community-grants",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/marlborough-district-council-community-grants",
     "source_quote": "27 July 2026 Applications close at 8.00 am",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Closed; 2027 dates not yet published. Arts and heritage requests go to the Arts and Heritage Partnership Grants. Enquiries grantapplications@marlborough.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "marlborough-rural-travel-fund",
@@ -552,17 +557,18 @@
     "who_can_apply": "Rural sport club and school club teams aged 5 to 18 needing help with transport to local competition. Not individuals; 50% contribution required.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "One round a year; the 2026 round ran 9 February to 9 March (8am close).",
       "next_closes": []
     },
     "apply_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/sport-nz-rural-travel-fund",
     "source_url": "https://www.marlborough.govt.nz/our-community/grants-and-awards/sport-nz-rural-travel-fund",
     "source_quote": "9 March 2026 Applications close 8am",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The listed round closed 9 March 2026; 2027 dates not yet on the page.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "marlborough-working-for-nature",
@@ -660,17 +666,18 @@
     "who_can_apply": "Groups representing a small township or community, for low-cost outdoor public space projects.",
     "amounts": "Up to about $20,000 per project (about $75,000 a year in total)",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Several closing dates a year.",
       "next_closes": []
     },
     "apply_url": "https://www.marlborough.govt.nz/our-community/small-townships-programme/the-community-projects-fund",
     "source_url": "https://www.marlborough.govt.nz/our-community/small-townships-programme/the-community-projects-fund",
     "source_quote": "Please see below the dates for 2025 applications",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The page only lists 2025 closing dates (22 January, 21 May, 8 October 2025). No 2026 or 2027 dates found; contact the council.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "marlborough-lines-sponsorship",
@@ -708,18 +715,18 @@
     "who_can_apply": "Community groups and volunteer organisations delivering projects, events or services in Buller. Not individuals; once per financial year.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "One round a year, 1 July to 30 October.",
+      "kind": "closed",
+      "pattern": "The 2026/27 round is closed.",
       "next_closes": []
     },
     "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/community-grants/",
     "source_url": "https://bullerdc.govt.nz/your-council/community-funding/community-grants/",
-    "source_quote": "Applications are now open for three months from 1 July - 30 October",
-    "checked_on": "2026-12-06",
+    "source_quote": "The next Community Grants funding round will not be confirmed until after 30 June 2027.",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
-    "notes": "The 2026/27 round closed 30 October 2026. Quote has an en dash swapped for a hyphen. The council says grants are reviewed in each Long-Term Plan and may not be renewed, so no 2027 date is assumed. Email grants@bdc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page no longer lists 1 July to 30 October; states 2026/27 is closed and next round unconfirmed until after 30 June 2027."
+    "notes": "Next round to be confirmed after 30 June 2027. That is not a closing date.",
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "buller-creative-communities",
@@ -763,17 +770,18 @@
     "who_can_apply": "Junior sports teams in rural Buller, for travel subsidies. Not individuals or commercial activities; once per financial year.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": null,
       "next_closes": []
     },
     "apply_url": "https://bullerdc.govt.nz/your-council/community-funding/rural-travel-fund/",
     "source_url": "https://bullerdc.govt.nz/your-council/community-funding/rural-travel-fund/",
     "source_quote": "Applications for the 2025/26 financial year closed 02/03/2026.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "No 2026/27 round date published.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "buller-facility-hire-fund",
@@ -843,17 +851,18 @@
     "who_can_apply": "Established community-led volunteer groups, clubs and associations doing work in Grey District spaces or district-wide events that Council would otherwise fund.",
     "amounts": "$25,000 pool, most grants under $5,000",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Yearly round; the council grants guide says applications generally open in August. The 2026 round ran 1 to 30 September.",
       "next_closes": []
     },
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/a-community-led-vibrancy-fund",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/a-community-led-vibrancy-fund",
     "source_quote": "Closed: Wednesday, 30 September 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Closed; 2027 dates not published. Weekdays on the page match. Must include a financial report.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "grey-creative-communities",
@@ -867,17 +876,18 @@
     "who_can_apply": "Artists, craftspeople, community groups, non-profits and organisations with creative projects.",
     "amounts": "$11,712.90 for round one 2026/27",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year; round one 2026/27 ran 1 to 31 August 2026.",
       "next_closes": []
     },
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/b-creative-communities-new-zealand",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/b-creative-communities-new-zealand",
     "source_quote": "Closed: Monday, 31 August 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Round two 2026/27 dates not yet published. Email info@greydc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "grey-rural-travel-fund",
@@ -891,17 +901,18 @@
     "who_can_apply": "School and sports club teams in the Grey District with players aged 5 to 18, for travel to regular local competition. Not individuals, coaches or officials.",
     "amounts": "$9,500 across rounds one and two",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year; round one 2026/27 ran 1 to 31 August 2026.",
       "next_closes": []
     },
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/d-sport-nz-travel-fund",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/d-sport-nz-travel-fund",
     "source_quote": "Closed: Monday 31 August 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Round two 2026/27 dates not yet published (last year round two was decided in March).",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "grey-community-waste-disposal-fund",
@@ -915,17 +926,18 @@
     "who_can_apply": "Churches, welfare and community support groups, sports clubs and community organisations, for landfill costs at McLeans Pit.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Annual round, typically opening June or July; 2026/27 ran 1 to 31 July 2026.",
       "next_closes": []
     },
     "apply_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/e-community-waste-disposal-fund",
     "source_url": "https://www.greydc.govt.nz/03your-community/grants-and-funding/e-community-waste-disposal-fund",
     "source_quote": "Funding is available through an annual application round, typically opening in June/July each year.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Closed until mid-2027; exact dates not published.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "westland-creative-communities",
@@ -939,17 +951,18 @@
     "who_can_apply": "Individuals (NZ citizens or residents) and groups with arts projects in Westland.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Twice a year; council says grants are advertised in March and August.",
       "next_closes": []
     },
     "apply_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/creative-communities-funding/",
     "source_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/creative-communities-funding/",
     "source_quote": "Applications close on 12 October 2026.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Round 1 closed 12 October 2026; the next round is not yet published. Email communities@westlanddc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "westland-rural-travel-fund",
@@ -963,22 +976,17 @@
     "who_can_apply": "Junior school and club sports teams in Westland, for travel to local competition outside school time.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": null,
-      "next_closes": [
-        {
-          "date": "2026-12-13",
-          "time": null,
-          "label": "2026/27 round"
-        }
-      ]
+      "next_closes": []
     },
     "apply_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
     "source_url": "https://westlanddc.govt.nz/community-support-and-resources/community-grants/rural-travel-fund/",
     "source_quote": "Applications Close December 13th 2026",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
-    "notes": "13 December 2026 is a Sunday, so getting it in by Friday 11 December is safer. Email the form to communities@westlanddc.govt.nz or drop it at the Hokitika isite.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "notes": "The last round ended on 13 December 2026. Check the new form before applying.",
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   }
 ]

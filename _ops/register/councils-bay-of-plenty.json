@@ -54,43 +54,6 @@
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
-    "id": "tauranga-wbop-community-event-fund",
-    "leave_out": "Duplicate of tauranga-western-bay-community-event-fund. Use the regional record with all four dates.",
-    "funder": "Tauranga Western Bay Community Event Fund (Tauranga City Council, Western Bay of Plenty District Council, Acorn Foundation, BayTrust and Manawa Trust)",
-    "fund": "Tauranga Western Bay Community Event Fund",
-    "type": "council",
-    "areas": [
-      "Tauranga City",
-      "Western Bay of Plenty District"
-    ],
-    "area_note": "Events taking place in Tauranga City or the Western Bay of Plenty District.",
-    "who_can_apply": "Organisers of small to medium community-led events that are free or low cost and encourage participation. See the fund's About page for what it does not fund.",
-    "amounts": null,
-    "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "Four rounds a year, each for events in a set three-month window",
-      "next_closes": [
-        {
-          "date": "2027-02-09",
-          "time": null,
-          "label": "round 4, for events March to June 2027"
-        },
-        {
-          "date": "2027-04-27",
-          "time": null,
-          "label": "2027/28 round 1, opens 10 February 2027, for events July to September 2027"
-        }
-      ]
-    },
-    "apply_url": "https://manawatrust.smartygrants.com.au/TaurangaWesternBayCommunityEventFund202627",
-    "source_url": "https://www.communityeventfund.nz/",
-    "source_quote": "Round 4 14 OCT 2026 9 FEB 2027",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
-    "notes": "Managed by Manawa Trust (formerly TECT Community Trust) for the five partners, so it may overlap with a TECT or Manawa Trust record elsewhere in the register. Decisions for round 4 by 20 March 2027. The page also lists 2027/28 rounds closing 13 July 2027, 12 October 2027 and 8 February 2028.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
-  },
-  {
     "id": "tauranga-kaupapa-maori-event-fund",
     "funder": "Tauranga City Council with Manawa Trust, Bay Trust, Western Bay of Plenty District Council and Acorn Foundation",
     "fund": "Kaupapa Māori Event Fund",
@@ -237,7 +200,7 @@
     "source_quote": "Applications close: 27 October 2026",
     "checked_on": "2026-12-20",
     "confidence": "partly",
-    "notes": "The page contradicts itself: it still says the fund is now open, but its own timeline says applications closed 27 October 2026. Treated as closed. Next round not published. Queries: resource.wise@tauranga.govt.nz.",
+    "notes": "The page contradicts itself: it still says the fund is now open, but its own timeline says applications closed 27 October 2026. Treated as closed. Next round not published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
@@ -439,56 +402,6 @@
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
-    "id": "wbop-acorn-local-impact-funds",
-    "funder": "Acorn Foundation",
-    "fund": "Local Impact Funds",
-    "type": "foundation",
-    "areas": [
-      "Western Bay of Plenty District",
-      "Tauranga City"
-    ],
-    "area_note": "Five funds: Katikati, Waihī Beach, Tauranga Moana, Te Puke and Kaituna (Maketū-Pukehina).",
-    "who_can_apply": "Individuals, groups of neighbours, informal groups, marae, hapū, sports clubs and community-led clubs with grassroots projects that build connection in their community.",
-    "amounts": "Typically $500 to $1,500",
-    "schedule": {
-      "kind": "closed",
-      "pattern": "Each fund opens once a year. The 2026 round closed 14 March 2026.",
-      "next_closes": []
-    },
-    "apply_url": "https://funding.acornfoundation.org.nz/users/sign_up",
-    "source_url": "https://www.acornfoundation.org.nz/apply-funding/local-impact-funds",
-    "source_quote": "2026 Applications are now closed. Next round opens February 2027.",
-    "checked_on": "2026-12-20",
-    "confidence": "partly",
-    "notes": "Next round opens February 2027; no closing date published yet. You can register on the portal before the round opens.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
-  },
-  {
-    "id": "wbop-acorn-annual-funding-round",
-    "funder": "Acorn Foundation",
-    "fund": "Annual Funding Round",
-    "type": "foundation",
-    "areas": [
-      "Western Bay of Plenty District",
-      "Tauranga City"
-    ],
-    "area_note": "Organisations across the Western Bay of Plenty (including Tauranga).",
-    "who_can_apply": "Charitable organisations. See the funding round FAQs for what Acorn will and will not fund.",
-    "amounts": null,
-    "schedule": {
-      "kind": "closed",
-      "pattern": "Main round runs April to August each year; decisions announced in August",
-      "next_closes": []
-    },
-    "apply_url": "https://funding.acornfoundation.org.nz/users/sign_up",
-    "source_url": "https://www.acornfoundation.org.nz/apply-funding/how-to-apply-for-funding",
-    "source_quote": "Our main funding round runs from April to August each year",
-    "checked_on": "2026-12-20",
-    "confidence": "partly",
-    "notes": "The 2026 round is closed. Exact 2027 dates not published; the page says more information is given in early April.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
-  },
-  {
     "id": "wbop-creative-bop-mini-arts-grants",
     "funder": "Creative Bay of Plenty",
     "fund": "Western Bay Mini Arts Grants",
@@ -525,17 +438,18 @@
     "who_can_apply": "Community groups with volunteer-based projects. Council matches the community's contribution (volunteer time, donated services or materials, cash).",
     "amounts": "Up to $5,000",
     "schedule": {
-      "kind": "open-all-year",
-      "pattern": "Small grants allocated throughout the year (2026/27 fund open from 1 July 2026)",
+      "kind": "unknown",
+      "pattern": "The next small round is listed from 1 July 2027, subject to available funds.",
       "next_closes": []
     },
-    "apply_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding/community-matching-fund-application-form",
+    "apply_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
     "source_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
-    "source_quote": "Small grants up to $5000 are allocated throughout the year",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
-    "notes": "The online form cannot be saved part way, so prepare answers using the example form first. Queries: communityfunding@rotorualc.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "source_quote": "Small fund: open 1 July 2027 (closes once fund pool is allocated)",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
+    "notes": "Previous form is unavailable. Do not list as open until the council confirms availability.",
+    "checked_how": "Read the small and large application windows separately on the council grants page.",
+    "awaiting_round": true
   },
   {
     "id": "rotorua-community-matching-fund-large",
@@ -549,18 +463,23 @@
     "who_can_apply": "Community groups with volunteer-based projects. Council matches the community's contribution.",
     "amounts": "$5,000 to $20,000",
     "schedule": {
-      "kind": "closed",
-      "pattern": "Allocated once a year. The 2026 round closed 4 September 2026.",
-      "next_closes": []
+      "kind": "fixed-dates",
+      "pattern": "The large 2027 round opens 1 July and closes 5 September.",
+      "next_closes": [
+        {
+          "date": "2027-09-05",
+          "time": null,
+          "label": "opens 1 July 2027"
+        }
+      ]
     },
     "apply_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
     "source_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
-    "source_quote": "Large fund: closed 4 Sept 2026",
-    "checked_on": "2026-12-06",
-    "confidence": "partly",
-    "notes": "Next large-grant round date not published.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: Register says closed with no upcoming date, but page lists 2027 round opening 1 July 2027 and closing 5 September 2027."
+    "source_quote": "Large fund: open 1 July 2027 (closes 5 Sept 2027)",
+    "checked_on": "2026-12-23",
+    "confidence": "verified",
+    "notes": "Large round for district projects. Small grants follow a separate timetable.",
+    "checked_how": "Read the small and large application windows separately on the council grants page."
   },
   {
     "id": "rotorua-partnership-agreements",
@@ -574,17 +493,18 @@
     "who_can_apply": "Established, well-governed community organisations delivering services that align with council priorities.",
     "amounts": "Grants over $5,000 a year for three years; amount set by council committee",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Every three years. Next round opens May 2027 and closes June 2027.",
       "next_closes": []
     },
     "apply_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
     "source_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
     "source_quote": "Opens May 2027 closes June 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Only the months are published, not the exact closing day. Current agreements run 2024 to 2027.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "rotorua-creative-communities",
@@ -639,31 +559,6 @@
     "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Closed. Next round not published.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
-  },
-  {
-    "id": "rotorua-geyser-funding-round",
-    "funder": "Geyser Community Foundation",
-    "fund": "Annual Geyser Funding Round (group funds such as the Arts Fund and Environment Fund)",
-    "type": "foundation",
-    "areas": [
-      "Rotorua Lakes District",
-      "Taupō District"
-    ],
-    "area_note": "Rotorua and Taupō districts and the wider Central Plateau; each fund has its own area.",
-    "who_can_apply": "Varies by fund. The Arts Fund takes organisations or individuals in Rotorua or Taupō districts; the Environment Fund takes incorporated societies, registered charities and schools or kura. Many other funds in the round are for individuals.",
-    "amounts": "Varies by fund (for example Arts Fund $4,550 a year, Environment Fund $4,750 a year in 2026)",
-    "schedule": {
-      "kind": "closed",
-      "pattern": "One round a year; in 2026 it ran 1 June to 30 June",
-      "next_closes": []
-    },
-    "apply_url": "https://geysercf.org.nz/2026funding/",
-    "source_url": "https://geysercf.org.nz/2026funding/",
-    "source_quote": "Our Geyser funding round closed on 30 June 2026.",
-    "checked_on": "2026-12-20",
-    "confidence": "partly",
-    "notes": "2027 dates not published yet. Dates and values are subject to change. Tertiary scholarships (individuals only) close 31 January 2027 and are not covered by this record.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
@@ -822,17 +717,18 @@
     "who_can_apply": "Schools and sports clubs only, for travel of tamariki and rangatahi aged 5 to 18 to regular local competitions outside school hours. Not individuals, and not regional or national events.",
     "amounts": "About $15,000 (February 2026 round)",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "One round a year; next round early 2027",
       "next_closes": []
     },
     "apply_url": "https://whakatanedc.smartygrants.com.au/",
     "source_url": "https://www.whakatane.govt.nz/about-council/community-grants/rural-travel-fund",
     "source_quote": "The next funding round for the Rural Travel Fund will be early 2027.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Exact 2027 dates not published. Queries: grants@whakatane.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "whakatane-multi-year-grants",
@@ -883,32 +779,6 @@
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
-    "id": "ebcf-annual-funding-round",
-    "funder": "Eastern Bay Community Foundation",
-    "fund": "Annual Funding Round",
-    "type": "foundation",
-    "areas": [
-      "Whakatāne District",
-      "Kawerau District",
-      "Ōpōtiki District"
-    ],
-    "area_note": "Groups based in, or delivering services in, the Eastern Bay of Plenty.",
-    "who_can_apply": "Charities, organisations and community groups. Individuals should use the scholarships page instead.",
-    "amounts": "Usually no more than $5,000",
-    "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "Open 1 June to 30 June each year",
-      "next_closes": []
-    },
-    "apply_url": "https://easternbaycommunityfoundation.my.site.com/fundingprograms/s/login/SelfRegister?startURL=%2Ffundingprograms%2Fs%2F",
-    "source_url": "https://www.ebcf.nz/apply-for-funding/",
-    "source_quote": "Grant applications are open From June 1st to June 30th each Year.",
-    "checked_on": "2026-12-06",
-    "confidence": "partly",
-    "notes": "The page gives a yearly pattern but no dated 2027 round, so no closing date is listed here. Urgent or time-critical applications may be accepted outside the round. Recipients attend a reporting meeting in Ōpōtiki or Whakatāne in February or March.",
-    "checked_how": "second read by Gemini of the official page text"
-  },
-  {
     "id": "ebcf-opotiki-kiwifruit-growers-fund",
     "funder": "Eastern Bay Community Foundation",
     "fund": "Ōpōtiki Kiwifruit Growers Community Fund",
@@ -924,13 +794,13 @@
       "pattern": "Open all year; applications reviewed in May and September",
       "next_closes": []
     },
-    "apply_url": "https://easternbaycommunityfoundation.my.site.com/fundingprograms/s/login/SelfRegister?startURL=%2Ffundingprograms%2Fs%2F",
-    "source_url": "https://www.ebcf.nz/apply-for-funding/",
+    "apply_url": "https://www.ebcf.nz/grants/",
+    "source_url": "https://www.ebcf.nz/grants/",
     "source_quote": "open throughout the year, and are reviewed in May and September",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Contact the Foundation if applying outside the review months.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Read the current official grants page after the old URL stopped working."
   },
   {
     "id": "ebcf-womens-impact-fund",
@@ -976,13 +846,13 @@
       "pattern": null,
       "next_closes": []
     },
-    "apply_url": "https://www.ebcf.nz/apply-for-funding/",
-    "source_url": "https://www.ebcf.nz/apply-for-funding/",
+    "apply_url": "https://www.ebcf.nz/grants/",
+    "source_url": "https://www.ebcf.nz/grants/",
     "source_quote": "APPLICATIONS FOR FUNDING OPEN",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Listed under open applications on the Foundation's apply page, but no dates or amounts are given on either page.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Read the current official grants page after the old URL stopped working."
   },
   {
     "id": "acorn-tindall-foundation-local-funding",

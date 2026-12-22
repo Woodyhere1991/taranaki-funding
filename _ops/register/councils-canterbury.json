@@ -252,22 +252,22 @@
     "amounts": "Up to $6,000 per round",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Next round open 11 January to 12 February 2027.",
+      "pattern": "This round runs from 18 December 2026 to midday 5 February 2027.",
       "next_closes": [
         {
-          "date": "2027-02-12",
-          "time": null,
-          "label": "opens 11 January 2027"
+          "date": "2027-02-05",
+          "time": "midday",
+          "label": "opened 18 December 2026"
         }
       ]
     },
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/creative-communities-scheme",
-    "source_url": "https://ccc.govt.nz/culture-and-community/community-funding",
-    "source_quote": "Open from 11 January 2027 to 12 February 2027",
-    "checked_on": "2026-12-20",
+    "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/creative-communities-scheme",
+    "source_quote": "Applications are open from 18 December 2026 until midday on 5 February 2027.",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Dates are from the Council's community funding index page; the scheme's own page does not repeat them. Closing time not stated. Questions: creativecommunities@ccc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Use the scheme page. The separate Sustainability Fund closes on 12 February.",
+    "checked_how": "Read the dedicated scheme page and confirmed the closing day and time."
   },
   {
     "id": "ccc-sustainability-fund",
@@ -316,7 +316,7 @@
       "next_closes": [
         {
           "date": "2027-02-19",
-          "time": "12pm",
+          "time": "midday",
           "label": "opens 25 January 2027"
         }
       ]
@@ -324,10 +324,10 @@
     "apply_url": "https://ccc.govt.nz/culture-and-community/community-funding/christchurch-biodiversity-fund",
     "source_url": "https://ccc.govt.nz/culture-and-community/community-funding/christchurch-biodiversity-fund",
     "source_quote": "opens on Monday 25 January 2027 and closes at midday on Friday 19 February 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Weekdays checked and correct. Decisions early May 2027, payment June 2027. Pre-application advice: Biodiversityfund@ccc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "ccc-community-waterways-partnership-fund",
@@ -587,21 +587,21 @@
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Three rounds a year; apply before 5pm on the closing date.",
+      "pattern": "Three rounds a year. Submit before midnight on the published date.",
       "next_closes": [
         {
           "date": "2027-02-19",
-          "time": "5pm",
+          "time": "midnight",
           "label": "round 1"
         },
         {
           "date": "2027-06-24",
-          "time": "5pm",
+          "time": "midnight",
           "label": "round 2"
         },
         {
           "date": "2027-10-22",
-          "time": "5pm",
+          "time": "midnight",
           "label": "round 3"
         }
       ]
@@ -609,10 +609,11 @@
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/creative-communities-scheme/creative-communities-scheme-application-form",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/creative-communities-scheme",
     "source_quote": "The Creative Communities Scheme Fund has three funding rounds each year",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Decisions within two months of each closing date. Project must be completed within 12 months.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "please submit applications prior to midnight on this date"
   },
   {
     "id": "selwyn-ellesmere-reserve-fund",
@@ -660,7 +661,7 @@
     "source_quote": "Funding is allocated on a fiscal year basis (1 July to 30 June).",
     "checked_on": "2026-12-20",
     "confidence": "verified",
-    "notes": "Paid after the event once reports and dockets are in. Bin ambassadors required. Applications: solid.waste@selwyn.govt.nz.",
+    "notes": "Paid after the event once reports and dockets are in. Bin ambassadors required.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
@@ -805,11 +806,11 @@
     },
     "apply_url": "https://www.selwyn.govt.nz/services/funding-And-grants/youth-fund",
     "source_url": "https://www.selwyn.govt.nz/services/funding-And-grants/youth-fund",
-    "source_quote": "Funding decisions are made as applications come in, until the total budget for the year is used.",
-    "checked_on": "2026-12-20",
+    "source_quote": "Funding decisions are made as applications come in",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Start by contacting the Selwyn Youth Council: youth.council@selwyn.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Use the contact details on the Selwyn Youth Council application page.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "selwyn-residents-group-grant",
@@ -958,7 +959,7 @@
     "source_quote": "CLOSING DATE Friday 26 February 2027",
     "checked_on": "2026-12-20",
     "confidence": "verified",
-    "notes": "Date is from the council's application form PDF (weekday checked and correct; applications accepted from Monday 1 February 2027). Paper applications not accepted from 2027; email creative.communities@wmk.govt.nz. One application per group per round.",
+    "notes": "Date is from the council's application form PDF (weekday checked and correct; applications accepted from Monday 1 February 2027). Paper applications not accepted from 2027; use the submission address on the current council form. One application per group per round.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {

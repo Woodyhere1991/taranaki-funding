@@ -214,12 +214,13 @@
     "apply_url": "https://pubcharity.grants.comssystems.cloud/login",
     "source_url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
     "source_quote": "Cut-off dates: No funding round in December 2026 5th January 2027 2nd February 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "The committee meets in the second half of each month (not December); expect to hear by the first week of the following month.",
     "funds_policy": "Policy is to return grant money to the community where it was raised, as close to the venues as possible; a share goes to national organisations.",
     "notes": "Apply online (no paper applications). Late or incomplete applications roll to the next month; held at most one month, then declined. After a successful grant, wait at least 3 months before reapplying. The deadlines page also lists later 2027 cut-offs: 5 July, 2 August, 6 September, 4 October, 1 November.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "must be received by 5:00 pm on the grants cut-off date."
   },
   {
     "id": "grassroots-trust-grants",
@@ -522,7 +523,7 @@
     "amounts": "No set limit; depends on funds raised in the applicant's area.",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Closes on the 15th of each month (Friday before if the 15th is a weekend), 5pm. Homepage table of 2026/2027 dates says applications must be complete and submitted 1 week before the closing date. Usually no meeting in July.",
+      "pattern": "Consult the meetings table. Complete your application at least a week before the listed cut-off.",
       "next_closes": [
         {
           "date": "2027-01-15",
@@ -543,23 +544,20 @@
           "date": "2027-04-15",
           "time": "5pm",
           "label": "for funds needed June 2027, meeting by 18 May 2027"
-        },
-        {
-          "date": "2027-05-15",
-          "time": "5pm",
-          "label": "for funds needed July and August 2027, meeting by 22 Jun 2027; page date is a Saturday"
         }
       ]
     },
     "apply_url": "https://www.grantportal.onefoundation.nz/",
     "source_url": "https://onefoundation.nz/",
     "source_quote": "March 2027 15/01/2027 16/02/2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "Outcome by the end of the month after the cut-off (FAQ); apply at least eight weeks before funds are needed. No meeting in July.",
     "funds_policy": "Applications from anywhere are accepted, but funding available depends on gaming machine income generated in the applicant's area.",
-    "notes": "Dates read from the 2026/2027 meetings table on the homepage. The next listed closing date after 15 Nov 2026 is 15 Jan 2027 (no January meeting). Homepage also shows an old banner 'Cut-Off date for our April Meeting is 15 March 2020', ignore it. 15 May 2027 is a Saturday; the guidelines say weekend cut-offs move to the Friday before, so confirm nearer the time. Time 5pm is from the FAQ. Formerly First Sovereign Trust, based in Rotorua. Quote is the table row: funds needed, closing date, meeting date. Effective deadline is 1 week before each closing date per the homepage note.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The May date appears twice and falls on a weekend. Recheck the table and guidelines before publishing that round.",
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "must be submitted online by 5pm on the day of cut-off",
+    "time_source_url": "https://onefoundation.nz/faqs"
   },
   {
     "id": "pelorus-trust",
@@ -648,40 +646,46 @@
     "amounts": "Has funded $200 to $100,000; average grant around $2,000. Often part funds.",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Committee meets 22 times a year; applications must be submitted 30 days before the meeting, by 4pm on the closing date (FAQ).",
+      "pattern": "Use the published cut-off schedule.",
       "next_closes": [
-        {
-          "date": "2026-12-06",
-          "time": "4pm",
-          "label": "for meeting Wed 6 Jan 2027; cut-off is a Sunday"
-        },
-        {
-          "date": "2026-12-20",
-          "time": "4pm",
-          "label": "for meeting Wed 20 Jan 2027; cut-off is a Sunday"
-        },
         {
           "date": "2027-01-03",
           "time": "4pm",
-          "label": "for meeting Wed 3 Feb 2027; cut-off is a Sunday"
+          "label": "for the 3 February meeting"
         },
         {
           "date": "2027-01-17",
           "time": "4pm",
-          "label": "for meeting Wed 17 Feb 2027; cut-off is a Sunday"
+          "label": "for the 17 February meeting"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "4pm",
+          "label": "for the 3 March meeting"
+        },
+        {
+          "date": "2027-02-14",
+          "time": "4pm",
+          "label": "for the 17 March meeting"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "4pm",
+          "label": "for the 31 March meeting"
         }
       ]
     },
     "apply_url": "https://mainland.grants.comssystems.cloud",
     "source_url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/",
-    "source_quote": "Wednesday 06 January 2027 Cut-off date: 06 December 2026",
-    "checked_on": "2026-12-06",
+    "source_quote": "Cut-off date: 03 January 2027",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "Outcome by email within 10 working days of the meeting. Apply at least six weeks before an event; no earlier than three months before.",
     "funds_policy": "Net Proceeds Committee prefers to put funding back in the communities where it was generated.",
-    "notes": "Cut-off dates are as printed on the deadlines page and all fall on Sundays; the 4pm time comes from the FAQ. Quotes must be under 1 month old. Generally up to 4 applications per 12 months. Accountability report due within 3 months.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists three additional upcoming cut-off dates (2027-01-31, 2027-02-14, 2027-02-28) that the register lacks."
+    "notes": "The listed cut-offs fall on Sundays. Submit well in advance and check for changes.",
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "online grant application process by 4 pm on closing date.",
+    "time_source_url": "https://mainlandfoundation.co.nz/faq/"
   },
   {
     "id": "trillian-trust",
@@ -803,14 +807,14 @@
       "next_closes": []
     },
     "apply_url": "https://milestone.grants.comssystems.cloud/login",
-    "source_url": "http://www.milestonefoundation.co.nz/grants-policy.html",
+    "source_url": "https://www.milestonefoundation.co.nz/grants-policy.html",
     "source_quote": "The cut-off date for applications is the 10th day of each month.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "Decided on the third Thursday of the month after the cut-off; approved applicants emailed 1 to 2 business days after. Apply at least two months before funds are needed.",
     "funds_policy": null,
     "notes": "Online applications only since 1 Aug 2022. No specific dates published. Salary requests are low priority. Receipts due within three months. No stated policy on returning funds to venue areas.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Read the policy on the HTTPS website and confirmed the monthly cut-off."
   },
   {
     "id": "akarana-community-trust",
@@ -1347,14 +1351,14 @@
       "next_closes": []
     },
     "apply_url": "https://oxford.grants.comssystems.cloud",
-    "source_url": "http://www.oxfordsportstrust.org.nz/grants.htm",
+    "source_url": "https://www.oxfordsportstrust.org.nz/grants.htm",
     "source_quote": "Close off date is the 5th of each month.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "turnaround": "Considered at the meeting towards the end of the same month; successful applicants paid at the end of the month.",
     "funds_policy": "Distribution is targeted to the community from which the funds were raised.",
-    "notes": "Online applications only. Next trust meeting shown as 18 December 2026. Event funding is only considered if the event is in the month after the meeting. Site also lists racing (including stakes) as an authorised purpose. Some old lockdown text sits in hidden page code; ignored.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Online applications only. Event funding is only considered if the event is in the month after the meeting. Site also lists racing (including stakes) as an authorised purpose. Some old lockdown text sits in hidden page code; ignored.",
+    "checked_how": "Read the policy on the HTTPS website and confirmed the monthly cut-off."
   },
   {
     "id": "trust-aoraki",
@@ -1372,19 +1376,49 @@
     "amounts": "No fixed dollar limit.",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "About six rounds a year, closing on a Friday at 5pm; board meets about 10 to 17 days later.",
-      "next_closes": []
+      "pattern": "Six rounds closing on Mondays in 2027.",
+      "next_closes": [
+        {
+          "date": "2027-02-01",
+          "time": null,
+          "label": "round 1"
+        },
+        {
+          "date": "2027-03-29",
+          "time": null,
+          "label": "round 2"
+        },
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": "round 3"
+        },
+        {
+          "date": "2027-08-02",
+          "time": null,
+          "label": "round 4"
+        },
+        {
+          "date": "2027-10-04",
+          "time": null,
+          "label": "round 5"
+        },
+        {
+          "date": "2027-11-29",
+          "time": null,
+          "label": "round 6"
+        }
+      ]
     },
     "apply_url": "https://trustaoraki.grants.comssystems.cloud/",
     "source_url": "https://trustaoraki.co.nz/funding-schedule/",
-    "source_quote": "Round Six 2026 Applications close on Friday 27th November 2026",
-    "checked_on": "2026-12-06",
-    "confidence": "partly",
+    "source_quote": "Applications close on Monday 1st February 2027",
+    "checked_on": "2026-12-23",
+    "confidence": "verified",
     "turnaround": "Outcome within about 7 days of each board meeting; payment within a week of approval.",
     "funds_policy": "100% of available funds are returned to the community where they were generated. Split about 70% sport, 30% community.",
-    "notes": "The funding schedule only lists 2026 rounds, all now closed (last closed 27 November 2026). 2027 dates not yet published as at 3 December 2026; recheck. Applications received less than four weeks before an event are less likely to succeed.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Register has no upcoming dates and says Friday closings; page publishes six 2027 rounds closing on Mondays."
+    "notes": "Use the application closing dates, not the later board meeting dates.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "we-care-community-trust",

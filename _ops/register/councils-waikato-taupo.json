@@ -11,18 +11,18 @@
     "who_can_apply": "Legally constituted not-for-profit groups (charitable trust or incorporated society) with at least three board members, operating 12 months or more. Recipients cannot also get a Community Services Grant. No individuals.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "Two rounds a year, in March and July",
+      "kind": "closed",
+      "pattern": "The next round opens on 2 March 2027.",
       "next_closes": []
     },
     "apply_url": "https://hamilton.smartygrants.com.au/",
     "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/cig",
-    "source_quote": "The grant rounds will occur in March and July each year.",
-    "checked_on": "2026-12-06",
+    "source_quote": "Opening again 2 March 2027",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
-    "notes": "The July 2026 round closed at midnight 30 August 2026 (portal). No date yet for the March 2027 round. The fund list card says 'Up to $180,000', which looks like the pool, not a per-grant cap; the page gives no per-grant maximum. Covers services, small capital items, repairs, and community events or cultural festivals. Help: funding@hcc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page updated 11 December 2026 with a new round opening 2 March 2027 (decision 24 May 2027; closing date not stated)."
+    "notes": "Opens 2 March 2027. The 24 May decision is not an application deadline.",
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "hamilton-community-services-grant",
@@ -109,10 +109,10 @@
     "apply_url": "https://hamilton.smartygrants.com.au/202627DCF",
     "source_url": "https://hamilton.smartygrants.com.au/202627DCF",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Only offsets a development contribution charge; no other costs. Contact the council development contributions team (DCO@hcc.govt.nz) before applying. Amount conflict: the fund page says up to $10,000 but the fund list card says up to $20,000. The fund page also says it opens twice a year.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "hamilton-welcoming-communities-fund",
@@ -139,10 +139,10 @@
     "apply_url": "https://hamilton.smartygrants.com.au/202627WCF",
     "source_url": "https://hamilton.smartygrants.com.au/202627WCF",
     "source_quote": "Submissions close at midnight (end of day) 1 June 2027 (NZST).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "The council fund page says the round stays open until all funds are allocated, so it may close before 1 June 2027. That page still has old text saying it would close 'until 30 June 2024'. The fund list card says 'Up to $75,000', which looks like the pool. Decisions take 4 to 8 weeks. Help: funding@hcc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "hamilton-waste-minimisation-fund",
@@ -156,17 +156,18 @@
     "who_can_apply": "Community groups, businesses, iwi and Māori organisations, schools and other groups in or benefiting Hamilton. Must be a legal entity or under an umbrella legal entity. No personal bank accounts.",
     "amounts": "Standard $1,000 to $5,000; special projects $5,000 to $15,000; $100,000 a year in total",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "One round a year (2026 round ran 23 March to 17 April)",
       "next_closes": []
     },
     "apply_url": "https://hamilton.smartygrants.com.au/",
     "source_url": "https://hamilton.govt.nz/community-support-and-funding/community-funding/waste-minimisation-fund",
     "source_quote": "The fund is open from 23 March - 17 April 2026.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The 2026 round closed at midnight 17 April 2026 (portal). No 2027 dates published yet.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "hamilton-event-sponsorship-fund",
@@ -238,17 +239,47 @@
     "amounts": "Up to $20,000; typical grant $3,000 to $5,000",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Several rounds a year (six in 2026, about every two months)",
-      "next_closes": []
+      "pattern": "Six rounds in the 2027 Stockmans schedule.",
+      "next_closes": [
+        {
+          "date": "2027-01-15",
+          "time": null,
+          "label": "Stockmans round 1"
+        },
+        {
+          "date": "2027-03-12",
+          "time": null,
+          "label": "Stockmans round 2"
+        },
+        {
+          "date": "2027-05-14",
+          "time": null,
+          "label": "Stockmans round 3"
+        },
+        {
+          "date": "2027-07-16",
+          "time": null,
+          "label": "Stockmans round 4"
+        },
+        {
+          "date": "2027-09-17",
+          "time": null,
+          "label": "Stockmans round 5"
+        },
+        {
+          "date": "2027-11-12",
+          "time": null,
+          "label": "Stockmans round 6"
+        }
+      ]
     },
     "apply_url": "https://www.bryanttrust.co.nz/funding",
     "source_url": "https://www.bryanttrust.co.nz/funding",
-    "source_quote": "Grant round 6: Opens 9 October - closes 13 November",
-    "checked_on": "2026-12-06",
-    "confidence": "partly",
-    "notes": "All 2026 rounds are closed (last closed 13 November 2026). 2027 round dates not yet published. Apply through the trust's SmartyGrants portal. The page range '$3,000 - $5,000' already used a hyphen.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page now lists all six 2027 round closing dates (15 Jan to 12 Nov 2027), and Round 1 is currently open."
+    "source_quote": "Grant round 1: Opens 11 December 2026 - closes 15 January",
+    "checked_on": "2026-12-23",
+    "confidence": "verified",
+    "notes": "Round one opened 11 December 2026. Check the trust boundary map and use the current form.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "dv-bryant-trust-eoi",
@@ -461,7 +492,7 @@
     "source_quote": "This round has been extended and will now close on 8 September 2026.",
     "checked_on": "2026-12-20",
     "confidence": "partly",
-    "notes": "The page still shows the 2026 round, which closed on Tuesday 8 September 2026. No next round date is published. Project must finish within 12 months of approval and must not have started before funding is approved. Enquiries: Creative.Communities@waidc.govt.nz.",
+    "notes": "The page still shows the 2026 round, which closed on Tuesday 8 September 2026. No next round date is published. Project must finish within 12 months of approval and must not have started before funding is approved.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
@@ -485,7 +516,7 @@
     "source_quote": "Applications open Wednesday 22 April and close Friday 22 May 2026.",
     "checked_on": "2026-12-20",
     "confidence": "verified",
-    "notes": "Funded from the waste levy. 2027 round dates not published. Projects such as food waste reduction, reuse and repair, education and waste reduction trials. Enquiries: waste.services@waidc.govt.nz.",
+    "notes": "Funded from the waste levy. 2027 round dates not published. Projects such as food waste reduction, reuse and repair, education and waste reduction trials.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
@@ -728,11 +759,11 @@
     },
     "apply_url": "https://www.wastelesswaipa.co.nz/reduce-your-waste/waste-for-groups-businesses/waste-minimisation-community-fund",
     "source_url": "https://www.wastelesswaipa.co.nz/reduce-your-waste/waste-for-groups-businesses/waste-minimisation-community-fund",
-    "source_quote": "offered annually between March - April (exact dates are confirmed at the start of the year)",
-    "checked_on": "2026-12-20",
+    "source_quote": "offered annually between March - April",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Quote: dash changed to hyphen. The 2026 round is closed. Run on the council's Waste Less Waipā site. Does not fund landfill disposal or recycling bins. Enquiries: wastefund@waipadc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "mpdc-single-year-community-grants",
@@ -746,17 +777,18 @@
     "who_can_apply": "Community groups and organisations for one-off projects, events, programmes or activities with a set start and finish date. Check the policy for full eligibility.",
     "amounts": "$30,000 set aside over two rounds (total pool)",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year, opening 8 April and 8 September 2027, each open for five weeks",
       "next_closes": []
     },
     "apply_url": "https://mpdc.govt.nz/grants-login",
     "source_url": "https://mpdc.govt.nz/grants-and-funding/community-grants-policy",
     "source_quote": "two funding rounds annually; they open 8 April and 8 September 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The current round is closed. The page gives opening dates and says each round is open five weeks, but prints no closing date. Committee hearings 26 May and 27 October 2027. Costs incurred before the hearing are not funded. Apply through the council online grants portal (register first). A revised 2027 policy takes effect 1 July 2027; the 2024 policy applies until then. Phone 0800 746 467.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "mpdc-multi-year-community-grants",
@@ -794,17 +826,18 @@
     "who_can_apply": "Projects that support access and participation, diversity, or young people (under 18) in the arts. The page does not say whether individuals can apply; check the Creative New Zealand guide.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year, opening 3 February and 29 June 2027, each open for five weeks",
       "next_closes": []
     },
     "apply_url": "https://mpdc.govt.nz/grants-login",
     "source_url": "https://mpdc.govt.nz/grants-and-funding/creative-communities-funding",
     "source_quote": "they open on 3 February and 29 June 2027",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The current round is closed; the next opens 3 February 2027. The page says each round is open five weeks but prints no closing date. Committee hearings 25 March and 24 August 2027. Costs incurred before the hearing are not funded. Funded by Creative New Zealand. Apply through the council online grants portal.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "mpdc-pride-of-place-community-led-initiatives",
@@ -890,17 +923,18 @@
     "who_can_apply": "Organisations or individuals endorsed by a member of Te Manawhenua Forum, an iwi trust chief executive or similar, for initiatives focused on or honouring Matariki or Waitangi Day.",
     "amounts": "$5,000 over two rounds (total pool)",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year, opening 1 April and 1 November, each open for four weeks",
       "next_closes": []
     },
     "apply_url": "https://mpdc.govt.nz/grants-and-funding/te-kotuitu-grant",
     "source_url": "https://mpdc.govt.nz/component/content/article/116-our-services-a-z/grants-and-funding/4691-te-kotuitui-grant?Itemid=647",
     "source_quote": "The two funding rounds open on 1 April and 1 November 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The page says the round is closed. The 2026 rounds opened 1 April and 1 November 2026 for four weeks; no closing date is printed and 2027 dates are not yet published. The application form appears only when a round opens. Endorsement is required before applying.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "mpdc-mackie-memorial-trusts",
@@ -914,17 +948,18 @@
     "who_can_apply": "Groups or individuals, for charitable purposes such as help for the sick, aged or poor, education, libraries, sport and recreation, and related buildings.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Trustees meet once every two years, in July; applications open in June 2027",
       "next_closes": []
     },
     "apply_url": "https://mpdc.govt.nz/grants-login",
     "source_url": "https://mpdc.govt.nz/grants-and-funding/dr-lawrence-a-elsie-mackie-memorial-trusts",
     "source_quote": "Applications are open in June 2027.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Next round opens June 2027 for consideration at the July 2027 trustee meeting. No closing date is published yet. Apply through the council online grants portal.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "hauraki-district-event-fund",
@@ -1018,17 +1053,18 @@
     "who_can_apply": "Anyone whose project meets at least one criterion: broad community involvement, diversity, or young people (under 18). Schools can apply for projects outside normal school activities.",
     "amounts": "No maximum; grants usually $500 to $5,000",
     "schedule": {
-      "kind": "fixed-dates",
-      "pattern": "Two rounds a year, advertised in February and July/August",
+      "kind": "closed",
+      "pattern": "Advertised in February and August. Check the next application form for the exact date.",
       "next_closes": []
     },
     "apply_url": "https://www.hauraki-dc.govt.nz/community/grants-funding/creative-communities-scheme",
     "source_url": "https://www.hauraki-dc.govt.nz/community/grants-funding/creative-communities-scheme",
-    "source_quote": "applications are advertised in February and July/August each year",
-    "checked_on": "2026-12-20",
+    "source_quote": "applications are advertised in February and August each year.",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Round 1 of 2026/27 closed 4pm Friday 11 September 2026 (weekday matches). The next round is expected to be advertised in February 2027; no date is published yet. Apply by email (generic address info@hauraki-dc.govt.nz) or post.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "hauraki-public-arts-fund",
@@ -1143,17 +1179,18 @@
     "who_can_apply": "Projects meeting one or more of the scheme criteria. Funding goes to projects rather than people; the page does not say whether individuals can apply.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": null,
       "next_closes": []
     },
     "apply_url": "https://www.tcdc.govt.nz/Our-Community/Funding-Sponsorship-and-Grants/Closed-funds/Creative-Communities-Scheme/Forms-and-Guides",
     "source_url": "https://www.tcdc.govt.nz/Our-Community/Funding-Sponsorship-and-Grants/Closed-funds/Creative-Communities-Scheme",
     "source_quote": "Applications for the 2026 funding round to cover projects from 1 October 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The 2026 round has closed (council news gave the close as Friday 28 August 2026, weekday matches; decisions 23 September 2026). It covered projects from 1 October 2026 to 1 October 2027. Recent years have had one round a year, but the page does not say so and no next date is published. Creative Coromandel assesses applications for the council.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "tcdc-community-board-discretionary-funds",
@@ -1331,17 +1368,18 @@
     "who_can_apply": "Arts and cultural projects. The page does not say whether individuals can apply; check the application guide. Projects already funded by Creative New Zealand are not eligible.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year, in April and October; each opens on the 1st and closes on the 1st of the next month",
       "next_closes": []
     },
     "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/creative-communities-arts-funding-scheme/",
     "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/creative-communities-arts-funding-scheme/",
     "source_quote": "two rounds each year, in April and October. The rounds open on the first",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Last round closed 1 November 2026. No 2027 date is published; if the stated pattern holds the next round opens 1 April and closes 1 May 2027 (a Saturday), but confirm with the council. The council policy says rounds fall in May and November. Amount not stated on the page.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "waitomo-rural-travel-fund",
@@ -1355,17 +1393,18 @@
     "who_can_apply": "Organisations with junior teams travelling to local sport competition.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "One round a year, in October (council policy)",
       "next_closes": []
     },
     "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/sports-and-recreation-new-zealand-sparc-rural-travel-fund/",
     "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/sports-and-recreation-new-zealand-sparc-rural-travel-fund/",
     "source_quote": "Applications closed on 1 November 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "2026 round closed Sunday 1 November 2026. The Community and Partnerships Fund Policy says the fund runs once a year in October. No 2027 date published. Amount not stated.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "waitomo-dc-tynan-trust",
@@ -1379,17 +1418,18 @@
     "who_can_apply": "Community organisations delivering or supporting social, cultural, educational or recreational activities. Priority to capital projects. One application every three years.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Open once a year, 1 July to 1 August",
       "next_closes": []
     },
     "apply_url": "https://www.waitomo.govt.nz/council/funding-and-grants/d-c-tynan-trust/",
     "source_url": "https://www.waitomo.govt.nz/council/funding-and-grants/d-c-tynan-trust/",
     "source_quote": "Applications are from 1 July to 1 August. Applications are now Closed!",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Closed for 2026. If the yearly pattern holds the next round closes 1 August 2027 (a Sunday), but no 2027 date is published. A bequest to the former Te Kuiti Borough Council. Phone 0800 932 4357.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "waitomo-multi-year-community-partnership",
@@ -1451,17 +1491,18 @@
     "who_can_apply": "Individuals (NZ citizens or permanent residents) or groups, for arts projects.",
     "amounts": "Up to $5,000",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Two rounds a year",
       "next_closes": []
     },
     "apply_url": "https://www.southwaikato.govt.nz/our-council/grants-and-funding/creative-community-funding-scheme",
     "source_url": "https://www.southwaikato.govt.nz/our-council/grants-and-funding/creative-community-funding-scheme",
     "source_quote": "Round 1 ran from 3 August 2026 to 5 October 2026",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Round 2 2026/27 dates not yet published. Last year round 2 opened 5 January 2026 and closed 6 March 2026. Enquiries: CCS@southwaikato.govt.nz. Application form is a PDF on the page.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "south-waikato-swift-community-contribution",
@@ -1493,7 +1534,7 @@
     "areas": [
       "Taupō District"
     ],
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-23",
     "id": "taupo-taupo-east-rural-community-grant",
     "fund": "Taupō/Taupō East Rural Community Grant",
     "area_note": "Projects that benefit the community in the Taupō and Taupō East Rural wards.",
@@ -1501,16 +1542,21 @@
     "amounts": "Up to $5,000 per application; $150,000 a year split across two rounds of $75,000",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
-      "next_closes": []
+      "pattern": "March round.",
+      "next_closes": [
+        {
+          "date": "2027-03-25",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
     },
     "apply_url": "https://grants.taupodc.govt.nz/",
     "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/taupo-taupo-east-rural-community-grant",
-    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
-    "confidence": "partly",
-    "notes": "Next round dates not yet published. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz. Decided by the Taupō/Taupō East Rural Grant Distribution Committee. Excludes food or catering, insurance, alcohol, prize money and some other costs (see eligibility criteria page).",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists a new round opening 1 March and closing 25 March 2027; register has no upcoming dates."
+    "source_quote": "will open from 1 to 25 March 2027",
+    "confidence": "verified",
+    "notes": "Use the current council funding portal and check eligibility for this specific fund.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "funder": "Taupō District Council",
@@ -1518,7 +1564,7 @@
     "areas": [
       "Taupō District"
     ],
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-23",
     "id": "taupo-turangi-tongariro-community-grant",
     "fund": "Tūrangi/Tongariro Community Grant",
     "area_note": "Projects that benefit the community in the Tūrangi Tongariro ward.",
@@ -1526,16 +1572,21 @@
     "amounts": "Up to $5,000 per application; $50,000 a year split across two rounds of $25,000",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
-      "next_closes": []
+      "pattern": "March round.",
+      "next_closes": [
+        {
+          "date": "2027-03-25",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
     },
     "apply_url": "https://grants.taupodc.govt.nz/",
     "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/turangitongariro-tt-community-grant",
-    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
-    "confidence": "partly",
-    "notes": "Next round dates not yet published. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz. Decided by the Tūrangi Tongariro Grant Distribution Committee.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists a new round opening 1 March and closing 25 March 2027; register has no upcoming dates."
+    "source_quote": "will open from 1 to 25 March 2027",
+    "confidence": "verified",
+    "notes": "Use the current council funding portal and check eligibility for this specific fund.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "funder": "Taupō District Council",
@@ -1543,7 +1594,7 @@
     "areas": [
       "Taupō District"
     ],
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-23",
     "id": "taupo-mangakino-pouakani-community-grant",
     "fund": "Mangakino-Pouakani Community Grant",
     "area_note": "Projects that benefit the community in the Mangakino Pouakani area.",
@@ -1551,16 +1602,21 @@
     "amounts": "Up to $5,000 per application; $40,000 a year split across two rounds of $20,000",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
-      "next_closes": []
+      "pattern": "March round.",
+      "next_closes": [
+        {
+          "date": "2027-03-25",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
     },
     "apply_url": "https://grants.taupodc.govt.nz/",
     "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/mangakino-pouakani-community-grant",
-    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
-    "confidence": "partly",
-    "notes": "Next round dates not yet published. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz. Decided by the Mangakino Pouakani Representative Group.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists a new round opening 1 March and closing 25 March 2027; register has no upcoming dates."
+    "source_quote": "will open from 1 to 25 March 2027",
+    "confidence": "verified",
+    "notes": "Use the current council funding portal and check eligibility for this specific fund.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "funder": "Taupō District Council",
@@ -1568,7 +1624,7 @@
     "areas": [
       "Taupō District"
     ],
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-23",
     "id": "taupo-creative-communities-scheme",
     "fund": "Creative Communities Scheme",
     "area_note": "Project must take place within Taupō District and benefit local communities.",
@@ -1576,16 +1632,21 @@
     "amounts": "About $39,000 a year from Creative New Zealand across two rounds, plus a one-off $50,000 council contribution this financial year",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Two rounds a year (2026 rounds were labelled March and September)",
-      "next_closes": []
+      "pattern": "March round.",
+      "next_closes": [
+        {
+          "date": "2027-03-25",
+          "time": null,
+          "label": "opens 1 March 2027"
+        }
+      ]
     },
     "apply_url": "https://grants.taupodc.govt.nz/",
     "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/creative-communities-scheme",
-    "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
-    "confidence": "partly",
-    "notes": "Next round dates not yet published. Funding allocated by the Creative Taupō committee. Project must not start before funding is approved and must be completed within 12 months. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists a new round opening 1 March and closing 25 March 2027; register has no upcoming dates."
+    "source_quote": "will open from 1 to 25 March 2027",
+    "confidence": "verified",
+    "notes": "Use the current council funding portal and check eligibility for this specific fund.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "funder": "Taupō District Council",
@@ -1593,14 +1654,14 @@
     "areas": [
       "Taupō District"
     ],
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "id": "taupo-waste-minimisation-fund",
     "fund": "Waste Minimisation Fund",
     "area_note": "Projects based within Taupō District that mainly benefit the Taupō community.",
     "who_can_apply": "Individuals, schools, businesses, iwi or Māori groups, community groups, early childhood centres and other community organisations in the district. Not for individuals funding private projects, operating costs or ongoing projects.",
     "amounts": "Up to $2,000 from an annual contestable fund of $10,000",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": null,
       "next_closes": []
     },
@@ -1609,7 +1670,8 @@
     "source_quote": "closed at 5.30pm on Wednesday 30 September 2026",
     "confidence": "partly",
     "notes": "Next round dates not yet published. The page lists 2026 recipients from a March/April 2026 round as well, so there may be more than one round a year, but the page does not state a pattern. Litter pick-ups and waste disposal are not funded. Funding calendar says the most recent round closed 30 September 2026 and lists no future dates. Funds are generally open for one month. Apply through the council Funding Portal. Late or paper applications not accepted. Funding team: funding@taupo.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "funder": "Taupō District Council",
@@ -1617,7 +1679,7 @@
     "areas": [
       "Taupō District"
     ],
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-23",
     "id": "taupo-sport-nz-rural-travel-fund",
     "fund": "Sport NZ Rural Travel Fund",
     "area_note": "Rural sports clubs and rural school teams in Taupō District.",
@@ -1625,16 +1687,21 @@
     "amounts": "About $16,000 a year in one funding round",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "One round a year (last closed in February)",
-      "next_closes": []
+      "pattern": "February round.",
+      "next_closes": [
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "opens 1 February 2027"
+        }
+      ]
     },
     "apply_url": "https://grants.taupodc.govt.nz/",
     "source_url": "https://www.taupodc.govt.nz/community/community-grants-and-awards/funds-available/sport-nz-rural-travel-fund",
-    "source_quote": "closed at 4.30pm Monday 23 February 2026",
-    "confidence": "partly",
-    "notes": "The 2027 round date is not yet published; the last round closed 4.30pm Monday 23 February 2026 (weekday checked). Outcome emailed within one month of closing. Funding team: funding@taupo.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists a new round opening 1 February and closing 28 February 2027; register has no upcoming dates."
+    "source_quote": "will open again from 1 to 28 February 2027",
+    "confidence": "verified",
+    "notes": "Council funding portal. Check eligibility before applying.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "funder": "Taupō District Council",
@@ -1696,17 +1763,18 @@
     "who_can_apply": "Incorporated societies, registered charities and schools or kura. Not individuals, arts (see Arts Fund) or sports costs.",
     "amounts": "$7,300 in total in 2026; no gift over 50% of the funds available",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Once a year: opens 1 June, closes midnight 30 June",
       "next_closes": []
     },
     "apply_url": "https://geysercommunityfoundation.my.site.com/fundingprograms/s/",
     "source_url": "https://geysercf.org.nz/get/taupo-fund/",
     "source_quote": "Applications open 1 June and close midnight 30 June.",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
     "notes": "The foundation is based in Rotorua and also runs Rotorua funds, so check for a duplicate in the Rotorua records. The 2026 round closed 30 June 2026. The 2027 dates are not confirmed on the page yet (pattern only), so the next close is not listed. Covers operational and project costs; not land, buildings, vehicles or capital works. Apply through the foundation grants portal.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "taupo-geyser-arts-fund",
@@ -1721,17 +1789,18 @@
     "who_can_apply": "Organisations or individuals in the Rotorua or Taupō districts, for arts participation including creative, literary, music, performing and visual arts.",
     "amounts": "$4,550 total annual value",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Once a year in the Geyser funding round: opens 1 June, closes 30 June",
       "next_closes": []
     },
     "apply_url": "https://geysercommunityfoundation.my.site.com/fundingprograms/s/",
     "source_url": "https://geysercf.org.nz/get/",
     "source_quote": "Applications open 1 June and close on 30 June each year.",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
     "notes": "Rotorua-based foundation; also covers Rotorua, so check for a duplicate in the Rotorua records. The 2026 round closed 30 June 2026 (2026 funding summary page). Dates and values subject to change.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "taupo-geyser-tindall-foundation-round",
@@ -1746,16 +1815,17 @@
     "who_can_apply": "Local community organisations with grassroots, whānau-centred projects in early years, youth development, family or whānau wellbeing, or community. Not individuals, sport, arts, capital assets or core health or education.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "Once a year: opens 1 March, closes 31 March",
       "next_closes": []
     },
     "apply_url": "https://geysercommunityfoundation.my.site.com/fundingprograms/s/",
     "source_url": "https://geysercf.org.nz/get/",
     "source_quote": "Applications open 1 March and close 31 March.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The fund page shows the 2026 round (closed midnight 31 March 2026) and the summary page gives the 1 to 31 March pattern without a year, so the 2027 round is not confirmed. Geyser is the Local Donation Manager for The Tindall Foundation. Rotorua-based foundation; check for a duplicate in the Rotorua or national records. Amount not stated on the official page.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   }
 ]

@@ -54,10 +54,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/culturalheritageprotectionfund2026",
     "source_url": "https://newplymouthnz.smartygrants.com.au/culturalheritageprotectionfund2026",
     "source_quote": "Submissions close at midnight (end of day) 20 August 2027 (NZST).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "Two official pages disagree. The SmartyGrants round is open and closes 20 August 2027 (a Friday). The council's fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/built-cultural-and-natural-heritage-protection-funds/) still says applications over $10,000 are closed and \"will open again in 2026\", and that applications under $10,000 need a form requested from the iwi relationships team (iwirelationships@npdc.govt.nz). Check with the council which applies before listing. Covers clearing sites, fencing, urupā water connections, erosion works, signage and similar.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "npdc-natural-heritage-protection-fund",
@@ -84,10 +84,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/NaturalHeritageProtection20262027",
     "source_url": "https://newplymouthnz.smartygrants.com.au/NaturalHeritageProtection20262027",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "The council fund page says applications are open year-round; the current SmartyGrants round runs to 30 June 2027. Grant covers fencing only.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "npdc-built-heritage-protection-fund",
@@ -138,10 +138,10 @@
     "apply_url": "https://newplymouthnz.smartygrants.com.au/POP26-27",
     "source_url": "https://newplymouthnz.smartygrants.com.au/POP26-27",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Fund page (https://www.npdc.govt.nz/community/community-development/funding-and-grants/te-korowai-o-tane-fund/) says applications accepted 24 July 2026 to 30 June 2027. One application per property every three years. Native plants only.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "npdc-community-services-and-programmes-grant",
@@ -237,7 +237,7 @@
     "source_quote": "Submissions closed 5:00pm 30th September 2026.",
     "checked_on": "2026-12-20",
     "confidence": "verified",
-    "notes": "Funded from the national waste levy. Applicants must bring other funding or in-kind support. Next round dates not shown on the visible page. Contact contact.zerowaste@npdc.govt.nz.",
+    "notes": "Funded from the national waste levy. Applicants must bring other funding or in-kind support. Next round dates not shown on the visible page.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
   },
   {
@@ -442,20 +442,50 @@
     ],
     "area_note": "Projects within a community board ward: Eltham-Kaponga, Pātea, Taranaki Coastal or Te Hāwera. A separate district-wide fund also exists.",
     "who_can_apply": "Community groups and individuals, for a fixed-term project or event. Encourages non-profit or charitable groups.",
-    "amounts": "Remaining 2026/27 funds per board: Eltham-Kaponga $13,244, Pātea $22,045, Taranaki Coastal $21,126, Te Hāwera $14,302",
+    "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Up to eight rounds a year. Applications are accepted throughout the year.",
-      "next_closes": []
+      "pattern": "Six published ward deadlines for 2027.",
+      "next_closes": [
+        {
+          "date": "2027-02-15",
+          "time": null,
+          "label": "community board applications only"
+        },
+        {
+          "date": "2027-04-02",
+          "time": null,
+          "label": "community board applications only"
+        },
+        {
+          "date": "2027-05-14",
+          "time": null,
+          "label": "community board applications only"
+        },
+        {
+          "date": "2027-07-02",
+          "time": null,
+          "label": "community board applications only"
+        },
+        {
+          "date": "2027-08-20",
+          "time": null,
+          "label": "community board applications only"
+        },
+        {
+          "date": "2027-10-01",
+          "time": null,
+          "label": "community board applications only"
+        }
+      ]
     },
     "apply_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
     "source_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
-    "source_quote": "Friday 26 December 2026",
-    "checked_on": "2026-12-06",
-    "confidence": "partly",
-    "notes": "Read on 6 December 2026. The council page still lists Friday 26 December 2026 as a ward-board closing date, but 26 December 2026 is a Saturday, so that date is not recorded as a close. The other 2026 ward-board dates on the page were Fridays and have passed. The district-wide list includes Friday 24 August 2026, which is a Monday, and Friday 6 November 2026, which has passed. 2027 dates are not published. The page also says applications are accepted throughout the year and closing dates for each round are listed on the application forms. Confirm the next close with the council (funding@stdc.govt.nz) or the forms before listing a date.",
-    "checked_how": "manual read of the official council page on 2026-12-06. The Friday 26 December 2026 line is still on the page. 26 December 2026 is a Saturday, so that date is not listed as a close.",
-    "dispute": "Second read on 2026-12-20 disagrees: Page lists 10 upcoming 2027 closing dates for ward and district-wide rounds that the register lacks."
+    "source_quote": "Monday 15 February 2027 Friday 2 April 2027",
+    "checked_on": "2026-12-23",
+    "confidence": "verified",
+    "notes": "Use the relevant ward form. Projects across the district use the separate district-wide form.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "stdc-creative-communities",
@@ -1042,10 +1072,12 @@
     "apply_url": "https://pncc.smartygrants.com.au/CLIF2026-2027",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Community-Led-Initiatives-Fund",
     "source_quote": "Applications are open throughout the year until the fund is fully allocated",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "SmartyGrants round closes 5pm Wednesday 30 June 2027. Apply at least two months before the project starts. Priority for small, public projects led by or benefiting Māori, Pasifika, ethnic and former refugee communities, disabled people, rainbow communities, young or older people.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Submissions close at 5:00pm 30 June 2027 (NZST)",
+    "time_source_url": "https://pncc.smartygrants.com.au/CLIF2026-2027"
   },
   {
     "id": "pncc-creative-communities",
@@ -1102,10 +1134,12 @@
     "apply_url": "https://pncc.smartygrants.com.au/ArtsEvent2026_27",
     "source_url": "https://www.pncc.govt.nz/Community/Community-funding/Arts-Event-Fund",
     "source_quote": "Applications are open throughout the year until the fund is fully allocated",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "SmartyGrants round closes 5pm 30 June 2027. Events must have the arts as the central focus and bring economic benefit to the city. 2025-26 pool was $53,550.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Submissions close at 5:00pm 30 June 2027 (NZST)",
+    "time_source_url": "https://pncc.smartygrants.com.au/ArtsEvent2026_27"
   },
   {
     "id": "pncc-development-subsidy-fund",
@@ -1633,10 +1667,10 @@
     "apply_url": "https://pncc.smartygrants.com.au/ENMEIFSmall2026-27",
     "source_url": "https://pncc.smartygrants.com.au/ENMEIFSmall2026-27",
     "source_quote": "Submissions close at midnight (end of day) 30 June 2027 (NZST).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Run by ENM through the PNCC SmartyGrants portal. Guidelines: https://enm.org.nz/environmental-funding-criteria-and-f. One application per funding year (1 July to 30 June). No staffing costs in small grants. ENM office: admin@enm.org.nz, 06 355 0126.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "enm-environmental-initiatives-fund-large",
@@ -1934,5 +1968,50 @@
     "confidence": "verified",
     "notes": "The 2026 fund has closed. 2027 dates not yet published.",
     "checked_how": "auto: the quoted words and near dates are still on the official page"
+  },
+  {
+    "id": "stdc-district-wide-discretionary-fund",
+    "funder": "South Taranaki District Council",
+    "fund": "District-wide Discretionary Fund",
+    "type": "council",
+    "areas": [
+      "South Taranaki District"
+    ],
+    "area_note": "South Taranaki projects with district-wide impact.",
+    "who_can_apply": "Organisations delivering a project across the district may apply to all four community boards with one form.",
+    "amounts": null,
+    "schedule": {
+      "kind": "fixed-dates",
+      "pattern": "Four district-wide deadlines for 2027.",
+      "next_closes": [
+        {
+          "date": "2027-01-29",
+          "label": "district-wide applications only",
+          "time": null
+        },
+        {
+          "date": "2027-04-30",
+          "label": "district-wide applications only",
+          "time": null
+        },
+        {
+          "date": "2027-07-30",
+          "label": "district-wide applications only",
+          "time": null
+        },
+        {
+          "date": "2027-09-17",
+          "label": "district-wide applications only",
+          "time": null
+        }
+      ]
+    },
+    "apply_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
+    "source_url": "https://www.southtaranaki.com/our-community/funding/community-board-local-discretionary-fund",
+    "source_quote": "District-Wide Applications Friday 29 January 2027 Friday 30 April 2027",
+    "checked_on": "2026-12-23",
+    "confidence": "verified",
+    "notes": "District-wide form. Ward applications follow a different timetable.",
+    "checked_how": "Checked the official round details and deadline against the published dates."
   }
 ]

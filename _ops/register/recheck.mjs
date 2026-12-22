@@ -219,7 +219,7 @@ const ALARM = /fully allocated|fully subscribed|funds? (?:is|are|has been|have b
 const snapDir = join(here, '_snapshots');
 mkdirSync(snapDir, { recursive: true });
 const urlKey = (url) => createHash('sha256').update(url).digest('hex').slice(0, 20);
-const urls = [...new Set(records.map((r) => r.rec.source_url).filter(Boolean))];
+const urls = [...new Set(records.flatMap(({rec}) => [rec.source_url, rec.time_source_url]).filter(Boolean))];
 const pages = new Map();
 console.log(`Re-check for ${today}: ${records.length} funds, ${urls.length} official pages to read.`);
 
@@ -377,6 +377,10 @@ for (const { rec, file } of records) {
 
   const text = flat(page.text);
   const looseText = loose(page.text);
+  const timePage = rec.time_source_url ? pages.get(rec.time_source_url) : page;
+  // A missing or changed time must not be renewed by a second read of only the date.
+  const timeChanged = Boolean(rec.time_quote && (!timePage?.ok ||
+    !(' ' + loose(timePage.text) + ' ').includes(' ' + loose(rec.time_quote) + ' ')));
   const quoteOk = rec.source_quote ? looseText.includes(loose(rec.source_quote)) : null;
   const upcoming = ((rec.schedule && rec.schedule.next_closes) || []).filter((c) => c && c.date >= today);
   const near = upcoming.filter((c) => (Date.parse(c.date) - Date.parse(today)) / 86400000 <= NEAR_DAYS);
@@ -387,6 +391,11 @@ for (const { rec, file } of records) {
   const expectsDates = rec.schedule && rec.schedule.kind === 'fixed-dates' && !upcoming.length;
 
   const worries = [];
+  if (timeChanged) {
+    results.push({ ...out, verdict: 'disagrees', why: (timePage?.ok ? 'Closing time quote no longer matches. ' : 'Time source unavailable: ' + (timePage?.why || 'check URL') + '. ') + (rec.time_source_url || url), dates, key });
+    continue;
+  }
+  if (rec.awaiting_round && !page.unchanged) worries.push('waiting for a new round and the source changed. Check for published closing dates');
   if (quoteOk === false) worries.push('the quoted words are no longer on the page');
   if (quoteOk === null && !near.length) worries.push('the record has no quote to check against');
   if (nearMissing.length) worries.push(`closing date ${nearMissing.join(', ')} was not found on the page`);
@@ -506,7 +515,7 @@ if (WRITE) {
       rec.checked_how = r.verdict === 'confirmed' ? 'auto: the quoted words and near dates are still on the official page' : 'second read by Gemini of the official page text';
       renewed++; touched.add(r.file);
     } else if (r.verdict === 'disagrees') {
-      rec.dispute = `Second read on ${today} disagrees: ${String(r.second.reason || r.second.page_says || '').replace(/[\u2013\u2014]/g, '-').slice(0, 200)}`;
+      rec.dispute = `Verification on ${today} needs review: ${String(r.second?.reason || r.second?.page_says || r.why || '').replace(/[\u2013\u2014]/g, '-').slice(0, 200)}`;
       disputed++; touched.add(r.file);
     }
   }
@@ -520,7 +529,7 @@ const lines = [
   `${records.length} funds, ${urls.length} official pages.`, '',
   `- Confirmed by the page itself: ${count('confirmed')}`,
   `- Confirmed by a second read (Gemini): ${count('confirmed by second read')}`,
-  `- Second read disagrees (now marked in dispute, held out of drafts): ${count('disagrees')}`,
+  `- Verification disagreements: ${count('disagrees')}`,
   `- Still unsure (left alone; held out of drafts once a week old): ${count('second read')}`,
   `- Page would not load (left alone; held out of drafts once a week old): ${count('page failed')}`,
   `- Read with a real browser because the plain page was empty: ${results.filter((r) => r.how === 'browser').length} funds. Read from a PDF: ${results.filter((r) => r.how === 'pdf').length} funds.`,
@@ -534,7 +543,7 @@ const section = (title, verdict, row) => {
   for (const r of rows) lines.push(`- **${r.id}** (${r.file}): ${row(r)} ${r.url}`);
   lines.push('');
 };
-section('Second read disagrees', 'disagrees', (r) => `${r.second.reason || ''} Page says: "${r.second.page_says || ''}".`);
+section('Verification disagreements', 'disagrees', (r) => !r.second ? r.why : `${r.second.reason || ''} Page says: "${r.second.page_says || ''}".`);
 section('Still unsure, needs a person or a research agent', 'second read', (r) => `${r.why}.${r.second ? ' Gemini: ' + (r.second.reason || r.second.verdict) + '.' : ''}`);
 section('Page would not load', 'page failed', (r) => `${r.why}.`);
 mkdirSync(outDir, { recursive: true });

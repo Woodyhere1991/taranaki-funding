@@ -70,12 +70,15 @@ for (const file of readdirSync(here).filter((f) => f.endsWith('.json') && !SKIP.
 
 // ---------- check ----------
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + 'T00:00:00Z')) && new Date(s + 'T00:00:00Z').toISOString().slice(0, 10) === s;
-// A closing time is printed only when the funder's own quoted words state it ("5pm", "5.00 pm" and "5 p.m." all count as the same time).
-// The weekly re-check re-reads those words on the funder's page, so a quoted time stays true. A time nobody can point to is left out.
-const flatTime = (s) => String(s || '').toLowerCase().replace(/([ap])\.m\.?/g, '$1m').replace(/\s+/g, '').replace(/\./g, ':').replace(/:00(?=[ap]m)/g, '');
+// Match whole times, including the common NZ portal phrase "midnight (end of day)".
+// A separate time quote must be checked on its official page by recheck.mjs.
+const flatTime = (s) => String(s || '').toLowerCase().replace(/([ap])\.m\.?/g, '$1m')
+  .replace(/(\d)[.](\d\d)/g, '$1:$2').replace(/:00(?=\s*[ap]m\b)/g, '')
+  .replace(/(\d)\s+([ap]m\b)/g, '$1$2').replace(/[^a-z0-9:]+/g, ' ').trim();
 const timeOnPage = (rec, time) => {
-  const t = flatTime(time).replace(/[^a-z0-9:]/g, '');
-  return Boolean(t) && new RegExp('(^|[^0-9:])' + t).test(flatTime(rec.source_quote));
+  const t = flatTime(time);
+  if (!t) return false;
+  return [rec.source_quote, rec.time_quote].some(q => (' ' + flatTime(q) + ' ').includes(' ' + t + ' '));
 };
 const strings = (value, out = []) => {
   if (typeof value === 'string') out.push(value);
@@ -105,13 +108,16 @@ for (const rec of records) {
       if (typeof words !== 'string' || !words.trim()) note('error', rec, `edge_only for "${district}" needs plain words on who is inside`);
     }
   }
+  if (rec.time_source_url && (!rec.time_quote || !/^https:\/\//.test(rec.time_source_url))) note('error', rec, 'A second time source requires HTTPS and its own quote');
+  if (rec.time_quote != null && (typeof rec.time_quote !== 'string' || !rec.time_quote.trim() || rec.time_quote.trim().split(/\s+/).length > 15)) note('error', rec, 'A time quote must have 1 to 15 words');
+  if (rec.awaiting_round && (!['unknown','closed'].includes(rec.schedule?.kind) || rec.schedule?.next_closes?.length || !rec.notes?.trim())) note('error',rec,'Check the unpublished round status before listing a date');
   const sched = rec.schedule;
   if (!sched || !KINDS.has(sched.kind)) note('error', rec, 'schedule.kind is missing or unknown');
   else {
     if (sched.next_closes != null && !Array.isArray(sched.next_closes)) note('error', rec, 'schedule.next_closes must be a list');
     for (const close of sched.next_closes || []) {
       if (!close || !isDate(close.date || '')) note('error', rec, `Bad closing date "${close && close.date}"`);
-      else if (close.time && close.date >= today && !timeOnPage(rec, close.time)) note('warn', rec, `Closing time "${close.time}" is not in source_quote, so issues leave the time out. Quote the words that state it to bring it back`);
+      else if (close.time && close.date >= today && !timeOnPage(rec, close.time)) note('warn', rec, `Closing time "${close.time}" is not in either official quote, so issues leave the time out. Quote the words that state it to bring it back`);
     }
     if (sched.kind === 'fixed-dates' && !(sched.next_closes || []).some((c) => c.date >= today)) note('warn', rec, 'fixed-dates but no closing date from today on');
   }
@@ -249,7 +255,7 @@ for (const [slug, edition] of Object.entries(editions)) {
   const reach = (item) => item.rec.areas.includes('NZ') ? 2 : item.rec.areas.length > districts.length + 3 ? 1 : 0;
   open.sort((a, b) => reach(a) - reach(b) || title(a.rec).localeCompare(title(b.rec)));
 
-  const fresh = [...thisWeek, ...soon, ...later, ...open].filter((i) => !i.hold);
+  const fresh = [...thisWeek, ...soon, ...later, ...open].filter((i) => !i.hold && i.rec.confidence === 'verified');
   const stale = usable.length - left.length - fresh.length;
   // Catch the same deadline under different record IDs before issuing the newsletter.
   const seenDeadlines = new Map();
@@ -259,7 +265,7 @@ for (const [slug, edition] of Object.entries(editions)) {
     if (seenDeadlines.has(key)) note('error', rec, slug + ': duplicate closing date for the same grant as ' + seenDeadlines.get(key));
     seenDeadlines.set(key, rec.id);
   }
-  const dated = [...thisWeek, ...soon].filter((i) => !i.hold).length;
+  const dated = [...thisWeek, ...soon].filter((i) => !i.hold && i.rec.confidence === 'verified').length;
   const verified = mine.filter((r) => r.confidence === 'verified').length;
   const ready = fresh.length >= 12 && dated >= 3;
   coverage.push({ slug, name: edition.name, wave: edition.wave, total: mine.length, verified, dated, stale, open: open.length, later: later.length, left: left.length + (mine.length - usable.length), ready });
@@ -329,7 +335,7 @@ ${section('Closing this week', thisWeek.map(oneLine))}${section('Closing soon', 
 
   // A plain research sheet for whoever writes or checks this edition by hand: every usable fund, its dates,
   // the funder's own quoted words and the day they were last read.
-  const sheetLine = (i) => `- ${title(i.rec)} | ${i.next ? `closes ${closeLine(i.next)}${i.after ? ', then ' + closeLine(i.after) : ''}` : (i.rec.schedule.pattern || i.rec.schedule.kind)} | ${i.rec.confidence}${i.hold ? ', HELD BACK' : ''}, read ${i.rec.checked_on}${i.edge ? ` | only for ${i.edge}` : ''} | "${i.rec.source_quote || 'no quote'}" | ${link(i.rec)}`;
+  const sheetLine = (i) => `- ${title(i.rec)} | ${i.next ? `closes ${closeLine(i.next)}${i.after ? ', then ' + closeLine(i.after) : ''}` : (i.rec.schedule.pattern || i.rec.schedule.kind)} | ${i.rec.confidence}${i.hold ? ', HELD BACK' : ''}, read ${i.rec.checked_on}${i.edge ? ` | only for ${i.edge}` : ''} | "${i.rec.source_quote || 'no quote'}" | ${link(i.rec)}` + (i.rec.time_quote ? ' | Time rule "' + i.rec.time_quote + '" ' + (i.rec.time_source_url || link(i.rec)) : '');
   const sheetPart = (heading, items) => items.length ? [`## ${heading}`, '', ...items.map(sheetLine), ''] : [];
   const sheet = [`# ${edition.name}: deadlines from the register`, '',
     `Built for ${longDate(today)}. Each line: fund | next closing dates | how sure, and the day the funder's page was last read | the funder's own words | the page. A closing time is shown only when the quoted words state it. HELD BACK means it was not re-read this week or is in dispute, so do not use it.`, '',
@@ -395,6 +401,13 @@ for (const c of coverage) console.log(pad(c.name, 30) + pad(c.wave, 6) + pad(c.t
 if (!checkOnly) {
   const out = join(here, '_build');
   mkdirSync(out, { recursive: true });
+  const waiting = records.filter(r => r.awaiting_round);
+  writeFileSync(join(out, 'awaiting-rounds.md'), [
+    '# Unpublished deadlines for review, ' + baseDate, '',
+    'Check for new announcements each week. Clear awaiting_round only after confirming a new round.', '',
+    ...waiting.map(r => '- ' + r.id + ' (' + r.schedule.kind + '): ' + (r.dispute || r.schedule.pattern || r.notes) + ' ' + r.source_url), ''
+  ].join('\n'));
+  console.log(waiting.length + ' unpublished rounds tracked separately in awaiting-rounds.md.');
   for (const o of outputs) {
     writeFileSync(join(out, `${o.slug}.html`), o.html);
     writeFileSync(join(out, `${o.slug}.taste.json`), JSON.stringify(o.taste, null, 2) + '\n');

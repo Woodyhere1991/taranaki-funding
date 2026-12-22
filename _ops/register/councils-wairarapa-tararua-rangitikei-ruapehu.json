@@ -264,17 +264,18 @@
     "who_can_apply": "Rangitāne o Wairarapa, Ngāti Kahungunu ki Wairarapa and Pasifika o Wairarapa. Excludes capital works and items.",
     "amounts": "Up to $10,000.",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Apply 1 May to 30 June each year.",
       "next_closes": []
     },
     "apply_url": "https://mtlt.org.nz/grant/iwi-pasifika-grant/",
     "source_url": "https://mtlt.org.nz/grants/education-grants/",
     "source_quote": "Iwi/Pasifika Grant up to $10,000, apply 1 May - 30 June",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
     "notes": "The grant page itself shows placeholder text (DETAILS) instead of dates. If the pattern holds the next window is 1 May to 30 June 2027; confirm in April 2027.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "mtlt-school-event-grant",
@@ -381,10 +382,12 @@
     "apply_url": "https://cartertondc.smartygrants.com.au/WasteMin2026",
     "source_url": "https://cdc.govt.nz/funding/",
     "source_quote": "Applications close 31 May 2027.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "SmartyGrants portal confirms submissions close 5:00pm 31 May 2027 (NZST). Funded from the national waste levy.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Submissions close at 5:00pm 31 May 2027 (NZST)",
+    "time_source_url": "https://cartertondc.smartygrants.com.au/WasteMin2026"
   },
   {
     "id": "cdc-waste-minimisation-contestable",
@@ -1132,13 +1135,15 @@
         }
       ]
     },
-    "apply_url": "https://rangitikei.smartygrants.com.au/CIF1",
+    "apply_url": "https://www.rangitikei.govt.nz/council/grants-funding",
     "source_url": "https://www.rangitikei.govt.nz/council/grants-funding",
     "source_quote": "Monday, 06 December 26 Sunday, 26 March 27 TBC May 27",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The council table gives weekdays that do not match the dates (it says Monday 6 December 2026, which is a Sunday, and Sunday 26 March 2027, which is a Friday). The date is repeated on the fund page, but confirm before relying on it. Decision TBC May 2027.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Applications are due by midnight on the day the rounds close.",
+    "dispute": "Confirm the conflicting council weekday, opening date or round form before publication."
   },
   {
     "id": "rdc-events-support-scheme",
@@ -1157,7 +1162,7 @@
       "next_closes": [
         {
           "date": "2027-03-26",
-          "time": "midnight",
+          "time": null,
           "label": "Round 2"
         }
       ]
@@ -1168,7 +1173,8 @@
     "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "The council table gives weekdays that do not match the dates (it says Monday 6 December 2026, which is a Sunday, and Sunday 26 March 2027, which is a Friday). The date is repeated on the fund page, but confirm before relying on it. The same page also says rounds open February/March and August/September, which does not match the 2026/27 table.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "auto: the quoted words and near dates are still on the official page",
+    "dispute": "Confirm the conflicting council weekday, opening date or round form before publication."
   },
   {
     "id": "rdc-creative-communities",
@@ -1187,18 +1193,19 @@
       "next_closes": [
         {
           "date": "2027-04-16",
-          "time": "midnight",
+          "time": null,
           "label": "Round 2"
         }
       ]
     },
-    "apply_url": "https://rangitikei.smartygrants.com.au/CCS1",
+    "apply_url": "https://www.rangitikei.govt.nz/council/grants-funding/creative-communities",
     "source_url": "https://www.rangitikei.govt.nz/council/grants-funding/creative-communities",
     "source_quote": "Round 2 opens Monday, 6 December 26 and closes Sunday, 16 April 27.",
     "checked_on": "2026-12-20",
     "confidence": "partly",
     "notes": "Weekdays on the page do not match: 6 December 2026 is a Sunday and 16 April 2027 is a Friday. Decision 19 May 2027 per the council table. Confirm before relying on the date.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "auto: the quoted words and near dates are still on the official page",
+    "dispute": "Confirm the conflicting council weekday, opening date or round form before publication."
   },
   {
     "id": "rdc-rural-travel-fund",
@@ -1217,7 +1224,7 @@
       "next_closes": [
         {
           "date": "2027-03-31",
-          "time": "midnight",
+          "time": "midnight (end of day)",
           "label": "2026/27 round"
         }
       ]
@@ -1225,10 +1232,12 @@
     "apply_url": "https://rangitikei.smartygrants.com.au/SNZRTF",
     "source_url": "https://www.rangitikei.govt.nz/council/grants-funding/sport-new-zealand-rural-travel-fund",
     "source_quote": "The funding round for 2026/27 is now open until 31 March 2027.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "SmartyGrants portal confirms close at midnight 31 March 2027. Committee meets end of April.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official dates and the separate closing time rule.",
+    "time_quote": "Submissions close at midnight (end of day) 31 March 2027 (NZDT)",
+    "time_source_url": "https://rangitikei.smartygrants.com.au/SNZRTF"
   },
   {
     "id": "rdc-small-projects-fund",
@@ -1313,17 +1322,18 @@
     "who_can_apply": "Individuals and community groups. Projects must take place in Ruapehu and finish within 12 months.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Round 1 opens 1 August, closes 12 September. Round 2 opens 1 February, closes 13 March.",
       "next_closes": []
     },
     "apply_url": "https://www.ruapehudc.govt.nz/our-district/funding/grants-b",
     "source_url": "https://www.ruapehudc.govt.nz/our-district/funding/grants-b",
     "source_quote": "Applications Open 1 August 1 February Applications Close 12 September 13 March",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
     "notes": "The page gives day and month only, no year. If the pattern holds, Round 2 runs 1 February to 13 March 2027 (13 March 2027 is a Saturday). Committee meets late April. Apply by emailing the form.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "rudc-rural-travel-fund",

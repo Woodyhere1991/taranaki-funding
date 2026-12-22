@@ -49,8 +49,12 @@ This folder is in a public repository. It holds facts about public funds only. N
 6. No en or em dashes in any text. Māori place names carry their macrons (Whangārei, Ōpōtiki, Taupō, Kāpiti, Manawatū).
 7. A record is only used in a draft if `checked_on` is within 7 days of the build date. Older records are held back, so re-reading the page and updating `checked_on` is the weekly job.
 8. Closed funds still get a record (`kind: closed`) with when they are expected to reopen if the page says.
-9. A closing time (`time`) is printed only when `source_quote` states it, because those quoted words are what the weekly re-check re-reads. If the page gives a time, quote the words that say so. If it gives none, leave `time` null.
+9. A closing time needs direct evidence from the funder. Keep the closing date in `source_quote`. Where the timetable and clock are separate, add up to 15 words to `time_quote` and, if on a different official page, set `time_source_url` to that HTTPS URL. Weekly verification checks both. If there is no time evidence, use null.
 10. Gaming trusts are described by the districts where they have venues, with "check its venue list". Venue counts are not printed.
+
+## Waiting for new dates
+
+A round with no confirmed next date stays out of deadline listings. Use closed for an expired round or unknown where a window is uncertain. Give a reason in notes and set the boolean awaiting_round. The build lists these in _build/awaiting-rounds.md. A change on the official page triggers another review. A conflict stays in dispute until someone confirms a resolution. When a new round is verified, clear awaiting_round, update the schedule, evidence, checked date and confidence, then run the build checks.
 
 ## Building the drafts
 

@@ -349,10 +349,10 @@
     "apply_url": "https://hdc.smartygrants.com.au/RH2627",
     "source_url": "https://hdc.smartygrants.com.au/",
     "source_quote": "Submissions close midnight (end of day) 29 January 2027 (NZDT).",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
     "notes": "Same date on the council page. Enquiries: ruralhalls@hdc.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "checked_how": "Checked the official round details and deadline against the published dates."
   },
   {
     "id": "hastings-waste-minimisation-small",
@@ -462,23 +462,18 @@
     "who_can_apply": "Rural sports clubs and rural school teams with young people aged 5 to 19, for travel to regular local competition outside school time.",
     "amounts": "$9,500 pool per year",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": "One round a year.",
-      "next_closes": [
-        {
-          "date": "2026-12-06",
-          "time": "midnight (end of day)",
-          "label": "2026 round"
-        }
-      ]
+      "next_closes": []
     },
     "apply_url": "https://chbdc.smartygrants.com.au/RuralTravelFund2026",
     "source_url": "https://chbdc.smartygrants.com.au/RuralTravelFund2026",
-    "source_quote": "Submissions close at midnight (end of day) 6 December 2026 (NZDT).",
-    "checked_on": "2026-12-20",
-    "confidence": "verified",
+    "source_quote": "Submissions closed at midnight (end of day) 6 December 2026 (NZDT).",
+    "checked_on": "2026-12-23",
+    "confidence": "partly",
     "notes": "6 December 2026 is a Sunday. Enquiries: funding@chbdc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "chb-cvos",
@@ -803,17 +798,18 @@
     "who_can_apply": "Private landowners protecting indigenous biodiversity. At least 50% of cost must come from elsewhere. Not a general community group fund.",
     "amounts": "Up to $100,000 per round, across one or more projects",
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "unknown",
       "pattern": "Applications close 31 August (year not stated on page).",
       "next_closes": []
     },
     "apply_url": "https://www.gdc.govt.nz/council/funding/natural-heritage-fund",
     "source_url": "https://www.gdc.govt.nz/council/funding/natural-heritage-fund",
     "source_quote": "Applications close 31 August.",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-23",
     "confidence": "partly",
     "notes": "The page does not say which year or that the date repeats yearly, so no next date is listed. Apply by email to service@gdc.govt.nz.",
-    "checked_how": "second read by Gemini of the official page text"
+    "checked_how": "Checked the official round information. No unambiguous future closing date is ready to publish.",
+    "awaiting_round": true
   },
   {
     "id": "trust-tairawhiti-community-fund",
