@@ -9,7 +9,7 @@ export function issueFile(html) {
 }
 const anchor = '<img src="https://nzgrants.org/grant-hills.png"';
 export function searchable(html) {
-  if (html.includes('id="find-grants"')) return html;
+  if (html.includes('id="find-grants"')) return html.replace(/(issue-search\.(?:js|css)\?v=)1"/g, (_,prefix) => prefix+'2"');
   if (!html.includes(anchor)) throw Error('Missing issue artwork');
   const finder = `<!--finder--><nav id="find-grants" aria-label="Find grants in this issue" tabindex="-1">
 <div class="finder-heading"><strong>Find a grant</strong><button type="button" id="reset-grants" hidden>Clear all</button></div>
@@ -23,7 +23,7 @@ export function searchable(html) {
 </nav>
 <a id="back-find" href="#find-grants" hidden>↑ Find a grant</a><!--/finder-->`;
   let jumps = '';
-  const out = html.replace('</head>', '<!--finder--><link rel="stylesheet" href="/issue-search.css?v=1"><script src="/issue-search.js?v=1" defer></script><!--/finder--></head>')
+  const out = html.replace('</head>', '<!--finder--><link rel="stylesheet" href="/issue-search.css?v=2"><script src="/issue-search.js?v=2" defer></script><!--/finder--></head>')
     .replace(/<h2 style="([^"]+)">([^<]+)<\/h2>/g, (_,style,name) => {
       const id = name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
       jumps += '<a href="#'+id+'">'+name+'</a> ';
@@ -38,9 +38,16 @@ export function datedCopy(html) {
 }
 export function forInbox(html, region) {
   const base = 'https://nzgrants.org/'+region+'/'+issueFile(html);
-  const links = [...html.matchAll(/<h2 id="([^"]+)" style="[^"]+">([^<]+)<\/h2>/g)].map(([,id,name]) =>
-    '<a style="display:inline-block;padding:7px 8px;color:#13533f;font:bold 14px/20px Arial,sans-serif" href="'+base+'#'+id+'">'+name+'</a>');
-  if (!links.length || !html.includes('id="find-grants"')) throw Error('Search navigation missing');
-  const nav = '<div style="text-align:center;background:#f0f6ec;padding:15px 4%"><a href="'+base+'#find-grants" style="display:block;border-radius:8px;color:#fff;background:#12533e;font:bold 17px/22px Arial,sans-serif;text-decoration:none;padding:13px">Search this issue online &rarr;</a><p style="margin:12px 0 0;font:14px Arial,sans-serif;color:#345b4b">Jump to a section online</p>'+links.join(' ')+'</div>';
-  return html.replace(/<!--finder-->[\s\S]*?<!--\/finder-->/g, part => part.includes('id="find-grants"') ? nav : '');
+  const headings = [...html.matchAll(/<h2 id="([^"]+)" style="[^"]+">([^<]+)<\/h2>/g)];
+  if (!headings.length || !html.includes('id="find-grants"')) throw Error('Search navigation missing');
+  const links = headings.map(([tag,id,name],i) => {
+    const section = html.slice(headings[i].index+tag.length,headings[i+1]?.index);
+    const count = (section.match(/<div class="g"/g) || []).length;
+    const title = name.replace(', anywhere in New Zealand',' (NZ-wide)');
+    return '<tr><td style="border-bottom:1px solid #d2e2d2"><a style="display:block;padding:10px 3px;color:#13533f;font:bold 15px/20px Arial,sans-serif" href="'+base+'#'+id+'">'+title+'</a></td><td align="right" style="border-bottom:1px solid #d2e2d2;color:#13533f;font:bold 15px Arial,sans-serif">'+(count || '&rarr;')+'</td></tr>';
+  });
+  const nav = '<div style="text-align:center;background:#f0f6ec;padding:15px 5%"><a href="'+base+'#find-grants" style="display:block;border-radius:8px;color:#fff;background:#12533e;font:bold 17px/22px Arial,sans-serif;text-decoration:none;padding:13px">Search this issue online &rarr;</a><p style="margin:10px 0 12px;font:14px/20px Arial,sans-serif;color:#345b4b">Save your picks in your browser or print a list.</p><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;text-align:left"><tr><td style="font:bold 14px Arial,sans-serif;color:#345b4b">Open a section online</td><td align="right" style="font:14px Arial,sans-serif;color:#345b4b">Entries</td></tr>'+links.join('')+'</table></div>';
+  return html.replace('font-size:40px;letter-spacing:-1px','font-size:32px;letter-spacing:-1px')
+    .replace('padding:28px 5% 0','padding:17px 5% 0')
+    .replace(/<!--finder-->[\s\S]*?<!--\/finder-->/g, part => part.includes('id="find-grants"') ? nav : '');
 }

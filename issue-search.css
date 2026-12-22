@@ -25,3 +25,37 @@
 .short-list .g{margin-bottom:10px!important;padding-bottom:10px!important}
 @media(max-width:450px){#grant-filters button{font-size:13px;padding:10px 10px}.finder-heading strong{font-size:24px}#grant-search::placeholder{font-size:14px}}
 @media print{#back-find,#find-grants{display:none!important}}
+
+.h{padding-top:16px!important}
+.h h1 + p{margin:6px 0!important}
+.h + img{max-height:98px;object-fit:cover;object-position:50% 75%}
+#about-issue{border:0;background:transparent;color:#185942;font:bold 14px/1.4 Arial,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:8px 14px}
+.old-edition{background:#fff0d4;color:#75310d;padding:10px 5%;font:bold 14px/1.45 Arial,sans-serif}
+#find-grants{padding-top:12px;padding-bottom:8px}
+#grant-filters{gap:5px}
+#grant-filters button{padding:10px 11px}
+#saved-only{padding:10px!important;border-radius:22px}
+#saved-only[aria-pressed=true],.save-grant[aria-pressed=true]{color:#173e32;background:#ffdc83;border-color:#f1b345}
+#find-grants #saved-only[aria-pressed=true]{background:#ffdc83}
+#saved-help{display:flex;gap:10px;align-items:center;justify-content:space-between;color:#355845;font-size:14px;padding:8px 0}
+#find-grants #print-list{white-space:nowrap;color:white;background:#12533e;border-radius:8px;padding:10px 12px}
+.save-grant{float:right;margin:0 0 6px 9px;cursor:pointer;border:1px solid #9bb9a7;border-radius:9px;padding:10px 9px;background:#fff;color:#13533f;font:bold 14px/20px Arial,sans-serif}
+.g{display:flow-root}
+.g:has(.save-grant[aria-pressed=true]){border-left:4px solid #efb034;padding-left:10px!important}
+.g:has(.save-grant) > b{overflow-wrap:break-word}
+#find-grants button:focus-visible,.save-grant:focus-visible,#about-issue:focus-visible,summary:focus-visible{outline:3px solid #ab4915;outline-offset:2px}
+@media(max-width:450px){
+ #grant-filters button{padding:10px 8px}
+ .finder-meta{gap:2px}
+ #find-grants #saved-only,#compact{font-size:13px;padding:10px 4px!important}
+ .sp{padding:8px 3%!important;font-size:13px!important}
+ .h + img{max-height:71px}
+}
+@media print{
+ #about-issue,.save-grant,.cta,.f,.sp a,.h + img,.short-list summary,.w>.s~div:not(.s):not(.old-edition){display:none!important}
+ .w{max-width:none!important;padding:0}
+ .g{break-inside:avoid}
+ .g a:after{content:"  " attr(href);font-weight:normal;overflow-wrap:anywhere}
+ .g a{max-width:100%;box-sizing:border-box}
+ .g details:not([open]) > p{display:block!important}
+}

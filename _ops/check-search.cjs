@@ -35,12 +35,33 @@ async function run(engine) {
       assert(await q.isVisible(),id);
       const all=await page.locator('.g').count();
       assert(all>0);
+      const save=page.locator('.save-grant').first();
+      assert.equal(await page.locator('.save-grant').count(),await page.locator('.g:has(a)').count());
+      await save.click();
+      assert.equal(await save.getAttribute('aria-pressed'),'true');
       const result=await page.goto(urls[0]);
+      assert.equal(await save.getAttribute('aria-pressed'),'true',id+' picks follow dated links');
+      const totals = [...email.matchAll(/<td align="right" style="border-bottom:[^"]+">(\d+)<\/td>/g)].map(m=>Number(m[1]));
+      assert.deepEqual(totals,await page.locator('.s:has(h2)').evaluateAll(ss=>ss.map(s=>s.querySelectorAll('.g').length).filter(Boolean)));
+      assert.equal(totals.reduce((a,b)=>a+b,0),all);
+      assert(await page.evaluate(()=>[...document.querySelectorAll('.g')].every(el=>el.scrollWidth<=el.clientWidth+1)),id);
       assert(result.ok(),id);
       assert.equal(await page.locator('.g:visible').count(),all,id);
       for(const url of urls) assert.equal(await page.locator(new URL(url).hash).count(),1,url);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),id);
       const pre=requests;
+      await page.locator('#saved-only').click();
+      assert.equal(await page.locator('.g:visible').count(),1);
+      assert(await page.locator('#print-list').isVisible());
+      assert.equal(await page.locator('.g:visible a').first().getAttribute('href'),await page.locator('.g a').first().getAttribute('href'));
+      await page.locator('#compact').click();
+      await page.evaluate(()=>{ window.print=()=>window.dispatchEvent(new Event('beforeprint')); });
+      await page.locator('#print-list').click();
+      assert(await page.locator('.g:visible a').first().isVisible(),id+' print includes links');
+      await page.evaluate(()=>window.dispatchEvent(new Event('afterprint')));
+      await save.click();
+      assert.equal(await page.locator('.g:visible').count(),0);
+      await page.locator('#reset-grants').click();
       await q.fill('zzzzzznothing');
       assert.equal(await page.locator('.g:visible').count(),0);
       assert.match(await page.locator('#grant-count').textContent(),/No matches/);
@@ -72,6 +93,12 @@ async function run(engine) {
       await page.goto(urls[1]);
       assert(await page.locator(new URL(urls[1]).hash).isVisible());
     }
+    await page.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw Error('unavailable');}}));
+    await page.goto(base+'canterbury/sample.html');
+    await page.locator('.save-grant').first().click();
+    await page.locator('#saved-only').click();
+    assert.match(await page.locator('#saved-help').textContent(),/Storage unavailable/);
+    assert.equal(await page.locator('.g:visible').count(),1);
     const plain=await b.newPage({javaScriptEnabled:false});
     await plain.route('**/*', r=>r.abort());
     const html=fs.readFileSync(path.join(root,regions[0],'sample.html'),'utf8');
@@ -79,7 +106,7 @@ async function run(engine) {
     assert(await plain.locator('#grant-jumps a').count()>1);
     assert(await plain.locator('.g:visible').count()>0);
     assert.deepEqual(errors,[]);
-    console.log('PASS',engine.name(),live?'live':'local',regions.length,'searchable editions, dated links, filters, short lists and script-free fallback');
+    console.log('PASS',engine.name(),live?'live':'local',regions.length,'searchable editions, dated links, filters, saved picks, printing, counts, blocked storage, short lists and script-free fallback');
   } finally {await b.close();}
 }
 (async()=>{ await run(chromium); if(!live) await run(webkit); })().catch(err=>{ console.error(err); process.exitCode=1; });
