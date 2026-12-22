@@ -90,7 +90,25 @@
     const d = new Date(Date.UTC(year,month,Number(match[2])));
     if (d.getUTCMonth() !== month || year < 2000 || year > 2100) return null;
     if (match[1] && d.getUTCDay() !== 'sun mon tue wed thu fri sat'.split(' ').indexOf(match[1].toLowerCase())) return null;
+    // Only use a time printed next to the stated closing date. A required
+    // earlier step never inherits a time from a later meeting or cut-off.
+    const before = match[0].match(/^closes\s+(?:TODAY,\s*)?(midnight|midday|\d{1,2}(?:[.:]\d\d)?[ap]m)\s/i);
+    const after = text.slice(match[0].length).match(/^,\s*(midnight(?: \(end of day\))?|midday|end of day|\d{1,2}(?:[.:]\d\d)?[ap]m)(?=[.,\s]|$)/i);
+    row.clock = row.action ? '' : (before || after)?.[1] || '';
+    if (after && row.clock) {
+      const dated = match[0].replace(/^closes\s+/i,'');
+      row.beforeClock = row.id.replace(dated+after[0],dated);
+    }
     return d.getTime();
+  }
+  function dueName(row) {
+    return dayName(row.due)+(row.clock ? ', '+row.clock+' NZ time' : '');
+  }
+  function cutoff(clock) {
+    if (clock === 'midday') return '12:00';
+    const match = clock.match(/^(\d{1,2})(?:[.:](\d\d))?([ap])m$/i);
+    if (!match || +match[1]<1 || +match[1]>12 || +match[2]>59) return '';
+    return pad(+match[1]%12 + (match[3].toLowerCase()==='p'?12:0))+':'+(match[2] || '00');
   }
   const calStamp = ms => new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
   const escapeCal = s => s.replace(/\\/g,'\\\\').replace(/\r\n?|\n/g,'\\n').replace(/[;,]/g,'\\$&');
@@ -108,7 +126,7 @@
     const now = calStamp(Date.now());
     const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//NZ Grants//Saved grants//EN','CALSCALE:GREGORIAN'];
     for (const {row,ms,closing} of items) {
-      const info = closing ? (row.action || 'Closing date in this issue is ')+dayName(row.due)+'.' : 'Personal follow-up. Check the current round.';
+      const info = closing ? (row.action || 'Closing date in this issue is ')+dueName(row)+'.' : 'Personal follow-up. Check the current round.';
       const title = 'Check '+row.title;
       const body = [info,'Confirm the deadline, time and eligibility with the funder.',row.url,
         document.querySelector('h1').textContent+' · '+edition].join('\n');
@@ -201,7 +219,7 @@
     const now = Date.now();
     const clear = row?.due && toUTC(stamp(row.due-dayMs),18)>now;
     get('calendar-title').textContent = row ? clear ? 'Deadline reminder' : 'Personal follow-up' : 'Reminders for visible saved grants';
-    get('calendar-why').textContent = row ? clear ? (row.action || 'Closes ')+dayName(row.due)+'. Check the time with the funder.' :
+    get('calendar-why').textContent = row ? clear ? (row.action || 'Closes ')+dueName(row)+'. Check the time with the funder.' :
       row.due ? 'No reminder time left before '+dayName(row.due)+'. Check the current round with the funder.' :
       'No single upcoming deadline here. Choose when to check with the funder.' :
       'One event per upcoming deadline. For other grants, use Remind me beside the listing.';
@@ -297,6 +315,14 @@
       // A shared link by itself cannot identify an individual grant.
       for (const id of [...result]) {
         if (typeof id!=='string' || allRows.some(r=>r.id===id)) continue;
+        // A published time can be added to a saved date. For a compact
+        // listing the date is part of the title. Match the complete old key.
+        const timed = allRows.filter(r=>r.beforeClock===id);
+        if (timed.length===1) {
+          result.delete(id);
+          result.add(timed[0].id);
+          continue;
+        }
         const prefix = id.slice(0,id.lastIndexOf('|')+1);
         if (!prefix || !prefix.startsWith('https://')) continue;
         const matching = allRows.filter(r=>r.id && r.id.slice(0,r.id.lastIndexOf('|')+1)===prefix);
@@ -327,8 +353,7 @@
     if (row.due) {
       const flag = document.createElement('span');
       flag.className = 'past-deadline';
-      flag.textContent = 'Date passed';
-      flag.hidden = stamp(row.due)>=localTime(Date.now()).slice(0,10);
+      flag.hidden = true;
       (row.el.querySelector('.d') || row.el.querySelector('p'))?.after(flag);
       row.dateFlag = flag;
     }
@@ -367,10 +392,23 @@
     query.value = '';
     apply();
   });
+  let flagTimer;
+  function updateFlags() {
+    clearTimeout(flagTimer);
+    const local = localTime(Date.now()), day = local.slice(0,10);
+    for (const row of allRows) if (row.dateFlag) {
+      const date = stamp(row.due), time = cutoff(row.clock);
+      const passed = date===day && time && time<=local.slice(11);
+      row.dateFlag.hidden = date>=day && !passed;
+      const label = passed ? 'Time passed' : 'Date passed';
+      if (row.dateFlag.textContent!==label) row.dateFlag.textContent = label;
+    }
+    if (!document.hidden) flagTimer = setTimeout(updateFlags,60000-Date.now()%60000+40);
+  }
+  document.addEventListener('visibilitychange',updateFlags);
   function refreshPicks() {
     if (!temporary) picks = readPicks() || picks;
-    const todayNZ = localTime(Date.now()).slice(0,10);
-    for (const row of allRows) if (row.dateFlag) row.dateFlag.hidden = stamp(row.due)>=todayNZ;
+    updateFlags();
     apply();
   }
   window.addEventListener('storage',e => { if (!e.key || e.key.startsWith(keyPrefix)) refreshPicks(); });
@@ -487,6 +525,7 @@
   window.addEventListener('scroll',showBack,{passive:true});
   window.addEventListener('hashchange',jump);
   window.addEventListener('pageshow', () => { refreshPicks(); showBack(); });
+  updateFlags();
   apply();
   jump();
   showBack();

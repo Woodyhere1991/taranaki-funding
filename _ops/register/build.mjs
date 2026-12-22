@@ -330,7 +330,7 @@ ${section('Closing this week', thisWeek.map((i) => entry(i, true)))}${section('C
 `;
 
   const taste = [...thisWeek, ...soon, ...later].filter((i) => daysFromToday(i.next.date) >= 1 && i.rec.confidence === 'verified' && !i.hold && !i.edge && String(link(i.rec) || '').startsWith('https://')).slice(0, 3)
-    .map((i) => ({ title: title(i.rec), closes: (i.next.listedDate ? actionLabel(i.next) + ' ' : '') + shortDate(i.next.date), url: link(i.rec), closes_iso: i.next.date }));
+    .map((i) => ({ title: title(i.rec), closes: (i.next.listedDate ? actionLabel(i.next) + ' ' : i.next.time ? i.next.time + ' ' : '') + shortDate(i.next.date), url: link(i.rec), closes_iso: i.next.date }));
 
   const fbItems = [...thisWeek, ...soon].filter((i) => i.rec.confidence === 'verified' && !i.hold && !i.edge).slice(0, 5);
   const facebook = fbItems.length ? [

@@ -16,7 +16,7 @@ export function searchable(html) {
   return localScene(addFinder(html));
 }
 function addFinder(html) {
-  if (html.includes('id="find-grants"')) return html.replace(/(issue-search\.(?:js|css)\?v=)[123]"/g, (_,prefix) => prefix+'4"');
+  if (html.includes('id="find-grants"')) return html.replace(/(issue-search\.(?:js|css)\?v=)[1234]"/g, (_,prefix) => prefix+'5"');
   if (!html.includes(anchor)) throw Error('Missing issue artwork');
   const finder = `<!--finder--><nav id="find-grants" aria-label="Find grants in this issue" tabindex="-1">
 <div class="finder-heading"><strong>Find a grant</strong><button type="button" id="reset-grants" hidden>Clear all</button></div>
@@ -30,7 +30,7 @@ function addFinder(html) {
 </nav>
 <a id="back-find" href="#find-grants" hidden>↑ Find a grant</a><!--/finder-->`;
   let jumps = '';
-  const out = html.replace('</head>', '<!--finder--><link rel="stylesheet" href="/issue-search.css?v=4"><script src="/issue-search.js?v=4" defer></script><!--/finder--></head>')
+  const out = html.replace('</head>', '<!--finder--><link rel="stylesheet" href="/issue-search.css?v=5"><script src="/issue-search.js?v=5" defer></script><!--/finder--></head>')
     .replace(/<h2 style="([^"]+)">([^<]+)<\/h2>/g, (_,style,name) => {
       const id = name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
       jumps += '<a href="#'+id+'">'+name+'</a> ';

@@ -46,9 +46,9 @@ Still pending: actual delivery/bounce results after sending, and verification of
 
 ## Saved grants and issue corrections
 
-Keep the dated issue for every published example. The Saved view links to other dated issues in that region if this browser has saved entries. Search, saves and calendar downloads stay on the device. A correction in the same edition keeps the saved choice if the name and link match exactly one entry. An imported calendar event must be replaced manually.
+Keep the dated issue for every published example. The Saved view links to other dated issues in that region if this browser has saved entries. Search, saves and calendar downloads stay on the device. A correction in the same edition keeps the saved choice if the name and link match exactly one entry. Published closing times appear in the signup preview, the web edition and the calendar description. Times come from the verified register. The calendar event itself uses the reminder time chosen by the reader. An imported calendar event must be replaced manually.
 
-Run `node _ops/prepare-campaigns.mjs _qa-output`, then `node _ops/check-issues.cjs _qa-output`, `node _ops/check-search.cjs`, `node _ops/check-reminders.cjs` and `node _ops/check-issue-history.cjs`. Keep the four editor-written samples separate from the send workflow. An editor must verify the date, headings, grant links, counts and content against the approved issue before using a dated web copy in an email.
+Run `node _ops/prepare-campaigns.mjs _qa-output`, then `node _ops/check-issues.cjs _qa-output`, `node _ops/check-search.cjs`, `node _ops/check-reminders.cjs`, `node _ops/check-issue-history.cjs` and `node _ops/check-issue-times.cjs`. Keep the four editor-written samples separate from the send workflow. An editor must verify the date, headings, grant links, counts and content against the approved issue before using a dated web copy in an email.
 
 ## Verification and publishing
 
