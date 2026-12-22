@@ -175,7 +175,7 @@ const root = path.resolve(__dirname, '..');
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
         assert.equal(await page.locator('#join-count').getAttribute('data-label'), regionLabels[region]);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261221a$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261223b$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
@@ -373,6 +373,7 @@ const root = path.resolve(__dirname, '..');
     for (const region of regions) {
       await page.goto(`${base}/${region}/thank-you.html`);
       assert.match(await page.locator('h1').innerText(), /check your email/i);
+      assert.equal(await page.getByRole('link', {name:'check your address and retry'}).getAttribute('href'), '/' + region + '/');
       assert.ok((await page.locator('body').innerText()).includes(`After you confirm, your first ${sendDay[region]} email is on its way`));
       assert.doesNotMatch(await page.locator('body').innerText(), /Once you have confirmed your subscription/);
       await page.goto(`${base}/${region}/confirmed.html`);
@@ -391,8 +392,16 @@ const root = path.resolve(__dirname, '..');
     }
     for (const region of regions) {
       const todayNz = new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
-      // The page hides an item the day after its closes_iso date, so only expect the ones still open.
-      const taste = JSON.parse(await fs.readFile(path.join(root, 'data', `taste-${region}.json`), 'utf8')).filter(item => !(item.closes_iso && item.closes_iso < todayNz));
+      // Dated cards without a printed cut-off last through the NZ closing day.
+      const local = new Intl.DateTimeFormat('en-GB', {timeZone:'Pacific/Auckland',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date());
+      const taste = JSON.parse(await fs.readFile(path.join(root, 'data', `taste-${region}.json`), 'utf8')).filter(item => {
+        if (!item.closes_iso || item.closes_iso > todayNz) return true;
+        if (item.closes_iso < todayNz) return false;
+        const deadline = /^(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)/i.exec(item.closes);
+        if (!deadline) return !/^midday/i.test(item.closes) || local < '12:00';
+        const hour = Number(deadline[1]) % 12 + (deadline[3].toLowerCase() === 'pm' ? 12 : 0);
+        return local < String(hour).padStart(2, '0') + ':' + (deadline[2] || '00');
+      });
       assert.ok(taste.length > 0, `every item in data/taste-${region}.json has closed; refresh it`);
       // The date is typed twice per item (closes and closes_iso). They must agree.
       for (const item of taste) {

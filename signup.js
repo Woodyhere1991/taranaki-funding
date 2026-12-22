@@ -255,21 +255,36 @@
     }
   }
 
-  // Today's date in New Zealand as YYYY-MM-DD, or '' if the browser cannot work it out.
-  function todayNz() {
+  // Date and clock in the funder's time zone, independent of the device locale.
+  function nowNz() {
     try {
-      var value = new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
-      return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : '';
-    } catch (err) {
-      return '';
-    }
+      var parts = new Intl.DateTimeFormat('en-NZ', {
+        timeZone: 'Pacific/Auckland', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var d = {};
+      parts.forEach(function (part) { d[part.type] = part.value; });
+      var date = d.year + '-' + d.month + '-' + d.day;
+      var minute = (Number(d.hour) % 24) * 60 + Number(d.minute);
+      if (/^\d{4}-\d{2}-\d{2}$/.test(date) && isFinite(minute)) return { date: date, minute: minute };
+    } catch (err) { /* Hide time-sensitive previews if the local date cannot be checked. */ }
+    return null;
   }
 
-  // An item with a closes_iso date (YYYY-MM-DD) stops showing the day after it closes.
-  function hasClosed(item, today) {
-    if (!today || typeof item.closes_iso !== 'string') return false;
+  function hasClosed(item, now) {
+    if (!item.closes_iso) return false;
+    if (!now || typeof item.closes_iso !== 'string') return true;
     var iso = item.closes_iso.trim();
-    return /^\d{4}-\d{2}-\d{2}$/.test(iso) && iso < today;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return true;
+    var date = new Date(iso + 'T00:00:00Z');
+    if (!isFinite(date.getTime()) || date.toISOString().slice(0,10) !== iso) return true;
+    if (iso !== now.date) return iso < now.date;
+    // The printed deadline may specify a time, such as 5pm or 11.59pm.
+    var time = /^(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b/i.exec(item.closes.trim());
+    if (!time) return /^midday\b/i.test(item.closes.trim()) && now.minute >= 720;
+    var hour = Number(time[1]), minute = Number(time[2] || 0);
+    if (!hour || hour > 12 || minute > 59) return true;
+    return now.minute >= (hour % 12 + (time[3].toLowerCase() === 'pm' ? 12 : 0)) * 60 + minute;
   }
 
   function isDateCloses(value) {
@@ -297,7 +312,8 @@
     }
     list.textContent = '';
     var shown = 0;
-    var today = todayNz();
+    var today = nowNz();
+    var visible = [];
     items.forEach(function (item) {
       if (!item || typeof item.title !== 'string' || typeof item.closes !== 'string' || typeof item.url !== 'string') return;
       if (hasClosed(item, today)) return;
@@ -317,6 +333,7 @@
       link.textContent = title;
       p.appendChild(link);
       list.appendChild(p);
+      visible.push({ node: p, item: item });
       shown += 1;
     });
     if (!shown) {
@@ -325,6 +342,28 @@
     }
     section.removeAttribute('hidden');
     section.setAttribute('data-ready', '1');
+    // Recheck an open tab and a page restored from the browser's back cache.
+    // Remove only expired rows so keyboard focus on the others is preserved.
+    function refresh() {
+      clearTimeout(timer);
+      var now = nowNz();
+      visible = visible.filter(function (row) {
+        if (!hasClosed(row.item, now)) return true;
+        row.node.remove();
+        return false;
+      });
+      if (!visible.length) {
+        readyHide();
+        document.removeEventListener('visibilitychange', refresh);
+        window.removeEventListener('pageshow', refresh);
+      } else if (!document.hidden) {
+        timer = setTimeout(refresh, 60000 - Date.now() % 60000 + 40);
+      }
+    }
+    var timer;
+    document.addEventListener('visibilitychange', refresh);
+    window.addEventListener('pageshow', refresh);
+    refresh();
   }).catch(function () {
     readyHide();
   });
