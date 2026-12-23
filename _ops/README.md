@@ -23,11 +23,19 @@ For a list or template change, verify the assignment in Brevo. Run `node _ops/si
 
 Use `node _ops/check-signup-widget.cjs` with Playwright for the actual Cloudflare client library on localhost with the provider’s pass and fail fixtures. It only accepts local test submissions. Use `node _ops/signup-worker/test-runtime.cjs` with Miniflare 5 on NODE_PATH to exercise the pinned Worker runtime with both outbound services simulated. The tests cover first load, failure, region mapping, repeat requests and redirect handling before live release.
 
-Older Brevo-hosted form addresses need their own protection even when missing from the current public pages. Check the hosted forms in Brevo separately. Before retiring an old form, preserve outstanding reader confirmations and verify the replacement path. Historic notes below describe the original setup only.
+The four historical Brevo forms for Manawatū, Whanganui, Taranaki and Horowhenua have their own managed Turnstile widget restricted to the Brevo account's form hostname. Keep its verification secret in Brevo. Share only the regional nzgrants.org addresses. If editing any form, preserve its one regional list, double confirmation, template and both regional return pages. Check the original link in addition to the website. Never discard a pending reader confirmation.
 
 - [Turnstile server checks](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/)
 - [Cloudflare rate limit scope](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/)
 - [Brevo hosted form protection](https://help.brevo.com/hc/en-us/articles/360019551939-Add-a-CAPTCHA-to-a-sign-up-form-created-in-Brevo)
+
+## Public reader counts
+
+`_ops/counts-worker` contains the source for the independent `nzgrants-counts` Worker. It shares the signup list map. Every live region has one response field. A null value keeps a tally under 20 or an unavailable total hidden. Do not add the regional counts to estimate the number of distinct readers. Funder can deduplicate confirmed, eligible addresses privately across lists.
+
+The Worker checks [list sizes](https://developers.brevo.com/reference/get-lists) and then [list membership](https://developers.brevo.com/reference/get-contacts-from-list) only where the tally could appear. It skips tests, blocked contacts and list-specific opt-outs. Only aggregate counts are cached for up to ten minutes. Keep `BREVO_API_KEY` in the counts Worker's existing secret binding.
+
+Run `node _ops/counts-worker/test.mjs` and `node _ops/check-browser.cjs` from the repository root. To release, verify the current Worker version and account, then run `wrangler deploy --keep-vars` inside `_ops/counts-worker`. Verify `node _ops/check-live.mjs` and compare displayed tallies to the same-time eligible list counts. Changes to the list map require rebuilding both Workers.
 
 ## Searchable issues
 

@@ -84,8 +84,19 @@ if (needHelper.length) {
   }
 }
 
+// An omitted region used to hide a valid count indefinitely. Verify the exact
+// set of slugs and reject small counts or unexpected data in the public feed.
+const counts = await get('https://nzgrants-counts.nakiwreckremoval.workers.dev/');
+let tallies;
+try { tallies = JSON.parse(counts.text); } catch { /* handled below */ }
+if (counts.status !== 200 || !tallies || Array.isArray(tallies) ||
+    Object.keys(tallies).length !== live.length ||
+    !live.every(([slug]) => tallies[slug] === null || (Number.isSafeInteger(tallies[slug]) && tallies[slug] >= 20))) {
+  problems.push('Regional count feed unavailable or missing the expected public region fields');
+}
+
 if (problems.length) {
   console.log(`LIVE SITE: ${problems.length} problem(s)\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`OK: live site healthy. ${live.length} regions, ${live.length * 4 + 3} pages checked, sign-up helper healthy for ${needHelper.length} regions.`);
+console.log(`OK: live site healthy. ${live.length} regions, ${live.length * 4 + 3} pages checked, sign-up helper and counts healthy for ${needHelper.length} regions.`);

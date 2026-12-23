@@ -78,6 +78,10 @@ function mockTurnstile(route) {
   const deepRegions = ['taranaki','whanganui','manawatu','horowhenua','rangitikei-ruapehu','southland'];
 
   let expectedOrganisation = null;
+  // Count thresholds apply to all regions, including editions added after launch.
+  const counts = Object.fromEntries(regions.map((region, i) => [region, 20 + i]));
+  Object.assign(counts, { horowhenua: 7, 'hawkes-bay': 20, tararua: null, otago: 19 });
+  delete counts.northland;
   let countsHandler = null;
   let countsStatus = 0;
   let tasteOverride = null;
@@ -150,7 +154,7 @@ function mockTurnstile(route) {
           if (req.url() === 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit') return mockTurnstile(route);
           if (/^https:\/\/nzgrants-counts\.nakiwreckremoval\.workers\.dev\/?$/.test(req.url())) {
             assert.equal(req.method(), 'GET');
-            const body = countsHandler ? countsHandler() : JSON.stringify({ taranaki: 34, whanganui: 29, manawatu: 23, horowhenua: 7 });
+            const body = countsHandler ? countsHandler() : JSON.stringify(counts);
             const status = countsStatus || 200;
             await route.fulfill({ status, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body });
             return;
@@ -179,9 +183,7 @@ function mockTurnstile(route) {
             const el = document.getElementById('join-count');
             return el && el.getAttribute('data-ready') === '1';
           });
-          const counts = { taranaki: 34, whanganui: 29, manawatu: 23, horowhenua: 7 };
-          // A count under 20 stays hidden (the mocked Horowhenua count is 7).
-          // A region with no count yet (every new one) stays hidden too.
+          // A missing, suppressed or small tally must be invisible.
           if (counts[region] >= 20) {
             assert.equal(await page.locator('#join-count').getAttribute('hidden'), null);
             assert.equal(await page.locator('#join-count').innerText(), `${counts[region]} people have joined ${labels[region]} so far`);
