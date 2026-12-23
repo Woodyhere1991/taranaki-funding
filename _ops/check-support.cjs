@@ -18,8 +18,16 @@ assert.doesNotMatch(support, /test_|sk_live|pk_live|\{\{|<form\b|<iframe\b|<inpu
 assert.ok(payment.length < 2);
 if (payment.length) {
   assert.match(payment[0], /^https:\/\/buy\.stripe\.com\/[a-zA-Z0-9]{10,120}$/);
+  // A syntactically valid but unrelated merchant link must also fail this check.
+  assert.equal(payment[0], 'https://buy.stripe.com/6oU5kDfzR47Xc0b3nQgEg07');
   assert.match(support, /one-off tip/i);
-  assert.match(support, /NZ dollars/i);
+  assert.match(support, /NZ\$1 to NZ\$500 on Stripe/);
+  assert.match(support, /NZ\$10 suggestion/);
+  assert.match(support, /Woody’s Apps/);
+  assert.match(support, /WOODYS APPS/);
+  assert.match(support, /No subscription/);
+  assert.match(support, /don’t issue charitable donation receipts/);
+  assert.match(support, /Never email card details/);
   assert.doesNotMatch(support, /aren’t open yet/);
 } else {
   assert.match(support, /Online tips aren’t open yet/);
@@ -107,6 +115,11 @@ const testing = process.env.PREVIEW_SUPPORT;
       const url=origin+'/#regions';
       const click=key=>page.locator('[data-'+key+']').click();
       assert.equal(await page.locator('.cta').getAttribute('href').then(h=>h.split('?')[0]), payment[0]||'mailto:nzfundinglist@gmail.com');
+      if (payment.length) {
+        assert.equal(await page.locator('a.cta').getAttribute('rel'), 'noreferrer');
+        assert.equal(await page.locator('a.cta').getAttribute('aria-describedby'), 'tip-info');
+        assert.equal(await page.locator('#tip-info').isVisible(), true);
+      }
       await click('copy');
       assert.equal(await page.evaluate(()=>window.copied),url);
       assert.match(await page.locator('#status').textContent(),/copied/);
