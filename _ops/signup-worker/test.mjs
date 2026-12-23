@@ -19,6 +19,7 @@ let verifications=[],result=verified;
 let verification=()=>Response.json(result);
 import routes from './src/regions.json' with { type:'json' };
 globalThis.fetch = async (url, options) => {
+  assert.equal(options.redirect,'manual','Worker compatibility requires manual redirect handling');
   if (String(url)==='https://challenges.cloudflare.com/turnstile/v0/siteverify') {
     verifications.push(Object.fromEntries(options.body));
     return verification();

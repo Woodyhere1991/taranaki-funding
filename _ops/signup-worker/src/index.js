@@ -71,6 +71,8 @@ async function allowed(limiter, key) {
   }
 }
 
+// Workers pinned before 2026-12-22 reject redirect: "error" before sending.
+// Use manual at both providers and treat all non-2xx responses as failures.
 const CHECK_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 const MAX_BODY = 8192;
 const host = new URL(SITE).hostname;
@@ -112,19 +114,30 @@ async function readFields(request) {
 async function verify(secret, token, slug, ip) {
   if (!token || token.length > 2048 || /\s/.test(token)) return 'invalid';
   if (!secret) return 'unavailable';
+  let step = 'request';
   try {
     const body = new URLSearchParams({ secret, response: token });
     if (ip) body.set('remoteip', ip);
     const res = await fetch(CHECK_URL, {
-      method: 'POST', body, signal: AbortSignal.timeout(6000), redirect: 'error',
+      method: 'POST', body, signal: AbortSignal.timeout(6000), redirect: 'manual',
     });
-    if (!res.ok) return 'unavailable';
+    if (!res.ok) {
+      console.error('signup verification upstream HTTP ' + res.status);
+      return 'unavailable';
+    }
+    step = 'response';
     const data = await res.json();
     if (data.success === true && data.hostname === host && data.action === 'join-' + slug) return 'ok';
     const codes = Array.isArray(data['error-codes']) ? data['error-codes'] : [];
-    if (codes.some(code => ['internal-error', 'invalid-input-secret', 'missing-input-secret'].includes(code))) return 'unavailable';
+    const upstream = ['internal-error', 'invalid-input-secret', 'missing-input-secret'].find(code => codes.includes(code));
+    if (upstream) {
+      console.error('signup verification upstream ' + upstream);
+      return 'unavailable';
+    }
     return 'invalid';
-  } catch {
+  } catch (e) {
+    const kind = ['SyntaxError','RangeError','ReferenceError','TypeError','AbortError','TimeoutError'].includes(e?.name) ? e.name : 'failure';
+    console.error('signup verification ' + step + ' ' + kind);
     return 'unavailable';
   }
 }
@@ -187,7 +200,7 @@ async function signUp(request, env, slug, wantsJson, regions) {
   let brevo;
   try {
     brevo = await fetch(BREVO_DOI, {
-      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(8500),
+      method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(8500),
       headers: { 'api-key': env.BREVO_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
         email,
@@ -205,7 +218,7 @@ async function signUp(request, env, slug, wantsJson, regions) {
 
   let code = '';
   try { code = String((await brevo.json()).code || ''); } catch (err) { /* no body */ }
-  // Never log the email address. The region, status and Brevo's code are enough to find the cause.
+  // Only log the region and status. Keep addresses and provider error bodies out of logs.
   console.error(`brevo refused region=${slug} status=${brevo.status}`);
   // Someone signing up twice gets the same answer as a new reader, so the form never reveals who is on the list.
   if (code === 'duplicate_request' || code === 'duplicate_parameter') return answer(200, true);

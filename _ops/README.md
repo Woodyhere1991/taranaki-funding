@@ -21,6 +21,8 @@ The Worker checks the trap, consent, request size and address shape. Per-locatio
 
 For a list or template change, verify the assignment in Brevo. Run `node _ops/signup-worker/sync-regions.mjs`, `node _ops/signup-worker/test.mjs`, `node _ops/make-region.mjs --all`, `node _ops/make-region.mjs --check` and `node _ops/check-signup-protection.cjs`. Deploy the Worker to the NZ Grants account that owns nzgrants-signup.nakiwreckremoval.workers.dev and verify its health before considering the change live. Check a real owner-controlled test inbox, the return page and list membership. Remove the test signup only.
 
+Use `node _ops/check-signup-widget.cjs` with Playwright for the actual Cloudflare client library on localhost with the provider’s pass and fail fixtures. It only accepts local test submissions. Use `node _ops/signup-worker/test-runtime.cjs` with Miniflare 5 on NODE_PATH to exercise the pinned Worker runtime with both outbound services simulated. The tests cover first load, failure, region mapping, repeat requests and redirect handling before live release.
+
 Older Brevo-hosted form addresses need their own protection even when missing from the current public pages. Check the hosted forms in Brevo separately. Before retiring an old form, preserve outstanding reader confirmations and verify the replacement path. Historic notes below describe the original setup only.
 
 - [Turnstile server checks](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/)

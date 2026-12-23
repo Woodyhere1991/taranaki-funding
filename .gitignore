@@ -3,6 +3,7 @@ _qa-output/
 .env
 .env.*
 node_modules/
+.wrangler/
 
 _ops/register/_build/
 _ops/register/_snapshots/
