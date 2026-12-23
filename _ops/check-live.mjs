@@ -6,6 +6,7 @@
 //   - the sign-up page loads, and its form posts to the right place (Brevo's own form, or our sign-up helper)
 //   - the sample email page, the thank-you page and the confirmed page all load
 // It also checks the front page lists every live region, the private _ops folder is NOT on the website,
+// the support page, reader policy and links from all signup pages match the release,
 // and the sign-up helper says it is healthy, has its key, and knows every region that relies on it.
 // Exit code 0 means all good. Anything else prints the list of problems.
 
@@ -43,6 +44,7 @@ async function page(path, mustContain) {
 async function region([slug, r]) {
   const wanted = r.formAction || HELPER + slug;
   const html = await page(`/${slug}/`);
+  if (html && !html.includes('href="/support/"')) problems.push('/' + slug + '/ has no reader support link');
   if (html && !html.includes(`action="${wanted}"`)) problems.push(`/${slug}/ sign-up form does not post to ${wanted}`);
   await Promise.all([page(`/${slug}/sample.html`), page(`/${slug}/thank-you.html`), page(`/${slug}/confirmed.html`)]);
 }
@@ -50,7 +52,12 @@ async function region([slug, r]) {
 // A few regions at a time, so we are polite to the site.
 for (let i = 0; i < live.length; i += 4) await Promise.all(live.slice(i, i + 4).map(region));
 
-const home = await page('/');
+const home = await page('/', 'href="/support/"');
+const support = await page('/support/', 'href="/advertising/"');
+const localSupport = readFileSync(join(ops, '..', 'support', 'index.html'), 'utf8');
+const clean = s => s.replace(/\r/g, '').trim();
+if (support && clean(support) !== clean(localSupport)) problems.push('/support/ differs from the reviewed local version');
+await page('/advertising/', 'href="/support/"');
 for (const [slug] of live) if (home && !home.includes(`href="/${slug}/"`)) problems.push(`front page has no link to /${slug}/`);
 
 const hidden = await get(SITE + '/_ops/regions.json');
@@ -73,4 +80,4 @@ if (problems.length) {
   console.log(`LIVE SITE: ${problems.length} problem(s)\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`OK: live site healthy. ${live.length} regions, ${live.length * 4 + 1} pages checked, sign-up helper healthy for ${needHelper.length} regions.`);
+console.log(`OK: live site healthy. ${live.length} regions, ${live.length * 4 + 3} pages checked, sign-up helper healthy for ${needHelper.length} regions.`);

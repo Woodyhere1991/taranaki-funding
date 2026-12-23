@@ -425,7 +425,9 @@ const root = path.resolve(__dirname, '..');
       assert.equal(await page.locator('#taste-list p').count(), taste.length);
       for (let i = 0; i < taste.length; i++) {
         const row = page.locator('#taste-list p').nth(i);
-        assert.equal(await row.locator('b').innerText(), `Closes ${taste[i].closes}:`);
+        // An earlier action is distinct from the funder's closing date.
+        const label = /^(Request form|Submit) by /i.test(taste[i].closes) ? '' : 'Closes ';
+        assert.equal(await row.locator('b').innerText(), label + taste[i].closes + ':');
         assert.equal(await row.locator('a').innerText(), taste[i].title);
         assert.equal(await row.locator('a').getAttribute('href'), taste[i].url);
         assert.equal(await row.locator('a').getAttribute('target'), '_blank');
@@ -506,7 +508,7 @@ const root = path.resolve(__dirname, '..');
     await page.goto(base + '/advertising/');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     assert.match(await page.locator('header').innerText(), /Ads have not started yet/);
-    for (const region of ['taranaki', 'whanganui', 'manawatu', 'horowhenua']) assert.equal(await page.locator(`.regions a[href="/${region}/"]`).count(), 1);
+    for (const region of regions) assert.equal(await page.locator(`.regions a[href="/${region}/"]`).count(), 1);
     assert.equal(await page.locator('.regions a[href="/"]').count(), 1);
     checks++;
     await fs.mkdir(path.join(root, '_qa-output'), { recursive: true });

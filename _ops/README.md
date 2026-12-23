@@ -50,6 +50,14 @@ Keep the dated issue for every published example. The Saved view links to other 
 
 Run `node _ops/prepare-campaigns.mjs _qa-output`, then `node _ops/check-issues.cjs _qa-output`, `node _ops/check-search.cjs`, `node _ops/check-reminders.cjs`, `node _ops/check-issue-history.cjs` and `node _ops/check-issue-times.cjs`. Keep the four editor-written samples separate from the send workflow. An editor must verify the date, headings, grant links, counts and content against the approved issue before using a dated web copy in an email.
 
+## Reader support and community ideas
+
+The homepage and all 23 regional signup footers link to `/support/`. No payment prompt belongs in the confirmation steps. Keep the free newsletter, grants and correction process independent of tips and advertising. The share action sends only the national signup URL to the reader’s own share sheet or clipboard. A site visitor can also suggest a grant, flag an error or propose a useful research lead. These are email drafts the reader controls. Do not pass subscriber information to advertisers, research partners or Stripe.
+
+Before introducing a payment link, verify the existing recipient, its public checkout identity, currency and whether a link already exists. A one-off tip should be for the free newsletter readers have used. No charitable status, tax credit or third-party fundraising is implied. Keep the enquiry option if anything is unverified. The reviewed production link must be a plain Stripe-hosted `buy.stripe.com` URL directly in `support/index.html`. Keep test links, keys, forms, tracking parameters and checkout data off this website. Use Stripe's own confirmation. A return to the site is never evidence of payment.
+
+Check with `node _ops/check-support.cjs` (Chromium and WebKit), `node _ops/make-region.mjs --check`, and the regular browser and recovery checks below. After publishing, use `node _ops/check-live.mjs` to spot missing support links or a mismatched support page. Review the Stripe-hosted page separately if a production link is active.
+
 ## Verification and publishing
 
 With Node.js and Playwright available, run `node _ops/check-browser.cjs` and `node _ops/check-recovery.cjs`. The recovery suite checks district search and mobile retries on every edition with both Chromium and WebKit. If Playwright is bundled outside the checkout, set `NODE_PATH` to its `node_modules` directory. Tests start a loopback-only server, block external traffic and use mocked Brevo responses. They cover all regions, success/error contracts, duplicate submits, timeout/late responses, retry context, consent validation, redirects, sharing and narrow screen overflow. These are browser tests, not a physical-phone or delivered-email certification.

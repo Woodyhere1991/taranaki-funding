@@ -88,6 +88,8 @@ function home(liveList) {
 
 function sitemap(liveList) {
   return ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', '  <url><loc>https://nzgrants.org/</loc></url>',
+    '  <url><loc>https://nzgrants.org/support/</loc></url>',
+    '  <url><loc>https://nzgrants.org/advertising/</loc></url>',
     ...liveList.map((s) => `  <url><loc>https://nzgrants.org/${s}/</loc></url>`),
     ...liveList.map((s) => `  <url><loc>https://nzgrants.org/${s}/sample.html</loc></url>`),
     '</urlset>', ''].join('\n');
