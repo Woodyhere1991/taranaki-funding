@@ -51,52 +51,77 @@
   {
     "id": "napier-waste-minimisation-small",
     "funder": "Napier City Council",
-    "fund": "Waste Minimisation Fund: small grants, Waste System Setup and Recycling Collection Support",
+    "fund": "Waste Minimisation Fund small grants",
     "type": "council",
     "areas": [
       "Napier City"
     ],
     "area_note": "Projects that reduce waste in Napier.",
-    "who_can_apply": "Anyone in Napier: charities, businesses, community groups, events, individuals. The Waste System Setup and Recycling Collection Support pools are for schools, marae and community groups.",
-    "amounts": "Small grants up to $10,000; Waste System Setup up to $4,000; Recycling Collection Support up to $3,000",
+    "who_can_apply": "Napier residents, charities, businesses, community groups and event organisers. The small grants window opens 1 February 2027.",
+    "amounts": "Up to $10,000",
     "schedule": {
-      "kind": "monthly",
-      "pattern": "Open 1 February to 30 November 2027. Applications close on the last day of each month, February to November, and are assessed by the 10th of the next month.",
+      "kind": "fixed-dates",
+      "pattern": "Month-end from February through November 2027. Assessed by the tenth of the following month.",
       "next_closes": [
         {
           "date": "2027-02-28",
           "time": null,
-          "label": "February intake"
+          "label": "February small grants intake"
         },
         {
           "date": "2027-03-31",
           "time": null,
-          "label": "March intake"
+          "label": "March small grants intake"
         },
         {
           "date": "2027-04-30",
           "time": null,
-          "label": "April intake"
+          "label": "April small grants intake"
         },
         {
           "date": "2027-05-31",
           "time": null,
-          "label": "May intake"
+          "label": "May small grants intake"
         },
         {
           "date": "2027-06-30",
           "time": null,
-          "label": "June intake"
+          "label": "June small grants intake"
+        },
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": "July small grants intake"
+        },
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": "August small grants intake"
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": "September small grants intake"
+        },
+        {
+          "date": "2027-10-31",
+          "time": null,
+          "label": "October small grants intake"
+        },
+        {
+          "date": "2027-11-30",
+          "time": null,
+          "label": "November small grants intake"
         }
       ]
     },
     "apply_url": "https://napier.smartygrants.com.au/",
     "source_url": "https://www.napier.govt.nz/napier/grants/waste-minimisation-fund/",
     "source_quote": "Applications close on the last day of the month",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Closed for 2026; reopens 1 February 2027. 28 February 2027 is a Sunday. The page states the month-end pattern for small grants; it gives the same 1 Feb to 30 Nov 2027 open period for the schools, marae and community pools. Enquiries: wasteteam@napier.govt.nz.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The 2027 dates follow the published small grant month-end rule. Separate pools for schools, marae and community groups have the same application window but no separately confirmed monthly deadlines. The large grant has its own record.",
+    "checked_how": "Read the small grant table, the opening window and the 2027 key dates. Checked all ten month-ends."
   },
   {
     "id": "napier-waste-minimisation-large",
@@ -715,17 +740,22 @@
         {
           "date": "2027-02-26",
           "time": null,
-          "label": "February 2027 round"
+          "label": "last Friday of February"
+        },
+        {
+          "date": "2027-08-27",
+          "time": null,
+          "label": "last Friday of August"
         }
       ]
     },
     "apply_url": "https://www.gdc.govt.nz/council/funding/creative-communities-funding",
     "source_url": "https://www.gdc.govt.nz/council/funding/creative-communities-funding",
     "source_quote": "Funding applications close on the last Friday of February and August.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Date computed from the stated pattern; 26 February 2027 is the last Friday of February. No closing time stated.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "The council uses the last Friday in February and August. The two 2027 dates are calculated from this rule. No closing time is published. Projects must finish within 12 months of approval.",
+    "checked_how": "Reviewed the official timetable and application conditions on 23 December 2026."
   },
   {
     "id": "gisborne-rural-travel-fund",
@@ -1098,7 +1128,7 @@
   {
     "id": "unison-sponsorship",
     "funder": "Unison Networks",
-    "fund": "Community sponsorship",
+    "fund": "Community sponsorship for exceptional proposals only",
     "type": "other",
     "areas": [
       "Napier City",
@@ -1108,12 +1138,12 @@
       "Taupō District",
       "Rotorua Lakes District"
     ],
-    "area_note": "Unison's network regions: Hawke's Bay, Taupō and Rotorua. Areas listed are a literal reading of Hawke's Bay; Unison's network may not reach every Hawke's Bay district.",
-    "who_can_apply": "Organisations and events in community development, sport or culture. Excludes individuals, whānau and sporting teams or clubs.",
+    "area_note": "Only for events or activities in Unison's network in Hawke's Bay, Taupō or Rotorua.",
+    "who_can_apply": "Unison is only considering exceptional proposals that offer publicity and a local benefit. No individuals, whānau, sports teams or clubs. Ongoing or significant support has a separate September deadline.",
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Four rounds each financial year (April to March). Ongoing or large requests must apply by 30 September.",
+      "pattern": "Four rounds per financial year. For ongoing or significant sponsorship apply by 30 September or the next working day.",
       "next_closes": [
         {
           "date": "2026-12-31",
@@ -1130,10 +1160,10 @@
     "apply_url": "https://www.unison.co.nz/tell-me-about/community/applying-for-funding/",
     "source_url": "https://www.unison.co.nz/tell-me-about/community/applying-for-funding/",
     "source_quote": "Apply by 31 December 2026 - for funding available from 31 January 2027",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "This is commercial sponsorship, not a grant. Hawke's Bay Power Consumers' Trust (Unison's owner) has no public grant round.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page"
+    "notes": "Check the exclusions before preparing a proposal. Unison is not actively seeking new sponsorships. Its form allows exceptional proposals only. The two dates here do not cover requests for significant or ongoing support.",
+    "checked_how": "Reviewed the official timetable and application conditions on 23 December 2026."
   },
   {
     "id": "napier-port-sponsorship",

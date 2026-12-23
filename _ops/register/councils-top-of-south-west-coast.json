@@ -244,23 +244,34 @@
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Three rounds a year, closing 10 March, 10 July and 10 November.",
+      "pattern": "Three rounds in 2027, in February, July and November.",
       "next_closes": [
         {
-          "date": "2027-03-10",
+          "date": "2027-02-24",
+          "time": "midnight",
+          "label": "February round"
+        },
+        {
+          "date": "2027-07-10",
           "time": null,
-          "label": "March round"
+          "label": "July round"
+        },
+        {
+          "date": "2027-11-10",
+          "time": null,
+          "label": "November round"
         }
       ]
     },
     "apply_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/creative-communities",
     "source_url": "https://www.tasman.govt.nz/my-community/grants-and-funding/available-grants-and-funding/creative-communities",
-    "source_quote": "Applications will be available soon via the SmartyGrants platform for the 10 March funding round.",
-    "checked_on": "2026-12-04",
+    "source_quote": "24 February 2027 (new date!)",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Year not printed; 10 March 2027 is a Wednesday. Apply on SmartyGrants once the form is live. Nelson City projects use the separate Nelson scheme.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: First 2027 close changed from 10 March to 24 February 2027; page also lists 10 July and 10 November 2027."
+    "notes": "Apply online through the council's current SmartyGrants link. The February form confirms midnight at the end of the day. No closing time is given for July or November. Check for a new round form before reusing the February time source.",
+    "checked_how": "Compared all three dates with the council page and checked the first deadline against the open application form.",
+    "time_source_url": "https://tasman.smartygrants.com.au/CCSFEB2027",
+    "time_quote": "Submissions close at midnight (end of day) 24 February 2027 (NZDT)."
   },
   {
     "id": "tasman-waste-minimisation-schools-community",

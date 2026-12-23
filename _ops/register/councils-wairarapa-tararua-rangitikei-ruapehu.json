@@ -129,32 +129,31 @@
       "Masterton District"
     ],
     "area_note": null,
-    "who_can_apply": "Not stated on the page; Creative Communities Scheme rules apply (see the application guide).",
+    "who_can_apply": "Masterton arts projects that bring people together, celebrate cultural diversity or involve young people. Check the scheme guide for eligibility.",
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Round 3 opens 15 January 2027. Round 4 opens 12 April 2027.",
+      "pattern": "Round 3 is open. Round 4 opens 12 April 2027.",
       "next_closes": [
         {
           "date": "2027-02-19",
           "time": "4.30pm",
-          "label": "Round 3"
+          "label": "Round 3 for projects starting from 5 March 2027"
         },
         {
           "date": "2027-05-19",
           "time": null,
-          "label": "Round 4"
+          "label": "Round 4 for projects starting from 4 June 2027"
         }
       ]
     },
     "apply_url": "https://www.mstn.govt.nz/community/community-grants/masterton-district-creative-communities-scheme",
     "source_url": "https://www.mstn.govt.nz/community/community-grants/masterton-district-creative-communities-scheme",
-    "source_quote": "Applications to Round 3 will close at 4.30pm on 19 February 2027",
-    "checked_on": "2026-12-04",
+    "source_quote": "Applications will close at 4.30pm on 19 February 2027",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "Round 3 is for projects starting from 5 March 2027. Round 4: page says applications open 12 April 2027 and close on 19 May (no time given), for projects starting from 4 June 2027. Application form appears on the page on the opening date.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: Closing dates match, but page says Round 3 is open now rather than opening 15 January 2027."
+    "notes": "Round 3 is already open. Download the form from the council page. Round 4 opens 12 April. The council gives no closing time for Round 4.",
+    "checked_how": "Reviewed the official timetable and application conditions on 23 December 2026."
   },
   {
     "id": "mdc-youth-grant",

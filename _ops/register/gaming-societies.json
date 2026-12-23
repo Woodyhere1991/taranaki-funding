@@ -253,7 +253,7 @@
       "Whangārei District"
     ],
     "area_note": "Funds are generally given back to the area where they were raised, usually by council district (by ward in Auckland), though the committee can move money between areas or to national projects.",
-    "who_can_apply": "Registered charities, not-for-profit groups, schools, and groups affiliated to a regional or national body. Does not fund start-up organisations.",
+    "who_can_apply": "Registered charities, non-profits, schools and groups affiliated with a regional or national body can apply. Start-ups and umbrella organisations are excluded. Events before the meeting are ineligible.",
     "amounts": null,
     "schedule": {
       "kind": "fixed-dates",
@@ -262,25 +262,74 @@
         {
           "date": "2026-12-31",
           "time": null,
-          "label": "for January 2027 meeting (date to be confirmed)"
+          "label": "for the 29 January 2027 meeting"
         },
         {
           "date": "2027-01-31",
           "time": null,
-          "label": "for February 2027 meeting (date to be confirmed)"
+          "label": "for the 22 February 2027 meeting"
+        },
+        {
+          "date": "2027-02-28",
+          "time": null,
+          "label": "for the 30 March 2027 meeting"
+        },
+        {
+          "date": "2027-03-31",
+          "time": null,
+          "label": "for the 27 April 2027 meeting"
+        },
+        {
+          "date": "2027-04-30",
+          "time": null,
+          "label": "for the 31 May 2027 meeting"
+        },
+        {
+          "date": "2027-05-31",
+          "time": null,
+          "label": "for the 28 June 2027 meeting"
+        },
+        {
+          "date": "2027-06-30",
+          "time": null,
+          "label": "for the 30 July 2027 meeting"
+        },
+        {
+          "date": "2027-07-31",
+          "time": null,
+          "label": "for the 30 August 2027 meeting"
+        },
+        {
+          "date": "2027-08-31",
+          "time": null,
+          "label": "for the 30 September 2027 meeting"
+        },
+        {
+          "date": "2027-09-30",
+          "time": null,
+          "label": "for the 26 October 2027 meeting"
+        },
+        {
+          "date": "2027-10-31",
+          "time": null,
+          "label": "for the 29 November 2027 meeting"
+        },
+        {
+          "date": "2027-11-19",
+          "time": null,
+          "label": "for the 20 December 2027 meeting"
         }
       ]
     },
     "apply_url": "https://grassrootstrust.grants.comssystems.cloud/login",
     "source_url": "https://www.grassrootstrust.co.nz/apply-for-a-grant/",
-    "source_quote": "January 2027 To Be Confirmed 31 December 2026",
-    "checked_on": "2026-12-06",
+    "source_quote": "January 2027 29 January 2027 31 December 2026",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "turnaround": "Submit at least two months before the money is needed; outcome letters within one week of the meeting.",
+    "turnaround": "Allow at least two months before funding is needed. Submit within 20 days of starting a draft.",
     "funds_policy": "Generally distributed back to the area where the money was raised (council district, or ward in Auckland), with discretion to move funds or support national projects.",
-    "notes": "Apply online through the COMS portal. The page warns closing and meeting dates can change without notice; only January and February 2027 closings are published so far. Applications started but not submitted within 20 days are archived. The time of day for closing is not stated. Separate from Grassroots Trust Central Limited, which has its own dates.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: Page publishes full 2027 schedule with 10 additional closing dates (2027-02-28 to 2027-11-19) and confirmed meeting dates."
+    "notes": "Check the venue list and dated table before applying. The committee can change dates. Applications for costs or events before the relevant meeting are excluded. The final listed closing date is 19 November 2027 for the 20 December meeting. Grassroots Trust Central has a separate timetable.",
+    "checked_how": "Read the 12 remaining closing dates against the meeting column, the eligibility criteria and the venue page."
   },
   {
     "id": "grassroots-trust-central-grants",

@@ -515,27 +515,26 @@
       "Rotorua Lakes District"
     ],
     "area_note": "Arts projects for Rotorua communities.",
-    "who_can_apply": "Arts and culture projects meeting the participation, diversity or young people (under 18) criteria. The page does not say whether individuals can apply; check the application guide.",
+    "who_can_apply": "Arts projects that involve local communities, celebrate cultural traditions or enable young people under 18 to take part. See the scheme guide for applicant requirements.",
     "amounts": "No minimum or maximum",
     "schedule": {
       "kind": "fixed-dates",
       "pattern": "Two rounds a year",
       "next_closes": [
         {
-          "date": "2027-03-05",
+          "date": "2027-03-07",
           "time": "5pm",
-          "label": "round 2, opens 1 January 2027"
+          "label": "Round 2 opens 27 January 2027"
         }
       ]
     },
     "apply_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
     "source_url": "https://www.rotorualakescouncil.nz/community/grants-and-funding",
-    "source_quote": "Round 2: open 1 January 2027, closes 5pm, 5 March 2027",
-    "checked_on": "2026-12-06",
+    "source_quote": "Round 2: open 27 January 2027, closes 5pm, 7 March 2027",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "5 March 2027 is a Friday (no weekday printed). Applicants may be invited to present to the assessment committee. Queries: communityfunding@rotorualc.nz.",
-    "checked_how": "second read by Gemini of the official page text",
-    "dispute": "Second read on 2026-12-20 disagrees: Register lists 1 January open and 5 March 2027 close; page states 27 January open and 7 March 2027 5pm close."
+    "notes": "The council lists Sunday 7 March at 5pm. Use the dates under Creative Communities, separate from the council's other funds.",
+    "checked_how": "Reviewed the official timetable and application conditions on 23 December 2026."
   },
   {
     "id": "rotorua-rural-community-board-fund",

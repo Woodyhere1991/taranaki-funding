@@ -302,24 +302,18 @@
     "who_can_apply": "Community groups with new and innovative initiatives that strongly fit the trust's funding priorities. No individuals.",
     "amounts": null,
     "schedule": {
-      "kind": "fixed-dates",
+      "kind": "closed",
       "pattern": null,
-      "next_closes": [
-        {
-          "date": "2026-12-31",
-          "time": "3pm",
-          "label": "EOI 2026"
-        }
-      ]
+      "next_closes": []
     },
     "apply_url": "https://bryanttrust.smartygrants.com.au/EOI2026",
-    "source_url": "https://bryanttrust.smartygrants.com.au/",
-    "source_quote": "Submissions close 3:00pm 31 December 2026 (NZDT).",
-    "checked_on": "2026-12-06",
+    "source_url": "https://bryanttrust.smartygrants.com.au/EOI2026",
+    "source_quote": "Submissions closed at 3:00pm 20 December 2026 (NZDT).",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "For requests outside the Stockmans grant pathway. Read the trust's funding priorities document before applying. Amount not stated.",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: EOI 2026 closing 2026-12-31 is no longer listed under Current Rounds on SmartyGrants."
+    "notes": "The EOI form closed at 3pm on 20 December 2026. Check the trust's current rounds for the next EOI before listing again. Stockmans has its own timetable.",
+    "checked_how": "Read the closed EOI form and checked current rounds at https://bryanttrust.smartygrants.com.au/.",
+    "awaiting_round": true
   },
   {
     "id": "wrc-natural-heritage-fund",
@@ -1284,23 +1278,22 @@
     "amounts": "No maximum; most applications are $2,000 to $5,000. $8,962 left for round 2.",
     "schedule": {
       "kind": "fixed-dates",
-      "pattern": "Apply any time; two committee decision rounds a year",
+      "pattern": "Two decisions a year. Later applications move to the next round.",
       "next_closes": [
         {
-          "date": "2027-02-28",
+          "date": "2027-02-15",
           "time": "midnight",
-          "label": "round 2 2026/27, decisions April 2027"
+          "label": "Round 2 for projects starting in April 2027 or later"
         }
       ]
     },
     "apply_url": "https://engage.otodc.govt.nz/creative-communities-fund-round-2-2023-2024",
     "source_url": "https://engage.otodc.govt.nz/creative-communities-fund-round-2-2023-2024",
-    "source_quote": "you have till midnight 28 February 2027 to get your application in.",
-    "checked_on": "2026-12-06",
+    "source_quote": "you have till midnight 15 February 2027 to get your application in.",
+    "checked_on": "2026-12-23",
     "confidence": "verified",
-    "notes": "28 February 2027 is a Sunday (page gives no weekday). Applications are accepted all year on the Connecting Ōtorohanga portal (free account needed). Applications in by the cut-off go to the next Grants Committee meeting; later ones roll to the following round. Committee meets April 2027 (date TBC); projects cannot start before May 2027. Late applications roll to a round around August 2027 (TBC).",
-    "checked_how": "auto: the quoted words and near dates are still on the official page",
-    "dispute": "Second read on 2026-12-20 disagrees: Page states Round 2 2026/27 closes midnight 15 February 2027, not 28 February 2027 as recorded in register."
+    "notes": "Decisions are in March. The project guidance says to start no earlier than April 2027. Later applications move to the next round. The separate community and rural travel funds close on a different date.",
+    "checked_how": "Checked the application instructions, project start restriction and date panel against the two other district rounds."
   },
   {
     "id": "otorohanga-rural-travel-fund",
