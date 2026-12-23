@@ -8,7 +8,7 @@ const site = 'https://nzgrants.org';
 const target = site + '/manawatu/';
 const api = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
 const fixtures = `window.turnstile = {
-  ready: fn => fn(),
+  ready() { throw Error('Asynchronous script must use onload') },
   render(el, opt) {
     window.settings = opt;
     const simulated = document.createElement('button');

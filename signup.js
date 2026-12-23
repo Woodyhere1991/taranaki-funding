@@ -95,8 +95,10 @@
     script.onerror = failed;
     script.onload = function () {
       if (!pending()) return;
-      if (!window.turnstile) return failed();
-      try { window.turnstile.ready(draw); } catch (error) { failed(); }
+      // This script is asynchronous. Its load event is the ready signal.
+      // turnstile.ready() is unsupported when api.js was loaded async.
+      if (!window.turnstile || typeof window.turnstile.render !== 'function') return failed();
+      draw();
     };
     document.head.appendChild(script);
   }

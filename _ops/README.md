@@ -84,8 +84,7 @@ References: [Brevo signup configuration](https://help.brevo.com/hc/en-us/article
 
 There are 23 regional editions covering every district. The front page (nzgrants.org) lists them all.
 
-- The first four (Taranaki, Whanganui, Manawatū, Horowhenua) sign people up through their own Brevo form and their weekly issue is written by the editor.
-- The other 19 sign people up through the sign-up helper (`_ops/signup-worker`, a small Cloudflare Worker) and their weekly issue is built from the register (`"issue": "register"` in `_ops/regions.json`).
+- All 23 editions use the signup helper. Taranaki, Whanganui, Manawatū and Horowhenua have editor-written issues. The other 19 use the register (`"issue": "register"` in `_ops/regions.json`).
 - Send days are spread across the week because the email provider caps how many emails go out in a day: Monday for the first three, Tuesday for the lower North Island, Wednesday for the central and eastern North Island, Thursday for Northland, Auckland and the top of the South, Friday for the rest of the South Island. The day is in `_ops/register/districts.json`.
 
 ## Region pages come from one template

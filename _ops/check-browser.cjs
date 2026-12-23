@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, '..');
 function mockTurnstile(route) {
   return route.fulfill({contentType:'application/javascript', body:`
     window.turnstile = {
-      ready(fn) { fn() }, remove() {},
+      ready() { throw Error('Asynchronous script must use onload') }, remove() {},
       render(el, opts) {
         if (!opts.sitekey || opts['response-field'] !== false ||
           opts.action !== 'join-' + location.pathname.split('/')[1]) throw Error('Wrong verification settings');
@@ -193,7 +193,7 @@ function mockTurnstile(route) {
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
         assert.equal(await page.locator('#join-count').getAttribute('data-label'), regionLabels[region]);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261223c$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261223d$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');

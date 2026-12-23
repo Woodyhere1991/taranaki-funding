@@ -13,7 +13,7 @@ const origin = 'https://nzgrants.org';
 function mockTurnstile(route) {
   return route.fulfill({contentType:'application/javascript', body:`
     window.turnstile = {
-      ready(fn) { fn() }, remove() {},
+      ready() { throw Error('Asynchronous script must use onload') }, remove() {},
       render(el, opts) {
         if (!opts.sitekey || opts['response-field'] !== false ||
           opts.action !== 'join-' + location.pathname.split('/')[1]) throw Error('Wrong verification settings');
