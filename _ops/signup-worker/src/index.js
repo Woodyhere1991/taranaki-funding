@@ -9,8 +9,7 @@
 //   GET  /health              says whether the Brevo key is set and which regions are switched on
 //
 // The Brevo key is a Worker secret called BREVO_API_KEY. It is never in this repository.
-// The four older regions (Taranaki, Whanganui, Manawatū, Horowhenua) still use their own Brevo
-// forms and do not come through here.
+// TURNSTILE_SECRET is a separate secret. Check the token before asking for a confirmation in any region.
 
 import liveRegions from './regions.json' with { type: 'json' };
 
@@ -20,6 +19,11 @@ const HELP = 'nzfundinglist@gmail.com';
 const EMAIL_SHAPE = /^[^\s@<>()[\]\\,;:"]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+$/;
 
 const TEXT = {
+  verify: 'We could not verify this signup. Refresh the page and try again, or email us for help.',
+  unavailable: 'The spam check is temporarily unavailable. Please try again in a minute, or email us for help.',
+  retry: 'Please check your email address above and try again.',
+  consent: 'Please refresh this page and tick the box to receive the newsletter.',
+  repeat: 'Please check your inbox and spam folder. Wait at least a minute before trying again.',
   email: 'Please check your email address and try again.',
   closed: `Sign-ups for this region are not open yet. Please email ${HELP} and we will add you.`,
   busy: 'Lots of people are signing up right now. Please wait a minute and try again.',
@@ -67,6 +71,71 @@ async function allowed(limiter, key) {
   }
 }
 
+const CHECK_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
+const MAX_BODY = 8192;
+const host = new URL(SITE).hostname;
+
+// Both the browser fetch and its ordinary form fallback send URL-encoded text.
+// Bound the stream even when a client omits Content-Length.
+async function readFields(request) {
+  const type = (request.headers.get('Content-Type') || '').split(';')[0].trim().toLowerCase();
+  if (type !== 'application/x-www-form-urlencoded' || !request.body ||
+      Number(request.headers.get('Content-Length')) > MAX_BODY) return null;
+  const reader = request.body.getReader();
+  const decoder = new TextDecoder('utf-8', { fatal: true });
+  let size = 0, text = '';
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > MAX_BODY) {
+        await reader.cancel();
+        return null;
+      }
+      text += decoder.decode(value, { stream: true });
+    }
+    const form = new URLSearchParams(text + decoder.decode());
+    for (const name of ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale', 'consent', 'cf-turnstile-response']) {
+      if (form.getAll(name).length > 1) return null;
+    }
+    return form;
+  } catch {
+    return null;
+  } finally {
+    reader.releaseLock();
+  }
+}
+
+// Never send the reader's email, group or other form fields for verification.
+// A valid check on one regional page cannot be used on another.
+async function verify(secret, token, slug, ip) {
+  if (!token || token.length > 2048 || /\s/.test(token)) return 'invalid';
+  if (!secret) return 'unavailable';
+  try {
+    const body = new URLSearchParams({ secret, response: token });
+    if (ip) body.set('remoteip', ip);
+    const res = await fetch(CHECK_URL, {
+      method: 'POST', body, signal: AbortSignal.timeout(6000), redirect: 'error',
+    });
+    if (!res.ok) return 'unavailable';
+    const data = await res.json();
+    if (data.success === true && data.hostname === host && data.action === 'join-' + slug) return 'ok';
+    const codes = Array.isArray(data['error-codes']) ? data['error-codes'] : [];
+    if (codes.some(code => ['internal-error', 'invalid-input-secret', 'missing-input-secret'].includes(code))) return 'unavailable';
+    return 'invalid';
+  } catch {
+    return 'unavailable';
+  }
+}
+
+// Rate-limit by a short-lived opaque key. Never use a raw address in a limiter or a log.
+async function mailboxKey(email) {
+  const data = new TextEncoder().encode(email.toLowerCase());
+  const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', data));
+  return Array.from(hash, byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
 async function signUp(request, env, slug, wantsJson, regions) {
   const answer = (status, ok, message, field) => {
     if (wantsJson) return json(status, ok ? { success: true } : { success: false, errors: { [field || 'form']: message } });
@@ -78,33 +147,47 @@ async function signUp(request, env, slug, wantsJson, regions) {
   const region = Object.prototype.hasOwnProperty.call(regions, slug) ? regions[slug] : null;
   if (!region) return answer(404, false, TEXT.unknown);
 
-  let form;
-  try {
-    form = await request.formData();
-  } catch (err) {
-    return answer(400, false, TEXT.failed);
+  const ip = request.headers.get('CF-Connecting-IP');
+  const visitor = ip || 'unknown';
+  const form = await readFields(request);
+  if (!form) return answer(400, false, TEXT.failed);
+  const field = name => form.get(name) || '';
+  if (field('email_address_check').trim()) return answer(422, false, TEXT.retry);
+  const raw = field('EMAIL');
+  const email = raw.trim();
+  const [local, domain] = email.split('@');
+  if (email.length < 6 || email.length > 254 || /[\u0000-\u001f\u007f]/.test(raw) ||
+      !EMAIL_SHAPE.test(email) || local.length > 64 || local.startsWith('.') || local.endsWith('.') ||
+      local.includes('..') || domain.split('.').some(s => s.length > 63 || s.startsWith('-') || s.endsWith('-'))) {
+    return answer(400, false, TEXT.email, 'EMAIL');
   }
-  const field = (name) => { const v = form.get(name); return typeof v === 'string' ? v : ''; };
-
-  // The hidden trap field. A person never fills it in. Answer as if it worked and do nothing.
-  if (field('email_address_check').trim() !== '') return answer(200, true);
-
-  const email = field('EMAIL').trim();
-  if (email.length < 6 || email.length > 254 || !EMAIL_SHAPE.test(email)) return answer(400, false, TEXT.email, 'EMAIL');
   const organisation = field('ORGANISATION').replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120);
-
-  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
-  if (!(await allowed(env.LIMIT_PER_VISITOR, `${slug}:${ip}`))) return answer(429, false, TEXT.busy);
-  if (!(await allowed(env.LIMIT_ALL, 'all'))) return answer(429, false, TEXT.busy);
-
   if (!env.BREVO_API_KEY) return answer(503, false, TEXT.closed);
+
+  if (field('consent') !== 'yes') return answer(400, false, TEXT.consent);
+  const token = field('cf-turnstile-response');
+  if (!token) return answer(403, false, TEXT.verify);
+  if (!(await allowed(env.LIMIT_PER_VISITOR, slug + ':' + visitor)) ||
+      !(await allowed(env.LIMIT_ALL_REGIONS, visitor))) return answer(429, false, TEXT.busy);
+  const check = await verify(env.TURNSTILE_SECRET, token, slug, ip);
+  if (check === 'unavailable') {
+    console.error('signup verification unavailable');
+    return answer(503, false, TEXT.unavailable);
+  }
+  if (check !== 'ok') return answer(403, false, TEXT.verify);
+
+  // Invalid checks cannot lock a genuine reader out of their own mailbox.
+  const mailbox = await mailboxKey(email);
+  if (!(await allowed(env.LIMIT_ADDRESS, slug + ':' + mailbox)) ||
+      !(await allowed(env.LIMIT_MAILBOX, mailbox))) return answer(429, false, TEXT.repeat);
+  if (!(await allowed(env.LIMIT_ALL, 'all'))) return answer(429, false, TEXT.busy);
 
   const attributes = { REGION: slug };
   if (organisation) attributes.ORGANISATION = organisation;
   let brevo;
   try {
     brevo = await fetch(BREVO_DOI, {
-      method: 'POST',
+      method: 'POST', redirect: 'error', signal: AbortSignal.timeout(8500),
       headers: { 'api-key': env.BREVO_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
         email,
@@ -123,7 +206,7 @@ async function signUp(request, env, slug, wantsJson, regions) {
   let code = '';
   try { code = String((await brevo.json()).code || ''); } catch (err) { /* no body */ }
   // Never log the email address. The region, status and Brevo's code are enough to find the cause.
-  console.error(`brevo refused region=${slug} status=${brevo.status} code=${code}`);
+  console.error(`brevo refused region=${slug} status=${brevo.status}`);
   // Someone signing up twice gets the same answer as a new reader, so the form never reveals who is on the list.
   if (code === 'duplicate_request' || code === 'duplicate_parameter') return answer(200, true);
   if (brevo.status === 400 && code === 'invalid_parameter') return answer(400, false, TEXT.email, 'EMAIL');
@@ -140,7 +223,13 @@ export function makeWorker(regions) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...cors, ...noStore } });
 
     if (request.method === 'GET' || request.method === 'HEAD') {
-      if (slug === 'health') return json(200, { ok: true, keySet: Boolean(env.BREVO_API_KEY), regions: Object.keys(regions) });
+      if (slug === 'health') {
+        const keySet = Boolean(env.BREVO_API_KEY);
+        const protectedForms = Boolean(env.TURNSTILE_SECRET);
+        const limits = ['LIMIT_PER_VISITOR','LIMIT_ALL_REGIONS','LIMIT_ADDRESS','LIMIT_MAILBOX','LIMIT_ALL']
+          .every(name => typeof env[name]?.limit === 'function');
+        return json(200, { ok: keySet && protectedForms && limits, keySet, protectedForms, limits, regions: Object.keys(regions) });
+      }
       return Response.redirect(`${SITE}/`, 302);
     }
 

@@ -3,7 +3,7 @@
 //   node _ops/check-live.mjs
 //
 // For every live region in _ops/regions.json it checks, on https://nzgrants.org:
-//   - the sign-up page loads, and its form posts to the right place (Brevo's own form, or our sign-up helper)
+//   - the sign-up page loads, and its form posts to the right place (our protected signup service)
 //   - the sample email page, the thank-you page and the confirmed page all load
 // It also checks the front page lists every live region, the private _ops folder is NOT on the website,
 // the support page, reader policy and links from all signup pages match the release,
@@ -42,8 +42,14 @@ async function page(path, mustContain) {
 }
 
 async function region([slug, r]) {
-  const wanted = r.formAction || HELPER + slug;
+  const wanted = HELPER + slug;
+  if (r.formAction || !r.brevo) problems.push('/' + slug + '/ lacks a protected regional route');
   const html = await page(`/${slug}/`);
+  if (html && (!html.includes('id="signup-check"') || !html.includes('data-region="'+slug+'"') ||
+      !html.includes('data-sitekey="0x4AAAAAAG9gg1lBZCG0x4v2"') ||
+      !html.includes('/signup.js?v=20261223c') || html.includes('.sibforms.com/serve/'))) {
+    problems.push('/' + slug + '/ has stale or missing signup protection');
+  }
   if (html && !html.includes('href="/support/"')) problems.push('/' + slug + '/ has no reader support link');
   if (html && !html.includes(`action="${wanted}"`)) problems.push(`/${slug}/ sign-up form does not post to ${wanted}`);
   await Promise.all([page(`/${slug}/sample.html`), page(`/${slug}/thank-you.html`), page(`/${slug}/confirmed.html`)]);
@@ -63,13 +69,15 @@ for (const [slug] of live) if (home && !home.includes(`href="/${slug}/"`)) probl
 const hidden = await get(SITE + '/_ops/regions.json');
 if (hidden.status === 200) problems.push('/_ops/regions.json is public on the website. The _ops folder must never be published.');
 
-const needHelper = live.filter(([, r]) => !r.formAction).map(([slug]) => slug);
+await page('/signup.js?v=20261223c', 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit');
+const needHelper = live.map(([slug]) => slug);
 if (needHelper.length) {
   const health = await get(HELPER + 'health');
   let body = null;
   try { body = JSON.parse(health.text); } catch { /* not JSON */ }
   if (health.status !== 200 || !body || body.ok !== true) problems.push(`sign-up helper did not answer healthy (status ${health.status || 'none'})`);
   else {
+    if (body.protectedForms !== true || body.limits !== true) problems.push('signup verification or rate limits are unavailable');
     if (body.keySet !== true) problems.push('sign-up helper has lost its Brevo key, so new sign-ups will fail');
     const known = new Set(body.regions || []);
     for (const slug of needHelper) if (!known.has(slug)) problems.push(`sign-up helper does not know the region ${slug}`);

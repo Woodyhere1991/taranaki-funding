@@ -5,13 +5,27 @@ GitHub Pages publishes `main:/` to https://nzgrants.org. Old Cursor branches are
 
 ## What lives where
 
-- Regional `index.html`: signup content and the existing public Brevo form endpoint. Preserve the endpoint-to-region mapping.
-- `signup.js` handles all 23 regions. It guards against an autofilled spam trap, then accepts only HTTP success with JSON `success: true`. A clear rejection is shown without resubmitting. On a transport failure, unreadable response or timeout, it sends at most one native POST in a sandboxed frame and checks for the regional thank-you page. Each leg has an eight-second limit. On failure the form stays editable with retry and email help. Without JavaScript it remains a regular POST.
+- Regional `index.html` files share the protected signup service. Every region has its own list, confirmation template and return page. The generator rejects direct signup URLs.
+- `signup.js` loads a managed Turnstile check after the email address and reader consent are valid. Both the AJAX request and a single native fallback carry the same verification token and consent. Accept only an explicit success or a redirect to that region’s thank-you page. A failed check is retryable and cannot initiate a confirmation. When JavaScript is unavailable, the page offers email help.
 - Regional `sample.html` files are dated public examples. The 19 register editions also use them as input for the weekly email. The four editor-written editions (Taranaki, Whanganui, Manawatū and Horowhenua) use Funder's separately reviewed Markdown issues and renderer. Their website samples can be older than their latest emails.
 - `_ops/issue-layout.mjs` styles the register output and prepares inline email HTML. The inbox and web versions use each region’s decorative `mail-scene.jpg`. Titles, dates and grant details are live text. Keep two marked sample-only sections on the website. The email version removes both, restores the feedback line and uses the Brevo unsubscribe placeholder.
 - `data/taste-<region>.json`: each item can carry `closes_iso` (YYYY-MM-DD). The signup page retires a card when its known NZ time passes, or at the end of its NZ date. Where an earlier action is required, use that date for expiry and label the action.
 - `_ops/register/*.json` contains current regional and national funding records. `_ops/grant-register.json` preserves the October 2026 review. Recheck the current records before each issue.
 - Brevo: subscriber consent/confirmation, regional lists, suppression, campaign drafts, sender authentication, sending and reporting. None of that is established by a GitHub Pages deployment.
+
+## Signup protection
+
+All 23 regions use `_ops/signup-worker`. Keep TURNSTILE_SECRET and BREVO_API_KEY in Cloudflare Worker secrets only. The public site key is restricted to nzgrants.org. Server-side validation requires an approved hostname and the action `join-<region>` before any double opt-in request. Use the public site key in the page template and live health test. No raw address, confirmation link or verification token belongs in diagnostics.
+
+The Worker checks the trap, consent, request size and address shape. Per-location limits cover an individual visitor, the same address within a region, repeated requests across regions and total volume. Invalid verification attempts cannot spend a mailbox allowance. Cloudflare’s counters are approximate and do not impose a global daily cap. A verification service outage should offer an error and email help. Keep double opt-in and all existing suppressions.
+
+For a list or template change, verify the assignment in Brevo. Run `node _ops/signup-worker/sync-regions.mjs`, `node _ops/signup-worker/test.mjs`, `node _ops/make-region.mjs --all`, `node _ops/make-region.mjs --check` and `node _ops/check-signup-protection.cjs`. Deploy the Worker to the NZ Grants account that owns nzgrants-signup.nakiwreckremoval.workers.dev and verify its health before considering the change live. Check a real owner-controlled test inbox, the return page and list membership. Remove the test signup only.
+
+Older Brevo-hosted form addresses need their own protection even when missing from the current public pages. Check the hosted forms in Brevo separately. Before retiring an old form, preserve outstanding reader confirmations and verify the replacement path. Historic notes below describe the original setup only.
+
+- [Turnstile server checks](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/)
+- [Cloudflare rate limit scope](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/)
+- [Brevo hosted form protection](https://help.brevo.com/hc/en-us/articles/360019551939-Add-a-CAPTCHA-to-a-sign-up-form-created-in-Brevo)
 
 ## Searchable issues
 

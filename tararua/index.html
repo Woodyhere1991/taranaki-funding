@@ -15,15 +15,17 @@
 </header>
 <section class="paper">
 <h2>Get the weekly email</h2>
-<form id="signup" action="https://nzgrants-signup.nakiwreckremoval.workers.dev/tararua" method="post">
-<label for="email">Your email</label><input id="email" name="EMAIL" type="email" required placeholder="you@yourclub.co.nz" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false">
+<noscript><style>#signup{display:none}</style><p class="ns">This form needs JavaScript for the spam check. Turn it on or <a href="mailto:nzfundinglist@gmail.com?subject=tararua%20Funding%20signup">email us for help with Tararua Funding</a>.</p></noscript>
+<form id="signup" action="https://nzgrants-signup.nakiwreckremoval.workers.dev/tararua" method="post" data-region="tararua" data-sitekey="0x4AAAAAAG9gg1lBZCG0x4v2">
+<label for="email">Your email</label><input id="email" name="EMAIL" type="email" maxlength="254" required placeholder="you@yourclub.co.nz" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false">
 <label for="organisation">Your group or organisation (optional)</label><input id="organisation" name="ORGANISATION" type="text" maxlength="200" autocomplete="organization">
 <div class="hp" aria-hidden="true"><input type="text" name="email_address_check" readonly value="" tabindex="-1" autocomplete="off"></div>
 <input type="hidden" name="locale" value="en">
 <label class="cb"><input type="checkbox" required><span>Yes, send me the Tararua Funding email each week. I can unsubscribe any time.</span></label>
+<div id="signup-check"></div>
 <p id="form-error" class="err" role="alert"></p>
 <p id="signup-help" class="ns" hidden>Still stuck? Open <a href="https://nzgrants.org/tararua/">nzgrants.org/tararua/</a> in Safari or Chrome, or <a href="mailto:nzfundinglist@gmail.com?subject=tararua%20Funding%20signup">email us for help</a>.</p>
-<button type="submit">Sign me up, it's free</button>
+<button type="submit" aria-live="polite">Sign me up, it's free</button>
 <p class="hint">Check your email after signing up. Click the link to confirm.</p>
 </form>
 <p id="join-count" class="tally" data-region="tararua" data-label="Tararua Funding" hidden></p>
@@ -35,7 +37,7 @@
 <section id="taste" data-region="tararua" hidden><h2>Upcoming grant deadlines</h2><div class="sample" id="taste-list"></div></section>
 </div>
 <p class="regions"><strong>Other regions</strong> <a href="/manawatu/">Manawatū</a> <a href="/wairarapa/">Wairarapa</a> <a href="/hawkes-bay/">Hawke's Bay</a> <a href="/">All regions</a></p>
-<details class="small"><summary>Privacy and contact details</summary><p>We collect your email address, and only to send you this newsletter. Your group or organisation is optional. We never sell or share your details.</p><p>You can unsubscribe any time by clicking the unsubscribe link in any email or replying UNSUBSCRIBE. You can ask to see, correct or delete your details by emailing <a href="mailto:nzfundinglist@gmail.com">nzfundinglist@gmail.com</a>.</p><p>Your email address is stored with our email provider, Brevo, which is based in Europe, only to send this newsletter. If you add your group or organisation, that is stored there too. We use it only to know which groups read the list and to avoid inviting a group twice.</p><p>Saved grants and reminder preferences stay in your browser. Open the downloaded file in your calendar to finish setting reminders. Check your calendar alerts and the funder’s current deadline.</p><p>This is a free guide that isn't linked to any funder, so always confirm dates on the funder's website.</p><p>Run by Woody in Taranaki. Tararua Funding is one of twenty-three regional editions at nzgrants.org. Contact: <a href="mailto:nzfundinglist@gmail.com">nzfundinglist@gmail.com</a></p></details></div></main>
+<details class="small"><summary>Privacy and contact details</summary><p>We collect your email address, and only to send you this newsletter. Your group or organisation is optional. We never sell your details.</p><p>When you submit, Cloudflare Turnstile checks your browser and network for spam. We send your email address and optional group name to Brevo only after that check passes. <a href="https://www.cloudflare.com/privacypolicy/" rel="noreferrer">Cloudflare privacy policy</a></p><p>You can unsubscribe any time by clicking the unsubscribe link in any email or replying UNSUBSCRIBE. You can ask to see, correct or delete your details by emailing <a href="mailto:nzfundinglist@gmail.com">nzfundinglist@gmail.com</a>.</p><p>Your email address is stored with our email provider, Brevo, which is based in Europe, only to send this newsletter. If you add your group or organisation, that is stored there too. We use it only to know which groups read the list and to avoid inviting a group twice.</p><p>Saved grants and reminder preferences stay in your browser. Open the downloaded file in your calendar to finish setting reminders. Check your calendar alerts and the funder’s current deadline.</p><p>This is a free guide that isn't linked to any funder, so always confirm dates on the funder's website.</p><p>Run by Woody in Taranaki. Tararua Funding is one of twenty-three regional editions at nzgrants.org. Contact: <a href="mailto:nzfundinglist@gmail.com">nzfundinglist@gmail.com</a></p></details></div></main>
 <footer class="wrap small">Run by Woody in Taranaki <a href="/support/">Support NZ Grants</a> <a href="/advertising/">Advertising and support policy</a></footer>
-<script src="/signup.js?v=20261223b" defer></script>
+<script src="/signup.js?v=20261223c" defer></script>
 </body></html>

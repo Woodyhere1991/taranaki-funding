@@ -14,7 +14,8 @@ namespace_id = "4101"
 limit = 5
 period = 60
 
-# Everyone together: at most 40 sign-ups a minute, so a flood cannot burn the day's Brevo emails.
+# These bindings limit bursts per Cloudflare location, not a worldwide quota.
+# Keep the shared limit behind Turnstile so failed checks cannot exhaust it.
 [[ratelimits]]
 name = "LIMIT_ALL"
 namespace_id = "4102"
@@ -22,4 +23,28 @@ namespace_id = "4102"
 limit = 40
 period = 60
 
-# The Brevo key is a secret called BREVO_API_KEY. The account owner sets it. It is never written here.
+# One visitor trying several editions in quick succession.
+[[ratelimits]]
+name = "LIMIT_ALL_REGIONS"
+namespace_id = "4103"
+[ratelimits.simple]
+limit = 12
+period = 60
+
+# One verified confirmation request per region and address in a minute.
+[[ratelimits]]
+name = "LIMIT_ADDRESS"
+namespace_id = "4104"
+[ratelimits.simple]
+limit = 1
+period = 60
+
+# Also cap rapid requests across regions aimed at a single mailbox.
+[[ratelimits]]
+name = "LIMIT_MAILBOX"
+namespace_id = "4105"
+[ratelimits.simple]
+limit = 6
+period = 60
+
+# BREVO_API_KEY and TURNSTILE_SECRET are Worker secrets, never project files.

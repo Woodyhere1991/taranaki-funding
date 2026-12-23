@@ -18,6 +18,89 @@
   var failText = 'Your signup was not accepted. Please try again, or email nzfundinglist@gmail.com for help.';
   var transportText = "We couldn't confirm your signup. Check your inbox and spam folder first. If no email arrives, try again.";
 
+  var checkEl = document.getElementById('signup-check');
+  var checkText = "We couldn't finish the spam check. Try again, or use the help link below.";
+  var verifyScript;
+
+  function clearCheck(run) {
+    if (run.widget !== undefined && window.turnstile) {
+      try { window.turnstile.remove(run.widget); } catch (ignore) {}
+    }
+    if (checkEl) checkEl.textContent = '';
+    if (run.fields) run.fields.forEach(function (field) { field.remove(); });
+  }
+
+  // Load Turnstile only after a reader submits the validated form. It is
+  // normally unobtrusive. Managed mode can offer an accessible checkbox.
+  function verify(run) {
+    var region = form.getAttribute('data-region');
+    var key = form.getAttribute('data-sitekey');
+    button.textContent = 'Checking your signup...';
+    function pending() { return active === run && !run.verified; }
+    function failed() {
+      if (pending()) showError(checkText);
+      return true;
+    }
+    function ready(token) {
+      if (!pending()) return;
+      if (!token || !consent.checked || !checkTrap()) return failed();
+      run.verified = true;
+      window.clearTimeout(run.timer);
+      // Both transport paths must carry the same single-use check. A blocked
+      // POST must never generate another token or change the chosen edition.
+      run.fields = [];
+      [['cf-turnstile-response', token], ['consent', 'yes']].forEach(function (pair) {
+        var field = document.createElement('input');
+        field.type = 'hidden';
+        field.name = pair[0];
+        field.value = pair[1];
+        form.appendChild(field);
+        run.fields.push(field);
+      });
+      send(run);
+    }
+    function draw() {
+      if (!pending()) return;
+      try {
+        run.widget = window.turnstile.render(checkEl, {
+          sitekey: key,
+          action: 'join-' + region,
+          appearance: 'interaction-only',
+          size: form.clientWidth < 310 ? 'compact' : 'flexible',
+          theme: 'light',
+          retry: 'never',
+          'response-field': false,
+          callback: ready,
+          'before-interactive-callback': function () {
+            if (!pending()) return;
+            window.clearTimeout(run.timer);
+            run.timer = window.setTimeout(failed, 120000);
+            button.textContent = 'Complete the check above';
+            checkEl.scrollIntoView({ block: 'nearest' });
+          },
+          'error-callback': failed,
+          'expired-callback': failed,
+          'timeout-callback': failed,
+          'unsupported-callback': failed
+        });
+      } catch (error) { failed(); }
+    }
+    if (!checkEl || !key || !region) return failed();
+    run.timer = window.setTimeout(failed, 30000);
+    if (window.turnstile && typeof window.turnstile.render === 'function') return draw();
+    if (verifyScript) verifyScript.remove();
+    var script = verifyScript = document.createElement('script');
+    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    script.async = true;
+    script.onerror = failed;
+    script.onload = function () {
+      if (!pending()) return;
+      if (!window.turnstile) return failed();
+      try { window.turnstile.ready(draw); } catch (error) { failed(); }
+    };
+    document.head.appendChild(script);
+  }
+
   function brevoMessage(data) {
     var errors = data && data.errors;
     if (typeof errors === 'string') return errors;
@@ -42,6 +125,7 @@
       window.clearTimeout(previous.timer);
       if (previous.controller) previous.controller.abort();
       if (previous.frame) previous.frame.remove();
+      clearCheck(previous);
     }
     emailInput.readOnly = false;
     if (organisation) organisation.readOnly = false;
@@ -113,6 +197,7 @@
   function complete(run) {
     if (active !== run) return;
     window.clearTimeout(run.timer);
+    clearCheck(run);
     window.location.assign('thank-you.html');
   }
 
@@ -150,7 +235,6 @@
     if (!checkTrap()) return;
     var run = active = { frame: null, controller: null, timer: null };
     button.disabled = true;
-    button.textContent = 'Signing you up...';
     form.setAttribute('aria-busy', 'true');
     emailInput.readOnly = true;
     if (organisation) {
@@ -160,13 +244,18 @@
       organisation.readOnly = true;
     }
     consent.disabled = true;
+    verify(run);
+  });
+
+  function send(run) {
+    button.textContent = 'Signing you up...';
     function fallback() { nativeSubmit(run); }
     run.timer = window.setTimeout(fallback, 8000);
     if (!window.fetch || !window.URLSearchParams) return fallback();
     if (typeof AbortController === 'function') run.controller = new AbortController();
     var params = new URLSearchParams();
     Array.prototype.forEach.call(form.elements, function (el) {
-      if (!el.name || el.type === 'checkbox' || el.type === 'submit' || el.type === 'button') return;
+      if (['EMAIL', 'ORGANISATION', 'email_address_check', 'locale', 'cf-turnstile-response', 'consent'].indexOf(el.name) === -1) return;
       if (el.name === 'ORGANISATION' && el.value === '') return;
       params.append(el.name, el.value);
     });
@@ -195,7 +284,7 @@
     } catch (err) {
       fallback();
     }
-  });
+  }
 })();
 
 (function () {

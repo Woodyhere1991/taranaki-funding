@@ -10,7 +10,7 @@
 //   _ops/regions.json              the "Covers ..." line, how it signs people up, its neighbours, a lead local funder if there is one
 //
 // The weekly issue (sample.html) is not made here. It comes from the register build, or from the editor.
-// A region cannot be made until it has a send day and its own Brevo form address or its own Brevo list and template.
+// A region cannot be made until it has a send day and its own Brevo list and double opt-in template.
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -36,12 +36,9 @@ const fill = (template, facts) => read(join(ops, 'templates', template)).replace
 
 function formAction(slug) {
   const page = pages[slug];
-  if (page.formAction) {
-    if (!/^https:\/\/[a-z0-9]+\.sibforms\.com\/serve\/[A-Za-z0-9_=-]+$/.test(page.formAction)) throw new Error(`"${slug}" has a formAction that is not a Brevo form address`);
-    return page.formAction;
-  }
+  if (page.formAction) throw new Error(`"${slug}" cannot use a direct form. The signup service must check every request.`);
   const b = page.brevo;
-  if (!b || !Number.isInteger(b.listId) || !Number.isInteger(b.templateId)) throw new Error(`"${slug}" needs its own Brevo form address (formAction) or its own Brevo list and template (brevo) before its page can be made`);
+  if (!b || !Number.isInteger(b.listId) || !Number.isInteger(b.templateId)) throw new Error(`"${slug}" needs its own Brevo list and template (brevo) before its page can be made`);
   return HELPER + slug;
 }
 

@@ -19,7 +19,10 @@ const out = {};
 const lists = new Map();
 const templates = new Map();
 for (const [slug, page] of Object.entries(pages)) {
-  if (!page.brevo) continue;
+  if (!page.live) continue;
+  if (page.formAction || !page.brevo || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug) || slug.length > 27) {
+    throw new Error(`"${slug}" needs a safe Turnstile action and a unique list and template. Direct forms are disabled.`);
+  }
   if (!editions[slug]) throw new Error(`"${slug}" is not an edition in districts.json`);
   const { listId, templateId } = page.brevo;
   if (!Number.isInteger(listId) || listId < 1 || !Number.isInteger(templateId) || templateId < 1) throw new Error(`"${slug}" needs whole numbers for brevo.listId and brevo.templateId`);

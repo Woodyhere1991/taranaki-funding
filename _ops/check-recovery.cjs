@@ -9,6 +9,21 @@ const { editions } = require('./register/districts.json');
 const slugs = Object.keys(regions).filter(k => regions[k].live);
 const origin = 'https://nzgrants.org';
 
+// Stand-in only in these offline Playwright contexts. Never load an external service.
+function mockTurnstile(route) {
+  return route.fulfill({contentType:'application/javascript', body:`
+    window.turnstile = {
+      ready(fn) { fn() }, remove() {},
+      render(el, opts) {
+        if (!opts.sitekey || opts['response-field'] !== false ||
+          opts.action !== 'join-' + location.pathname.split('/')[1]) throw Error('Wrong verification settings');
+        setTimeout(() => opts.callback('offline-'+opts.action), 5);
+        return 'fixture';
+      }
+    };
+  `});
+}
+
 async function run(engine) {
   const browser = await engine.launch();
   try {
@@ -19,8 +34,11 @@ async function run(engine) {
     await page.route('**/*', async route => {
       const req = route.request();
       const url = new URL(req.url());
+      if (req.url() === 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit') return mockTurnstile(route);
       if (req.method() === 'POST') {
         const body = new URLSearchParams(req.postData());
+        assert.equal(body.get('cf-turnstile-response'), 'offline-join-' + url.pathname.slice(1));
+        assert.equal(body.get('consent'), 'yes');
         posts.push([url.origin + url.pathname, url.search, body.get('EMAIL'), body.get('email_address_check'), body.get('ORGANISATION')]);
         if (mode === 'block') return route.abort('blockedbyclient');
         if (mode === 'bad-response') {
@@ -58,7 +76,7 @@ async function run(engine) {
     assert.equal(await page.locator('.pick a:visible').count(), slugs.length);
     for (const slug of slugs) {
       const here = origin + '/' + slug + '/';
-      const action = regions[slug].formAction || 'https://nzgrants-signup.nakiwreckremoval.workers.dev/' + slug;
+      const action = 'https://nzgrants-signup.nakiwreckremoval.workers.dev/' + slug;
       const email = 'reader@example.invalid';
       const expected = [action, '?isAjax=1', email, '', 'Local club'];
       const button = page.locator('#signup button');

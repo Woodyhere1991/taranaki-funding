@@ -4,6 +4,21 @@ const http = require('node:http');
 const path = require('node:path');
 const { chromium, webkit } = require('playwright');
 const root = path.resolve(__dirname, '..');
+// Stand-in only in these offline Playwright contexts. Never load an external service.
+function mockTurnstile(route) {
+  return route.fulfill({contentType:'application/javascript', body:`
+    window.turnstile = {
+      ready(fn) { fn() }, remove() {},
+      render(el, opts) {
+        if (!opts.sitekey || opts['response-field'] !== false ||
+          opts.action !== 'join-' + location.pathname.split('/')[1]) throw Error('Wrong verification settings');
+        setTimeout(() => opts.callback('offline-'+opts.action), 5);
+        return 'fixture';
+      }
+    };
+  `});
+}
+
 
 (async () => {
   const server = http.createServer(async (req, res) => {
@@ -57,13 +72,10 @@ const root = path.resolve(__dirname, '..');
   const regions = Object.keys(editions).filter(slug => regionPages[slug] && regionPages[slug].live);
   const regionLabels = Object.fromEntries(regions.map(slug => [slug, editions[slug].name + ' Funding']));
   const sendDay = Object.fromEntries(regions.map(slug => [slug, editions[slug].day]));
-  const usesHelper = slug => !regionPages[slug].formAction;
-  const SIBFORMS = /^https:\/\/37afba3a\.sibforms\.com\/serve\//;
   const HELPER = 'https://nzgrants-signup.nakiwreckremoval.workers.dev/';
-  const isSignupPost = (url, region) => usesHelper(region) ? url.split('?')[0] === HELPER + region : SIBFORMS.test(url);
-  // Every page comes from one template, so the long sign-up scenarios run on the four Brevo-form regions
-  // and two helper regions. The lighter page checks further down run on every region.
-  const deepRegions = regions.filter(slug => !usesHelper(slug)).concat(regions.filter(usesHelper).filter((slug, i, all) => i === 0 || i === all.length - 1));
+  const isSignupPost = (url, region) => url.split('?')[0] === HELPER + region;
+  // Keep full transport coverage of the four migrated editions and two other regions.
+  const deepRegions = ['taranaki','whanganui','manawatu','horowhenua','rangitikei-ruapehu','southland'];
 
   let expectedOrganisation = null;
   let countsHandler = null;
@@ -76,6 +88,9 @@ const root = path.resolve(__dirname, '..');
     return {
       isAjax: url.searchParams.get('isAjax') === '1',
       email: body.get('EMAIL'),
+      token: body.get('cf-turnstile-response'),
+      consent: body.get('consent'),
+      region: url.pathname.slice(1),
       locale: body.get('locale'),
       honeypot: body.get('email_address_check'),
       organisation: body.has('ORGANISATION') ? body.get('ORGANISATION') : null,
@@ -88,7 +103,9 @@ const root = path.resolve(__dirname, '..');
     assert.equal(entry.locale, 'en');
     assert.equal(entry.honeypot, '');
     assert.equal(entry.organisation, expectedOrganisation);
-    const keys = ['EMAIL', 'email_address_check', 'locale'];
+    assert.equal(entry.consent, 'yes');
+    assert.equal(entry.token, 'offline-join-' + entry.region);
+    const keys = ['EMAIL', 'email_address_check', 'locale', 'consent', 'cf-turnstile-response'];
     if (expectedOrganisation !== null) keys.push('ORGANISATION');
     assert.deepEqual(entry.keys, keys.sort());
   }
@@ -130,6 +147,7 @@ const root = path.resolve(__dirname, '..');
         await context.route('**/*', async route => {
           const req = route.request();
           if (req.url().startsWith(base + '/')) return route.continue();
+          if (req.url() === 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit') return mockTurnstile(route);
           if (/^https:\/\/nzgrants-counts\.nakiwreckremoval\.workers\.dev\/?$/.test(req.url())) {
             assert.equal(req.method(), 'GET');
             const body = countsHandler ? countsHandler() : JSON.stringify({ taranaki: 34, whanganui: 29, manawatu: 23, horowhenua: 7 });
@@ -175,7 +193,7 @@ const root = path.resolve(__dirname, '..');
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
         assert.equal(await page.locator('#join-count').getAttribute('data-label'), regionLabels[region]);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261223b$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261223c$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
