@@ -12,21 +12,31 @@
     if (!heading) return null;
     const key = heading.id.split('-anywhere')[0].replace('open-all-year','open-now').replace('check-this-week','closing-this-week');
     const rows = Array.from(section.querySelectorAll('.g')).map(el => {
-      const text = simplify(el.textContent.replace(/Grant details\s*→/g, ''));
-      return { el, text, sectionKey:key };
+      const content = el.textContent.replace(/Grant details\s*→/g, '');
+      const row = { el, text:simplify(content), sectionKey:key };
+      // Preserve the original badge for saved keys. Only its displayed relative
+      // wording and search text depend on the reader's current NZ date.
+      const badge = el.querySelector('.d');
+      if (badge && !badge.childElementCount) {
+        const printed = badge.textContent;
+        const dated = printed.replace(/^(\s*(?:closes|submit by|request form by)\s+)TODAY,\s*/i,'$1');
+        if (dated !== printed) row.relative = {
+          badge, printed, dated, originalText:row.text, datedText:simplify(content.replace(printed,dated))
+        };
+      }
+      return row;
     });
     return {section,heading,key,rows};
   }).filter(Boolean);
   const allRows = sections.flatMap(s => s.rows);
   const date = document.querySelector('.h h1 + p').textContent.trim();
   const edition = date.replace(/^[a-z]+ /i,'');
-  const today = new Intl.DateTimeFormat('en-GB',{timeZone:'Pacific/Auckland',day:'numeric',month:'long',year:'numeric'}).format(new Date());
-  if (Date.parse(edition+' UTC') < Date.parse(today+' UTC')) {
-    const note = document.createElement('div');
-    note.className = 'old-edition';
-    note.textContent = 'Dates in this issue are as of '+edition+'. Check current dates with the funder.';
-    bar.before(note);
-  }
+  const issueDay = Date.parse(edition+' UTC');
+  const note = document.createElement('div');
+  note.className = 'old-edition';
+  note.textContent = 'Dates in this issue are as of '+edition+'. Check current dates with the funder.';
+  note.hidden = true;
+  bar.before(note);
   function button(id,label,parent) {
     const el = document.createElement('button');
     el.type = 'button';
@@ -396,13 +406,26 @@
   function updateFlags() {
     clearTimeout(flagTimer);
     const local = localTime(Date.now()), day = local.slice(0,10);
+    note.hidden = !(issueDay < Date.parse(day+'T00:00Z'));
+    let searchChanged = false;
     for (const row of allRows) if (row.dateFlag) {
       const date = stamp(row.due), time = cutoff(row.clock);
       const passed = date===day && time && time<=local.slice(11);
+      if (row.relative) {
+        const {badge, printed, dated, originalText, datedText} = row.relative;
+        const today = date === day && !passed;
+        const wording = today ? printed : dated;
+        if (badge.textContent !== wording) {
+          badge.textContent = wording;
+          row.text = today ? originalText : datedText;
+          searchChanged = true;
+        }
+      }
       row.dateFlag.hidden = date>=day && !passed;
       const label = passed ? 'Time passed' : 'Date passed';
       if (row.dateFlag.textContent!==label) row.dateFlag.textContent = label;
     }
+    if (searchChanged && query.value) filterRows();
     if (!document.hidden) flagTimer = setTimeout(updateFlags,60000-Date.now()%60000+40);
   }
   document.addEventListener('visibilitychange',updateFlags);
@@ -416,6 +439,9 @@
   let selected = 'all';
   function apply() {
     if (opener) hidePanel();
+    filterRows();
+  }
+  function filterRows() {
     const terms = simplify(query.value).split(' ').filter(Boolean);
     let total = 0, marked = 0;
     const filtering = terms.length || selected !== 'all';
