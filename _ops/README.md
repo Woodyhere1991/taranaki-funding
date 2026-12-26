@@ -68,6 +68,12 @@ The owner explicitly approved Monday-morning scheduling on 17 October. Final sav
 
 Still pending: actual delivery/bounce results after sending, and verification of the unsubscribe URL in a received email. The documented placeholder is present in every saved campaign; no test email was sent and no real contact was unsubscribed to exercise it. No test-signup, contact modification, confirmation-email trigger, authentication change or Grok routine restart was performed. Website tests mock every signup request. Aggregate local scheduling evidence is retained in the ignored `_qa-output` folder; subscriber details and account receipts stay out of the public site.
 
+## Offline deadline checks
+
+Run `node _ops/check-issue-dates.mjs` to check NZ send days and dated links for all 23 regions. The builder rejects invalid dates and unknown send days. Offline preparation also checks that the issue heading's weekday matches its date.
+
+With Playwright available, run `node _ops/check-deadline-rollover.cjs` to check previews, saved grants and searches across NZ midnight. The public issue keeps its printed dates and drops TODAY outside the applicable day or once the printed time passes. Both checks use synthetic grants without preparing campaigns or changing any issue files.
+
 ## Saved grants and issue corrections
 
 Keep the dated issue for every published example. The Saved view links to other dated issues in that region if this browser has saved entries. Search, saves and calendar downloads stay on the device. A correction in the same edition keeps the saved choice if the name and link match exactly one entry. Published closing times appear in the signup preview, the web edition and the calendar description. Times come from the verified register. The calendar event itself uses the reminder time chosen by the reader. An imported calendar event must be replaced manually.

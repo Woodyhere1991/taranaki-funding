@@ -1,10 +1,25 @@
 // A public, dated copy keeps email links stable when sample.html rolls over.
 const months = 'January February March April May June July August September October November December'.split(' ');
+export const FULLWD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+export const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + 'T00:00:00Z')) && new Date(s + 'T00:00:00Z').toISOString().slice(0, 10) === s;
+export const nzDate = (now = new Date()) => now.toLocaleDateString('en-CA', { timeZone:'Pacific/Auckland' });
+
+// Work in whole calendar days. An edition due today stays on today's date.
+export function nextSendDay(baseDate, dayName) {
+  if (!isDate(baseDate)) throw Error('Invalid issue date');
+  const target = FULLWD.indexOf(dayName);
+  if (target < 0) throw Error('Invalid send day: '+dayName);
+  const date = new Date(baseDate+'T00:00:00Z');
+  date.setUTCDate(date.getUTCDate() + (target - date.getUTCDay() + 7) % 7);
+  return date.toISOString().slice(0,10);
+}
 export function issueFile(html) {
-  const title = html.split('</h1>')[1]?.match(/^\s*<p[^>]*>\w+ (\d{1,2}) (\w+) (\d{4})<\/p>/);
-  if (!title || !months.includes(title[2])) throw Error('Check the issue date before publishing');
-  const iso = [title[3],String(months.indexOf(title[2])+1).padStart(2,'0'),title[1].padStart(2,'0')].join('-');
-  if (new Date(iso).toISOString().slice(0,10) !== iso) throw Error('Invalid issue date');
+  const title = html.split('</h1>')[1]?.match(/^\s*<p[^>]*>(\w+) (\d{1,2}) (\w+) (\d{4})<\/p>/);
+  if (!title || !months.includes(title[3])) throw Error('Check the issue date before publishing');
+  const [,weekday,day,month,year] = title;
+  const iso = [year,String(months.indexOf(month)+1).padStart(2,'0'),day.padStart(2,'0')].join('-');
+  if (!isDate(iso)) throw Error('Invalid issue date');
+  if (FULLWD[new Date(iso).getUTCDay()] !== weekday) throw Error('Issue weekday does not match '+iso);
   return 'issue-' + iso + '.html';
 }
 const anchor = '<img src="https://nzgrants.org/grant-hills.png"';

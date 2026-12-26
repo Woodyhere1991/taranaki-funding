@@ -1,4 +1,4 @@
-import { issueFile, datedCopy } from '../issue-finder.mjs';
+import { issueFile, datedCopy, FULLWD, isDate, nzDate, nextSendDay } from '../issue-finder.mjs';
 // Checks the national funder register and builds a draft for every edition.
 //
 //   node _ops/register/build.mjs                 check + build for today's NZ date
@@ -30,9 +30,8 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
 const checkOnly = args.includes('--check');
-const dateArg = args.includes('--date') ? args[args.indexOf('--date') + 1] : null;
-const baseDate = dateArg || new Date().toLocaleDateString('en-CA', { timeZone: 'Pacific/Auckland' });
-if (!/^\d{4}-\d{2}-\d{2}$/.test(baseDate)) throw new Error('Bad --date, use YYYY-MM-DD');
+const baseDate = args.includes('--date') ? args[args.indexOf('--date') + 1] : nzDate();
+if (!isDate(baseDate)) throw new Error('Bad --date, use YYYY-MM-DD');
 // "today" is the day an issue is written for. A published issue is written for its next send day.
 let today = baseDate;
 const publish = args.includes('--publish');
@@ -69,7 +68,6 @@ for (const file of readdirSync(here).filter((f) => f.endsWith('.json') && !SKIP.
 }
 
 // ---------- check ----------
-const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s + 'T00:00:00Z')) && new Date(s + 'T00:00:00Z').toISOString().slice(0, 10) === s;
 // Match whole times, including the common NZ portal phrase "midnight (end of day)".
 // A separate time quote must be checked on its official page by recheck.mjs.
 const flatTime = (s) => String(s || '').toLowerCase().replace(/([ap])\.m\.?/g, '$1m')
@@ -183,7 +181,6 @@ function applicantDate(rec, listed) {
 const actionLabel = c => c.action === 'form' ? 'Request form by' : c.action === 'submit' ? 'Submit by' : 'Closes';
 const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const FULLWD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const FULLMON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const shortDate = (iso) => {
   const d = new Date(iso + 'T00:00:00Z');
@@ -232,21 +229,13 @@ const coverage = [];
 const outputs = [];
 const published = [];
 const notPublished = [];
-const nextSendDay = (dayName) => {
-  const want = FULLWD.indexOf(dayName);
-  for (let i = 0; i < 7; i++) {
-    const iso = new Date(toMs(baseDate) + i * DAY).toISOString().slice(0, 10);
-    if (new Date(iso + 'T00:00:00Z').getUTCDay() === want) return iso;
-  }
-  return baseDate;
-};
 for (const tip of tips) if (/[–—]/.test(tip)) problems.push({ level: 'error', file: 'tips.json', id: '(tip)', msg: 'Has an en or em dash: ' + tip.slice(0, 60) });
 
 for (const [slug, edition] of Object.entries(editions)) {
   const districts = edition.districts;
   const page = pages[slug] || {};
   const publishThis = publish && page.live && page.issue === 'register' && (!only || only.includes(slug));
-  today = publishThis ? nextSendDay(edition.day) : baseDate;
+  today = publishThis ? nextSendDay(baseDate, edition.day) : baseDate;
   const mine = records.filter((r) => Array.isArray(r.areas) && r.areas.some((a) => a === 'NZ' || districts.includes(a)));
   // leave_out: a fund readers cannot simply apply to (by invitation only, or a loan) is kept in the register but never listed.
   const usable = mine.filter((r) => r.confidence !== 'unverified' && !r.leave_out && r.schedule && KINDS.has(r.schedule.kind));
