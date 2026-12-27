@@ -1,20 +1,20 @@
 [
   {
-    "title": "The Trusts Community Foundation",
-    "closes": "Fri 1 Jan 2027",
-    "url": "https://ttcfltd.org.nz/how-to-apply/funding-rounds/",
-    "closes_iso": "2027-01-01"
-  },
-  {
     "title": "Pub Charity",
-    "closes": "5pm Tue 5 Jan 2027",
+    "closes": "5pm Tue 5 Jan",
     "url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
     "closes_iso": "2027-01-05"
   },
   {
     "title": "ILT Foundation",
-    "closes": "Wed 13 Jan 2027",
+    "closes": "Wed 13 Jan",
     "url": "https://www.iltfoundation.org.nz/funding/",
     "closes_iso": "2027-01-13"
+  },
+  {
+    "title": "TAB New Zealand",
+    "closes": "Fri 15 Jan",
+    "url": "https://www.bobby.org.nz/funding-hub",
+    "closes_iso": "2027-01-15"
   }
 ]

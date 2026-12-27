@@ -1,5 +1,11 @@
 [
   {
+    "title": "Mainland Foundation",
+    "closes": "4pm Sun 3 Jan 2027",
+    "url": "https://mainlandfoundation.co.nz/grant-funding/deadlines/",
+    "closes_iso": "2027-01-03"
+  },
+  {
     "title": "Pub Charity",
     "closes": "5pm Tue 5 Jan 2027",
     "url": "https://www.pubcharitylimited.org.nz/grants/deadlines",
@@ -10,11 +16,5 @@
     "closes": "Mon 1 Feb 2027",
     "url": "https://www.nzcat.org.nz/",
     "closes_iso": "2027-02-01"
-  },
-  {
-    "title": "Lottery Fund, National Committee",
-    "closes": "Tue 2 Feb 2027",
-    "url": "https://www.communitymatters.govt.nz/important-dia-funding-dates",
-    "closes_iso": "2027-02-02"
   }
 ]
