@@ -249,3 +249,16 @@ details p { max-width:760px; margin-top:12px }
  .pick a {gap:9px;padding-right:28px}
  .pick a img {width:54px;height:60px}
 }
+
+/* The pilot is separate from newsletter sign-up and confirmation. */
+.draft-link { background:#fff1ca; border-bottom:1px solid #eedbac }
+.draft-link a { padding-block:16px; display:flex; gap:5px 18px; flex-wrap:wrap; align-items:center; color:var(--ink); text-decoration:none }
+.draft-link b { font:700 22px/1.2 Georgia,serif; letter-spacing:-.025em }
+.draft-link strong { margin-left:auto; text-decoration:underline; text-underline-offset:4px }
+.draft-link a:hover strong { color:#91360f }
+.draft-link a:focus-visible { outline-offset:-2px }
+@media(max-width:960px) {
+ .draft-link a { flex-direction:column; align-items:flex-start; font-size:15px }
+ .draft-link strong { margin:3px 0 0 }
+ .draft-link b { font-size:21px }
+}

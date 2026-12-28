@@ -20,6 +20,9 @@ const HELPER = 'https://nzgrants-signup.nakiwreckremoval.workers.dev/';
 const { regions } = JSON.parse(readFileSync(join(ops, 'regions.json'), 'utf8'));
 const live = Object.entries(regions).filter(([, r]) => r.live);
 const problems = [];
+const localPilot = readFileSync(join(ops, '..', 'draft-pilot', 'index.html'), 'utf8');
+const pilotOpen = localPilot.includes('id="enquire"');
+const pilotLink = 'href="/draft-pilot/"';
 
 async function get(url) {
   for (let attempt = 1; attempt <= 3; attempt++) {
@@ -52,6 +55,7 @@ async function region([slug, r]) {
   }
   if (html && !html.includes('href="/support/"')) problems.push('/' + slug + '/ has no reader support link');
   if (html && !html.includes(`action="${wanted}"`)) problems.push(`/${slug}/ sign-up form does not post to ${wanted}`);
+  if (html && html.includes(pilotLink) !== pilotOpen) problems.push(slug + ' has stale pilot information');
   await Promise.all([page(`/${slug}/sample.html`), page(`/${slug}/thank-you.html`), page(`/${slug}/confirmed.html`)]);
 }
 
@@ -64,6 +68,9 @@ const localSupport = readFileSync(join(ops, '..', 'support', 'index.html'), 'utf
 const clean = s => s.replace(/\r/g, '').trim();
 if (support && clean(support) !== clean(localSupport)) problems.push('/support/ differs from the reviewed local version');
 await page('/advertising/', 'href="/support/"');
+const pilot = await page('/draft-pilot/');
+if (pilot && clean(pilot) !== clean(localPilot)) problems.push('Drafting pilot differs from local release');
+if (home && home.includes(pilotLink) !== pilotOpen) problems.push('Stale homepage pilot information');
 for (const [slug] of live) if (home && !home.includes(`href="/${slug}/"`)) problems.push(`front page has no link to /${slug}/`);
 
 const hidden = await get(SITE + '/_ops/regions.json');
@@ -99,4 +106,4 @@ if (problems.length) {
   console.log(`LIVE SITE: ${problems.length} problem(s)\n- ` + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`OK: live site healthy. ${live.length} regions, ${live.length * 4 + 3} pages checked, sign-up helper and counts healthy for ${needHelper.length} regions.`);
+console.log(`OK: live site healthy. ${live.length} regions, ${live.length * 4 + 4} pages checked, sign-up helper and counts healthy for ${needHelper.length} regions.`);

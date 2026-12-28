@@ -1,0 +1,38 @@
+.lead { background:radial-gradient(ellipse at 78% 10%,#216c52,transparent 62%),#073c34; overflow:hidden }
+.lead .wrap,.enquiry { display:grid; grid-template-columns:1fr 47%; align-items:center; gap:6%; padding-block:clamp(42px,5vw,68px) }
+.lead h1 { font-size:clamp(42px,5.15vw,68px); line-height:1.055 }
+.picture { position:relative; transform:rotate(2.5deg); padding:9px; background:var(--paper); box-shadow:0 12px 25px #03292085 }
+.picture img { display:block; width:100%; height:auto }
+.picture:before { content:""; position:absolute; top:-9px; left:37%; width:26%; height:27px; background:#ffe499d9; transform:rotate(-6deg) }
+.enquiry { scroll-margin:10px; font-size:17px }
+.enquiry:focus { outline:none }
+.how > p,.next p,.letter p { margin-top:14px }
+.how ol { padding:0; list-style:none; counter-reset:step; margin:22px 0 }
+.how li { counter-increment:step; position:relative; padding:6px 0 6px 40px }
+.how li:before { content:counter(step); position:absolute; left:0; top:5px; width:28px; height:28px; line-height:28px; font-weight:bold; text-align:center; border-radius:50%; background:#ffdf92 }
+.caution { border-left:3px solid #d97931; padding-left:15px; font-size:16px }
+.letter { background:white; border:1px solid var(--line); border-radius:18px; padding:clamp(24px,3vw,40px); box-shadow:0 10px 32px #103f3512 }
+.letter h3,.steps h3 { font:700 23px/1.22 Georgia,serif; letter-spacing:-.025em; text-transform:none; color:var(--ink) }
+.compose { display:inline-flex; align-items:center; justify-content:center; gap:12px; background:#13563f; color:white; padding:13px 23px; margin:22px 0 1px; border-radius:32px; font-weight:bold; text-decoration:none }
+.compose:hover { background:#073c34; color:white }
+.next { padding:40px 0 12px; border-top:1px solid var(--line) }
+.steps { display:grid; grid-template-columns:repeat(3,1fr); gap:5%; margin:28px 0 34px }
+.steps p { margin-top:9px }
+.next details { border-top:1px solid var(--line) }
+@media(max-width:760px) {
+ .lead .wrap,.enquiry,.steps { grid-template-columns:100%; gap:26px }
+ .lead .wrap { padding:26px 0 30px }
+ .picture { width:94%; max-width:410px; margin:0 auto; padding:6px; transform:rotate(1.5deg) }
+ .picture img { aspect-ratio:2.3; object-fit:cover; object-position:center 36% }
+ .picture:before { height:19px; top:-6px }
+ .lead h1 { font-size:clamp(36px,9.7vw,54px) }
+ .enquiry,.next { max-width:570px; padding-top:30px }
+ .lead .actions { margin-top:20px }
+ .compose { width:100%; padding:13px 10px }
+ .steps { margin:24px 0 }
+}
+@media(max-width:380px) {
+ .letter { padding:18px }
+ .enquiry { font-size:16px }
+}
+.next .backers { margin:0; padding:20px 0; border-top:1px solid var(--line); color:#415f50 }

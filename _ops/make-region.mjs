@@ -28,7 +28,11 @@ const NUMBER = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', '
 
 const live = Object.keys(editions).filter((slug) => pages[slug] && pages[slug].live);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Set to false and rebuild when the five places fill. Keep the old URL useful.
+const pilotOpen = true;
+const pilotLink = '<aside class="draft-link" aria-label="Grant writing pilot"><a class="wrap" href="/draft-pilot/"><b>Need help writing a grant application?</b> <span>Free first drafts for five community groups.</span> <strong>See how it works <span aria-hidden="true">→</span></strong></a></aside>';
 const fill = (template, facts) => read(join(ops, 'templates', template)).replace(/\{\{(\w+)\}\}/g, (whole, key) => {
+  if (key === 'pilotLink') return pilotOpen ? pilotLink : '';
   if (key === 'masthead') return read(join(ops, 'templates', 'masthead.html')).trim();
   if (!(key in facts)) throw new Error(`Template ${template} asks for {{${key}}}, which is not a known fact`);
   return facts[key];
@@ -83,10 +87,29 @@ function home(liveList) {
   return fill('home.html', { regionCount:String(liveList.length), northList: list(order.north), southList: list(order.south), editionCount: count, editionCountCap: count.charAt(0).toUpperCase() + count.slice(1) });
 }
 
+function draftPilot() {
+  const body = [
+    'Kia ora,', '', 'Our group is interested in the free drafting pilot.', '',
+    'District and type of group', '', 'Project in a sentence', '', 'Amount needed (NZD)', '',
+    'Public grant link and closing date, if known', '', 'I understand this is an enquiry only.'
+  ].join('\r\n');
+  const pilotMail = 'mailto:nzfundinglist@gmail.com?subject=Draft%20pilot&amp;body=' + encodeURIComponent(body);
+  return fill('draft-pilot.html', pilotOpen ? {
+    description: 'Tell us what your group needs. We’ll help turn your project into an editable grant application and a checklist of evidence to include.',
+    action: '<a class="go" href="#enquire">Ask about a place <span aria-hidden="true">↓</span></a>',
+    invitation: fill('draft-invitation.html', { pilotMail }).trim()
+  } : {
+    description: 'The five-place pilot is closed to new enquiries. You can still find grants in your region for free.',
+    action: '<a class="go" href="/#regions">Find my region <span aria-hidden="true">→</span></a>',
+    invitation: ''
+  });
+}
+
 function sitemap(liveList) {
   return ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', '  <url><loc>https://nzgrants.org/</loc></url>',
     '  <url><loc>https://nzgrants.org/support/</loc></url>',
     '  <url><loc>https://nzgrants.org/advertising/</loc></url>',
+    ...(pilotOpen ? ['  <url><loc>https://nzgrants.org/draft-pilot/</loc></url>'] : []),
     ...liveList.map((s) => `  <url><loc>https://nzgrants.org/${s}/</loc></url>`),
     ...liveList.map((s) => `  <url><loc>https://nzgrants.org/${s}/sample.html</loc></url>`),
     '</urlset>', ''].join('\n');
@@ -110,6 +133,7 @@ function everything(liveList) {
     for (const page of PAGES) files[`${slug}/${page}`] = made[page];
   }
   files['index.html'] = home(liveList);
+  files['draft-pilot/index.html'] = draftPilot();
   files['sitemap.xml'] = sitemap(liveList);
   files['share/index.html'] = share(liveList, read(join(root, 'share', 'index.html')));
   return files;
