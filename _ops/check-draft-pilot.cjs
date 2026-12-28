@@ -44,6 +44,8 @@ async function verify(url) {
   const support = await verify('/support/');
   const policy = await verify('/advertising/');
   assert.doesNotMatch(html + support + policy, /grok|\bxai\b/i);
+  assert.ok(support.includes('intelligent tools'));
+  if (open) assert.ok(html.includes('We use intelligent tools'));
   assert.ok(policy.includes('href="/support/#community-admin"'));
   if (open) assert.match(html,/free whether or not you get the grant/i);
   if (open) assert.ok(html.includes('href="/support/#community-admin"'));
@@ -103,7 +105,7 @@ async function verify(url) {
         const manual = p.locator('.letter .small a');
         assert.equal(await manual.innerText(),mail.pathname);
         assert.equal(await manual.getAttribute('href'),'mailto:'+mail.pathname+'?subject=Draft%20pilot');
-        assert.match(await p.locator('#enquire').innerText(),/permission before using AI/);
+        assert.match(await p.locator('#enquire').innerText(),/permission before using them to draft/);
         assert.match(await p.locator('.steps').innerText(),/A person checks/);
         await p.locator('.next summary').click();
         assert.ok(await p.locator('.next details p').first().isVisible());
