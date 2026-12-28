@@ -50,13 +50,10 @@ async function verify(url) {
   if (open) assert.match(html,/free whether or not you get the grant/i);
   if (open) assert.ok(html.includes('href="/support/#community-admin"'));
   assert.ok(support.includes('id="community-admin"') && support.includes('No automatic renewal'));
-  assert.equal((support.match(/buy\.stripe\.com/g)||[]).length,1);
-  const sponsor = new URL(support.match(/class="sponsor-ask" href="([^"]+)"/)[1].replaceAll('&amp;', '&'));
-  assert.equal(sponsor.protocol, 'mailto:');
-  assert.equal(sponsor.pathname,'nzfundinglist@gmail.com');
-  assert.deepEqual([...sponsor.searchParams.keys()], ['subject','body']);
-  assert.equal(sponsor.searchParams.get('subject'),'Community admin sponsorship');
-  assert.match(sponsor.searchParams.get('body'),/NZ\$100/);
+  assert.equal((support.match(/buy\.stripe\.com/g)||[]).length, 2);
+  const sponsor = new URL(support.match(/class="sponsor-ask" href="([^"]+)"/)[1]);
+  assert.equal(sponsor.href,'https://buy.stripe.com/28E8wP1J1bAp7JVe2ugEg08');
+  assert.doesNotMatch(support, /Ask about sponsoring|agree terms before any payment/);
   await verify('/support/community.css');
   console.log((live?'Live':'Local') + ' invitation ' + (open?'open':'closed') + ', home and ' + slugs.length + ' regions checked');
   for(const engine of [chromium,webkit]) {
@@ -114,7 +111,7 @@ async function verify(url) {
         await p.locator('.backers a').click();
         await p.waitForURL(site+'/support/#community-admin');
         assert.ok(await p.locator('#community-admin').isVisible());
-        assert.equal(await p.locator('#community-admin a[href*="stripe"]').count(), 0);
+        assert.equal(await p.locator('#community-admin a[href*="stripe"]').count(), 1);
         assert.equal(await p.locator('.sponsor-ask').getAttribute('href'), sponsor.href);
         await p.locator('#community-admin a[href="/draft-pilot/"]').click();
         await p.waitForURL(site+'/draft-pilot/');

@@ -15,24 +15,20 @@ assert.equal(new Set(regions).size, 23);
 assert.equal((read('sitemap.xml').match(/nzgrants\.org\/support\//g)||[]).length, 1);
 assert.equal((read('sitemap.xml').match(/nzgrants\.org\/advertising\//g)||[]).length, 1);
 assert.doesNotMatch(support, /test_|sk_live|pk_live|\{\{|<form\b|<iframe\b|<input\b|<script(?! src="\/support\/share\.js)/i);
-assert.ok(payment.length < 2);
-if (payment.length) {
-  assert.match(payment[0], /^https:\/\/buy\.stripe\.com\/[a-zA-Z0-9]{10,120}$/);
-  // A syntactically valid but unrelated merchant link must also fail this check.
-  assert.equal(payment[0], 'https://buy.stripe.com/6oU5kDfzR47Xc0b3nQgEg07');
-  assert.match(support, /one-off tip/i);
-  assert.match(support, /NZ\$1 to NZ\$500 on Stripe/);
-  assert.match(support, /NZ\$10 suggestion/);
-  assert.match(support, /Woody’s Apps/);
-  assert.match(support, /WOODYS APPS/);
-  assert.match(support, /No subscription/);
-  assert.match(support, /don’t issue charitable donation receipts/);
-  assert.match(support, /Never email card details/);
-  assert.doesNotMatch(support, /aren’t open yet/);
-} else {
-  assert.match(support, /Online tips aren’t open yet/);
-  assert.match(support, /mailto:nzfundinglist@gmail\.com\?subject=Helping/);
-}
+// Pin both public payment destinations separately. Never treat a tip as sponsorship.
+const tipLink = 'https://buy.stripe.com/6oU5kDfzR47Xc0b3nQgEg07';
+const sponsorLink = 'https://buy.stripe.com/28E8wP1J1bAp7JVe2ugEg08';
+assert.deepEqual(payment, [tipLink, sponsorLink]);
+assert.notEqual(tipLink, sponsorLink);
+assert.match(support, /one-off tip/i);
+assert.match(support, /NZ\$1 to NZ\$500 on Stripe/);
+assert.match(support, /NZ\$10 suggestion/);
+assert.match(support, /Woody’s Apps/);
+assert.match(support, /WOODYS APPS/);
+assert.match(support, /No subscription/);
+assert.match(support, /don’t issue charitable donation receipts/);
+assert.match(support, /Never email card details/);
+assert.doesNotMatch(support, /aren’t open yet|Ask about sponsoring|agree terms before any payment/i);
 for (const page of ['index.html','advertising/index.html', ...regions.map(s=>s+'/index.html')]) {
   assert.equal((read(page).match(/href="\/support\/"/g)||[]).length, page.startsWith('advertising/')?2:1, page);
 }
@@ -114,12 +110,29 @@ const testing = process.env.PREVIEW_SUPPORT;
       assert.match(mails[2],/Who could use/);
       const url=origin+'/#regions';
       const click=key=>page.locator('[data-'+key+']').click();
-      assert.equal(await page.locator('.cta').getAttribute('href').then(h=>h.split('?')[0]), payment[0]||'mailto:nzfundinglist@gmail.com');
-      if (payment.length) {
-        assert.equal(await page.locator('a.cta').getAttribute('rel'), 'noreferrer');
-        assert.equal(await page.locator('a.cta').getAttribute('aria-describedby'), 'tip-info');
-        assert.equal(await page.locator('#tip-info').isVisible(), true);
-      }
+      assert.equal(await page.locator('a.cta').getAttribute('href'), tipLink);
+      assert.equal(await page.locator('a.cta').getAttribute('rel'), 'noreferrer');
+      assert.equal(await page.locator('a.cta').getAttribute('aria-describedby'), 'tip-info');
+      assert.equal(await page.locator('#tip-info').isVisible(), true);
+      await page.locator('.business-link a').click();
+      await page.waitForURL('**/support/?reader=test#community-admin');
+      const sponsor = page.locator('#community-admin .sponsor-ask');
+      assert.equal(await sponsor.getAttribute('href'), sponsorLink);
+      assert.equal(await sponsor.getAttribute('rel'), 'noreferrer');
+      assert.equal(await sponsor.getAttribute('aria-describedby'), 'sponsor-terms');
+      assert.match(await sponsor.innerText(), /Sponsor NZ\$100/);
+      assert.match(await page.locator('#sponsor-terms').innerText(), /No GST added\. No automatic renewal\./);
+      assert.match(await page.locator('.time-goal').innerText(), /target is five volunteer hours saved/);
+      assert.match(await page.locator('.sponsor-help').getAttribute('href'),/^mailto:nzfundinglist@gmail\.com\?subject=Community%20admin%20sponsorship$/);
+      // Click the actual button with a local, network-free intercept. No transaction or form.
+      const navigations = [];
+      await page.route('https://buy.stripe.com/**', route => {
+        navigations.push([route.request().method(), route.request().url(), route.request().headers().referer]);
+        return route.fulfill({status:204});
+      });
+      await sponsor.click();
+      assert.deepEqual(navigations,[['GET',sponsorLink,undefined]]);
+      assert.equal(await page.locator('a.cta').getAttribute('href'), tipLink);
       await click('copy');
       assert.equal(await page.evaluate(()=>window.copied),url);
       assert.match(await page.locator('#status').textContent(),/copied/);
