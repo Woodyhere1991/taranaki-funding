@@ -25,13 +25,6 @@
 .choice button {width:auto; margin:0; padding:9px 18px; font-size:16px; min-height:44px; border-radius:24px}
 .choice button+button:not(:hover) {background:#dcece2; color:#104031}
 .quiet:not(:empty){font-size:14px; padding:6px 0; font-weight:600}
-.letter {display:grid; grid-template-columns: .8fr 1.4fr; gap:36px; border-radius:18px; padding:clamp(25px,4.2vw,58px); background:linear-gradient(123deg,#fff1c8,#f5f4dd 55%,#e1f1e6); border:1px solid #dedfbd}
-.letter h2 {font-size:clamp(33px,3.4vw,46px); line-height:1.08}
-.message {font-size:17px; color:#183e33; text-wrap:pretty}
-.message p+p,.message details {margin-top:14px}
-.message details { border-block:1px solid #a2b9a5; padding:14px 0; font-size:16px}
-.message .ask {font-weight:650; margin:18px 0 4px}
-.message .next { display:inline-block; padding:8px 0 }
 .trust {text-align:center; font-size:16px; padding:42px 0}
 .trust p {max-width:68ch; margin:auto}
 .trust p+p {margin-top:10px}
@@ -52,35 +45,29 @@
 @media(max-width:990px){
  .flight {grid-template-columns:1fr 1fr}
  .word p:not(.lead,.terms,.kicker) {font-size:16px}
- .letter {grid-template-columns:.8fr 1.25fr; gap:24px}
 }
 @media(max-width:800px){
- .flight,.letter,.ways {grid-template-columns:1fr}
- .flight,.helping,.trust,.letter {max-width:610px}
+ .flight,.ways {grid-template-columns:1fr}
+ .flight,.helping,.trust {max-width:610px}
  .flight {padding-block:32px; gap:28px}
  .flight h1 {font-size:clamp(37px,8vw,54px)}
- .flight h1 br,.letter br {display:none}
+ .flight h1 br {display:none}
  .flight picture {transform:rotate(.8deg)}
  .word p.terms { max-width:none }
  .spread {margin-bottom:16px}
  .ways {gap:18px}
  .ways article {padding-top:17px}
  .ways p:not(.quiet) {padding-bottom:6px}
- .letter {gap:16px}
- .letter .kicker {margin-bottom:10px}
  .trust {padding:30px 0}
 }
 @media(max-width:390px){
  .cta {font-size:15px; gap:7px; padding:13px 15px}
- .letter {padding:22px 18px}
- .message {font-size:16px}
- .letter .kicker {font-size:12px}
 }
 @media print {
- .rise,.letter,.rise em,.rise .kicker,.word p.terms {background:white; color:var(--ink)}
+ .rise,.rise em,.rise .kicker,.word p.terms {background:white; color:var(--ink)}
  .choice button {display:none}
  [data-public][hidden] {display:block !important}
- .rise,.ways article,.letter,.card {break-inside:avoid}
+ .rise,.ways article,.card {break-inside:avoid}
 }
 
 .business-link a { color:#ffdf89; font-weight:650; display:inline-block; padding:5px 0 }
