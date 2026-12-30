@@ -98,12 +98,14 @@ async function verify(url) {
         assert.equal(mail.pathname,'nzfundinglist@gmail.com');
         assert.deepEqual([...mail.searchParams.keys()],['subject','body']);
         assert.equal(mail.searchParams.get('subject'),'Draft pilot');
-        assert.match(mail.searchParams.get('body'),/District.*group[\s\S]*Project[\s\S]*Amount[\s\S]*Public grant link/);
+        assert.match(mail.searchParams.get('body'),/District.*group[\s\S]*Project[\s\S]*Rough cost.*if known[\s\S]*Public grant link/);
         const manual = p.locator('.letter .small a');
         assert.equal(await manual.innerText(),mail.pathname);
         assert.equal(await manual.getAttribute('href'),'mailto:'+mail.pathname+'?subject=Draft%20pilot');
-        assert.match(await p.locator('#enquire').innerText(),/permission before using them to draft/);
-        assert.match(await p.locator('.steps').innerText(),/A person checks/);
+        assert.match(await p.locator('#enquire').innerText(),/intelligent tools to manage enquiries and prepare every draft/);
+        assert.match(await p.locator('#enquire').innerText(),/approve a short summary before we start writing/);
+        assert.match(await p.locator('.steps').innerText(),/Woody reviews the facts/);
+        assert.doesNotMatch(await p.locator('body').innerText(),/manual draft|without (?:any |using )?intelligent tools|draft by hand/i);
         await p.locator('.next summary').click();
         assert.ok(await p.locator('.next details p').first().isVisible());
       }

@@ -90,12 +90,12 @@ function home(liveList) {
 function draftPilot() {
   const body = [
     'Kia ora,', '', 'Our group is interested in the free drafting pilot.', '',
-    'District and type of group', '', 'Project in a sentence', '', 'Amount needed (NZD)', '',
-    'Public grant link and closing date, if known', '', 'I understand this is an enquiry only.'
+    'District and type of group', '', 'Project to start with', '', 'Rough cost (NZD), if known', '',
+    'Public grant link and closing date, if known'
   ].join('\r\n');
   const pilotMail = 'mailto:nzfundinglist@gmail.com?subject=Draft%20pilot&amp;body=' + encodeURIComponent(body);
   return fill('draft-pilot.html', pilotOpen ? {
-    description: 'Tell us what your group needs. We’ll help turn your project into an editable grant application and a checklist of evidence to include.',
+    description: 'Tell us what you need. We’ll help find a grant, write a draft and give you a short checklist. Your group decides whether to apply.',
     action: '<a class="go" href="#enquire">Ask about a place <span aria-hidden="true">↓</span></a>',
     invitation: fill('draft-invitation.html', { pilotMail }).trim()
   } : {
