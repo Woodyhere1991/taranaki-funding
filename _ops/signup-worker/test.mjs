@@ -279,5 +279,39 @@ await test('each region checks its own action then sends to exactly its own list
   assert.equal(verifications.length,23);
 });
 
+await test('common domain slips stop before verification or delivery and require an explicit choice', async () => {
+  const typo = 'Fictional+committee@Gmail.ORG';
+  for (const [path, checked] of [['/kapiti', ''], ['/kapiti?isAjax=1','gmail.com'], ['/kapiti?isAjax=1', 'gmail.con']]) {
+    const reply=await post(path,{...good,EMAIL:typo,checked_domain:checked});
+    assert.equal(reply.status,400);
+    const message=await reply.text();
+    assert.match(message, /Did you mean @gmail.com/);
+    assert(!message.includes('Fictional'));
+  }
+  const fields=new URLSearchParams({...good,EMAIL:typo,checked_domain:'gmail.org'});
+  fields.append('checked_domain','gmail.org');
+  assert.equal((await post('/kapiti', fields)).status,400);
+  assert.equal(calls.length,0);
+  assert.equal(verifications.length,0);
+  const accepted=await post('/kapiti?isAjax=1',{...good,EMAIL:typo,checked_domain:'gmail.org'});
+  assert.equal(accepted.status,200);
+  assert.equal(calls.length,1);
+  assert.equal(verifications.length,1);
+  assert.equal(calls[0].body.email,typo);
+  assert(!JSON.stringify(calls[0].body).includes('checked_domain'));
+});
+await test('confirmed spelling is still subject to consent and spam checks',async()=>{
+  const q={...good,EMAIL:'not-a-user@gmial.com',checked_domain:'gmial.com'};
+  assert.equal((await post('/kapiti',{...q,consent:''})).status,400);
+  assert.equal((await post('/kapiti',{...q,'cf-turnstile-response':''})).status,403);
+  assert.equal(calls.length,0);
+  for (const domain of ['gmail.com','club.gmail.org','example.org.nz','outlook.com']) {
+    const address='test+'+domain.split('.')[0]+'@'+domain;
+    const res=await post('/kapiti?isAjax=1',{...good,EMAIL:address});
+    assert.equal(res.status,200);
+    assert.equal(calls.at(-1).body.email,address);
+  }
+});
+
 globalThis.fetch = realFetch;
 console.log(process.exitCode ? '\nSOME TESTS FAILED' : `\nPASS: ${passed} sign-up helper tests. Brevo was pretend, no email was sent.`);

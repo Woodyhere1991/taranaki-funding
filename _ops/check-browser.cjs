@@ -195,7 +195,7 @@ function mockTurnstile(route) {
         assert.equal((await page.locator('#signup').getAttribute('method')).toLowerCase(), 'post');
         assert.ok(isSignupPost(await page.locator('#signup').getAttribute('action'), region));
         assert.equal(await page.locator('#join-count').getAttribute('data-label'), regionLabels[region]);
-        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261223d$/);
+        assert.match(await page.locator('script[src*="signup.js"]').getAttribute('src'), /signup\.js\?v=20261230a$/);
         const names = await page.locator('#signup [name]').evaluateAll(els => els.map(el => el.getAttribute('name')).sort());
         assert.deepEqual(names, ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale']);
         assert.equal(await page.locator('label[for="organisation"]').innerText(), 'Your group or organisation (optional)');
@@ -393,8 +393,8 @@ function mockTurnstile(route) {
     for (const region of regions) {
       await page.goto(`${base}/${region}/thank-you.html`);
       assert.match(await page.locator('h1').innerText(), /check your email/i);
-      assert.equal(await page.getByRole('link', {name:'check your address and retry'}).getAttribute('href'), '/' + region + '/');
-      assert.ok((await page.locator('body').innerText()).includes(`After you confirm, your first ${sendDay[region]} email is on its way`));
+      assert.equal(await page.getByRole('link', {name:'check your address and try again'}).getAttribute('href'), '/' + region + '/#signup');
+      assert.ok((await page.locator('body').innerText()).includes(`Your weekly emails start after you confirm. Look out for them on ${sendDay[region]}.`));
       assert.doesNotMatch(await page.locator('body').innerText(), /Once you have confirmed your subscription/);
       await page.goto(`${base}/${region}/confirmed.html`);
       assert.equal(await page.locator('h1').innerText(), "You're in!");

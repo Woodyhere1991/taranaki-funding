@@ -18,6 +18,15 @@ const BREVO_DOI = 'https://api.brevo.com/v3/contacts/doubleOptinConfirmation';
 const HELP = 'nzfundinglist@gmail.com';
 const EMAIL_SHAPE = /^[^\s@<>()[\]\\,;:"]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+$/;
 
+// A newer page presents both spellings before requesting a challenge. Refuse
+// an unreviewed likely typo from a cached page too. Never rewrite a mailbox.
+const LIKELY_DOMAINS = {
+  'gmail.org': 'gmail.com', 'gmail.con': 'gmail.com', 'gmail.cmo': 'gmail.com',
+  'gamil.com': 'gmail.com', 'gmial.com': 'gmail.com', 'gmai.com': 'gmail.com',
+  'gmal.com': 'gmail.com', 'gmail.cm': 'gmail.com', 'gmaill.com': 'gmail.com',
+  'hotmail.con': 'hotmail.com', 'outlook.con': 'outlook.com', 'yahoo.con': 'yahoo.com'
+};
+
 const TEXT = {
   verify: 'We could not verify this signup. Refresh the page and try again, or email us for help.',
   unavailable: 'The spam check is temporarily unavailable. Please try again in a minute, or email us for help.',
@@ -98,7 +107,7 @@ async function readFields(request) {
       text += decoder.decode(value, { stream: true });
     }
     const form = new URLSearchParams(text + decoder.decode());
-    for (const name of ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale', 'consent', 'cf-turnstile-response']) {
+    for (const name of ['EMAIL', 'ORGANISATION', 'email_address_check', 'locale', 'consent', 'cf-turnstile-response', 'checked_domain']) {
       if (form.getAll(name).length > 1) return null;
     }
     return form;
@@ -173,6 +182,12 @@ async function signUp(request, env, slug, wantsJson, regions) {
       !EMAIL_SHAPE.test(email) || local.length > 64 || local.startsWith('.') || local.endsWith('.') ||
       local.includes('..') || domain.split('.').some(s => s.length > 63 || s.startsWith('-') || s.endsWith('-'))) {
     return answer(400, false, TEXT.email, 'EMAIL');
+  }
+  const typed = domain.toLowerCase();
+  if (Object.hasOwn(LIKELY_DOMAINS, typed) && field('checked_domain') !== typed) {
+    return answer(400, false,
+      `Did you mean @${LIKELY_DOMAINS[typed]}? Check your email address. Refresh this page to keep the spelling you entered.`,
+      'EMAIL');
   }
   const organisation = field('ORGANISATION').replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120);
   if (!env.BREVO_API_KEY) return answer(503, false, TEXT.closed);

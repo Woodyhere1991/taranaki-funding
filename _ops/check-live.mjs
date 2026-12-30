@@ -50,7 +50,7 @@ async function region([slug, r]) {
   const html = await page(`/${slug}/`);
   if (html && (!html.includes('id="signup-check"') || !html.includes('data-region="'+slug+'"') ||
       !html.includes('data-sitekey="0x4AAAAAAG9gg1lBZCG0x4v2"') ||
-      !html.includes('/signup.js?v=20261223d') || html.includes('.sibforms.com/serve/'))) {
+      !html.includes('/signup.js?v=20261230a') || html.includes('.sibforms.com/serve/'))) {
     problems.push('/' + slug + '/ has stale or missing signup protection');
   }
   if (html && !html.includes('href="/support/"')) problems.push('/' + slug + '/ has no reader support link');
@@ -76,7 +76,7 @@ for (const [slug] of live) if (home && !home.includes(`href="/${slug}/"`)) probl
 const hidden = await get(SITE + '/_ops/regions.json');
 if (hidden.status === 200) problems.push('/_ops/regions.json is public on the website. The _ops folder must never be published.');
 
-await page('/signup.js?v=20261223d', 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit');
+await page('/signup.js?v=20261230a', 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit');
 const needHelper = live.map(([slug]) => slug);
 if (needHelper.length) {
   const health = await get(HELPER + 'health');

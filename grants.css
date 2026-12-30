@@ -49,6 +49,12 @@ form { position:relative }
 .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden }
 form label { display:block; font-weight:650; font-size:15px; margin-bottom:6px }
 label[for=organisation] { margin-top:15px }
+#email-review { margin-top:10px; padding:12px; border-radius:10px; background:#fff5d8; color:#44330d; font-size:16px; line-height:1.4 }
+#email-review p { margin:0 0 10px; font-weight:650; overflow-wrap:anywhere }
+#email-review div { display:flex; flex-wrap:wrap; gap:8px }
+#email-review button { flex:1 1 156px; width:auto; min-height:44px; padding:10px 8px; font-size:15px; overflow-wrap:anywhere }
+#email-keep { color:#134431; background:white; border:1px solid #648675 }
+#email-keep:hover { background:#e7f3eb }
 #email,#organisation { width:100%; padding:11px 13px; border:1px solid #82978a; border-radius:8px; background:#fff }
 .cb { display:flex; align-items:flex-start; font-size:15px; font-weight:400; gap:11px; margin:18px 0 }
 .cb input { accent-color:var(--leaf); width:22px; height:22px; flex:none; margin:1px 0 }

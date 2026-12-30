@@ -58,7 +58,7 @@ async function run(engine) {
       const later = window.setTimeout;
       window.setTimeout = function (fn, ms, ...args) {
         return later.call(window, fn, ms === 8000 && location.pathname !== '/taranaki/' &&
-          document.querySelector('button')?.textContent === 'Still trying...' ? 450 : ms, ...args);
+          document.querySelector('button[type=submit]')?.textContent === 'Still trying...' ? 450 : ms, ...args);
       };
     });
     await page.goto(origin + '/');
@@ -79,7 +79,7 @@ async function run(engine) {
       const action = 'https://nzgrants-signup.nakiwreckremoval.workers.dev/' + slug;
       const email = 'reader@example.invalid';
       const expected = [action, '?isAjax=1', email, '', 'Local club'];
-      const button = page.locator('#signup button');
+      const button = page.locator('#signup button[type=submit]');
       posts = [];
       await page.goto(here + '?fbclid=example');
       assert.equal(await page.locator('#signup').getAttribute('action'), action);
@@ -116,9 +116,9 @@ async function run(engine) {
     await page.goto(origin + '/manawatu/');
     await page.fill('#email', 'reader@example.invalid');
     await page.check('.cb input');
-    await page.tap('button');
+    await page.tap('button[type=submit]');
     await page.waitForSelector('#signup-help:visible');
-    assert.equal(await page.locator('button').innerText(), 'Try again');
+    assert.equal(await page.locator('button[type=submit]').innerText(), 'Try again');
     assert.deepEqual(errors, []);
     console.log('PASS', engine.name(), slugs.length, 'regions, district search, trap, blocked POSTs, retry, unexpected response');
   } finally { await browser.close(); }

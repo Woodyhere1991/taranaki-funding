@@ -13,6 +13,80 @@
   var organisation = document.getElementById('organisation');
   var active = null;
   var attempt = 0;
+  // Only compare a few exact, common spelling slips. A suggestion is never a
+  // correction until the reader chooses it. Keep the mailbox out of the URL.
+  var likelyDomains = {
+    'gmail.org': 'gmail.com', 'gmail.con': 'gmail.com', 'gmail.cmo': 'gmail.com',
+    'gamil.com': 'gmail.com', 'gmial.com': 'gmail.com', 'gmai.com': 'gmail.com',
+    'gmal.com': 'gmail.com', 'gmail.cm': 'gmail.com', 'gmaill.com': 'gmail.com',
+    'hotmail.con': 'hotmail.com', 'outlook.con': 'outlook.com', 'yahoo.con': 'yahoo.com'
+  };
+  var review = document.getElementById('email-review');
+  var reviewText = document.getElementById('email-question');
+  var correct = document.getElementById('email-correct');
+  var keep = document.getElementById('email-keep');
+  var keptEmail = '';
+  var displayedEmail = '';
+
+  function suggestion(value) {
+    var domain = value.slice(value.lastIndexOf('@') + 1).toLowerCase();
+    return Object.prototype.hasOwnProperty.call(likelyDomains, domain) ? likelyDomains[domain] : '';
+  }
+  function needsReview() {
+    if (!review || !correct || !keep || !reviewText) return false;
+    var address = emailInput.value.trim();
+    var fix = suggestion(address);
+    if (!fix || address === keptEmail || !emailInput.validity.valid) {
+      review.hidden = true;
+      reviewText.textContent = '';
+      displayedEmail = '';
+      return false;
+    }
+    // WebKit can fire change between a tap starting and the click. Keep the
+    // button and its text in place under the reader's finger.
+    if (displayedEmail === address && !review.hidden) return true;
+    displayedEmail = address;
+    var typed = address.slice(address.lastIndexOf('@') + 1);
+    review.hidden = false;
+    reviewText.textContent = 'Did you mean @' + fix + '?';
+    correct.textContent = 'Use @' + fix;
+    keep.textContent = 'Keep @' + typed;
+    return true;
+  }
+  function chooseDomain(change) {
+    if (active) return;
+    var address = emailInput.value.trim();
+    // Autofill or another edit may have changed the address since the prompt.
+    if (address !== displayedEmail || !suggestion(address)) {
+      needsReview();
+      emailInput.focus();
+      return;
+    }
+    if (change) {
+      emailInput.value = address.slice(0, address.lastIndexOf('@') + 1) + suggestion(address);
+      keptEmail = '';
+    } else {
+      keptEmail = address;
+    }
+    needsReview();
+    errorEl.textContent = '';
+    if (!emailInput.checkValidity()) { emailInput.reportValidity(); return; }
+    (consent.checked ? button : consent).focus();
+  }
+  if (review && correct && keep) {
+    emailInput.addEventListener('input', function () {
+      if (emailInput.value.trim() !== keptEmail) keptEmail = '';
+      needsReview();
+    });
+    emailInput.addEventListener('change', needsReview);
+    correct.addEventListener('click', function () { chooseDomain(true); });
+    keep.addEventListener('click', function () { chooseDomain(false); });
+    needsReview();
+  }
+  function sameRequest(run) {
+    return emailInput.value.trim() === run.address && consent.checked;
+  }
+
   if (trap) trap.readOnly = true;
   var consentText = 'Please tick the box to agree before signing up.';
   var failText = 'Your signup was not accepted. Please try again, or email nzfundinglist@gmail.com for help.';
@@ -43,13 +117,15 @@
     }
     function ready(token) {
       if (!pending()) return;
-      if (!token || !consent.checked || !checkTrap()) return failed();
+      if (!token || !sameRequest(run) || !checkTrap()) return failed();
       run.verified = true;
       window.clearTimeout(run.timer);
       // Both transport paths must carry the same single-use check. A blocked
       // POST must never generate another token or change the chosen edition.
       run.fields = [];
-      [['cf-turnstile-response', token], ['consent', 'yes']].forEach(function (pair) {
+      var entries = [['cf-turnstile-response', token], ['consent', 'yes']];
+      if (run.checkedDomain) entries.push(['checked_domain', run.checkedDomain]);
+      entries.forEach(function (pair) {
         var field = document.createElement('input');
         field.type = 'hidden';
         field.name = pair[0];
@@ -161,6 +237,7 @@
     window.clearTimeout(run.timer);
     if (run.controller) run.controller.abort();
     if (!checkTrap()) return;
+    if (!sameRequest(run)) return showError('Your email or consent changed. Please check and try again.');
     if (!form.action || form.method.toLowerCase() !== 'post') return showError(transportText);
     button.textContent = 'Still trying...';
     var frame = run.frame = document.createElement('iframe');
@@ -204,7 +281,7 @@
   }
 
   window.addEventListener('pageshow', function (event) {
-    if (event.persisted) reset();
+    if (event.persisted) { reset(); keptEmail = ''; needsReview(); }
   });
 
   consent.addEventListener('change', function () {
@@ -235,7 +312,13 @@
     }
 
     if (!checkTrap()) return;
-    var run = active = { frame: null, controller: null, timer: null };
+    if (needsReview()) {
+      correct.focus();
+      return;
+    }
+    var address = emailInput.value.trim();
+    var confirmedDomain = address === keptEmail ? address.split('@')[1].toLowerCase() : '';
+    var run = active = { frame: null, controller: null, timer: null, address: address, checkedDomain: confirmedDomain };
     button.disabled = true;
     form.setAttribute('aria-busy', 'true');
     emailInput.readOnly = true;
@@ -257,7 +340,7 @@
     if (typeof AbortController === 'function') run.controller = new AbortController();
     var params = new URLSearchParams();
     Array.prototype.forEach.call(form.elements, function (el) {
-      if (['EMAIL', 'ORGANISATION', 'email_address_check', 'locale', 'cf-turnstile-response', 'consent'].indexOf(el.name) === -1) return;
+      if (['EMAIL', 'ORGANISATION', 'email_address_check', 'locale', 'cf-turnstile-response', 'consent', 'checked_domain'].indexOf(el.name) === -1) return;
       if (el.name === 'ORGANISATION' && el.value === '') return;
       params.append(el.name, el.value);
     });
